@@ -1,6 +1,6 @@
 # Planted bugs for CommunityDetection; run with `just mutate CommunityDetection`. See scripts/mutate.py.
 #
-# Known equivalent mutants:
+# Known equivalent mutants, left out of MUTANTS:
 #   membershipmissing  dropping the "every vertex listed" check still traps: the unlisted vertex's
 #                      label −1 indexes out of range a line later (a worse message, the same trap).
 #   budget             a larger marking budget before every vertex is marked: the same moves, at a
@@ -14,11 +14,8 @@
 #   sccount            spectral clustering without the upper bound on the cluster count still traps:
 #                      the eigenpairs' count precondition (at most vertexCount) fires next.
 #
-# Planted and surviving, not equivalent (open):
-#   kmempty            k-means' empty-cluster relocation. k-means++ seeds are distinct rows and a
-#                      seed's own row is at distance 0, so the first assignment never empties a
-#                      cluster; no later Lloyd step emptied one in 15,000 seeded clusterings of random
-#                      graphs of 10 to 40 vertices (k = 3 … 8) nor in 12,000 of 4 to 11 vertices.
+# kmempty (k-means' empty-cluster relocation) is caught only by KMeansTests, which calls _kMeans on
+# identical points: no seeded clustering of random graphs left a cluster empty.
 #
 # Order matters where patterns overlap: onelevel wraps the whole stop test before threshold edits
 # its condition.
@@ -59,7 +56,6 @@ MUTANTS = [
     Mutant("roundingties", "Louvain.swift", "4 * scale.ulp", "0"),
     Mutant("remarkall", "Louvain.swift", "if markedAll { for v in 0 ..< k { dirty[v] = true } }", "", mode="stmt"),
     Mutant("marknothing", "Louvain.swift", "for slot in offsets[w] ..< offsets[w + 1] { dirty[neighbors[slot]] = true }", "", mode="stmt"),
-    Mutant("budget", "Louvain.swift", "marked > k + slots", "marked > 2 * (k + slots)"),
     Mutant("shuffle", "Louvain.swift", "order.swapAt(i, j)", "", mode="stmt"),
     # Louvain as an event sequence
     Mutant("lvgain", "Louvain.swift", "(best - stay) / (m * m)", "best / (m * m)"),
@@ -80,7 +76,6 @@ MUTANTS = [
     Mutant("votesweight", "LabelPropagation.swift", "weights.map { $0[graph.edges[slot]] } ?? 1", "1"),
     Mutant("zerovote", "LabelPropagation.swift", "if x == 0 { continue }", "", mode="stmt"),
     Mutant("keeplabel", "LabelPropagation.swift", "!votes.isBest(label[u])", "true", nth=0),
-    Mutant("uniquebest", "LabelPropagation.swift", "votes.best.count == 1", "false"),
     Mutant("coloring", "LabelPropagation.swift", "return a != b ? a > b : $0 < $1", "return $0 < $1", mode="stmt"),
     Mutant("greatest", "LabelPropagation.swift", "$0.max()!", "$0.min()!", nth=0),
 
@@ -160,7 +155,6 @@ MUTANTS = [
     # Kernighan–Lin.
     Mutant("klstamp", "KernighanLin.swift", "values[i] < values[j] || (values[i] == values[j] && stamps[i] < stamps[j])", "values[i] < values[j] || (values[i] == values[j] && stamps[i] > stamps[j])"),
     Mutant("klstale", "KernighanLin.swift", "current[v] == value", "true"),
-    Mutant("klupdate", "KernighanLin.swift", "if value != current[v] { push(v, value) }", "push(v, value)", mode="stmt"),
     Mutant("klsign", "KernighanLin.swift", "t == side[u] ? -rows.weights[slot] : rows.weights[slot]", "rows.weights[slot]"),
     Mutant("klprefix", "KernighanLin.swift", "cost < best", "cost <= best"),
     Mutant("klstop", "KernighanLin.swift", "best >= 0", "best > 0"),
@@ -168,7 +162,6 @@ MUTANTS = [
     Mutant("klinitial", "KernighanLin.swift", "cost += side[rows.neighbors[slot]] == side[u] ? rows.weights[slot] : -rows.weights[slot]", "cost += rows.weights[slot]", mode="stmt"),
     Mutant("klmerge", "KernighanLin.swift", "weights[slotOf[w]] += x", "", mode="stmt"),
     Mutant("klsides", "KernighanLin.swift", "return labels.map { 1 - $0 }", "return labels", mode="stmt"),
-    Mutant("klcount", "KernighanLin.swift", "communities.count == 2", "true"),
 
     # k-clique percolation.
     Mutant("kcshared", "CliquePercolation.swift", "shared[j] == k - 1", "shared[j] == k"),
@@ -209,7 +202,6 @@ MUTANTS = [
     Mutant("kmseed", "SpectralClustering.swift", "if s < distance[i] { distance[i] = s }", "", mode="stmt"),
     Mutant("kmempty", "SpectralClustering.swift", "sizes[center] == 0", "false"),
     Mutant("kmruns", "SpectralClustering.swift", "_kMeansRuns", "1", nth=1),
-    Mutant("sccount", "SpectralClustering.swift", "clusterCount >= 1 && clusterCount <= vertexCount", "clusterCount >= 1"),
     Mutant("sctolerance", "SpectralClustering.swift", "precondition(tolerance > 0, \"The tolerance is not positive\")", "", mode="stmt"),
     Mutant("scweights", "SpectralClustering.swift", "_communityWeights(weight)", "nil", nth=0),
 

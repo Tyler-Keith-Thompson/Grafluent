@@ -1,0 +1,1676 @@
+{
+  "transposeorder": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityConformanceTests/colliders()",
+      "CentralityDegenerateGraphTests/closeness027()",
+      "CentralityPropertyTests/closenessHarmonicUnweighted()",
+      "CentralityPropertyTests/closenessHarmonicWeighted()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList056()",
+      "CentralityRepresentationTests/adjacencyList073()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix056()",
+      "CentralityRepresentationTests/adjacencyMatrix073()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow056()",
+      "CentralityRepresentationTests/compressedSparseRow073()",
+      "CentralityRepresentationTests/undirectedAdjacencyList024()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList053()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "CentralityRepresentationTests/undirectedAdjacencyList058()",
+      "CentralityRepresentationTests/undirectedAdjacencyList060()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "ClosenessHarmonicTests/closeness050()",
+      "ClosenessHarmonicTests/closeness051()",
+      "ClosenessHarmonicTests/closeness052()",
+      "ClosenessHarmonicTests/closeness053()",
+      "ClosenessHarmonicTests/closeness054()",
+      "ClosenessHarmonicTests/closeness055()",
+      "ClosenessHarmonicTests/closeness056()",
+      "ClosenessHarmonicTests/closeness057()",
+      "ClosenessHarmonicTests/closeness058()",
+      "ClosenessHarmonicTests/closeness059()",
+      "ClosenessHarmonicTests/closeness060()",
+      "ClosenessHarmonicTests/closeness061()",
+      "ClosenessHarmonicTests/closeness062()",
+      "ClosenessHarmonicTests/closeness067()",
+      "ClosenessHarmonicTests/closeness068()",
+      "ClosenessHarmonicTests/harmonic070()",
+      "ClosenessHarmonicTests/harmonic071()",
+      "ClosenessHarmonicTests/harmonic072()",
+      "ClosenessHarmonicTests/harmonic073()",
+      "ClosenessHarmonicTests/harmonic074()",
+      "ClosenessHarmonicTests/harmonic075()",
+      "ClosenessHarmonicTests/harmonic076()",
+      "ClosenessHarmonicTests/harmonic077()",
+      "ClosenessHarmonicTests/harmonic079()",
+      "PathAndFlowCentralityPropertyTests/groupClosenessAndDegree()",
+      "PathAndFlowCentralityTests/group()"
+    ]
+  },
+  "scoreindex": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness094()",
+      "BetweennessTests/betweenness097()",
+      "BetweennessTests/betweenness098()",
+      "BetweennessTests/betweenness099()",
+      "BetweennessTests/betweenness101()",
+      "BetweennessTests/betweenness105()",
+      "BetweennessTests/betweenness108()",
+      "BetweennessTests/betweenness119()",
+      "BetweennessTests/betweenness120()",
+      "BetweennessTests/betweenness121()",
+      "CentralityConformanceTests/colliders()",
+      "CentralityConformanceTests/genericCode()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityPropertyTests/closenessHarmonicUnweighted()",
+      "CentralityPropertyTests/closenessHarmonicWeighted()",
+      "CentralityPropertyTests/degree()",
+      "CentralityPropertyTests/eigenvector()",
+      "CentralityPropertyTests/hitsGeneral()",
+      "CentralityPropertyTests/katz()",
+      "CentralityPropertyTests/pageRank()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList036()",
+      "CentralityRepresentationTests/adjacencyList038()",
+      "CentralityRepresentationTests/adjacencyList056()",
+      "CentralityRepresentationTests/adjacencyList073()",
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyList105()",
+      "CentralityRepresentationTests/adjacencyList121()",
+      "CentralityRepresentationTests/adjacencyList177()",
+      "CentralityRepresentationTests/adjacencyList184()",
+      "CentralityRepresentationTests/adjacencyList185()",
+      "CentralityRepresentationTests/adjacencyList197()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix036()",
+      "CentralityRepresentationTests/adjacencyMatrix038()",
+      "CentralityRepresentationTests/adjacencyMatrix056()",
+      "CentralityRepresentationTests/adjacencyMatrix073()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/adjacencyMatrix105()",
+      "CentralityRepresentationTests/adjacencyMatrix121()",
+      "CentralityRepresentationTests/adjacencyMatrix177()",
+      "CentralityRepresentationTests/adjacencyMatrix184()",
+      "CentralityRepresentationTests/adjacencyMatrix185()",
+      "CentralityRepresentationTests/adjacencyMatrix197()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow036()",
+      "CentralityRepresentationTests/compressedSparseRow038()",
+      "CentralityRepresentationTests/compressedSparseRow056()",
+      "CentralityRepresentationTests/compressedSparseRow073()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/compressedSparseRow105()",
+      "CentralityRepresentationTests/compressedSparseRow121()",
+      "CentralityRepresentationTests/compressedSparseRow177()",
+      "CentralityRepresentationTests/compressedSparseRow184()",
+      "CentralityRepresentationTests/compressedSparseRow185()",
+      "CentralityRepresentationTests/compressedSparseRow197()",
+      "CentralityRepresentationTests/undirectedAdjacencyList030()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList053()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "CentralityRepresentationTests/undirectedAdjacencyList058()",
+      "CentralityRepresentationTests/undirectedAdjacencyList060()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList137()",
+      "ClosenessHarmonicTests/closeness051()",
+      "ClosenessHarmonicTests/closeness052()",
+      "ClosenessHarmonicTests/closeness053()",
+      "ClosenessHarmonicTests/closeness054()",
+      "ClosenessHarmonicTests/closeness055()",
+      "ClosenessHarmonicTests/closeness056()",
+      "ClosenessHarmonicTests/closeness057()",
+      "ClosenessHarmonicTests/closeness058()",
+      "ClosenessHarmonicTests/closeness059()",
+      "ClosenessHarmonicTests/closeness060()",
+      "ClosenessHarmonicTests/closeness061()",
+      "ClosenessHarmonicTests/closeness062()",
+      "ClosenessHarmonicTests/closeness066()",
+      "ClosenessHarmonicTests/harmonic071()",
+      "ClosenessHarmonicTests/harmonic072()",
+      "ClosenessHarmonicTests/harmonic073()",
+      "ClosenessHarmonicTests/harmonic074()",
+      "ClosenessHarmonicTests/harmonic075()",
+      "ClosenessHarmonicTests/harmonic076()",
+      "ClosenessHarmonicTests/harmonic077()",
+      "ClosenessHarmonicTests/harmonic079()",
+      "DegreeCentralityTests/degree030()",
+      "DegreeCentralityTests/degree032()",
+      "DegreeCentralityTests/degree038()",
+      "DegreeCentralityTests/degree039()",
+      "DegreeCentralityTests/inDegree034()",
+      "DegreeCentralityTests/outDegree035()",
+      "DegreeCentralityTests/outDegree037()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness229()",
+      "EdgeBetweennessTests/betweenness230()",
+      "EdgeBetweennessTests/betweenness231()",
+      "EdgeBetweennessTests/betweenness232()",
+      "EdgeBetweennessTests/betweenness237()",
+      "EdgeBetweennessTests/betweenness238()",
+      "EdgeBetweennessTests/betweenness240()",
+      "EdgeBetweennessTests/betweenness242()",
+      "EdgeBetweennessTests/betweenness244()",
+      "EigenvectorTests/eigenvector132()",
+      "EigenvectorTests/eigenvector133()",
+      "EigenvectorTests/eigenvector134()",
+      "EigenvectorTests/eigenvector135()",
+      "EigenvectorTests/eigenvector136()",
+      "EigenvectorTests/eigenvector137()",
+      "EigenvectorTests/eigenvector140()",
+      "EigenvectorTests/eigenvector144()",
+      "EigenvectorTests/eigenvector146()",
+      "EigenvectorTests/eigenvector148()",
+      "HITSTests/hits195()",
+      "HITSTests/hits196()",
+      "HITSTests/hits197()",
+      "HITSTests/hits198()",
+      "HITSTests/hits200()",
+      "HITSTests/hits201()",
+      "HITSTests/hits202()",
+      "HITSTests/hits203()",
+      "HITSTests/hits204()",
+      "HITSTests/hits205()",
+      "KatzTests/katz162()",
+      "KatzTests/katz166()",
+      "KatzTests/katz169()",
+      "KatzTests/katz170()",
+      "PageRankTests/pageRank175()",
+      "PageRankTests/pageRank177()",
+      "PageRankTests/pageRank178()",
+      "PageRankTests/pageRank179()",
+      "PageRankTests/pageRank180()",
+      "PageRankTests/pageRank181()",
+      "PageRankTests/pageRank183()",
+      "PageRankTests/pageRank184()",
+      "PageRankTests/pageRank185()",
+      "PathAndFlowCentralityPropertyTests/exponential()",
+      "PathAndFlowCentralityTests/currentFlow()",
+      "PathAndFlowCentralityTests/load()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "degreesingle": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityConformanceTests/singleVertexWithoutIndices()"
+    ]
+  },
+  "indegree": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityDegenerateGraphTests/degree024()",
+      "CentralityPropertyTests/degree()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList036()",
+      "CentralityRepresentationTests/adjacencyList038()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix036()",
+      "CentralityRepresentationTests/adjacencyMatrix038()",
+      "CentralityRepresentationTests/undirectedAdjacencyList024()",
+      "CentralityRepresentationTests/undirectedAdjacencyList030()",
+      "CentralityRepresentationTests/undirectedAdjacencyList031()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "DegreeCentralityTests/degree030()",
+      "DegreeCentralityTests/degree031()",
+      "DegreeCentralityTests/degree032()",
+      "DegreeCentralityTests/degree033()",
+      "DegreeCentralityTests/degree038()",
+      "DegreeCentralityTests/degree039()",
+      "DegreeCentralityTests/degree040()",
+      "DegreeCentralityTests/inDegree034()",
+      "DegreeCentralityTests/inDegree036()"
+    ]
+  },
+  "indegreelisted": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityCheckedTests/unindexed()",
+      "CentralityReviewTests/degreeWithoutIndices()"
+    ]
+  },
+  "outdegree": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityDegenerateGraphTests/degree024()",
+      "CentralityPropertyTests/degree()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList036()",
+      "CentralityRepresentationTests/adjacencyList038()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix036()",
+      "CentralityRepresentationTests/adjacencyMatrix038()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow036()",
+      "CentralityRepresentationTests/compressedSparseRow038()",
+      "CentralityRepresentationTests/undirectedAdjacencyList024()",
+      "CentralityRepresentationTests/undirectedAdjacencyList030()",
+      "CentralityRepresentationTests/undirectedAdjacencyList031()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "DegreeCentralityTests/degree030()",
+      "DegreeCentralityTests/degree031()",
+      "DegreeCentralityTests/degree032()",
+      "DegreeCentralityTests/degree033()",
+      "DegreeCentralityTests/degree038()",
+      "DegreeCentralityTests/degree039()",
+      "DegreeCentralityTests/degree040()",
+      "DegreeCentralityTests/outDegree035()",
+      "DegreeCentralityTests/outDegree037()"
+    ]
+  },
+  "outdegreelisted": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityReviewTests/degreeWithoutIndices()"
+    ]
+  },
+  "degreescale": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityConformanceTests/genericCode()",
+      "CentralityDegenerateGraphTests/degree024()",
+      "CentralityPropertyTests/degree()",
+      "CentralityRepresentationTests/undirectedAdjacencyList024()",
+      "CentralityRepresentationTests/undirectedAdjacencyList030()",
+      "CentralityRepresentationTests/undirectedAdjacencyList031()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "DegreeCentralityTests/degree030()",
+      "DegreeCentralityTests/degree031()",
+      "DegreeCentralityTests/degree032()",
+      "DegreeCentralityTests/degree039()"
+    ]
+  },
+  "bfsreset": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityConformanceTests/colliders()",
+      "CentralityConformanceTests/genericCode()",
+      "CentralityConformanceTests/valueSemantics()",
+      "CentralityDegenerateGraphTests/closeness027()",
+      "CentralityPropertyTests/closenessHarmonicUnweighted()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList056()",
+      "CentralityRepresentationTests/adjacencyList073()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix056()",
+      "CentralityRepresentationTests/adjacencyMatrix073()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow056()",
+      "CentralityRepresentationTests/compressedSparseRow073()",
+      "CentralityRepresentationTests/undirectedAdjacencyList024()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList053()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "CentralityRepresentationTests/undirectedAdjacencyList058()",
+      "ClosenessHarmonicTests/closeness050()",
+      "ClosenessHarmonicTests/closeness051()",
+      "ClosenessHarmonicTests/closeness052()",
+      "ClosenessHarmonicTests/closeness053()",
+      "ClosenessHarmonicTests/closeness054()",
+      "ClosenessHarmonicTests/closeness055()",
+      "ClosenessHarmonicTests/closeness056()",
+      "ClosenessHarmonicTests/closeness057()",
+      "ClosenessHarmonicTests/closeness058()",
+      "ClosenessHarmonicTests/closeness059()",
+      "ClosenessHarmonicTests/closeness065()",
+      "ClosenessHarmonicTests/closeness067()",
+      "ClosenessHarmonicTests/closeness068()",
+      "ClosenessHarmonicTests/harmonic070()",
+      "ClosenessHarmonicTests/harmonic071()",
+      "ClosenessHarmonicTests/harmonic072()",
+      "ClosenessHarmonicTests/harmonic073()",
+      "ClosenessHarmonicTests/harmonic074()",
+      "ClosenessHarmonicTests/harmonic075()",
+      "ClosenessHarmonicTests/harmonic079()"
+    ]
+  },
+  "harmoniclevel": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityConformanceTests/genericCode()",
+      "CentralityPropertyTests/closenessHarmonicUnweighted()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList058()",
+      "ClosenessHarmonicTests/harmonic070()",
+      "ClosenessHarmonicTests/harmonic074()",
+      "ClosenessHarmonicTests/harmonic075()"
+    ]
+  },
+  "harmoniclast": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityConformanceTests/colliders()",
+      "CentralityConformanceTests/genericCode()",
+      "CentralityPropertyTests/closenessHarmonicUnweighted()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList073()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix073()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow073()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList058()",
+      "ClosenessHarmonicTests/harmonic070()",
+      "ClosenessHarmonicTests/harmonic071()",
+      "ClosenessHarmonicTests/harmonic072()",
+      "ClosenessHarmonicTests/harmonic073()",
+      "ClosenessHarmonicTests/harmonic074()",
+      "ClosenessHarmonicTests/harmonic075()",
+      "ClosenessHarmonicTests/harmonic078()",
+      "ClosenessHarmonicTests/harmonic079()"
+    ]
+  },
+  "harmonicweighted": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityPropertyTests/closenessHarmonicWeighted()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "ClosenessHarmonicTests/harmonic076()",
+      "ClosenessHarmonicTests/harmonic077()"
+    ]
+  },
+  "dijkstradecrease": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityPropertyTests/closenessHarmonicWeighted()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "ClosenessHarmonicTests/closeness061()",
+      "ClosenessHarmonicTests/harmonic077()"
+    ]
+  },
+  "closenesswf": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityPropertyTests/closenessHarmonicUnweighted()",
+      "CentralityPropertyTests/closenessHarmonicWeighted()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList056()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix056()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow056()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList053()",
+      "ClosenessHarmonicTests/closeness051()",
+      "ClosenessHarmonicTests/closeness053()",
+      "ClosenessHarmonicTests/closeness054()",
+      "ClosenessHarmonicTests/closeness056()"
+    ]
+  },
+  "closenesszero": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityPropertyTests/closenessHarmonicUnweighted()",
+      "CentralityPropertyTests/closenessHarmonicWeighted()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList056()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix056()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow056()",
+      "CentralityRepresentationTests/undirectedAdjacencyList053()",
+      "ClosenessHarmonicTests/closeness053()",
+      "ClosenessHarmonicTests/closeness054()",
+      "ClosenessHarmonicTests/closeness055()",
+      "ClosenessHarmonicTests/closeness056()",
+      "ClosenessHarmonicTests/closeness066()"
+    ]
+  },
+  "sigmaparallel": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness096()",
+      "BetweennessTests/betweenness097()",
+      "BetweennessTests/betweenness098()",
+      "BetweennessTests/betweenness099()",
+      "BetweennessTests/betweenness108()",
+      "BetweennessTests/betweenness111()",
+      "BetweennessTests/betweenness120()",
+      "BetweennessTests/betweenness121()",
+      "CentralityConformanceTests/directedWithoutIndices()",
+      "CentralityConformanceTests/withoutIndices()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/adjacencyList121()",
+      "CentralityRepresentationTests/adjacencyMatrix121()",
+      "CentralityRepresentationTests/compressedSparseRow121()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "CentralityRepresentationTests/undirectedAdjacencyList058()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList111()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness240()",
+      "PathAndFlowCentralityTests/percolation()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "sigmareset": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness090()",
+      "BetweennessTests/betweenness091()",
+      "BetweennessTests/betweenness092()",
+      "BetweennessTests/betweenness093()",
+      "BetweennessTests/betweenness094()",
+      "BetweennessTests/betweenness095()",
+      "BetweennessTests/betweenness096()",
+      "BetweennessTests/betweenness097()",
+      "BetweennessTests/betweenness098()",
+      "BetweennessTests/betweenness099()",
+      "BetweennessTests/betweenness100()",
+      "BetweennessTests/betweenness101()",
+      "BetweennessTests/betweenness104()",
+      "BetweennessTests/betweenness105()",
+      "BetweennessTests/betweenness106()",
+      "BetweennessTests/betweenness107()",
+      "BetweennessTests/betweenness108()",
+      "BetweennessTests/betweenness109()",
+      "BetweennessTests/betweenness111()",
+      "BetweennessTests/betweenness120()",
+      "BetweennessTests/betweenness121()",
+      "CentralityCheckedTests/indexed()",
+      "CentralityConformanceTests/directedWithoutIndices()",
+      "CentralityConformanceTests/genericCode()",
+      "CentralityConformanceTests/sendable()",
+      "CentralityConformanceTests/valueSemantics()",
+      "CentralityConformanceTests/withoutIndices()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyList105()",
+      "CentralityRepresentationTests/adjacencyList121()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/adjacencyMatrix105()",
+      "CentralityRepresentationTests/adjacencyMatrix121()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/compressedSparseRow105()",
+      "CentralityRepresentationTests/compressedSparseRow121()",
+      "CentralityRepresentationTests/undirectedAdjacencyList030()",
+      "CentralityRepresentationTests/undirectedAdjacencyList031()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "CentralityRepresentationTests/undirectedAdjacencyList058()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList095()",
+      "CentralityRepresentationTests/undirectedAdjacencyList100()",
+      "CentralityRepresentationTests/undirectedAdjacencyList111()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness229()",
+      "EdgeBetweennessTests/betweenness230()",
+      "EdgeBetweennessTests/betweenness231()",
+      "EdgeBetweennessTests/betweenness232()",
+      "EdgeBetweennessTests/betweenness234()",
+      "EdgeBetweennessTests/betweenness237()",
+      "EdgeBetweennessTests/betweenness238()",
+      "EdgeBetweennessTests/betweenness240()",
+      "PathAndFlowCentralityTests/currentFlow()",
+      "PathAndFlowCentralityTests/percolation()",
+      "SampledBetweennessTests/randomPivots()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "dependency": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness090()",
+      "BetweennessTests/betweenness091()",
+      "BetweennessTests/betweenness092()",
+      "BetweennessTests/betweenness093()",
+      "BetweennessTests/betweenness094()",
+      "BetweennessTests/betweenness095()",
+      "BetweennessTests/betweenness096()",
+      "BetweennessTests/betweenness097()",
+      "BetweennessTests/betweenness098()",
+      "BetweennessTests/betweenness099()",
+      "BetweennessTests/betweenness100()",
+      "BetweennessTests/betweenness101()",
+      "BetweennessTests/betweenness102()",
+      "BetweennessTests/betweenness103()",
+      "BetweennessTests/betweenness104()",
+      "BetweennessTests/betweenness105()",
+      "BetweennessTests/betweenness106()",
+      "BetweennessTests/betweenness107()",
+      "BetweennessTests/betweenness108()",
+      "BetweennessTests/betweenness109()",
+      "BetweennessTests/betweenness111()",
+      "BetweennessTests/betweenness120()",
+      "BetweennessTests/betweenness121()",
+      "CentralityCheckedTests/indexed()",
+      "CentralityConformanceTests/directedWithoutIndices()",
+      "CentralityConformanceTests/genericCode()",
+      "CentralityConformanceTests/sendable()",
+      "CentralityConformanceTests/valueSemantics()",
+      "CentralityConformanceTests/withoutIndices()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyList105()",
+      "CentralityRepresentationTests/adjacencyList121()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/adjacencyMatrix105()",
+      "CentralityRepresentationTests/adjacencyMatrix121()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/compressedSparseRow105()",
+      "CentralityRepresentationTests/compressedSparseRow121()",
+      "CentralityRepresentationTests/undirectedAdjacencyList030()",
+      "CentralityRepresentationTests/undirectedAdjacencyList031()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "CentralityRepresentationTests/undirectedAdjacencyList058()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList095()",
+      "CentralityRepresentationTests/undirectedAdjacencyList100()",
+      "CentralityRepresentationTests/undirectedAdjacencyList111()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness229()",
+      "EdgeBetweennessTests/betweenness230()",
+      "EdgeBetweennessTests/betweenness231()",
+      "EdgeBetweennessTests/betweenness232()",
+      "EdgeBetweennessTests/betweenness233()",
+      "EdgeBetweennessTests/betweenness234()",
+      "EdgeBetweennessTests/betweenness237()",
+      "EdgeBetweennessTests/betweenness238()",
+      "EdgeBetweennessTests/betweenness240()",
+      "EdgeBetweennessTests/betweenness244()",
+      "PathAndFlowCentralityTests/currentFlow()",
+      "PathAndFlowCentralityTests/percolation()",
+      "SampledBetweennessTests/randomPivots()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "dependencyweighted": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness112()",
+      "BetweennessTests/betweenness113()",
+      "BetweennessTests/betweenness114()",
+      "BetweennessTests/betweenness118()",
+      "BetweennessTests/betweenness119()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList060()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList114()",
+      "CentralityReviewTests/absorbedLargeSums()",
+      "CentralityReviewTests/absorbedLastWeight()",
+      "CentralityReviewTests/absorbedMiddleWeight()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness242()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "endpointsource": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness092()",
+      "BetweennessTests/betweenness093()",
+      "BetweennessTests/betweenness120()",
+      "CentralityDegenerateGraphTests/betweenness026()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/undirectedAdjacencyList024()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList058()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness231()",
+      "EdgeBetweennessTests/betweenness232()",
+      "SampledBetweennessTests/degenerate()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "endpointtarget": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness092()",
+      "BetweennessTests/betweenness093()",
+      "BetweennessTests/betweenness120()",
+      "CentralityDegenerateGraphTests/betweenness026()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/undirectedAdjacencyList024()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList058()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness231()",
+      "EdgeBetweennessTests/betweenness232()",
+      "SampledBetweennessTests/degenerate()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "weightedtie": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness113()",
+      "BetweennessTests/betweenness119()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness242()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "weightedreset": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness119()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness242()"
+    ]
+  },
+  "settlerank": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityReviewTests/absorbedLargeSums()",
+      "CentralityReviewTests/absorbedLastWeight()",
+      "CentralityReviewTests/absorbedMiddleWeight()"
+    ]
+  },
+  "halving": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness091()",
+      "BetweennessTests/betweenness093()",
+      "BetweennessTests/betweenness095()",
+      "BetweennessTests/betweenness096()",
+      "BetweennessTests/betweenness108()",
+      "BetweennessTests/betweenness113()",
+      "BetweennessTests/betweenness114()",
+      "CentralityCheckedTests/indexed()",
+      "CentralityConformanceTests/withoutIndices()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList095()",
+      "CentralityRepresentationTests/undirectedAdjacencyList114()",
+      "CentralityReviewTests/absorbedLargeSums()",
+      "CentralityReviewTests/absorbedLastWeight()",
+      "CentralityReviewTests/absorbedMiddleWeight()",
+      "SampledBetweennessTests/allPivots()"
+    ]
+  },
+  "directedhalving": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness091()",
+      "BetweennessTests/betweenness093()",
+      "BetweennessTests/betweenness095()",
+      "BetweennessTests/betweenness096()",
+      "BetweennessTests/betweenness103()",
+      "BetweennessTests/betweenness104()",
+      "BetweennessTests/betweenness105()",
+      "BetweennessTests/betweenness107()",
+      "BetweennessTests/betweenness108()",
+      "BetweennessTests/betweenness113()",
+      "BetweennessTests/betweenness114()",
+      "BetweennessTests/betweenness118()",
+      "BetweennessTests/betweenness121()",
+      "CentralityConformanceTests/directedWithoutIndices()",
+      "CentralityConformanceTests/genericCode()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyList105()",
+      "CentralityRepresentationTests/adjacencyList121()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/adjacencyMatrix105()",
+      "CentralityRepresentationTests/adjacencyMatrix121()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/compressedSparseRow105()",
+      "CentralityRepresentationTests/compressedSparseRow121()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList095()",
+      "CentralityRepresentationTests/undirectedAdjacencyList114()",
+      "CentralityReviewTests/absorbedMiddleWeight()",
+      "SampledBetweennessTests/allPivots()"
+    ]
+  },
+  "smallscale": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityDegenerateGraphTests/betweenness012()",
+      "CentralityDegenerateGraphTests/betweenness025()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/undirectedAdjacencyList009()",
+      "CentralityRepresentationTests/undirectedAdjacencyList024()"
+    ]
+  },
+  "endpointscale": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness092()",
+      "BetweennessTests/betweenness120()",
+      "CentralityDegenerateGraphTests/betweenness026()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/undirectedAdjacencyList024()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList058()",
+      "SampledBetweennessTests/allPivots()"
+    ]
+  },
+  "pivotsources": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness229()",
+      "EdgeBetweennessTests/betweenness230()",
+      "EdgeBetweennessTests/betweenness231()",
+      "EdgeBetweennessTests/betweenness232()",
+      "EdgeBetweennessTests/betweenness233()",
+      "EdgeBetweennessTests/betweenness237()",
+      "EdgeBetweennessTests/betweenness238()",
+      "EdgeBetweennessTests/betweenness240()",
+      "EdgeBetweennessTests/betweenness244()",
+      "SampledBetweennessTests/degenerate()",
+      "SampledBetweennessTests/randomPivots()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "pivotsourcesweighted": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness242()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "pivotround": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "BetweennessTests/betweenness112()",
+      "BetweennessTests/betweenness113()",
+      "BetweennessTests/betweenness114()",
+      "BetweennessTests/betweenness118()",
+      "BetweennessTests/betweenness119()",
+      "CentralityPropertyTests/betweennessDefinition()",
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList060()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList114()",
+      "CentralityReviewTests/absorbedLargeSums()",
+      "CentralityReviewTests/absorbedLastWeight()",
+      "CentralityReviewTests/absorbedMiddleWeight()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness242()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "pivotcount": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness229()",
+      "EdgeBetweennessTests/betweenness230()",
+      "EdgeBetweennessTests/betweenness233()",
+      "EdgeBetweennessTests/betweenness234()",
+      "EdgeBetweennessTests/betweenness237()",
+      "EdgeBetweennessTests/betweenness238()",
+      "EdgeBetweennessTests/betweenness240()",
+      "EdgeBetweennessTests/betweenness242()",
+      "EdgeBetweennessTests/betweenness244()",
+      "SampledBetweennessTests/allPivots()",
+      "SampledBetweennessTests/degenerate()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "pivotother": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness229()",
+      "EdgeBetweennessTests/betweenness231()",
+      "EdgeBetweennessTests/betweenness233()",
+      "EdgeBetweennessTests/betweenness237()",
+      "EdgeBetweennessTests/betweenness240()",
+      "EdgeBetweennessTests/betweenness242()",
+      "EdgeBetweennessTests/betweenness244()",
+      "SampledBetweennessTests/allPivots()",
+      "SampledBetweennessTests/degenerate()"
+    ]
+  },
+  "pivototherraw": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness230()",
+      "EdgeBetweennessTests/betweenness232()",
+      "SampledBetweennessTests/allPivots()",
+      "SampledBetweennessTests/degenerate()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "pivotendpoints": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness231()",
+      "EdgeBetweennessTests/betweenness232()",
+      "SampledBetweennessTests/allPivots()",
+      "SampledBetweennessTests/degenerate()"
+    ]
+  },
+  "pivotown": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness229()",
+      "EdgeBetweennessTests/betweenness233()",
+      "EdgeBetweennessTests/betweenness234()",
+      "EdgeBetweennessTests/betweenness237()",
+      "EdgeBetweennessTests/betweenness240()",
+      "EdgeBetweennessTests/betweenness242()",
+      "EdgeBetweennessTests/betweenness244()",
+      "SampledBetweennessTests/allPivots()"
+    ]
+  },
+  "pivotownraw": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness230()",
+      "EdgeBetweennessTests/betweenness238()",
+      "SampledBetweennessTests/allPivots()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "pivotmatch": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "EdgeBetweennessPropertyTests/vertexPivots()",
+      "EdgeBetweennessTests/betweenness229()",
+      "EdgeBetweennessTests/betweenness230()",
+      "EdgeBetweennessTests/betweenness233()",
+      "EdgeBetweennessTests/betweenness234()",
+      "EdgeBetweennessTests/betweenness237()",
+      "EdgeBetweennessTests/betweenness238()",
+      "EdgeBetweennessTests/betweenness240()",
+      "EdgeBetweennessTests/betweenness242()",
+      "EdgeBetweennessTests/betweenness244()",
+      "SampledBetweennessTests/allPivots()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "randomdraw": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "randomcount": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "EdgeBetweennessPreconditionTests/zeroPivotCount()"
+    ]
+  },
+  "pivotrepeat": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityPreconditionTests/betweenness245()",
+      "EdgeBetweennessPreconditionTests/repeatedPivot()",
+      "EdgeBetweennessPreconditionTests/repeatedPivotEdges()"
+    ]
+  },
+  "pivotnone": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityPreconditionTests/edgeBetweenness247()",
+      "EdgeBetweennessPreconditionTests/noPivots()",
+      "EdgeBetweennessPreconditionTests/noPivotsEdges()"
+    ]
+  },
+  "edgesource": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList031()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList210()",
+      "EdgeBetweennessLookupTests/checked()",
+      "EdgeBetweennessLookupTests/degenerate()",
+      "EdgeBetweennessLookupTests/slicedPositions()",
+      "EdgeBetweennessLookupTests/steppedPositions()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessPropertyTests/edgeSumIsDistanceSum()",
+      "EdgeBetweennessTests/edgeBetweenness207()",
+      "EdgeBetweennessTests/edgeBetweenness208()",
+      "EdgeBetweennessTests/edgeBetweenness209()",
+      "EdgeBetweennessTests/edgeBetweenness210()",
+      "EdgeBetweennessTests/edgeBetweenness211()",
+      "EdgeBetweennessTests/edgeBetweenness212()",
+      "EdgeBetweennessTests/edgeBetweenness213()",
+      "EdgeBetweennessTests/edgeBetweenness214()",
+      "EdgeBetweennessTests/edgeBetweenness215()",
+      "EdgeBetweennessTests/edgeBetweenness216()",
+      "EdgeBetweennessTests/edgeBetweenness217()",
+      "EdgeBetweennessTests/edgeBetweenness218()",
+      "EdgeBetweennessTests/edgeBetweenness219()",
+      "EdgeBetweennessTests/edgeBetweenness222()",
+      "EdgeBetweennessTests/edgeBetweenness235()",
+      "EdgeBetweennessTests/edgeBetweenness236()",
+      "EdgeBetweennessTests/edgeBetweenness239()",
+      "EdgeBetweennessTests/edgeBetweenness241()",
+      "SampledBetweennessTests/degenerate()",
+      "SampledBetweennessTests/randomPivots()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "edgesourceweighted": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList225()",
+      "CentralityRepresentationTests/adjacencyMatrix225()",
+      "CentralityRepresentationTests/compressedSparseRow225()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList114()",
+      "CentralityReviewTests/absorbedEdgeWeights()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessTests/edgeBetweenness223()",
+      "EdgeBetweennessTests/edgeBetweenness224()",
+      "EdgeBetweennessTests/edgeBetweenness225()",
+      "EdgeBetweennessTests/edgeBetweenness226()",
+      "EdgeBetweennessTests/edgeBetweenness243()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "edgedependency": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList031()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList210()",
+      "EdgeBetweennessLookupTests/checked()",
+      "EdgeBetweennessLookupTests/steppedPositions()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessPropertyTests/edgeSumIsDistanceSum()",
+      "EdgeBetweennessTests/edgeBetweenness207()",
+      "EdgeBetweennessTests/edgeBetweenness208()",
+      "EdgeBetweennessTests/edgeBetweenness209()",
+      "EdgeBetweennessTests/edgeBetweenness210()",
+      "EdgeBetweennessTests/edgeBetweenness211()",
+      "EdgeBetweennessTests/edgeBetweenness212()",
+      "EdgeBetweennessTests/edgeBetweenness213()",
+      "EdgeBetweennessTests/edgeBetweenness214()",
+      "EdgeBetweennessTests/edgeBetweenness215()",
+      "EdgeBetweennessTests/edgeBetweenness216()",
+      "EdgeBetweennessTests/edgeBetweenness217()",
+      "EdgeBetweennessTests/edgeBetweenness218()",
+      "EdgeBetweennessTests/edgeBetweenness219()",
+      "EdgeBetweennessTests/edgeBetweenness222()",
+      "EdgeBetweennessTests/edgeBetweenness235()",
+      "EdgeBetweennessTests/edgeBetweenness236()",
+      "EdgeBetweennessTests/edgeBetweenness239()",
+      "EdgeBetweennessTests/edgeBetweenness241()",
+      "SampledBetweennessTests/randomPivots()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "edgedependencyweighted": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList225()",
+      "CentralityRepresentationTests/adjacencyMatrix225()",
+      "CentralityRepresentationTests/compressedSparseRow225()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList114()",
+      "CentralityReviewTests/absorbedEdgeWeights()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessTests/edgeBetweenness223()",
+      "EdgeBetweennessTests/edgeBetweenness224()",
+      "EdgeBetweennessTests/edgeBetweenness225()",
+      "EdgeBetweennessTests/edgeBetweenness226()",
+      "EdgeBetweennessTests/edgeBetweenness243()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "edgedelta": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList031()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList210()",
+      "EdgeBetweennessLookupTests/checked()",
+      "EdgeBetweennessLookupTests/steppedPositions()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessPropertyTests/edgeSumIsDistanceSum()",
+      "EdgeBetweennessTests/edgeBetweenness207()",
+      "EdgeBetweennessTests/edgeBetweenness208()",
+      "EdgeBetweennessTests/edgeBetweenness209()",
+      "EdgeBetweennessTests/edgeBetweenness210()",
+      "EdgeBetweennessTests/edgeBetweenness211()",
+      "EdgeBetweennessTests/edgeBetweenness212()",
+      "EdgeBetweennessTests/edgeBetweenness213()",
+      "EdgeBetweennessTests/edgeBetweenness214()",
+      "EdgeBetweennessTests/edgeBetweenness215()",
+      "EdgeBetweennessTests/edgeBetweenness216()",
+      "EdgeBetweennessTests/edgeBetweenness217()",
+      "EdgeBetweennessTests/edgeBetweenness218()",
+      "EdgeBetweennessTests/edgeBetweenness219()",
+      "EdgeBetweennessTests/edgeBetweenness222()",
+      "EdgeBetweennessTests/edgeBetweenness235()",
+      "EdgeBetweennessTests/edgeBetweenness236()",
+      "EdgeBetweennessTests/edgeBetweenness239()",
+      "EdgeBetweennessTests/edgeBetweenness241()",
+      "SampledBetweennessTests/randomPivots()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "edgedeltaweighted": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList225()",
+      "CentralityRepresentationTests/adjacencyMatrix225()",
+      "CentralityRepresentationTests/compressedSparseRow225()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList114()",
+      "CentralityReviewTests/absorbedEdgeWeights()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessTests/edgeBetweenness223()",
+      "EdgeBetweennessTests/edgeBetweenness224()",
+      "EdgeBetweennessTests/edgeBetweenness225()",
+      "EdgeBetweennessTests/edgeBetweenness226()",
+      "EdgeBetweennessTests/edgeBetweenness243()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "edgereset": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList031()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList210()",
+      "EdgeBetweennessLookupTests/checked()",
+      "EdgeBetweennessLookupTests/slicedPositions()",
+      "EdgeBetweennessLookupTests/steppedPositions()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessPropertyTests/edgeSumIsDistanceSum()",
+      "EdgeBetweennessTests/edgeBetweenness207()",
+      "EdgeBetweennessTests/edgeBetweenness208()",
+      "EdgeBetweennessTests/edgeBetweenness209()",
+      "EdgeBetweennessTests/edgeBetweenness210()",
+      "EdgeBetweennessTests/edgeBetweenness211()",
+      "EdgeBetweennessTests/edgeBetweenness212()",
+      "EdgeBetweennessTests/edgeBetweenness213()",
+      "EdgeBetweennessTests/edgeBetweenness214()",
+      "EdgeBetweennessTests/edgeBetweenness215()",
+      "EdgeBetweennessTests/edgeBetweenness216()",
+      "EdgeBetweennessTests/edgeBetweenness217()",
+      "EdgeBetweennessTests/edgeBetweenness218()",
+      "EdgeBetweennessTests/edgeBetweenness219()",
+      "EdgeBetweennessTests/edgeBetweenness222()",
+      "EdgeBetweennessTests/edgeBetweenness235()",
+      "EdgeBetweennessTests/edgeBetweenness236()",
+      "EdgeBetweennessTests/edgeBetweenness239()",
+      "EdgeBetweennessTests/edgeBetweenness241()",
+      "SampledBetweennessTests/randomPivots()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "edgesigmatie": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessPropertyTests/edgeSumIsDistanceSum()",
+      "EdgeBetweennessTests/edgeBetweenness209()",
+      "EdgeBetweennessTests/edgeBetweenness211()",
+      "EdgeBetweennessTests/edgeBetweenness212()",
+      "EdgeBetweennessTests/edgeBetweenness216()",
+      "EdgeBetweennessTests/edgeBetweenness217()",
+      "EdgeBetweennessTests/edgeBetweenness241()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "edgesigmatieweighted": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList225()",
+      "CentralityRepresentationTests/adjacencyMatrix225()",
+      "CentralityRepresentationTests/compressedSparseRow225()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessTests/edgeBetweenness223()",
+      "EdgeBetweennessTests/edgeBetweenness225()",
+      "EdgeBetweennessTests/edgeBetweenness226()",
+      "EdgeBetweennessTests/edgeBetweenness243()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "edgesettle": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityReviewTests/absorbedEdgeWeights()"
+    ]
+  },
+  "edgeround": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList225()",
+      "CentralityRepresentationTests/adjacencyMatrix225()",
+      "CentralityRepresentationTests/compressedSparseRow225()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList114()",
+      "CentralityReviewTests/absorbedEdgeWeights()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessTests/edgeBetweenness223()",
+      "EdgeBetweennessTests/edgeBetweenness224()",
+      "EdgeBetweennessTests/edgeBetweenness225()",
+      "EdgeBetweennessTests/edgeBetweenness226()",
+      "EdgeBetweennessTests/edgeBetweenness243()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "edgepivots": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList104()",
+      "CentralityRepresentationTests/adjacencyMatrix104()",
+      "CentralityRepresentationTests/compressedSparseRow104()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "EdgeBetweennessLookupTests/slicedPositions()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessTests/edgeBetweenness235()",
+      "EdgeBetweennessTests/edgeBetweenness236()",
+      "EdgeBetweennessTests/edgeBetweenness239()",
+      "EdgeBetweennessTests/edgeBetweenness241()",
+      "SampledBetweennessTests/degenerate()",
+      "SampledBetweennessTests/randomPivots()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "edgepivotsweighted": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityReviewTests/absorbedEdgeWeights()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessTests/edgeBetweenness243()",
+      "SampledBetweennessTests/randomPivots()"
+    ]
+  },
+  "edgesmall": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/undirectedAdjacencyList221()",
+      "EdgeBetweennessLookupTests/degenerate()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessTests/edgeBetweenness221()",
+      "SampledBetweennessTests/degenerate()"
+    ]
+  },
+  "edgenormalized": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList051()",
+      "CentralityRepresentationTests/undirectedAdjacencyList057()",
+      "EdgeBetweennessLookupTests/degenerate()",
+      "EdgeBetweennessLookupTests/slicedPositions()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessTests/edgeBetweenness207()",
+      "EdgeBetweennessTests/edgeBetweenness211()",
+      "EdgeBetweennessTests/edgeBetweenness212()",
+      "EdgeBetweennessTests/edgeBetweenness213()",
+      "EdgeBetweennessTests/edgeBetweenness219()",
+      "EdgeBetweennessTests/edgeBetweenness226()",
+      "EdgeBetweennessTests/edgeBetweenness235()",
+      "EdgeBetweennessTests/edgeBetweenness241()",
+      "EdgeBetweennessTests/edgeBetweenness243()",
+      "SampledBetweennessTests/degenerate()"
+    ]
+  },
+  "edgehalving": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityRepresentationTests/undirectedAdjacencyList031()",
+      "CentralityRepresentationTests/undirectedAdjacencyList050()",
+      "CentralityRepresentationTests/undirectedAdjacencyList061()",
+      "CentralityRepresentationTests/undirectedAdjacencyList114()",
+      "CentralityRepresentationTests/undirectedAdjacencyList210()",
+      "CentralityReviewTests/absorbedEdgeWeights()",
+      "EdgeBetweennessLookupTests/representations()",
+      "EdgeBetweennessPropertyTests/edgeDefinition()",
+      "EdgeBetweennessPropertyTests/edgeSumIsDistanceSum()",
+      "EdgeBetweennessTests/edgeBetweenness208()",
+      "EdgeBetweennessTests/edgeBetweenness209()",
+      "EdgeBetweennessTests/edgeBetweenness210()",
+      "EdgeBetweennessTests/edgeBetweenness216()",
+      "EdgeBetweennessTests/edgeBetweenness218()",
+      "EdgeBetweennessTests/edgeBetweenness223()",
+      "EdgeBetweennessTests/edgeBetweenness224()",
+      "EdgeBetweennessTests/edgeBetweenness236()",
+      "SampledBetweennessTests/degenerate()",
+      "SampledBetweennessTests/representations()"
+    ]
+  },
+  "edgeidentitylast": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "EdgeBetweennessLookupTests/steppedPositions()"
+    ]
+  },
+  "edgesearchmember": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "EdgeBetweennessLookupTests/slicedPositions()",
+      "EdgeBetweennessLookupTests/steppedPositions()"
+    ]
+  },
+  "katzbeta": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityNoConvergenceTests/firstStepResiduals()",
+      "CentralityPropertyTests/katz()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "KatzTests/katz165()"
+    ]
+  },
+  "katznormalize": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityConformanceTests/genericCode()",
+      "CentralityDegenerateGraphTests/katz020()",
+      "CentralityPropertyTests/katz()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList141()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix141()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow141()",
+      "CentralityRepresentationTests/undirectedAdjacencyList018()",
+      "CentralityRepresentationTests/undirectedAdjacencyList031()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "CentralityRepresentationTests/undirectedAdjacencyList130()",
+      "KatzTests/katz160()",
+      "KatzTests/katz161()",
+      "KatzTests/katz162()",
+      "KatzTests/katz166()",
+      "KatzTests/katz167()",
+      "KatzTests/katz168()",
+      "KatzTests/katz169()",
+      "KatzTests/katz170()"
+    ]
+  },
+  "dangling": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityDegenerateGraphTests/pageRank016()",
+      "CentralityDegenerateGraphTests/pageRank022()",
+      "CentralityPropertyTests/pageRank()",
+      "CentralityRepresentationTests/adjacencyList023()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList185()",
+      "CentralityRepresentationTests/adjacencyMatrix023()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix185()",
+      "CentralityRepresentationTests/compressedSparseRow023()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow185()",
+      "CentralityRepresentationTests/undirectedAdjacencyList009()",
+      "CentralityRepresentationTests/undirectedAdjacencyList018()",
+      "PageRankTests/pageRank175()",
+      "PageRankTests/pageRank178()",
+      "PageRankTests/pageRank179()",
+      "PageRankTests/pageRank185()",
+      "PageRankTests/pageRank189()"
+    ]
+  },
+  "personalization": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityPropertyTests/pageRank()",
+      "CentralityRepresentationTests/adjacencyList023()",
+      "CentralityRepresentationTests/adjacencyMatrix023()",
+      "CentralityRepresentationTests/compressedSparseRow023()",
+      "PageRankTests/pageRank189()",
+      "WeightReadingTests/personalization()"
+    ]
+  },
+  "hitsedgeless": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityDegenerateGraphTests/hits017()",
+      "CentralityDegenerateGraphTests/hits023()",
+      "CentralityNoConvergenceTests/nothingToIterate()",
+      "CentralityRepresentationTests/adjacencyList017()",
+      "CentralityRepresentationTests/adjacencyList023()",
+      "CentralityRepresentationTests/adjacencyMatrix017()",
+      "CentralityRepresentationTests/adjacencyMatrix023()",
+      "CentralityRepresentationTests/compressedSparseRow017()",
+      "CentralityRepresentationTests/compressedSparseRow023()",
+      "WeightReadingTests/edgeless()"
+    ]
+  },
+  "hitsnormalize": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityConformanceTests/directedWithoutIndices()",
+      "CentralityConformanceTests/sendable()",
+      "CentralityPropertyTests/hitsGeneral()",
+      "CentralityPropertyTests/hitsSymmetric()",
+      "CentralityRepresentationTests/adjacencyList033()",
+      "CentralityRepresentationTests/adjacencyList141()",
+      "CentralityRepresentationTests/adjacencyList177()",
+      "CentralityRepresentationTests/adjacencyList197()",
+      "CentralityRepresentationTests/adjacencyMatrix033()",
+      "CentralityRepresentationTests/adjacencyMatrix141()",
+      "CentralityRepresentationTests/adjacencyMatrix177()",
+      "CentralityRepresentationTests/adjacencyMatrix197()",
+      "CentralityRepresentationTests/compressedSparseRow033()",
+      "CentralityRepresentationTests/compressedSparseRow141()",
+      "CentralityRepresentationTests/compressedSparseRow177()",
+      "CentralityRepresentationTests/compressedSparseRow197()",
+      "CentralityRepresentationTests/undirectedAdjacencyList039()",
+      "HITSTests/hits195()",
+      "HITSTests/hits196()",
+      "HITSTests/hits197()",
+      "HITSTests/hits198()",
+      "HITSTests/hits199()",
+      "HITSTests/hits200()",
+      "HITSTests/hits201()",
+      "HITSTests/hits202()",
+      "HITSTests/hits203()",
+      "HITSTests/hits204()",
+      "HITSTests/hits205()"
+    ]
+  },
+  "eigenresidual": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityNoConvergenceTests/firstStepResiduals()"
+    ]
+  },
+  "katzresidual": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityNoConvergenceTests/firstStepResiduals()"
+    ]
+  },
+  "pagerankresidual": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityNoConvergenceTests/firstStepResiduals()"
+    ]
+  },
+  "hitsresidual": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityNoConvergenceTests/firstStepResiduals()"
+    ]
+  },
+  "weightsread": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityPropertyTests/eigenvector()",
+      "CentralityPropertyTests/hitsGeneral()",
+      "CentralityPropertyTests/katz()",
+      "CentralityPropertyTests/pageRank()",
+      "CentralityRepresentationTests/adjacencyList184()",
+      "CentralityRepresentationTests/adjacencyList185()",
+      "CentralityRepresentationTests/adjacencyList197()",
+      "CentralityRepresentationTests/adjacencyMatrix184()",
+      "CentralityRepresentationTests/adjacencyMatrix185()",
+      "CentralityRepresentationTests/adjacencyMatrix197()",
+      "CentralityRepresentationTests/compressedSparseRow184()",
+      "CentralityRepresentationTests/compressedSparseRow185()",
+      "CentralityRepresentationTests/compressedSparseRow197()",
+      "CentralityRepresentationTests/undirectedAdjacencyList040()",
+      "EigenvectorTests/eigenvector144()",
+      "HITSTests/hits203()",
+      "KatzTests/katz170()",
+      "PageRankTests/pageRank184()",
+      "PageRankTests/pageRank185()"
+    ]
+  },
+  "scorecheckedvalue": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "CentralityCheckedTests/indexed()",
+      "CentralityCheckedTests/unindexed()"
+    ]
+  },
+  "dagparents": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/pathMeasures()",
+      "PathAndFlowCentralityTests/load()"
+    ]
+  },
+  "dagreset": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/pathMeasures()",
+      "PathAndFlowCentralityTests/group()",
+      "PathAndFlowCentralityTests/load()",
+      "PathAndFlowCentralityTests/percolation()"
+    ]
+  },
+  "dagweightedstep": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityTests/load()"
+    ]
+  },
+  "dagtie": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/pathMeasures()",
+      "PathAndFlowCentralityTests/load()"
+    ]
+  },
+  "loadshare": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/pathMeasures()",
+      "PathAndFlowCentralityTests/load()"
+    ]
+  },
+  "loadscale": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityTests/load()"
+    ]
+  },
+  "percstate": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/pathMeasures()",
+      "PathAndFlowCentralityTests/percolation()"
+    ]
+  },
+  "percscale": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/pathMeasures()",
+      "PathAndFlowCentralityTests/percolation()"
+    ]
+  },
+  "percrange": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPreconditionTests/percolationStateHigh()",
+      "PathAndFlowCentralityPreconditionTests/percolationStateNaN()",
+      "PathAndFlowCentralityPreconditionTests/percolationStateNegative()"
+    ]
+  },
+  "grpavoid": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/pathMeasures()",
+      "PathAndFlowCentralityTests/group()"
+    ]
+  },
+  "grpends": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/pathMeasures()",
+      "PathAndFlowCentralityTests/group()"
+    ]
+  },
+  "grpsize": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/pathMeasures()",
+      "PathAndFlowCentralityTests/group()"
+    ]
+  },
+  "grphalf": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/pathMeasures()",
+      "PathAndFlowCentralityTests/group()"
+    ]
+  },
+  "grpclosezero": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/groupClosenessAndDegree()",
+      "PathAndFlowCentralityTests/group()"
+    ]
+  },
+  "grpclosereverse": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/groupClosenessAndDegree()",
+      "PathAndFlowCentralityTests/group()"
+    ]
+  },
+  "grpdegreemark": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/groupClosenessAndDegree()",
+      "PathAndFlowCentralityTests/group()"
+    ]
+  },
+  "grprepeat": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityTests/group()"
+    ]
+  },
+  "grpfull": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPreconditionTests/groupClosenessEveryVertex()"
+    ]
+  },
+  "cfends": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/currentFlow()",
+      "PathAndFlowCentralityTests/currentFlow()"
+    ]
+  },
+  "cfrank": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/currentFlow()",
+      "PathAndFlowCentralityTests/currentFlow()"
+    ]
+  },
+  "cfconductance": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/currentFlow()",
+      "PathAndFlowCentralityTests/currentFlow()"
+    ]
+  },
+  "cfsingular": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPreconditionTests/currentFlowDisconnected()",
+      "PathAndFlowCentralityPreconditionTests/currentFlowTwoIsolated()",
+      "PathAndFlowCentralityPreconditionTests/currentFlowZeroWeight()"
+    ]
+  },
+  "cfmerge": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/currentFlow()",
+      "PathAndFlowCentralityTests/currentFlow()"
+    ]
+  },
+  "cfnormalize": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/currentFlow()",
+      "PathAndFlowCentralityTests/currentFlow()"
+    ]
+  },
+  "cfcloseness": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/currentFlow()",
+      "PathAndFlowCentralityTests/currentFlow()"
+    ]
+  },
+  "expsquare": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/exponential()",
+      "PathAndFlowCentralityTests/communicability()"
+    ]
+  },
+  "expterms": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/exponential()",
+      "PathAndFlowCentralityTests/communicability()"
+    ]
+  },
+  "expscale": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityPropertyTests/exponential()",
+      "PathAndFlowCentralityTests/communicability()"
+    ]
+  },
+  "commsymmetric": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityTests/communicability()"
+    ]
+  },
+  "vrweaken": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityTests/voteRank()"
+    ]
+  },
+  "vrfloor": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityTests/voteRank()"
+    ]
+  },
+  "vrtie": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityTests/voteRank()"
+    ]
+  },
+  "vrchosen": {
+    "//Tests/CentralityTests:CentralityTests": [
+      "PathAndFlowCentralityTests/voteRank()"
+    ]
+  }
+}

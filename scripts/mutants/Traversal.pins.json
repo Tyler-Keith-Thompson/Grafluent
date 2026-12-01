@@ -1,0 +1,678 @@
+{
+  "stepedgeindexed": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "TraversalWalkReviewTests/findCycleOnIndexedMultigraph(seed:)"
+    ]
+  },
+  "stepedgelookup": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "TraversalWalkReviewTests/findCycleOnIndexedMultigraph(seed:)"
+    ]
+  },
+  "backwardedge": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "TraversalWalkReviewTests/bidirectionalWithParallelEdges()"
+    ]
+  },
+  "forwardorder": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "TraversalWalkReviewTests/bidirectionalWithForwardSteps()"
+    ]
+  },
+  "descendantscheckedvalue": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "ReachabilityTests/checked()"
+    ]
+  },
+  "ancestorscheckedvalue": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "ReachabilityTests/checked()"
+    ]
+  },
+  "st_bfs_limit": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "SearchTreeTests/depthLimits()"
+    ]
+  },
+  "st_dfs_limit": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "SearchTreeTests/depthLimits()"
+    ]
+  },
+  "st_bfs_negative": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "SearchTreeTests/preconditions()"
+    ]
+  },
+  "st_dfs_negative": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "SearchTreeTests/preconditions()"
+    ]
+  },
+  "ed_parent_vertex": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/pseudographParent()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()",
+      "UndirectedEdgeSearchTranscriptTests/tr204dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr206dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr208dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr211dfs()"
+    ]
+  },
+  "ed_parent_off": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/forEachThrows()",
+      "EdgeSearchTests/pseudographParent()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()",
+      "UndirectedEdgeSearchTranscriptTests/tr204dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr205dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr206dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr207dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr208dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr209dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr210dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr211dfs()"
+    ]
+  },
+  "ed_loop": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/pseudographParent()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()",
+      "UndirectedEdgeSearchTranscriptTests/tr205dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr206dfs()"
+    ]
+  },
+  "ed_explored": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "UndirectedEdgeSearchTranscriptTests/tr209dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr210dfs()"
+    ]
+  },
+  "ed_explored_off": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/pseudographParent()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()",
+      "UndirectedEdgeSearchTranscriptTests/tr204dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr206dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr207dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr208dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr211dfs()"
+    ]
+  },
+  "ed_back": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "DirectedEdgeSearchTranscriptTests/tr200dfs()",
+      "DirectedEdgeSearchTranscriptTests/tr201dfs()",
+      "DirectedEdgeSearchTranscriptTests/tr202dfs()",
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/directedPseudographCopies()",
+      "EdgeSearchTests/forEachThrows()",
+      "EdgeSearchTests/pseudographParent()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/valueSemantics()",
+      "EdgeSearchTests/viewsAgree()",
+      "UndirectedEdgeSearchTranscriptTests/tr204dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr205dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr206dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr207dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr208dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr211dfs()"
+    ]
+  },
+  "ed_forward": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "DirectedEdgeSearchTranscriptTests/tr200dfs()",
+      "DirectedEdgeSearchTranscriptTests/tr202dfs()",
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/directedPrune()",
+      "EdgeSearchTests/directedPseudographCopies()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "UndirectedEdgeSearchTranscriptTests/tr209dfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr210dfs()"
+    ]
+  },
+  "ed_limit": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "DirectedEdgeSearchTranscriptTests/tr203dfs()",
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "UndirectedEdgeSearchTranscriptTests/tr209dfs()"
+    ]
+  },
+  "ed_prune": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "ed_prune_iterator": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/directedPrune()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "UndirectedEdgeSearchTranscriptTests/tr210dfs()"
+    ]
+  },
+  "ed_cursor": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/directedPseudographCopies()",
+      "EdgeSearchTests/pseudographParent()",
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "ed_prune_explored": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "UndirectedEdgeSearchTranscriptTests/tr210dfs()"
+    ]
+  },
+  "ed_roots_repeat": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "UndirectedEdgeSearchTranscriptTests/tr211dfs()"
+    ]
+  },
+  "ed_whole_unindexed": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "ed_root_contains": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/preconditions()"
+    ]
+  },
+  "ed_root_contains_undirected": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/preconditions()"
+    ]
+  },
+  "ed_negative": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/preconditions()"
+    ]
+  },
+  "edf_parent": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "edf_loop": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "edf_explored": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()"
+    ]
+  },
+  "edf_back": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/forEachThrows()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()"
+    ]
+  },
+  "edf_forward": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "edf_limit": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "edf_cursor": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/forEachThrows()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()"
+    ]
+  },
+  "edf_root_skip": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()"
+    ]
+  },
+  "edf_finish": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()"
+    ]
+  },
+  "edf_stop": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/forEachThrows()"
+    ]
+  },
+  "eb_explored": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/pseudographParent()",
+      "EdgeSearchTests/sourcesAndLabels()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/valueSemantics()",
+      "EdgeSearchTests/viewsAgree()",
+      "UndirectedEdgeSearchTranscriptTests/tr204bfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr205bfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr206bfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr207bfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr210bfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr211bfs()"
+    ]
+  },
+  "eb_explored_set": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/pseudographParent()",
+      "EdgeSearchTests/sourcesAndLabels()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/valueSemantics()",
+      "EdgeSearchTests/viewsAgree()",
+      "UndirectedEdgeSearchTranscriptTests/tr204bfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr205bfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr206bfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr207bfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr210bfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr211bfs()"
+    ]
+  },
+  "eb_loop": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/pseudographParent()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "UndirectedEdgeSearchTranscriptTests/tr205bfs()",
+      "UndirectedEdgeSearchTranscriptTests/tr206bfs()"
+    ]
+  },
+  "eb_limit": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "DirectedEdgeSearchTranscriptTests/tr203bfs()",
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "UndirectedEdgeSearchTranscriptTests/tr209bfs()"
+    ]
+  },
+  "eb_depth": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "DirectedEdgeSearchTranscriptTests/tr203bfs()",
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "UndirectedEdgeSearchTranscriptTests/tr209bfs()"
+    ]
+  },
+  "eb_prune": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/directedPrune()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "UndirectedEdgeSearchTranscriptTests/tr210bfs()"
+    ]
+  },
+  "eb_sources_repeat": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/sourcesAndLabels()"
+    ]
+  },
+  "eb_source_contains": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/preconditions()"
+    ]
+  },
+  "eb_source_contains_undirected": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/preconditions()"
+    ]
+  },
+  "eb_negative_undirected": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/preconditions()"
+    ]
+  },
+  "eb_cursor": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()"
+    ]
+  },
+  "ebf_explored": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()"
+    ]
+  },
+  "ebf_explored_set": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()"
+    ]
+  },
+  "ebf_limit": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "ebf_depth": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "ebf_sources_repeat": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()"
+    ]
+  },
+  "ebf_loop": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "er_compressed_position": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "KahnEventsTests/handTraced()",
+      "RandomWalkTests/directedAgainstReference()",
+      "RandomWalkTests/earlyStops()",
+      "RandomWalkTests/transitionFrequencies()",
+      "RandomWalkTests/validAndReproducible()",
+      "SimplePathTests/directedAgainstRecursion()"
+    ]
+  },
+  "er_unindexed_target": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "KahnEventsTests/handTraced()",
+      "KahnEventsTests/property()",
+      "RandomWalkTests/directedAgainstReference()",
+      "SimplePathTests/directedAgainstRecursion()"
+    ]
+  },
+  "er_unindexed_opposite": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "RandomWalkTests/undirectedAgainstReference()",
+      "SimplePathTests/undirectedAgainstRecursion()"
+    ]
+  },
+  "er_flat_position": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/forEachThrows()",
+      "EdgeSearchTests/undirectedMatchesOracle()",
+      "EdgeSearchTests/viewsAgree()"
+    ]
+  },
+  "er_flat_shift": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "er_flat_compressed_end": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/directedMatchesEndpointSearch()",
+      "EdgeSearchTests/forEachThrows()"
+    ]
+  },
+  "er_u_start": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "er_u_slot_shift": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "EdgeSearchTests/undirectedMatchesOracle()"
+    ]
+  },
+  "sp_bound": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "SimplePathTests/directedAgainstRecursion()",
+      "SimplePathTests/lengthBound()",
+      "SimplePathTests/undirectedAgainstRecursion()"
+    ]
+  },
+  "sp_trivial": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "SimplePathTests/directedAgainstRecursion()",
+      "SimplePathTests/lengthBound()",
+      "SimplePathTests/severalTargets()",
+      "SimplePathTests/undirectedAgainstRecursion()",
+      "SimplePathTests/unreachable()"
+    ]
+  },
+  "sp_emit": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "SimplePathTests/completeCounts()",
+      "SimplePathTests/directedAgainstRecursion()",
+      "SimplePathTests/directedMultigraph()",
+      "SimplePathTests/directedOneTarget()",
+      "SimplePathTests/lengthBound()",
+      "SimplePathTests/severalTargets()",
+      "SimplePathTests/undirected()",
+      "SimplePathTests/undirectedAgainstRecursion()",
+      "SimplePathTests/unreachable()",
+      "SimplePathTests/valueSemantics()"
+    ]
+  },
+  "sp_numbering": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "SimplePathTests/completeCounts()",
+      "SimplePathTests/directedAgainstRecursion()",
+      "SimplePathTests/undirected()",
+      "SimplePathTests/undirectedAgainstRecursion()"
+    ]
+  },
+  "sp_pasttargets": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "SimplePathTests/directedAgainstRecursion()",
+      "SimplePathTests/severalTargets()",
+      "SimplePathTests/undirected()",
+      "SimplePathTests/undirectedAgainstRecursion()"
+    ]
+  },
+  "sp_targetcheck": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "SimplePathTests/preconditions()"
+    ]
+  },
+  "sp_targetcheckundirected": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "SimplePathTests/preconditions()"
+    ]
+  },
+  "rw_index": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "RandomWalkTests/directedAgainstReference()",
+      "RandomWalkTests/multigraphs()",
+      "RandomWalkTests/undirectedAgainstReference()"
+    ]
+  },
+  "rw_unit": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "RandomWalkTests/directedAgainstReference()",
+      "RandomWalkTests/transitionFrequencies()",
+      "RandomWalkTests/undirectedAgainstReference()"
+    ]
+  },
+  "rw_return": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "RandomWalkTests/directedAgainstReference()",
+      "RandomWalkTests/transitionFrequencies()",
+      "RandomWalkTests/undirectedAgainstReference()"
+    ]
+  },
+  "rw_outward": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "RandomWalkTests/directedAgainstReference()",
+      "RandomWalkTests/transitionFrequencies()",
+      "RandomWalkTests/undirectedAgainstReference()"
+    ]
+  },
+  "rw_stuck": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "RandomWalkTests/directedAgainstReference()",
+      "RandomWalkTests/earlyStops()",
+      "RandomWalkTests/undirectedAgainstReference()"
+    ]
+  },
+  "rw_firststep": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "RandomWalkTests/directedAgainstReference()",
+      "RandomWalkTests/undirectedAgainstReference()"
+    ]
+  },
+  "rw_neighbors": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "RandomWalkTests/directedAgainstReference()",
+      "RandomWalkTests/undirectedAgainstReference()"
+    ]
+  },
+  "rw_stamps": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "RandomWalkTests/directedAgainstReference()",
+      "RandomWalkTests/transitionFrequencies()",
+      "RandomWalkTests/undirectedAgainstReference()"
+    ]
+  },
+  "rw_weightcheck": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "RandomWalkTests/preconditions()"
+    ]
+  },
+  "rw_returncheck": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "RandomWalkTests/preconditions()"
+    ]
+  },
+  "ts_unready": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "AllTopologicalSortsTests/againstPermutations()",
+      "AllTopologicalSortsTests/cyclesAndMultigraphs()",
+      "AllTopologicalSortsTests/handComputed()",
+      "AllTopologicalSortsTests/valueSemantics()",
+      "AllTopologicalSortsTests/wide()"
+    ]
+  },
+  "ts_refill": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "AllTopologicalSortsTests/againstPermutations()",
+      "AllTopologicalSortsTests/cyclesAndMultigraphs()",
+      "AllTopologicalSortsTests/emptyAndIsolated()",
+      "AllTopologicalSortsTests/handComputed()",
+      "AllTopologicalSortsTests/valueSemantics()",
+      "AllTopologicalSortsTests/wide()"
+    ]
+  },
+  "ts_cycle": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "AllTopologicalSortsTests/againstPermutations()",
+      "AllTopologicalSortsTests/cyclesAndMultigraphs()"
+    ]
+  },
+  "lb_split": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "ChordalOrderingTests/againstDefinitions()"
+    ]
+  },
+  "lb_copy": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "ChordalOrderingTests/againstDefinitions()"
+    ]
+  },
+  "lb_front": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "ChordalOrderingTests/againstDefinitions()",
+      "ChordalOrderingTests/edgeCases()",
+      "ChordalOrderingTests/handComputed()",
+      "ChordalOrderingTests/labelsAgainstCounts()"
+    ]
+  },
+  "lb_visit": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "ChordalOrderingTests/againstDefinitions()",
+      "ChordalOrderingTests/edgeCases()",
+      "ChordalOrderingTests/handComputed()",
+      "ChordalOrderingTests/labelsAgainstCounts()"
+    ]
+  },
+  "lb_startswap": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "ChordalOrderingTests/againstDefinitions()",
+      "ChordalOrderingTests/edgeCases()",
+      "ChordalOrderingTests/handComputed()"
+    ]
+  },
+  "mcs_stamp": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "ChordalOrderingTests/againstDefinitions()"
+    ]
+  },
+  "mcs_start": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "ChordalOrderingTests/againstDefinitions()",
+      "ChordalOrderingTests/edgeCases()",
+      "ChordalOrderingTests/handComputed()"
+    ]
+  },
+  "ke_indegree": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "KahnEventsTests/cycles()",
+      "KahnEventsTests/handTraced()",
+      "KahnEventsTests/property()",
+      "KahnEventsTests/valueSemantics()"
+    ]
+  },
+  "ke_sources": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "KahnEventsTests/cycles()",
+      "KahnEventsTests/handTraced()",
+      "KahnEventsTests/property()",
+      "KahnEventsTests/valueSemantics()"
+    ]
+  },
+  "ke_ready": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "KahnEventsTests/handTraced()",
+      "KahnEventsTests/property()",
+      "KahnEventsTests/valueSemantics()"
+    ]
+  },
+  "ke_count": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "KahnEventsTests/cycles()",
+      "KahnEventsTests/handTraced()",
+      "KahnEventsTests/property()",
+      "KahnEventsTests/valueSemantics()"
+    ]
+  },
+  "ke_fifo": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "KahnEventsTests/handTraced()",
+      "KahnEventsTests/property()"
+    ]
+  },
+  "ke_iterindegree": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "KahnEventsTests/handTraced()",
+      "KahnEventsTests/property()"
+    ]
+  }
+}

@@ -1,0 +1,806 @@
+{
+  "droot": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphConstructionTests/fg003()",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg036()",
+      "FunctionalGraphDecompositionTests/fg039()",
+      "FunctionalGraphDecompositionTests/fg040()",
+      "FunctionalGraphDecompositionTests/fg041()",
+      "FunctionalGraphDecompositionTests/fg042()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg007()",
+      "FunctionalGraphPreconditionTests/fg019()",
+      "FunctionalGraphPreconditionTests/fg020()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/decompositionLaws()",
+      "FunctionalGraphReadTests/fg016()",
+      "FunctionalGraphReadTests/fg017()",
+      "FunctionalGraphReadTests/fg018()",
+      "FunctionalGraphReadTests/fg063()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()",
+      "FunctionalGraphStepTests/fg024()"
+    ]
+  },
+  "dcyclelength": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg036()",
+      "FunctionalGraphDecompositionTests/fg038()",
+      "FunctionalGraphDecompositionTests/fg041()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg009()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/decompositionLaws()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()",
+      "FunctionalGraphStepTests/fg024()"
+    ]
+  },
+  "dindegree": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConstructionTests/fg004()",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg034()",
+      "FunctionalGraphDecompositionTests/fg037()",
+      "FunctionalGraphDecompositionTests/fg039()",
+      "FunctionalGraphDecompositionTests/fg040()",
+      "FunctionalGraphDecompositionTests/fg041()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/decompositionQueriesOfNonVertices()",
+      "FunctionalGraphPreconditionTests/fg007()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/decompositionLaws()",
+      "FunctionalGraphReadTests/fg016()",
+      "FunctionalGraphReadTests/fg063()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "dpreimages": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/sendable()",
+      "FunctionalGraphConstructionTests/fg002()",
+      "FunctionalGraphConstructionTests/fg003()",
+      "FunctionalGraphConstructionTests/fg004()",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg034()",
+      "FunctionalGraphDecompositionTests/fg036()",
+      "FunctionalGraphDecompositionTests/fg037()",
+      "FunctionalGraphDecompositionTests/fg038()",
+      "FunctionalGraphDecompositionTests/fg039()",
+      "FunctionalGraphDecompositionTests/fg040()",
+      "FunctionalGraphDecompositionTests/fg041()",
+      "FunctionalGraphDecompositionTests/fg042()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/decompositionQueriesOfNonVertices()",
+      "FunctionalGraphPreconditionTests/fg007()",
+      "FunctionalGraphPreconditionTests/fg009()",
+      "FunctionalGraphPreconditionTests/fg010()",
+      "FunctionalGraphPreconditionTests/fg019()",
+      "FunctionalGraphPreconditionTests/fg020()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/decompositionLaws()",
+      "FunctionalGraphReadTests/fg016()",
+      "FunctionalGraphReadTests/fg017()",
+      "FunctionalGraphReadTests/fg018()",
+      "FunctionalGraphReadTests/fg063()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()",
+      "FunctionalGraphStepTests/fg024()"
+    ]
+  },
+  "dsteps": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg066()"
+    ]
+  },
+  "lacutoffhigh": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg040()",
+      "FunctionalGraphDecompositionTests/fg041()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphReadTests/fg016()",
+      "FunctionalGraphReadTests/fg063()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "lakey": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg034()",
+      "FunctionalGraphDecompositionTests/fg037()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "lawidth": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg034()",
+      "FunctionalGraphDecompositionTests/fg037()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "lahigh": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg034()",
+      "FunctionalGraphDecompositionTests/fg037()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "ladepth": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg034()",
+      "FunctionalGraphDecompositionTests/fg039()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphRebuildTests/repeatedBuilds()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "rotouter": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphDecompositionTests/fg036()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphStepTests/fg024()"
+    ]
+  },
+  "rotnomod": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphConstructionTests/fg003()",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg036()",
+      "FunctionalGraphDecompositionTests/fg040()",
+      "FunctionalGraphDecompositionTests/fg041()",
+      "FunctionalGraphDecompositionTests/fg042()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg019()",
+      "FunctionalGraphPreconditionTests/fg020()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphReadTests/fg016()",
+      "FunctionalGraphReadTests/fg017()",
+      "FunctionalGraphReadTests/fg018()",
+      "FunctionalGraphReadTests/fg063()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()",
+      "FunctionalGraphStepTests/fg024()"
+    ]
+  },
+  "rotinner": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg040()",
+      "FunctionalGraphDecompositionTests/fg041()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphReadTests/fg016()",
+      "FunctionalGraphReadTests/fg063()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "p1order": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/sendable()",
+      "FunctionalGraphConstructionTests/fg003()",
+      "FunctionalGraphConstructionTests/fg004()",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg034()",
+      "FunctionalGraphDecompositionTests/fg036()",
+      "FunctionalGraphDecompositionTests/fg037()",
+      "FunctionalGraphDecompositionTests/fg038()",
+      "FunctionalGraphDecompositionTests/fg039()",
+      "FunctionalGraphDecompositionTests/fg040()",
+      "FunctionalGraphDecompositionTests/fg041()",
+      "FunctionalGraphDecompositionTests/fg042()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/decompositionQueriesOfNonVertices()",
+      "FunctionalGraphPreconditionTests/fg007()",
+      "FunctionalGraphPreconditionTests/fg009()",
+      "FunctionalGraphPreconditionTests/fg019()",
+      "FunctionalGraphPreconditionTests/fg020()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/decompositionLaws()",
+      "FunctionalGraphReadTests/fg016()",
+      "FunctionalGraphReadTests/fg017()",
+      "FunctionalGraphReadTests/fg018()",
+      "FunctionalGraphReadTests/fg063()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()",
+      "FunctionalGraphStepTests/fg024()"
+    ]
+  },
+  "p4root": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/connectivityAgrees(seed:)",
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg039()",
+      "FunctionalGraphDecompositionTests/fg040()",
+      "FunctionalGraphDecompositionTests/fg041()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg007()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/decompositionLaws()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "p4depth": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg034()",
+      "FunctionalGraphDecompositionTests/fg039()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/decompositionLaws()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphRebuildTests/repeatedBuilds()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "p5prefix": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/connectivityAgrees(seed:)",
+      "FunctionalGraphConformanceTests/labeled()",
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg034()",
+      "FunctionalGraphDecompositionTests/fg037()",
+      "FunctionalGraphDecompositionTests/fg039()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/decompositionLaws()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphRebuildTests/repeatedBuilds()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "p5keys": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/shortestPathsAgree(seed:)",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg034()",
+      "FunctionalGraphDecompositionTests/fg037()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "gcheck": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphPreconditionTests/graphReadsOfNonVertices()",
+      "FunctionalGraphPreconditionTests/positionsOutOfRange()"
+    ]
+  },
+  "gbrenttail": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/sendable()",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg040()",
+      "FunctionalGraphDecompositionTests/fg041()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphReadTests/fg016()",
+      "FunctionalGraphReadTests/fg063()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "gbrentrest": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/sendable()",
+      "FunctionalGraphConstructionTests/fg005()",
+      "FunctionalGraphDecompositionTests/fg026()",
+      "FunctionalGraphDecompositionTests/fg027()",
+      "FunctionalGraphDecompositionTests/fg028()",
+      "FunctionalGraphDecompositionTests/fg029()",
+      "FunctionalGraphDecompositionTests/fg030()",
+      "FunctionalGraphDecompositionTests/fg031()",
+      "FunctionalGraphDecompositionTests/fg032()",
+      "FunctionalGraphDecompositionTests/fg033()",
+      "FunctionalGraphDecompositionTests/fg040()",
+      "FunctionalGraphDecompositionTests/fg041()",
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphGenericTests/fg045()",
+      "FunctionalGraphGenericTests/fg046()",
+      "FunctionalGraphPreconditionTests/fg025()",
+      "FunctionalGraphPreconditionTests/fg043()",
+      "FunctionalGraphPreconditionTests/fg044()",
+      "FunctionalGraphPreconditionTests/fg064()",
+      "FunctionalGraphPreconditionTests/fg066()",
+      "FunctionalGraphPropertyTests/stepsAgainstIteration()",
+      "FunctionalGraphReadTests/fg016()",
+      "FunctionalGraphReadTests/fg063()",
+      "FunctionalGraphStepTests/fg021()",
+      "FunctionalGraphStepTests/fg022()",
+      "FunctionalGraphStepTests/fg023()"
+    ]
+  },
+  "initrange": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphPreconditionTests/fg009()",
+      "FunctionalGraphPreconditionTests/fg010()"
+    ]
+  },
+  "initclosure": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphPreconditionTests/closureInitTrapsAtTheBadSuccessor()",
+      "FunctionalGraphPreconditionTests/fg007()"
+    ]
+  },
+  "initindexed": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConstructionTests/fg014()",
+      "FunctionalGraphConstructionTests/fg015()",
+      "FunctionalGraphPropertyTests/fromGraph()"
+    ]
+  },
+  "initunindexed": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphUnindexedTests/nilOnOutDegreeTwo()"
+    ]
+  },
+  "initorder": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphUnindexedTests/numbersInListedOrder()"
+    ]
+  },
+  "decoderange": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphConformanceTests/codableRoundTrip(seed:)",
+      "FunctionalGraphEqualityTests/fg062()"
+    ]
+  },
+  "sourcecheck": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphPreconditionTests/positionsOutOfRange()"
+    ]
+  },
+  "floydextra": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphCycleDetectionTests/fg048()",
+      "FunctionalGraphCycleDetectionTests/fg049()",
+      "FunctionalGraphCycleDetectionTests/fg051()",
+      "FunctionalGraphCycleDetectionTests/fg052()",
+      "FunctionalGraphCycleDetectionTests/fg053()",
+      "FunctionalGraphCycleDetectionTests/fg054()",
+      "FunctionalGraphCycleDetectionTests/fg055()",
+      "FunctionalGraphCycleDetectionTests/fg056()",
+      "FunctionalGraphCycleDetectionTests/fg057()",
+      "FunctionalGraphCycleDetectionTests/fg058()",
+      "FunctionalGraphCycleDetectionTests/fg059()",
+      "FunctionalGraphPropertyTests/cycleDetectionAgainstModel()",
+      "FunctionalGraphPropertyTests/pollardRho()"
+    ]
+  },
+  "floydrewind": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "CycleDetectionEventsTests/property()",
+      "FunctionalGraphCycleDetectionTests/fg050()",
+      "FunctionalGraphCycleDetectionTests/fg051()",
+      "FunctionalGraphCycleDetectionTests/fg052()",
+      "FunctionalGraphCycleDetectionTests/fg053()",
+      "FunctionalGraphCycleDetectionTests/fg054()",
+      "FunctionalGraphCycleDetectionTests/fg055()",
+      "FunctionalGraphCycleDetectionTests/fg056()",
+      "FunctionalGraphCycleDetectionTests/fg057()",
+      "FunctionalGraphPropertyTests/cycleDetectionAgainstModel()",
+      "FunctionalGraphPropertyTests/pollardRho()"
+    ]
+  },
+  "floydlap": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "CycleDetectionEventsTests/property()",
+      "FunctionalGraphCycleDetectionTests/fg047()",
+      "FunctionalGraphCycleDetectionTests/fg048()",
+      "FunctionalGraphCycleDetectionTests/fg049()",
+      "FunctionalGraphCycleDetectionTests/fg050()",
+      "FunctionalGraphCycleDetectionTests/fg051()",
+      "FunctionalGraphCycleDetectionTests/fg052()",
+      "FunctionalGraphCycleDetectionTests/fg053()",
+      "FunctionalGraphCycleDetectionTests/fg054()",
+      "FunctionalGraphCycleDetectionTests/fg055()",
+      "FunctionalGraphCycleDetectionTests/fg056()",
+      "FunctionalGraphCycleDetectionTests/fg057()",
+      "FunctionalGraphCycleDetectionTests/fg058()",
+      "FunctionalGraphCycleDetectionTests/fg059()",
+      "FunctionalGraphPropertyTests/cycleDetectionAgainstModel()",
+      "FunctionalGraphPropertyTests/pollardRho()"
+    ]
+  },
+  "floydlapcalls": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphCycleDetectionTests/fg047()",
+      "FunctionalGraphCycleDetectionTests/fg048()",
+      "FunctionalGraphCycleDetectionTests/fg049()",
+      "FunctionalGraphCycleDetectionTests/fg050()",
+      "FunctionalGraphCycleDetectionTests/fg051()",
+      "FunctionalGraphCycleDetectionTests/fg052()",
+      "FunctionalGraphCycleDetectionTests/fg053()",
+      "FunctionalGraphCycleDetectionTests/fg054()",
+      "FunctionalGraphCycleDetectionTests/fg055()",
+      "FunctionalGraphCycleDetectionTests/fg056()",
+      "FunctionalGraphCycleDetectionTests/fg057()",
+      "FunctionalGraphCycleDetectionTests/fg058()",
+      "FunctionalGraphCycleDetectionTests/fg059()",
+      "FunctionalGraphPropertyTests/cycleDetectionAgainstModel()",
+      "FunctionalGraphPropertyTests/pollardRho()"
+    ]
+  },
+  "brentpower": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphCycleDetectionTests/fg048()",
+      "FunctionalGraphCycleDetectionTests/fg051()",
+      "FunctionalGraphCycleDetectionTests/fg052()",
+      "FunctionalGraphCycleDetectionTests/fg053()",
+      "FunctionalGraphCycleDetectionTests/fg054()",
+      "FunctionalGraphCycleDetectionTests/fg055()",
+      "FunctionalGraphCycleDetectionTests/fg056()",
+      "FunctionalGraphCycleDetectionTests/fg057()",
+      "FunctionalGraphCycleDetectionTests/fg058()",
+      "FunctionalGraphCycleDetectionTests/fg059()",
+      "FunctionalGraphPropertyTests/cycleDetectionAgainstModel()"
+    ]
+  },
+  "brenttail": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "CycleDetectionEventsTests/property()",
+      "FunctionalGraphCycleDetectionTests/fg050()",
+      "FunctionalGraphCycleDetectionTests/fg051()",
+      "FunctionalGraphCycleDetectionTests/fg052()",
+      "FunctionalGraphCycleDetectionTests/fg053()",
+      "FunctionalGraphCycleDetectionTests/fg054()",
+      "FunctionalGraphCycleDetectionTests/fg055()",
+      "FunctionalGraphCycleDetectionTests/fg056()",
+      "FunctionalGraphCycleDetectionTests/fg057()",
+      "FunctionalGraphPropertyTests/cycleDetectionAgainstModel()",
+      "FunctionalGraphPropertyTests/pollardRho()"
+    ]
+  },
+  "brentextra": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphCycleDetectionTests/fg048()",
+      "FunctionalGraphCycleDetectionTests/fg049()",
+      "FunctionalGraphCycleDetectionTests/fg050()",
+      "FunctionalGraphCycleDetectionTests/fg051()",
+      "FunctionalGraphCycleDetectionTests/fg052()",
+      "FunctionalGraphCycleDetectionTests/fg053()",
+      "FunctionalGraphCycleDetectionTests/fg054()",
+      "FunctionalGraphCycleDetectionTests/fg055()",
+      "FunctionalGraphCycleDetectionTests/fg056()",
+      "FunctionalGraphCycleDetectionTests/fg057()",
+      "FunctionalGraphCycleDetectionTests/fg058()",
+      "FunctionalGraphCycleDetectionTests/fg059()",
+      "FunctionalGraphPropertyTests/cycleDetectionAgainstModel()"
+    ]
+  },
+  "dckthrow": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphDecompositionTests/fg065()",
+      "FunctionalGraphPreconditionTests/fg066()"
+    ]
+  },
+  "mapstamp": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "FunctionalGraphMapTests/generations()"
+    ]
+  },
+  "evfloydreset": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "CycleDetectionEventsTests/handTraced()",
+      "CycleDetectionEventsTests/property()"
+    ]
+  },
+  "evfloydlap": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "CycleDetectionEventsTests/fixedPoint()",
+      "CycleDetectionEventsTests/handTraced()",
+      "CycleDetectionEventsTests/property()"
+    ]
+  },
+  "evbrentpower": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "CycleDetectionEventsTests/handTraced()"
+    ]
+  },
+  "evbrentteleport": {
+    "//Tests/FunctionalGraphsTests:FunctionalGraphsTests": [
+      "CycleDetectionEventsTests/handTraced()",
+      "CycleDetectionEventsTests/property()"
+    ]
+  }
+}

@@ -4,7 +4,7 @@
 # reopening, the weight and heuristic traps), which ImplicitGraphsTests covers. Run with
 # `just mutate ImplicitGraphs`. See scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design): none.
+# Known equivalent mutants: none.
 #
 # The tie-break mutants (heaptie, heaptiereverse, heapprecedes) change no distance;
 # ImplicitGraphReviewTests catches them by the expansions A* makes when equal priorities meet.

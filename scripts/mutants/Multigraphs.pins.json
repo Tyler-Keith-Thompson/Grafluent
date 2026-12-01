@@ -1,0 +1,317 @@
+{
+  "reorderlast": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphReviewTests/codableKeepsCopyOrder()"
+    ]
+  },
+  "newest": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphEdgeRemovalTests/mg055()",
+      "MultigraphEdgeRemovalTests/mg056()",
+      "MultigraphEdgeRemovalTests/mg057()",
+      "MultigraphEdgeRemovalTests/mg060()",
+      "MultigraphMapPropertyTests/pseudograph()",
+      "MultigraphMapTests/mg214()",
+      "MultigraphMapTests/mg225()",
+      "MultigraphPropertyTests/multigraphAgainstModel()",
+      "MultigraphPropertyTests/pseudographAgainstModel()",
+      "MultigraphSequenceTests/mg111()"
+    ]
+  },
+  "decodeorder": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphReviewTests/codableKeepsCopyOrder()"
+    ]
+  },
+  "dnewest": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphConformanceTests/roundTrips()",
+      "MultigraphEdgeRemovalTests/mg062()",
+      "MultigraphMapTests/mg222()",
+      "MultigraphPropertyTests/directedMultigraphAgainstModel()",
+      "MultigraphPropertyTests/directedPseudographAgainstModel()"
+    ]
+  },
+  "loopinsert": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphConformanceTests/builders()",
+      "MultigraphConformanceTests/initializers()",
+      "MultigraphConstructionTests/mg011()",
+      "MultigraphLawTests/dropInForReferencePseudograph()",
+      "MultigraphPropertyTests/dropInForReferenceConformers()"
+    ]
+  },
+  "pcheckedinsert": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg194()",
+      "MultigraphCheckedTests/mg210()",
+      "MultigraphGenerationTests/pseudograph()"
+    ]
+  },
+  "pcheckeddegree": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg202()",
+      "MultigraphCheckedTests/mg208()"
+    ]
+  },
+  "pcheckedincident": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg208()",
+      "MultigraphCheckedTests/mg211()"
+    ]
+  },
+  "pcheckedindex": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg202()",
+      "MultigraphCheckedTests/mg208()",
+      "MultigraphCheckedTests/mg211()"
+    ]
+  },
+  "dpcheckedinsert": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg195()",
+      "MultigraphMapTests/mg224()"
+    ]
+  },
+  "dpcheckedsourceend": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg206()",
+      "MultigraphCheckedTests/mg207()",
+      "MultigraphCheckedTests/mg209()"
+    ]
+  },
+  "dpcheckeddegree": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg204()"
+    ]
+  },
+  "dpcheckedpredecessors": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg204()",
+      "MultigraphCheckedTests/mg209()"
+    ]
+  },
+  "dpcheckedinedges": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg204()",
+      "MultigraphCheckedTests/mg209()"
+    ]
+  },
+  "dpcheckedindex": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg204()",
+      "MultigraphCheckedTests/mg209()"
+    ]
+  },
+  "mcheckedmissing": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg197()"
+    ]
+  },
+  "mcheckedloop": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg198()"
+    ]
+  },
+  "dmcheckedmissing": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg200()",
+      "MultigraphGenerationTests/multigraphs()"
+    ]
+  },
+  "dmcheckedloop": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg200()",
+      "MultigraphMapTests/mg226()"
+    ]
+  },
+  "pmapswapedge": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphMapCopyTests/undirectedCopies()",
+      "MultigraphMapPropertyTests/multigraph()",
+      "MultigraphMapPropertyTests/pseudograph()",
+      "MultigraphMapTests/mg212()",
+      "MultigraphMapTests/mg214()",
+      "MultigraphMapTests/mg215()",
+      "MultigraphMapTests/mg216()",
+      "MultigraphMapTests/mg220()",
+      "MultigraphMapTests/mg225()",
+      "PseudographMapConcurrencyTests/undirectedCopies()"
+    ]
+  },
+  "pmapswapvertex": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphMapCopyTests/undirectedCopies()",
+      "MultigraphMapPropertyTests/multigraph()",
+      "MultigraphMapPropertyTests/pseudograph()",
+      "MultigraphMapTests/mg216()",
+      "MultigraphMapTests/mg221()",
+      "MultigraphMapTests/mg225()"
+    ]
+  },
+  "pmapclearvertices": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphMapCopyTests/undirectedCopies()",
+      "MultigraphMapPropertyTests/multigraph()",
+      "MultigraphMapPropertyTests/pseudograph()",
+      "MultigraphMapTests/mg219()"
+    ]
+  },
+  "pmapclearedges": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphMapCopyTests/undirectedCopies()",
+      "MultigraphMapPropertyTests/multigraph()",
+      "MultigraphMapPropertyTests/pseudograph()"
+    ]
+  },
+  "pmapclearall": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphMapCopyTests/undirectedCopies()",
+      "MultigraphMapPropertyTests/multigraph()",
+      "MultigraphMapPropertyTests/pseudograph()",
+      "MultigraphMapTests/mg219()"
+    ]
+  },
+  "pgeninsertedge": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/pseudograph()",
+      "MultigraphGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "pgenremovevertex": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/pseudograph()",
+      "MultigraphGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "pgenremoveedge": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/multigraphs()",
+      "MultigraphGenerationTests/pseudograph()",
+      "MultigraphGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "pgenremoveedges": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/pseudograph()",
+      "MultigraphGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "pgeninsertvertex": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/pseudograph()",
+      "MultigraphGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "pgenclearnone": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/pseudograph()",
+      "MultigraphGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "pgenclear": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/pseudograph()"
+    ]
+  },
+  "dpmapswapedge": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphMapCopyTests/directedCopies()",
+      "MultigraphMapPropertyTests/directedMultigraph()",
+      "MultigraphMapPropertyTests/directedPseudograph()",
+      "MultigraphMapTests/mg222()",
+      "MultigraphMapTests/mg223()"
+    ]
+  },
+  "dpmapswapvertex": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphMapCopyTests/directedCopies()",
+      "MultigraphMapPropertyTests/directedMultigraph()",
+      "MultigraphMapPropertyTests/directedPseudograph()",
+      "MultigraphMapTests/mg223()"
+    ]
+  },
+  "dpmapclearvertices": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphMapCopyTests/directedCopies()",
+      "MultigraphMapPropertyTests/directedMultigraph()",
+      "MultigraphMapPropertyTests/directedPseudograph()"
+    ]
+  },
+  "dpmapclearedges": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphMapCopyTests/directedCopies()",
+      "MultigraphMapPropertyTests/directedMultigraph()",
+      "MultigraphMapPropertyTests/directedPseudograph()"
+    ]
+  },
+  "dpmapclearall": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphMapCopyTests/directedCopies()",
+      "MultigraphMapPropertyTests/directedMultigraph()",
+      "MultigraphMapPropertyTests/directedPseudograph()"
+    ]
+  },
+  "dpgeninsertedge": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/directedDivergence()",
+      "MultigraphGenerationTests/directedPseudograph()"
+    ]
+  },
+  "dpgenremovevertex": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/directedDivergence()",
+      "MultigraphGenerationTests/directedPseudograph()"
+    ]
+  },
+  "dpgenremoveedge": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/directedDivergence()",
+      "MultigraphGenerationTests/directedPseudograph()"
+    ]
+  },
+  "dpgenremoveedges": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/directedDivergence()",
+      "MultigraphGenerationTests/directedPseudograph()"
+    ]
+  },
+  "dpgeninsertvertex": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/directedDivergence()",
+      "MultigraphGenerationTests/directedPseudograph()"
+    ]
+  },
+  "dpgenclearnone": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/directedDivergence()",
+      "MultigraphGenerationTests/directedPseudograph()"
+    ]
+  },
+  "dpgenclear": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/directedPseudograph()"
+    ]
+  },
+  "pbuiltgen": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/builtGraphs()",
+      "MultigraphGenerationTests/copies()"
+    ]
+  },
+  "dpbuiltgen": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/builtGraphs()"
+    ]
+  },
+  "psortedgen": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/builtGraphs()"
+    ]
+  },
+  "dpsortedgen": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphGenerationTests/builtGraphs()"
+    ]
+  }
+}

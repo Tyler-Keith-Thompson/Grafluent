@@ -3,7 +3,7 @@
 # cycle detection (results and exact call counts), construction and decoding checks. Run with
 # `just mutate FunctionalGraphs`. See scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   dcheck   the decomposition's vertex check: every query then reads _records[vertex] or
 #            _preimageStarts[vertex + 1] first, an array read that traps on a non-vertex anyway;
 #            only the message differs.
@@ -24,7 +24,6 @@ K = "FunctionalGraph+Conformances.swift"
 
 MUTANTS = [
     # Decomposition queries.
-    Mutant("dcheck", D, "UInt(bitPattern: vertex) < UInt(bitPattern: _records.count)", "true", nth=0),
     Mutant("dcomponent", D, "record.tail == 0 ? record.root : _records[record.root].root", "record.root"),
     Mutant("droot", D, "record.tail == 0 ? vertex : record.root", "record.root"),
     Mutant("dcyclelength", D, "_cycleStarts[c + 1] - _cycleStarts[c]", "_cycleStarts[c + 1] - _cycleStarts[0]"),
@@ -83,7 +82,6 @@ MUTANTS = [
 
     # successor(of:steps:) on the graph.
     Mutant("gcheck", F, "UInt(bitPattern: vertex) < UInt(bitPattern: _successors.count)", "true"),
-    Mutant("gsteps", F, "precondition(steps >= 0, \"negative step count \\(steps)\")", "", mode="stmt"),
     Mutant("gwalk", F, "steps <= f.count", "steps <= 0"),
     Mutant("gbrentreset", F, "cycleLength = 0", "cycleLength = 1", mode="stmt"),
     Mutant("gbrentlead", F, "for _ in 0 ..< cycleLength { hare = f[hare] }", "for _ in 1 ..< cycleLength { hare = f[hare] }", mode="stmt"),

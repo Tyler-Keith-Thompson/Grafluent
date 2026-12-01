@@ -3,7 +3,7 @@
 # sorted rows, the multigraphs' parallel classes, StableDirectedGraph, BipartiteGraph's known sides
 # and Tree's dense layout. Run with `just mutate NamedGraphs`; see scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #
 # Removed checks that leave a trap at the same call (an exit test passes either way): Swift's
 # overflow trap on the arithmetic the check guards, or a later precondition that the bad value fails.
@@ -66,42 +66,22 @@ MUTANTS = [
     # Size checks.
     Mutant("checkcount", PR, "count >= 0", "count >= 1"),
     Mutant("checkcountoff", PR, "count >= 0", "true"),
-    Mutant("productfits", PR, "a == 0 || b <= Int.max / a", "true"),
-    Mutant("productedge", PR, "b <= Int.max / a", "b < Int.max / a"),
-    Mutant("unorderedsmall", PR, "n >= 2", "n >= 0", nth=0),
-    Mutant("orderedsmall", PR, "n >= 2", "n >= 0", nth=1),
-    Mutant("unorderedhalves", PR, "n.isMultiple(of: 2) ? (n / 2, n - 1) : (n, (n - 1) / 2)", "(n, n - 1)"),
-    Mutant("unorderednil", PR, "_productFits(a, b) ? a * b : nil", "Optional(a &* b)"),
-    Mutant("orderednil", PR, "_productFits(n, n - 1) ? n * (n - 1) : nil", "Optional(n &* (n - 1))"),
 
     # Complete graphs and K_{a,b}.
-    Mutant("completecount", CG, "_checkCount(n)", "", mode="stmt", nth=0),
-    Mutant("completeoverflow", CG, '        precondition(_unorderedPairCount(n) != nil, "edge count overflows Int")', "", mode="stmt"),
     Mutant("completedicount", CG, "_checkCount(n)", "", mode="stmt", nth=1),
-    Mutant("completedioverflow", CG, '        precondition(_orderedPairCount(n) != nil, "edge count overflows Int")', "", mode="stmt"),
-    Mutant("bipartiteleft", CG, '_checkCount(a, "leftCount")', "", mode="stmt"),
-    Mutant("bipartiteright", CG, '_checkCount(b, "rightCount")', "", mode="stmt"),
-    Mutant("bipartitesum", CG, "a <= Int.max - b && _productFits(a, b)", "_productFits(a, b)"),
-    Mutant("bipartiteproduct", CG, "a <= Int.max - b && _productFits(a, b)", "a <= Int.max - b"),
     Mutant("bipartiteundirected", CG, "_CrossPairs(a, b)", "_CrossPairs(b, a)"),
     Mutant("bipartitesides", CG, "BipartiteGraph(_leftCount: a, graph: UndirectedAdjacencyList<Int>.completeBipartite(leftCount: a, rightCount: b))", "BipartiteGraph(_leftCount: b, graph: UndirectedAdjacencyList<Int>.completeBipartite(leftCount: a, rightCount: b))"),
 
     # The lazy pair collections.
-    Mutant("ascendingsmall", PC, "n < 2 ? 0 : (n.isMultiple(of: 2) ? (n / 2) * (n - 1) : n * ((n - 1) / 2))", "n.isMultiple(of: 2) ? n / 2 * (n - 1) : (n - 1) / 2 * n"),
     Mutant("ascendingend", PC, "n * ((n - 1) / 2)", "n * ((n + 1) / 2)"),
     Mutant("rowstart", PC, "a.isMultiple(of: 2) ? (a / 2) * b : a * (b / 2)", "a * (b / 2)"),
-    Mutant("ascendingroot", PC, "u = Swift.max(0, Swift.min(u, n - 2))", "u = Swift.max(0, Swift.min(u + 1, n - 2))", mode="stmt"),
-    Mutant("ascendingdown", PC, "while u > 0, rowStart(u) > position { u -= 1 }", "", mode="stmt"),
-    Mutant("ascendingup", PC, "while u < n - 2, rowStart(u + 1) <= position { u += 1 }", "", mode="stmt"),
     Mutant("ascendingat", PC, "DirectedEdge(from: u, to: u + 1 + position - rowStart(u))", "DirectedEdge(from: u, to: u + position - rowStart(u))"),
     Mutant("ascendingrowend", PC, "u &+ 2 < n", "u < n &- 1"),
     Mutant("ascendingnext", PC, "                v = u &+ 1", "                v = u", mode="stmt"),
     Mutant("distinctat", PC, "DirectedEdge(from: u, to: r < u ? r : r + 1)", "DirectedEdge(from: u, to: r <= u ? r : r + 1)"),
-    Mutant("distinctsmall", PC, "n < 2 ? 0 : n", "n", nth=1),
     Mutant("distinctrow", PC, "u &+ 1 < n", "u < n &- 2"),
     Mutant("distinctskip", PC, "            if v == u { v &+= 1 }", "", mode="stmt"),
     Mutant("distinctlast", PC, "            if v >= n {\n                // u = n − 1 ended its row at v = u.\n                return nil\n            }", "", mode="stmt"),
-    Mutant("distinctend", PC, "n < 2 ? 0 : n * (n - 1)", "n * (n - 1)"),
     Mutant("crossat", PC, "DirectedEdge(from: position / b, to: a + position % b)", "DirectedEdge(from: position % a, to: a + position / a)"),
     Mutant("crossempty", PC, "b == 0 ? 0 : a", "a"),
     Mutant("crossrow", PC, "                v = a", "                v = 0", mode="stmt"),
@@ -111,12 +91,9 @@ MUTANTS = [
     # Grids.
     Mutant("gridempty", LA, 'precondition(!dimensions.isEmpty, "grid needs at least one dimension")', "", mode="stmt"),
     Mutant("gridnegative", LA, "d >= 0", "true", nth=0),
-    Mutant("gridvertexoverflow", LA, '        precondition(_productFits(n, d), "vertex count overflows Int")', "", mode="stmt"),
     Mutant("gridnull", LA, "    guard n > 0 else { return (0, []) }", "", mode="stmt"),
     Mutant("gridwrapcount", LA, "(periodic && d >= 3 ? d : d - 1) * (n / d)", "(periodic && d >= 2 ? d : d - 1) * (n / d)"),
     Mutant("gridwrapcountoff", LA, "(periodic && d >= 3 ? d : d - 1) * (n / d)", "(d - 1) * (n / d)"),
-    Mutant("gridedgeoverflow", LA, '        precondition(m <= Int.max - term, "edge count overflows Int")', "", mode="stmt"),
-    Mutant("griddirectedoverflow", LA, '        precondition(m <= Int.max / 2, "edge count overflows Int")', "", mode="stmt"),
     Mutant("griddirectedcount", LA, "        m *= 2", "", mode="stmt"),
     Mutant("gridstride", LA, "strides[i] = strides[i + 1] * dimensions[i + 1]", "strides[i] = strides[i + 1] * dimensions[i]", mode="stmt"),
     Mutant("gridbackwrap", LA, "x == d - 1", "x == d - 2"),
@@ -130,12 +107,8 @@ MUTANTS = [
     Mutant("gridorder", LA, "stride(from: k - 1, through: 0, by: -1)", "stride(from: 0, through: k - 1, by: 1)"),
     Mutant("gridodometer", LA, "                coordinates[i] = 0", "", mode="stmt"),
     Mutant("gridodometerbreak", LA, "coordinates[i] < dimensions[i]", "coordinates[i] <= dimensions[i]"),
-    Mutant("gridwritten", LA, '        precondition(written == m, "grid edge count")', "", mode="stmt"),
 
     # Hypercubes.
-    Mutant("cubenegative", LA, "d >= 0", "true", nth=1),
-    Mutant("cubelarge", LA, "d <= Int.bitWidth - 2", "d <= Int.bitWidth - 1"),
-    Mutant("cubeoverflow", LA, '    precondition(_productFits(d, directed ? n : n / 2), "edge count overflows Int")', "", mode="stmt"),
     Mutant("cubedown", LA, "                bit -= 1", "                bit -= 2", mode="stmt"),
     Mutant("cubedownset", LA, "v >> bit & 1 == 1", "v >> bit & 1 != 1"),
     Mutant("cubedownto", LA, "DirectedEdge(from: v, to: v ^ (1 << bit))", "DirectedEdge(from: v, to: v)"),
@@ -143,7 +116,6 @@ MUTANTS = [
     Mutant("cubeup", LA, "DirectedEdge(from: v, to: v | (1 << bit))", "DirectedEdge(from: v, to: v | (2 << bit))"),
 
     # Paths, cycles, stars, wheels.
-    Mutant("pathcount", PA, "_checkCount(n)", "", mode="stmt"),
     Mutant("pathsmall", PA, "n >= 2", "n >= 3"),
     Mutant("pathedge", PA, "DirectedEdge(from: $0, to: $0 + 1)", "DirectedEdge(from: $0, to: $0 + 2)"),
     Mutant("cyclesmall", PA, "n >= 3", "n >= 2", nth=1),
@@ -155,21 +127,16 @@ MUTANTS = [
     Mutant("starsmall", PA, "n >= 1", "n >= 2", nth=0),
     Mutant("starhub", PA, "(1 ..< n).map { DirectedEdge(from: 0, to: $0) }", "(2 ..< n).map { DirectedEdge(from: 1, to: $0) }"),
     Mutant("wheelsmall", PA, "n >= 4", "n >= 3"),
-    Mutant("wheeloverflow", PA, '    precondition(n - 1 <= Int.max / 2, "edge count overflows Int")', "", mode="stmt"),
     Mutant("wheelspokes", PA, "for i in 1 ..< n { pairs.append(DirectedEdge(from: 0, to: i)) }", "for i in 2 ..< n { pairs.append(DirectedEdge(from: 0, to: i)) }", mode="stmt"),
     Mutant("wheelrimarcs", PA, "for i in 1 ..< n - 1 { pairs.append(DirectedEdge(from: i, to: i + 1)) }", "for i in 2 ..< n - 1 { pairs.append(DirectedEdge(from: i, to: i + 1)) }", mode="stmt", nth=2),
     Mutant("wheelclosearc", PA, "DirectedEdge(from: n - 1, to: 1)", "DirectedEdge(from: 1, to: n - 1)"),
     Mutant("wheelfirst", PA, "        pairs.append(DirectedEdge(from: 1, to: 2))", "", mode="stmt"),
     Mutant("wheelclose", PA, "        pairs.append(DirectedEdge(from: 1, to: n - 1))", "", mode="stmt", nth=1),
     Mutant("wheelrest", PA, "for i in 2 ..< n - 1 { pairs.append(DirectedEdge(from: i, to: i + 1)) }", "for i in 3 ..< n - 1 { pairs.append(DirectedEdge(from: i, to: i + 1)) }", mode="stmt", nth=2),
-    Mutant("treepathcheck", PA, 'precondition(n >= 1, "a Tree has at least one vertex")', "", mode="stmt", nth=0),
     Mutant("treepath", PA, "            ends.append(k + 1)", "            ends.append(n - 1 - k)", mode="stmt"),
-    Mutant("treestarcheck", PA, 'precondition(n >= 1, "a Tree has at least one vertex")', "", mode="stmt", nth=1),
     Mutant("treestar", PA, "            ends.append(0)", "            ends.append(n - 1)", mode="stmt"),
 
     # Ladders and circular ladders.
-    Mutant("laddercircmin", LD, "n >= 3", "n >= 2"),
-    Mutant("laddercount", LD, '_checkCount(n, "rungCount")', "", mode="stmt"),
     Mutant("ladderempty", LD, "    guard n >= 1 else { return [] }", "", mode="stmt"),
     Mutant("ladderrailfirst", LD, "rail * n", "rail * (n - 1)"),
     Mutant("ladderrail", LD, "i < last", "i < last - 1"),
@@ -182,7 +149,6 @@ MUTANTS = [
 
     # Barbells and lollipops.
     Mutant("barbellmin", BB, "k >= 2", "k >= 1"),
-    Mutant("barbellpathcount", BB, '_checkCount(p, "pathVertexCount")', "", mode="stmt"),
     Mutant("barbellcliques", BB, "twoCliques ? 2 : 1", "1"),
     Mutant("barbellvertices", BB, "cliques * k + p", "cliques * k + p + 1"),
     Mutant("barbellclique", BB, "u + 1 ..< k", "u + 1 ..< Swift.max(u + 1, k - 1)"),
@@ -223,7 +189,6 @@ MUTANTS = [
     Mutant("crossarcsrow", PC, "part == 0 ? ends[0] : 0", "ends[0]"),
 
     # Balanced trees.
-    Mutant("balancedr", BT, '_checkCount(r, "branchingFactor")', "", mode="stmt"),
     Mutant("balancedlevel", BT, "        guard level > 0 else { break }", "", mode="stmt"),
     Mutant("balancedmul", BT, "        level *= r", "        level += r", mode="stmt"),
     Mutant("balancedparent", BT, "DirectedEdge(from: ($0 - 1) / r, to: $0)", "DirectedEdge(from: $0 / r, to: $0)"),
@@ -233,7 +198,6 @@ MUTANTS = [
     Mutant("petersenpair", PE, "DirectedEdge(from: $0.0, to: $0.1)", "DirectedEdge(from: $0.0, to: $0.0 == 5 && $0.1 == 7 ? 6 : $0.1)"),
     Mutant("petersensorted", PE, "(_petersenPairs + _petersenPairs.map { DirectedEdge(from: $0.target, to: $0.source) }).sorted()", "_petersenPairs + _petersenPairs.map { DirectedEdge(from: $0.target, to: $0.source) }"),
     Mutant("petersenarcs", PE, "_petersenPairs.map { DirectedEdge(from: $0.target, to: $0.source) }", "_petersenPairs", nth=1),
-    Mutant("emptycount", EG, "_checkCount(n)", "", mode="stmt", nth=0),
     Mutant("emptydicount", EG, "_checkCount(n)", "", mode="stmt", nth=1),
 
     # CompressedSparseRow's one-pass build.
@@ -249,7 +213,6 @@ MUTANTS = [
 
     # The adjacency lists' sorted rows.
     Mutant("rowpoolcapacity", "SortedConstruction.swift", "_Row(start: offsets[v], count: length, capacity: length)", "_Row(start: offsets[v], count: length, capacity: length + 1)", module="AdjacencyListModule"),
-    Mutant("rowpoolstart", "SortedConstruction.swift", "_Row(start: offsets[v], count: length, capacity: length)", "_Row(start: offsets[v + 1] - length, count: length, capacity: length)", module="AdjacencyListModule"),
     Mutant("arcoutdegree", "SortedConstruction.swift", "            outOffsets[edge.source &+ 1] &+= 1", "", mode="stmt", module="AdjacencyListModule"),
     Mutant("arcindegree", "SortedConstruction.swift", "            inOffsets[edge.target &+ 1] &+= 1", "", mode="stmt", module="AdjacencyListModule"),
     Mutant("arcoutprefix", "SortedConstruction.swift", "            outOffsets[v &+ 1] &+= outOffsets[v]", "", mode="stmt", module="AdjacencyListModule"),
@@ -280,7 +243,6 @@ MUTANTS = [
     # StableDirectedGraph.
     Mutant("stableslots", "StableDirectedGraph+Construction.swift", "for v in 0 ..< n { _appendSlot(for: v) }", "for v in (0 ..< n).reversed() { _appendSlot(for: v) }", mode="stmt", module="StableGraphs"),
     Mutant("stableedge", "StableDirectedGraph+Construction.swift", "            targets.append(edge.target)", "            targets.append(edge.source)", mode="stmt", module="StableGraphs"),
-    Mutant("stablereserve", "StableDirectedGraph+Construction.swift", "        reserveCapacity(vertexCount: n, edgeCount: edges.count)", "", mode="stmt", module="StableGraphs"),
 
     # BipartiteGraph's known sides.
     Mutant("sidesleft", "Construction.swift", "[BipartiteSide](repeating: .left, count: a) + [BipartiteSide](repeating: .right, count: n - a)", "[BipartiteSide](repeating: .right, count: a) + [BipartiteSide](repeating: .left, count: n - a)", module="BipartiteGraphs"),
@@ -289,8 +251,6 @@ MUTANTS = [
     Mutant("sidesoffset", "Construction.swift", "_sideOffset = Array(0 ..< a) + Array(0 ..< n - a)", "_sideOffset = Array(0 ..< n)", module="BipartiteGraphs"),
 
     # Tree's dense layout.
-    Mutant("treesingle", "Construction.swift", "        if n == 1 {\n            self.init(_layout: .single(0))\n            return\n        }", "", mode="stmt", module="Trees"),
-    Mutant("treecheck", "Construction.swift", '        precondition(n >= 1, "A Tree has at least one vertex")', "", mode="stmt", module="Trees"),
     # The counting sort of unordered pairs.
     Mutant("sortedlarger", "SortedPairs.swift", "offsets[Swift.max(pair.source, pair.target) &+ 1] &+= 1", "offsets[Swift.min(pair.source, pair.target) &+ 1] &+= 1"),
     Mutant("sortedorient", "SortedPairs.swift", "sorted.initializeElement(at: slot, to: DirectedEdge(from: u, to: v))", "sorted.initializeElement(at: slot, to: DirectedEdge(from: v, to: u))", mode="stmt"),
@@ -299,12 +259,10 @@ MUTANTS = [
 
     # Circulant and generalized Petersen graphs.
     Mutant("circresidue", "Circulant.swift", "((o % n) + n) % n", "o % n"),
-    Mutant("circloop", "Circulant.swift", "r != 0", "true", nth=0),
     Mutant("circcount", "Circulant.swift", "n >= 1", "n >= 0", nth=0),
     Mutant("gpouter", "Circulant.swift", "        pairs.append(DirectedEdge(from: i, to: (i + 1) % n))", "        pairs.append(DirectedEdge(from: i, to: (i + 2) % n))", mode="stmt"),
     Mutant("gpinner", "Circulant.swift", "DirectedEdge(from: n + i, to: n + (i + k) % n)", "DirectedEdge(from: n + i, to: n + (i + 1) % n)"),
     Mutant("gpstep", "Circulant.swift", "k >= 1 && 2 * k < n", "k >= 1 && 2 * k <= n"),
-    Mutant("gpcycle", "Circulant.swift", "n >= 3", "n >= 2", nth=0),
 
     # Kneser graphs.
     Mutant("binomialsum", "Kneser.swift", "x <= Int.max - y ? x + y : Int.max", "x <= Int.max - y ? x + y : 0"),
@@ -313,7 +271,6 @@ MUTANTS = [
     Mutant("kneserdegree", "Kneser.swift", "n - k >= k ? binomial[(n - k) * stride + k] : 0", "n - k > k ? binomial[(n - k) * stride + k] : 0"),
     Mutant("kneserrank", "Kneser.swift", "binomial[(n - 1 - complement[pick[i]]) * stride + (k - i)]", "binomial[(n - 1 - complement[pick[i]]) * stride + (k - i - 1)]"),
     Mutant("kneserfrom", "Kneser.swift", "            from = i", "            from = Swift.min(i + 1, k - 1)", mode="stmt"),
-    Mutant("kneserlarger", "Kneser.swift", "rank > u", "rank >= u"),
     Mutant("knesercomplement", "Kneser.swift", "subset[j] == x", "subset[j] == x && j < k - 1"),
     Mutant("kneserpickend", "Kneser.swift", "pick[i] == n - k - k + i", "pick[i] == n - k - k + i - 1"),
     Mutant("knesernext", "Kneser.swift", "subset[i] == n - k + i", "subset[i] == n - k + i - 1"),
@@ -332,20 +289,17 @@ MUTANTS = [
     Mutant("rarysmall", "BinomialAndRaryTrees.swift", "    guard n >= 2 else { return [] }", "    guard n >= 3 else { return [] }", mode="stmt"),
     Mutant("rarybranching", "BinomialAndRaryTrees.swift", "r >= 1", "r >= 0", nth=0),
     Mutant("treeraryparent", "BinomialAndRaryTrees.swift", "            ends.append((c - 1) / r)", "            ends.append(c / (r + 1))", mode="stmt"),
-    Mutant("treeraryempty", "BinomialAndRaryTrees.swift", 'precondition(n >= 1, "a Tree has at least one vertex")', "", mode="stmt"),
     Mutant("treebinomialorder", "BinomialAndRaryTrees.swift", "            ends.append(pair.source)", "            ends.append(0)", mode="stmt"),
 
     # De Bruijn and Kautz graphs.
     Mutant("bruijntail", "WordGraphs.swift", "(u % tail) * m", "(u / m) * m"),
     Mutant("bruijnletters", "WordGraphs.swift", "        for a in 0 ..< m { arcs.append(DirectedEdge(from: u, to: base + a)) }", "        for a in 0 ..< m - 1 { arcs.append(DirectedEdge(from: u, to: base + a)) }", mode="stmt"),
-    Mutant("bruijnalphabet", "WordGraphs.swift", "m >= 1", "m >= 0"),
     Mutant("bruijnlength", "WordGraphs.swift", "n >= 1", "n >= 0"),
     Mutant("power", "WordGraphs.swift", "        p *= m", "        p *= m + 1", mode="stmt"),
     Mutant("kautzsecond", "WordGraphs.swift", "d2 >= first ? d2 + 1 : d2", "d2 > first ? d2 + 1 : d2"),
     Mutant("kautzbase", "WordGraphs.swift", "second * tailCount + (rest % inner) * q", "second * tailCount + (rest / inner) * q"),
     Mutant("kautzsingle", "WordGraphs.swift", "v != u", "v != u + 1"),
     Mutant("kautzalphabet", "WordGraphs.swift", "s >= 2", "s >= 1"),
-    Mutant("kautzlength", "WordGraphs.swift", "length >= 1", "length >= 0"),
 
     # Triangular and hexagonal lattices.
     Mutant("triwidth", "TriangularHexagonalLattices.swift", "short && !j.isMultiple(of: 2) ? columns : columns + 1", "short && j.isMultiple(of: 2) ? columns : columns + 1"),
@@ -358,13 +312,11 @@ MUTANTS = [
     Mutant("hexhigh", "TriangularHexagonalLattices.swift", "i == 0 || (i == n && !n.isMultiple(of: 2)) ? rows - 1 : rows", "i == 0 ? rows - 1 : rows"),
     Mutant("hexcolumn", "TriangularHexagonalLattices.swift", "        for j in first ..< last - 1 { pairs.append(DirectedEdge(from: here + j, to: here + j + 1)) }", "        for j in first ..< last - 2 { pairs.append(DirectedEdge(from: here + j, to: here + j + 1)) }", mode="stmt"),
     Mutant("hexparity", "TriangularHexagonalLattices.swift", "i.isMultiple(of: 2) ? 0 : 1", "i.isMultiple(of: 2) ? 1 : 0"),
-    Mutant("hexpresent", "TriangularHexagonalLattices.swift", "j >= low(i + 1)", "j >= 0"),
 
     # LCF notation.
     Mutant("lcfwrap", "LCF.swift", "((u + shift % n) % n + n) % n", "(u + shift + n) % n"),
     Mutant("lcfnode", "LCF.swift", "i % n", "i % (n - 1)"),
     Mutant("lcfshift", "LCF.swift", "shifts[i % shifts.count]", "shifts[(i + 1) % shifts.count]"),
-    Mutant("lcfloop", "LCF.swift", "v != u", "true"),
     Mutant("lcfcycle", "LCF.swift", "    for i in 0 ..< n { pairs.append(DirectedEdge(from: i, to: (i + 1) % n)) }", "    for i in 0 ..< n - 1 { pairs.append(DirectedEdge(from: i, to: (i + 1) % n)) }", mode="stmt"),
     Mutant("lcfrepeats", "LCF.swift", "shifts.count * r", "shifts.count * Swift.max(r - 1, 0)", nth=2),
     Mutant("lcfsmall", "LCF.swift", "n >= 3", "n >= 2"),

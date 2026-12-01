@@ -1,0 +1,716 @@
+{
+  "conflict": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphFromGraphTests/bp087()",
+      "BipartiteGraphFromGraphTests/bp088()",
+      "BipartitionTests/closedForms()",
+      "BipartitionTests/compressedSparseRow()",
+      "BipartitionTests/directedThenUndirected()",
+      "BipartitionTests/genericCode()",
+      "BipartitionTests/holdsACopy()",
+      "RecognitionPropertyTests/againstBruteForce()",
+      "RecognitionPropertyTests/exactCycle()",
+      "RecognitionRepresentationTests/bp007()",
+      "RecognitionRepresentationTests/bp008()",
+      "RecognitionRepresentationTests/bp009()",
+      "RecognitionRepresentationTests/bp013()",
+      "RecognitionRepresentationTests/bp014()",
+      "RecognitionRepresentationTests/bp019()",
+      "RecognitionRepresentationTests/bp020()",
+      "RecognitionRepresentationTests/bp022()",
+      "RecognitionRepresentationTests/bp024()",
+      "RecognitionRepresentationTests/bp025()",
+      "RecognitionRepresentationTests/bp027()",
+      "RecognitionRepresentationTests/bp028()",
+      "RecognitionRepresentationTests/bp029()",
+      "RecognitionRepresentationTests/bp030()",
+      "RecognitionRepresentationTests/bp035()",
+      "RecognitionRepresentationTests/bp036()",
+      "RecognitionRepresentationTests/bp039()",
+      "RecognitionRepresentationTests/bp041()",
+      "RecognitionRepresentationTests/bp042()",
+      "RecognitionRepresentationTests/bp043()",
+      "RecognitionRepresentationTests/bp044()",
+      "RecognitionRepresentationTests/bp045()",
+      "RecognitionRepresentationTests/bp046()",
+      "RecognitionRepresentationTests/bp048()",
+      "RecognitionRepresentationTests/bp049()",
+      "RecognitionRepresentationTests/bp051()",
+      "RecognitionRepresentationTests/bp052()",
+      "RecognitionRepresentationTests/bp055()",
+      "RecognitionRepresentationTests/bp056()",
+      "RecognitionRepresentationTests/bp057()",
+      "RecognitionRepresentationTests/bp060()",
+      "RecognitionRepresentationTests/bp062()",
+      "RecognitionRepresentationTests/bp064()",
+      "RecognitionRepresentationTests/bp066()",
+      "RecognitionRepresentationTests/bp067()",
+      "RecognitionRepresentationTests/bp068()",
+      "RecognitionRepresentationTests/bp071()",
+      "RecognitionRepresentationTests/bp072()",
+      "RecognitionRepresentationTests/bp073()",
+      "RecognitionRepresentationTests/bp076()",
+      "RecognitionRepresentationTests/bp078()",
+      "RecognitionRepresentationTests/bp080()",
+      "RecognitionRepresentationTests/bp082()",
+      "RecognitionRepresentationTests/bp084()",
+      "RecognitionTests/bp007()",
+      "RecognitionTests/bp008()",
+      "RecognitionTests/bp009()",
+      "RecognitionTests/bp013()",
+      "RecognitionTests/bp014()",
+      "RecognitionTests/bp019()",
+      "RecognitionTests/bp020()",
+      "RecognitionTests/bp022()",
+      "RecognitionTests/bp024()",
+      "RecognitionTests/bp025()",
+      "RecognitionTests/bp027()",
+      "RecognitionTests/bp028()",
+      "RecognitionTests/bp029()",
+      "RecognitionTests/bp030()",
+      "RecognitionTests/bp035()",
+      "RecognitionTests/bp036()",
+      "RecognitionTests/bp039()",
+      "RecognitionTests/bp041()",
+      "RecognitionTests/bp042()",
+      "RecognitionTests/bp043()",
+      "RecognitionTests/bp044()",
+      "RecognitionTests/bp045()",
+      "RecognitionTests/bp046()",
+      "RecognitionTests/bp048()",
+      "RecognitionTests/bp049()",
+      "RecognitionTests/bp051()",
+      "RecognitionTests/bp052()",
+      "RecognitionTests/bp055()",
+      "RecognitionTests/bp056()",
+      "RecognitionTests/bp057()",
+      "RecognitionTests/bp060()",
+      "RecognitionTests/bp062()",
+      "RecognitionTests/bp064()",
+      "RecognitionTests/bp066()",
+      "RecognitionTests/bp067()",
+      "RecognitionTests/bp068()",
+      "RecognitionTests/bp071()",
+      "RecognitionTests/bp072()",
+      "RecognitionTests/bp073()",
+      "RecognitionTests/bp076()",
+      "RecognitionTests/bp078()",
+      "RecognitionTests/bp080()",
+      "RecognitionTests/bp082()",
+      "RecognitionTests/bp084()"
+    ]
+  },
+  "rootside": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphConformanceTests/sendable()",
+      "BipartiteGraphDelegatorTests/conversionKeepsMaps()",
+      "BipartiteGraphFromGraphTests/bp085()",
+      "BipartiteGraphFromGraphTests/bp086()",
+      "BipartiteGraphFromGraphTests/bp089()",
+      "BipartiteGraphFromGraphTests/bp091()",
+      "BipartiteGraphFromGraphTests/bp092()",
+      "BipartiteGraphLawTests/genericCode()",
+      "BipartiteGraphLawTests/storedSidesAreNotRecomputed()",
+      "BipartitionCheckedTests/side()",
+      "BipartitionLeftTests/callerSides()",
+      "BipartitionTests/closedForms()",
+      "BipartitionTests/compressedSparseRow()",
+      "BipartitionTests/directedThenUndirected()",
+      "BipartitionTests/equality()",
+      "BipartitionTests/genericCode()",
+      "BipartitionTests/holdsACopy()",
+      "RecognitionPropertyTests/againstBruteForce()",
+      "RecognitionRepresentationTests/bp002()",
+      "RecognitionRepresentationTests/bp003()",
+      "RecognitionRepresentationTests/bp004()",
+      "RecognitionRepresentationTests/bp005()",
+      "RecognitionRepresentationTests/bp006()",
+      "RecognitionRepresentationTests/bp010()",
+      "RecognitionRepresentationTests/bp011()",
+      "RecognitionRepresentationTests/bp012()",
+      "RecognitionRepresentationTests/bp015()",
+      "RecognitionRepresentationTests/bp016()",
+      "RecognitionRepresentationTests/bp017()",
+      "RecognitionRepresentationTests/bp018()",
+      "RecognitionRepresentationTests/bp021()",
+      "RecognitionRepresentationTests/bp023()",
+      "RecognitionRepresentationTests/bp026()",
+      "RecognitionRepresentationTests/bp031()",
+      "RecognitionRepresentationTests/bp032()",
+      "RecognitionRepresentationTests/bp033()",
+      "RecognitionRepresentationTests/bp034()",
+      "RecognitionRepresentationTests/bp037()",
+      "RecognitionRepresentationTests/bp038()",
+      "RecognitionRepresentationTests/bp040()",
+      "RecognitionRepresentationTests/bp047()",
+      "RecognitionRepresentationTests/bp050()",
+      "RecognitionRepresentationTests/bp053()",
+      "RecognitionRepresentationTests/bp054()",
+      "RecognitionRepresentationTests/bp058()",
+      "RecognitionRepresentationTests/bp059()",
+      "RecognitionRepresentationTests/bp061()",
+      "RecognitionRepresentationTests/bp063()",
+      "RecognitionRepresentationTests/bp065()",
+      "RecognitionRepresentationTests/bp069()",
+      "RecognitionRepresentationTests/bp070()",
+      "RecognitionRepresentationTests/bp074()",
+      "RecognitionRepresentationTests/bp075()",
+      "RecognitionRepresentationTests/bp077()",
+      "RecognitionRepresentationTests/bp079()",
+      "RecognitionRepresentationTests/bp081()",
+      "RecognitionRepresentationTests/bp083()",
+      "RecognitionTests/bp002()",
+      "RecognitionTests/bp003()",
+      "RecognitionTests/bp004()",
+      "RecognitionTests/bp005()",
+      "RecognitionTests/bp006()",
+      "RecognitionTests/bp010()",
+      "RecognitionTests/bp011()",
+      "RecognitionTests/bp012()",
+      "RecognitionTests/bp015()",
+      "RecognitionTests/bp016()",
+      "RecognitionTests/bp017()",
+      "RecognitionTests/bp018()",
+      "RecognitionTests/bp021()",
+      "RecognitionTests/bp023()",
+      "RecognitionTests/bp026()",
+      "RecognitionTests/bp031()",
+      "RecognitionTests/bp032()",
+      "RecognitionTests/bp033()",
+      "RecognitionTests/bp034()",
+      "RecognitionTests/bp037()",
+      "RecognitionTests/bp038()",
+      "RecognitionTests/bp040()",
+      "RecognitionTests/bp047()",
+      "RecognitionTests/bp050()",
+      "RecognitionTests/bp053()",
+      "RecognitionTests/bp054()",
+      "RecognitionTests/bp058()",
+      "RecognitionTests/bp059()",
+      "RecognitionTests/bp061()",
+      "RecognitionTests/bp063()",
+      "RecognitionTests/bp065()",
+      "RecognitionTests/bp069()",
+      "RecognitionTests/bp070()",
+      "RecognitionTests/bp074()",
+      "RecognitionTests/bp075()",
+      "RecognitionTests/bp077()",
+      "RecognitionTests/bp079()",
+      "RecognitionTests/bp081()",
+      "RecognitionTests/bp083()"
+    ]
+  },
+  "cycleedge": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartitionTests/closedForms()",
+      "BipartitionTests/compressedSparseRow()",
+      "BipartitionTests/directedThenUndirected()",
+      "RecognitionPropertyTests/againstBruteForce()",
+      "RecognitionPropertyTests/exactCycle()",
+      "RecognitionRepresentationTests/bp013()",
+      "RecognitionRepresentationTests/bp019()",
+      "RecognitionRepresentationTests/bp020()",
+      "RecognitionRepresentationTests/bp022()",
+      "RecognitionRepresentationTests/bp024()",
+      "RecognitionRepresentationTests/bp025()",
+      "RecognitionRepresentationTests/bp027()",
+      "RecognitionRepresentationTests/bp028()",
+      "RecognitionRepresentationTests/bp029()",
+      "RecognitionRepresentationTests/bp030()",
+      "RecognitionRepresentationTests/bp035()",
+      "RecognitionRepresentationTests/bp036()",
+      "RecognitionRepresentationTests/bp039()",
+      "RecognitionRepresentationTests/bp041()",
+      "RecognitionRepresentationTests/bp042()",
+      "RecognitionRepresentationTests/bp043()",
+      "RecognitionRepresentationTests/bp044()",
+      "RecognitionRepresentationTests/bp045()",
+      "RecognitionRepresentationTests/bp046()",
+      "RecognitionRepresentationTests/bp048()",
+      "RecognitionRepresentationTests/bp049()",
+      "RecognitionRepresentationTests/bp051()",
+      "RecognitionRepresentationTests/bp052()",
+      "RecognitionRepresentationTests/bp055()",
+      "RecognitionRepresentationTests/bp056()",
+      "RecognitionRepresentationTests/bp057()",
+      "RecognitionRepresentationTests/bp060()",
+      "RecognitionRepresentationTests/bp062()",
+      "RecognitionRepresentationTests/bp064()",
+      "RecognitionRepresentationTests/bp066()",
+      "RecognitionRepresentationTests/bp067()",
+      "RecognitionRepresentationTests/bp068()",
+      "RecognitionRepresentationTests/bp071()",
+      "RecognitionRepresentationTests/bp072()",
+      "RecognitionRepresentationTests/bp076()",
+      "RecognitionRepresentationTests/bp078()",
+      "RecognitionRepresentationTests/bp080()",
+      "RecognitionRepresentationTests/bp082()",
+      "RecognitionRepresentationTests/bp084()",
+      "RecognitionTests/bp013()",
+      "RecognitionTests/bp019()",
+      "RecognitionTests/bp020()",
+      "RecognitionTests/bp022()",
+      "RecognitionTests/bp024()",
+      "RecognitionTests/bp025()",
+      "RecognitionTests/bp027()",
+      "RecognitionTests/bp028()",
+      "RecognitionTests/bp029()",
+      "RecognitionTests/bp030()",
+      "RecognitionTests/bp035()",
+      "RecognitionTests/bp036()",
+      "RecognitionTests/bp039()",
+      "RecognitionTests/bp041()",
+      "RecognitionTests/bp042()",
+      "RecognitionTests/bp043()",
+      "RecognitionTests/bp044()",
+      "RecognitionTests/bp045()",
+      "RecognitionTests/bp046()",
+      "RecognitionTests/bp048()",
+      "RecognitionTests/bp049()",
+      "RecognitionTests/bp051()",
+      "RecognitionTests/bp052()",
+      "RecognitionTests/bp055()",
+      "RecognitionTests/bp056()",
+      "RecognitionTests/bp057()",
+      "RecognitionTests/bp060()",
+      "RecognitionTests/bp062()",
+      "RecognitionTests/bp064()",
+      "RecognitionTests/bp066()",
+      "RecognitionTests/bp067()",
+      "RecognitionTests/bp068()",
+      "RecognitionTests/bp071()",
+      "RecognitionTests/bp072()",
+      "RecognitionTests/bp076()",
+      "RecognitionTests/bp078()",
+      "RecognitionTests/bp080()",
+      "RecognitionTests/bp082()",
+      "RecognitionTests/bp084()"
+    ]
+  },
+  "rotate": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "RecognitionPropertyTests/againstBruteForce()",
+      "RecognitionPropertyTests/exactCycle()",
+      "RecognitionRepresentationTests/bp078()",
+      "RecognitionRepresentationTests/bp082()",
+      "RecognitionTests/bp078()",
+      "RecognitionTests/bp082()"
+    ]
+  },
+  "turn": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "RecognitionPropertyTests/againstBruteForce()",
+      "RecognitionPropertyTests/exactCycle()",
+      "RecognitionRepresentationTests/bp020()",
+      "RecognitionRepresentationTests/bp027()",
+      "RecognitionRepresentationTests/bp060()",
+      "RecognitionRepresentationTests/bp078()",
+      "RecognitionRepresentationTests/bp082()",
+      "RecognitionTests/bp078()",
+      "RecognitionTests/bp082()"
+    ]
+  },
+  "leftfirst": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphFromGraphTests/bp085()",
+      "BipartiteGraphFromGraphTests/bp086()",
+      "BipartiteGraphFromGraphTests/bp089()",
+      "BipartiteGraphFromGraphTests/bp091()",
+      "BipartiteGraphFromGraphTests/bp092()",
+      "BipartiteGraphLawTests/genericCode()",
+      "BipartiteGraphLawTests/storedSidesAreNotRecomputed()",
+      "BipartitionLeftTests/agreesWithBipartiteGraphInitializer()",
+      "BipartitionLeftTests/callerSides()",
+      "BipartitionLeftTests/isolatedVertex()",
+      "BipartitionLeftTests/nonVertexAndRepeats()",
+      "BipartitionLeftTests/parityWithBipartition()",
+      "BipartitionTests/closedForms()",
+      "BipartitionTests/compressedSparseRow()",
+      "BipartitionTests/directedThenUndirected()",
+      "BipartitionTests/equality()",
+      "BipartitionTests/genericCode()",
+      "BipartitionTests/holdsACopy()",
+      "RecognitionPropertyTests/againstBruteForce()",
+      "RecognitionRepresentationTests/bp002()",
+      "RecognitionRepresentationTests/bp003()",
+      "RecognitionRepresentationTests/bp004()",
+      "RecognitionRepresentationTests/bp005()",
+      "RecognitionRepresentationTests/bp006()",
+      "RecognitionRepresentationTests/bp010()",
+      "RecognitionRepresentationTests/bp011()",
+      "RecognitionRepresentationTests/bp012()",
+      "RecognitionRepresentationTests/bp015()",
+      "RecognitionRepresentationTests/bp016()",
+      "RecognitionRepresentationTests/bp017()",
+      "RecognitionRepresentationTests/bp018()",
+      "RecognitionRepresentationTests/bp021()",
+      "RecognitionRepresentationTests/bp023()",
+      "RecognitionRepresentationTests/bp026()",
+      "RecognitionRepresentationTests/bp031()",
+      "RecognitionRepresentationTests/bp032()",
+      "RecognitionRepresentationTests/bp033()",
+      "RecognitionRepresentationTests/bp034()",
+      "RecognitionRepresentationTests/bp037()",
+      "RecognitionRepresentationTests/bp038()",
+      "RecognitionRepresentationTests/bp040()",
+      "RecognitionRepresentationTests/bp047()",
+      "RecognitionRepresentationTests/bp050()",
+      "RecognitionRepresentationTests/bp053()",
+      "RecognitionRepresentationTests/bp054()",
+      "RecognitionRepresentationTests/bp058()",
+      "RecognitionRepresentationTests/bp059()",
+      "RecognitionRepresentationTests/bp061()",
+      "RecognitionRepresentationTests/bp063()",
+      "RecognitionRepresentationTests/bp065()",
+      "RecognitionRepresentationTests/bp069()",
+      "RecognitionRepresentationTests/bp070()",
+      "RecognitionRepresentationTests/bp074()",
+      "RecognitionRepresentationTests/bp075()",
+      "RecognitionRepresentationTests/bp077()",
+      "RecognitionRepresentationTests/bp079()",
+      "RecognitionRepresentationTests/bp081()",
+      "RecognitionRepresentationTests/bp083()",
+      "RecognitionTests/bp002()",
+      "RecognitionTests/bp003()",
+      "RecognitionTests/bp004()",
+      "RecognitionTests/bp005()",
+      "RecognitionTests/bp006()",
+      "RecognitionTests/bp010()",
+      "RecognitionTests/bp011()",
+      "RecognitionTests/bp012()",
+      "RecognitionTests/bp015()",
+      "RecognitionTests/bp016()",
+      "RecognitionTests/bp017()",
+      "RecognitionTests/bp018()",
+      "RecognitionTests/bp021()",
+      "RecognitionTests/bp023()",
+      "RecognitionTests/bp026()",
+      "RecognitionTests/bp031()",
+      "RecognitionTests/bp032()",
+      "RecognitionTests/bp033()",
+      "RecognitionTests/bp034()",
+      "RecognitionTests/bp037()",
+      "RecognitionTests/bp038()",
+      "RecognitionTests/bp040()",
+      "RecognitionTests/bp047()",
+      "RecognitionTests/bp050()",
+      "RecognitionTests/bp053()",
+      "RecognitionTests/bp054()",
+      "RecognitionTests/bp058()",
+      "RecognitionTests/bp059()",
+      "RecognitionTests/bp061()",
+      "RecognitionTests/bp063()",
+      "RecognitionTests/bp065()",
+      "RecognitionTests/bp069()",
+      "RecognitionTests/bp070()",
+      "RecognitionTests/bp074()",
+      "RecognitionTests/bp075()",
+      "RecognitionTests/bp077()",
+      "RecognitionTests/bp079()",
+      "RecognitionTests/bp081()",
+      "RecognitionTests/bp083()"
+    ]
+  },
+  "fastpath": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphDelegatorTests/conversionKeepsMaps()",
+      "BipartiteGraphFromGraphTests/bp085()",
+      "BipartiteGraphFromGraphTests/bp086()",
+      "BipartiteGraphFromGraphTests/bp092()"
+    ]
+  },
+  "overlap": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphSideInitializerTests/bp111()"
+    ]
+  },
+  "edgeside": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphSideInitializerTests/bp112()",
+      "BipartiteGraphSideInitializerTests/bp113()",
+      "BipartiteGraphSideInitializerTests/bp114()"
+    ]
+  },
+  "othersidecheck": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphDelegatorTests/rejectedMutations()",
+      "BipartiteGraphMapPropertyTests/model()",
+      "BipartiteGraphMutationTests/bp142()",
+      "BipartiteGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "othersidecase": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphDelegatorTests/rejectedMutations()",
+      "BipartiteGraphMapPropertyTests/model()",
+      "BipartiteGraphMutationTests/bp142()",
+      "BipartiteGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "insertsameside": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphDelegatorTests/rejectedMutations()",
+      "BipartiteGraphGenerationTests/unchanged()",
+      "BipartiteGraphMapPropertyTests/model()",
+      "BipartiteGraphMutationTests/bp143()",
+      "BipartiteGraphMutationTests/bp144()",
+      "BipartiteGraphMutationTests/bp145()",
+      "BipartiteGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "checkedsameside": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphDelegatorTests/rejectedMutations()",
+      "BipartiteGraphMapPropertyTests/model()",
+      "BipartiteGraphMutationTests/bp171()",
+      "BipartiteGraphMutationTests/bp172()",
+      "BipartiteGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "samesidecase": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphDelegatorTests/rejectedMutations()",
+      "BipartiteGraphMapPropertyTests/model()",
+      "BipartiteGraphMutationTests/bp144()",
+      "BipartiteGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "checkedsamesidecase": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphMapPropertyTests/model()",
+      "BipartiteGraphMutationTests/bp171()",
+      "BipartiteGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "checkedmissing": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphDelegatorTests/rejectedMutations()",
+      "BipartiteGraphMapPropertyTests/model()",
+      "BipartiteGraphMutationTests/bp169()",
+      "BipartiteGraphMutationTests/bp170()",
+      "BipartiteGraphMutationTests/bp172()",
+      "BipartiteGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "orientation": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphConformanceTests/capacity()",
+      "BipartiteGraphConformanceTests/roundTrip()",
+      "BipartiteGraphFromGraphTests/bp093()",
+      "BipartiteGraphFromGraphTests/bp094()",
+      "BipartiteGraphFromGraphTests/bp099()",
+      "BipartiteGraphFromGraphTests/bp101()",
+      "BipartiteGraphFromGraphTests/bp103()",
+      "BipartiteGraphLawTests/laws()",
+      "BipartiteGraphMapPropertyTests/model()",
+      "BipartiteGraphMutationTests/bp121()",
+      "BipartiteGraphMutationTests/bp132()",
+      "BipartiteGraphMutationTests/bp137()",
+      "BipartiteGraphMutationTests/bp141()",
+      "BipartiteGraphMutationTests/bp167()",
+      "BipartiteGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "nodeset": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphFromGraphTests/bp095()",
+      "BipartiteGraphFromGraphTests/bp096()",
+      "BipartiteGraphFromGraphTests/bp102()",
+      "BipartiteGraphFromGraphTests/bp104()",
+      "BipartitionLeftTests/agreesWithBipartiteGraphInitializer()",
+      "RecognitionPropertyTests/againstBruteForce()"
+    ]
+  },
+  "nonvertexleft": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphFromGraphTests/bp100()",
+      "RecognitionPropertyTests/againstBruteForce()"
+    ]
+  },
+  "equalsides": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphConformanceTests/hashing()",
+      "BipartiteGraphEqualityTests/bp163()",
+      "BipartiteGraphLawTests/storedSidesAreNotRecomputed()"
+    ]
+  },
+  "hashsides": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphConformanceTests/hashing()"
+    ]
+  },
+  "decodeinside": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphConformanceTests/decodeInvalid()"
+    ]
+  },
+  "encodeoffset": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphBundleTests/roundTrip()",
+      "BipartiteGraphConformanceTests/decodeInvalid()",
+      "BipartiteGraphConformanceTests/roundTrip()",
+      "BipartiteGraphDelegatorTests/mapsIgnored()",
+      "BipartiteGraphGenerationTests/builtGraphs()",
+      "BipartiteGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "equalfast": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphLawTests/storedSidesAreNotRecomputed()"
+    ]
+  },
+  "checkedsidevalue": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphLawTests/checkedLookups()",
+      "BipartiteGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "generation": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphGenerationTests/builtGraphs()",
+      "BipartiteGraphGenerationTests/copies()",
+      "BipartiteGraphGenerationTests/mutations()",
+      "BipartiteGraphGenerationTests/unchanged()"
+    ]
+  },
+  "mapsetedge": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphBundleTests/roundTrip()",
+      "BipartiteGraphDelegatorTests/clears()",
+      "BipartiteGraphDelegatorTests/maps()",
+      "BipartiteGraphDelegatorTests/rejectedMutations()",
+      "BipartiteGraphDelegatorTests/vertexRemoval()",
+      "BipartiteGraphMapPreconditionTests/writePastEdges()",
+      "BipartiteGraphMapPropertyTests/model()"
+    ]
+  },
+  "mapsetslot": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphDelegatorTests/maps()",
+      "BipartiteGraphMapPropertyTests/model()"
+    ]
+  },
+  "mapsetvertex": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartiteGraphBundleTests/roundTrip()",
+      "BipartiteGraphDelegatorTests/clears()",
+      "BipartiteGraphDelegatorTests/conversionKeepsMaps()",
+      "BipartiteGraphDelegatorTests/maps()",
+      "BipartiteGraphDelegatorTests/rejectedMutations()",
+      "BipartiteGraphDelegatorTests/vertexRemoval()",
+      "BipartiteGraphMapPreconditionTests/writeNonVertex()",
+      "BipartiteGraphMapPropertyTests/model()"
+    ]
+  },
+  "ckbipartitionlookup": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartitionCheckedTests/side()"
+    ]
+  },
+  "ckbipartitionvalue": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartitionCheckedTests/side()"
+    ]
+  },
+  "ckbipartitionthrow": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "BipartitionCheckedTests/side()"
+    ]
+  },
+  "wpcount": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "WeightedProjectionPropertyTests/mapFollowsMutation()",
+      "WeightedProjectionPropertyTests/weightsAgainstDefinitions()",
+      "WeightedProjectionTests/bp173()",
+      "WeightedProjectionTests/bp175()",
+      "WeightedProjectionTests/bp176()",
+      "WeightedProjectionTests/bp177()",
+      "WeightedProjectionTests/bp178()",
+      "WeightedProjectionTests/bp180()",
+      "WeightedProjectionTests/bp181()",
+      "WeightedProjectionTests/bp182()",
+      "WeightedProjectionTests/bp183()",
+      "WeightedProjectionTests/bp185()",
+      "WeightedProjectionTests/bp186()",
+      "WeightedProjectionTests/bp187()"
+    ]
+  },
+  "wpsumreset": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "WeightedProjectionPropertyTests/weightsAgainstDefinitions()",
+      "WeightedProjectionTests/bp190()",
+      "WeightedProjectionTests/bp191()",
+      "WeightedProjectionTests/bp192()",
+      "WeightedProjectionTests/bp194()"
+    ]
+  },
+  "wpshare": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "WeightedProjectionPropertyTests/weightsAgainstDefinitions()",
+      "WeightedProjectionTests/bp188()",
+      "WeightedProjectionTests/bp189()",
+      "WeightedProjectionTests/bp190()",
+      "WeightedProjectionTests/bp191()",
+      "WeightedProjectionTests/bp192()",
+      "WeightedProjectionTests/bp194()"
+    ]
+  },
+  "wpxdegree": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "WeightedProjectionPropertyTests/weightsAgainstDefinitions()",
+      "WeightedProjectionTests/bp179()",
+      "WeightedProjectionTests/bp180()",
+      "WeightedProjectionTests/bp182()",
+      "WeightedProjectionTests/bp184()",
+      "WeightedProjectionTests/bp185()",
+      "WeightedProjectionTests/bp187()"
+    ]
+  },
+  "wpjaccard": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "WeightedProjectionPropertyTests/weightsAgainstDefinitions()",
+      "WeightedProjectionTests/bp178()",
+      "WeightedProjectionTests/bp179()",
+      "WeightedProjectionTests/bp180()",
+      "WeightedProjectionTests/bp181()",
+      "WeightedProjectionTests/bp182()"
+    ]
+  },
+  "wplesser": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "WeightedProjectionPropertyTests/weightsAgainstDefinitions()",
+      "WeightedProjectionTests/bp184()",
+      "WeightedProjectionTests/bp185()",
+      "WeightedProjectionTests/bp187()"
+    ]
+  },
+  "wpwrite": {
+    "//Tests/BipartiteGraphsTests:BipartiteGraphsTests": [
+      "WeightedProjectionPropertyTests/mapFollowsMutation()",
+      "WeightedProjectionPropertyTests/weightsAgainstDefinitions()",
+      "WeightedProjectionTests/bp173()",
+      "WeightedProjectionTests/bp174()",
+      "WeightedProjectionTests/bp175()",
+      "WeightedProjectionTests/bp176()",
+      "WeightedProjectionTests/bp177()",
+      "WeightedProjectionTests/bp178()",
+      "WeightedProjectionTests/bp179()",
+      "WeightedProjectionTests/bp180()",
+      "WeightedProjectionTests/bp181()",
+      "WeightedProjectionTests/bp182()",
+      "WeightedProjectionTests/bp183()",
+      "WeightedProjectionTests/bp184()",
+      "WeightedProjectionTests/bp185()",
+      "WeightedProjectionTests/bp186()",
+      "WeightedProjectionTests/bp187()",
+      "WeightedProjectionTests/bp188()",
+      "WeightedProjectionTests/bp189()",
+      "WeightedProjectionTests/bp190()",
+      "WeightedProjectionTests/bp191()",
+      "WeightedProjectionTests/bp192()",
+      "WeightedProjectionTests/bp193()",
+      "WeightedProjectionTests/bp194()",
+      "WeightedProjectionTests/bp197()"
+    ]
+  }
+}

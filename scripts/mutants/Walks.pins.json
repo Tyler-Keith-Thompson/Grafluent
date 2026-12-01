@@ -1,0 +1,216 @@
+{
+  "closedshape": {
+    "//Tests/WalksTests:WalksTests": [
+      "WalkCodableTests/decodeInvalid()",
+      "WalkConstructionTests/noEmptyWalk()",
+      "WalkInvariantTests/emptyCircuitTraps()"
+    ]
+  },
+  "distinctedges": {
+    "//Tests/WalksTests:WalksTests": [
+      "UndirectedWalkTests/thereAndBack()",
+      "WalkCodableTests/decodeInvalid()",
+      "WalkConstructionTests/trailLoopTwice()",
+      "WalkConversionTests/downwardFails()",
+      "WalkInvariantTests/cycleChecksEdgesToo(seed:)",
+      "WalkInvariantTests/digon()",
+      "WalkInvariantTests/k5EdgeRepeats()",
+      "WalkInvariantTests/simpleEdgeIsNoDigon()",
+      "WalkInvariantTests/trailRepeatsVertices()",
+      "WalkMultigraphTests/convertingLosesTheChoice()",
+      "WalkReviewTests/pathRepeatsAnEdge()"
+    ]
+  },
+  "distinctvertices": {
+    "//Tests/WalksTests:WalksTests": [
+      "UndirectedWalkTests/undirectedLoops()",
+      "WalkCodableTests/decodeInvalid()",
+      "WalkConversionTests/circuitToCycle()",
+      "WalkConversionTests/doubleVisit()",
+      "WalkConversionTests/downwardFails()",
+      "WalkInvariantTests/bowtie()",
+      "WalkInvariantTests/figureEight()",
+      "WalkInvariantTests/pathNoReturn()",
+      "WalkInvariantTests/trailRepeatsVertices()",
+      "WalkMultigraphTests/loopEntries()",
+      "WalkMultigraphTests/twoLoopsCircuit()",
+      "WalkPropertyTests/rotationInvariance()",
+      "WalkPropertyTests/trailIffBruteForce()"
+    ]
+  },
+  "pathrule": {
+    "//Tests/WalksTests:WalksTests": [
+      "WalkReviewTests/pathRepeatsAnEdge()"
+    ]
+  },
+  "directedcontains": {
+    "//Tests/WalksTests:WalksTests": [
+      "WalkConstructionTests/trivialNeedsItsVertex()"
+    ]
+  },
+  "directedtarget": {
+    "//Tests/WalksTests:WalksTests": [
+      "WalkConstructionTests/lemonInconsistentPath()",
+      "WalkReversalTests/directedCyclesRotationOnly()"
+    ]
+  },
+  "undirectedjoin": {
+    "//Tests/WalksTests:WalksTests": [
+      "WalkConstructionTests/repeatNeedsLoop()",
+      "WalkEdgeTests/wrongEnds()"
+    ]
+  },
+  "directedunused": {
+    "//Tests/WalksTests:WalksTests": [
+      "WalkMultigraphTests/convertingLosesTheChoice()",
+      "WalkMultigraphTests/greedyTrailIsExact(seed:)",
+      "WalkMultigraphTests/trailTakesUnused()",
+      "WalkMultigraphTests/twoLoopsCircuit()",
+      "WalkMultigraphTests/twoLoopsTrail()",
+      "WalkPropertyTests/trailIffBruteForce()"
+    ]
+  },
+  "undirectedunused": {
+    "//Tests/WalksTests:WalksTests": [
+      "UndirectedWalkTests/parallelPairDigon()",
+      "UndirectedWalkTests/undirectedLoops()",
+      "WalkConstructionTests/networkXIsPathRepeats()",
+      "WalkMultigraphTests/greedyTrailIsExact(seed:)",
+      "WalkMultigraphTests/twoLoopsTrail()",
+      "WalkMultigraphTests/undirectedLoopAndDigon()",
+      "WalkPropertyTests/trailIffBruteForce()"
+    ]
+  },
+  "rotationoffset": {
+    "//Tests/WalksTests:WalksTests": [
+      "UndirectedWalkTests/reflectionCounts()",
+      "UndirectedWalkTests/reflectionEqual()",
+      "WalkCodableTests/decodedRotation()",
+      "WalkEqualityTests/dictionaryKeys()",
+      "WalkEqualityTests/figureEightRotations()",
+      "WalkEqualityTests/linearEqualsBruteForce(seed:)",
+      "WalkEqualityTests/openWalksExact()",
+      "WalkEqualityTests/rotations()",
+      "WalkEqualityTests/secondVisit()",
+      "WalkEqualityTests/setOfRotations()",
+      "WalkPropertyTests/rotationInvariance()",
+      "WalkReversalTests/directedCyclesRotationOnly()",
+      "WalkWeightTests/floatingPointRotation()"
+    ]
+  },
+  "cyclereversalequal": {
+    "//Tests/WalksTests:WalksTests": [
+      "UndirectedWalkTests/reflectionCounts()",
+      "UndirectedWalkTests/reflectionEqual()",
+      "WalkEqualityTests/linearEqualsBruteForce(seed:)",
+      "WalkEqualityTests/reversalEqual()",
+      "WalkEqualityTests/setOfRotations()",
+      "WalkPropertyTests/rotationInvariance()",
+      "WalkReversalTests/digonReversed()",
+      "WalkReversalTests/directedCyclesRotationOnly()"
+    ]
+  },
+  "circuitreversalequal": {
+    "//Tests/WalksTests:WalksTests": [
+      "UndirectedWalkTests/reflectionCounts()",
+      "UndirectedWalkTests/reflectionEqual()",
+      "WalkEqualityTests/figureEightReversal()",
+      "WalkEqualityTests/linearEqualsBruteForce(seed:)",
+      "WalkEqualityTests/reversalEqual()",
+      "WalkEqualityTests/setOfRotations()",
+      "WalkPropertyTests/rotationInvariance()",
+      "WalkReversalTests/digonReversed()"
+    ]
+  },
+  "reversaloffset": {
+    "//Tests/WalksTests:WalksTests": [
+      "UndirectedWalkTests/reflectionCounts()",
+      "UndirectedWalkTests/reflectionEqual()",
+      "WalkEqualityTests/figureEightReversal()",
+      "WalkEqualityTests/linearEqualsBruteForce(seed:)",
+      "WalkEqualityTests/reversalEqual()",
+      "WalkEqualityTests/setOfRotations()",
+      "WalkPropertyTests/rotationInvariance()"
+    ]
+  },
+  "reversalfirst": {
+    "//Tests/WalksTests:WalksTests": [
+      "UndirectedWalkTests/reflectionCounts()",
+      "UndirectedWalkTests/reflectionEqual()",
+      "WalkEqualityTests/figureEightReversal()",
+      "WalkEqualityTests/linearEqualsBruteForce(seed:)",
+      "WalkEqualityTests/reversalEqual()",
+      "WalkEqualityTests/setOfRotations()",
+      "WalkPropertyTests/rotationInvariance()",
+      "WalkReversalTests/digonReversed()",
+      "WalkReversalTests/directedCyclesRotationOnly()"
+    ]
+  },
+  "reversaledge": {
+    "//Tests/WalksTests:WalksTests": [
+      "UndirectedWalkTests/reflectionCounts()",
+      "UndirectedWalkTests/reflectionEqual()",
+      "WalkEqualityTests/figureEightReversal()",
+      "WalkEqualityTests/linearEqualsBruteForce(seed:)",
+      "WalkEqualityTests/reversalEqual()",
+      "WalkEqualityTests/setOfRotations()",
+      "WalkPropertyTests/rotationInvariance()",
+      "WalkReversalTests/digonReversed()",
+      "WalkReversalTests/directedCyclesRotationOnly()"
+    ]
+  },
+  "reversalvertex": {
+    "//Tests/WalksTests:WalksTests": [
+      "WalkEqualityTests/linearEqualsBruteForce(seed:)",
+      "WalkPropertyTests/rotationInvariance()"
+    ]
+  },
+  "hashorder": {
+    "//Tests/WalksTests:WalksTests": [
+      "UndirectedWalkTests/reflectionCounts()",
+      "UndirectedWalkTests/reflectionEqual()",
+      "WalkEqualityTests/figureEightReversal()",
+      "WalkEqualityTests/figureEightRotations()",
+      "WalkEqualityTests/linearEqualsBruteForce(seed:)",
+      "WalkEqualityTests/reversalEqual()",
+      "WalkEqualityTests/rotations()",
+      "WalkEqualityTests/secondVisit()",
+      "WalkEqualityTests/setOfRotations()",
+      "WalkPropertyTests/rotationInvariance()",
+      "WalkReversalTests/directedCyclesRotationOnly()"
+    ]
+  },
+  "hashedge": {
+    "//Tests/WalksTests:WalksTests": [
+      "WalkReviewTests/edgesInTheHash()"
+    ]
+  },
+  "cyclereversed": {
+    "//Tests/WalksTests:WalksTests": [
+      "UndirectedWalkTests/reflectionEqual()",
+      "WalkCollectionTests/reversedAgrees()",
+      "WalkEqualityTests/reversalEqual()",
+      "WalkEqualityTests/reversedShape()",
+      "WalkEqualityTests/setOfRotations()",
+      "WalkPropertyTests/rotationInvariance()",
+      "WalkReversalTests/d4CycleReversed()",
+      "WalkReversalTests/digonReversed()",
+      "WalkReversalTests/directedCyclesRotationOnly()"
+    ]
+  },
+  "cycleclosedcheck": {
+    "//Tests/WalksTests:WalksTests": [
+      "WalkConversionTests/openIsNoCycle()"
+    ]
+  },
+  "pathweight": {
+    "//Tests/WalksTests:WalksTests": [
+      "WalkReviewTests/weightsOfEveryType()"
+    ]
+  },
+  "decodecheck": {
+    "//Tests/WalksTests:WalksTests": [
+      "WalkCodableTests/decodeInvalid()"
+    ]
+  }
+}

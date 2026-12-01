@@ -1,6 +1,6 @@
 # Planted bugs for ColoringModule; run with `just mutate ColoringModule`. See scripts/mutate.py.
 #
-# Known equivalent mutants:
+# Known equivalent mutants, left out of MUTANTS:
 #   checked_edge_range, checked_edge_index
 #                        `color(checkedEdgeAt:)` with edge indices tests the position's range and
 #                        then the edge number's: on every undirected representation the edge index
@@ -105,10 +105,6 @@ MUTANTS = [
     Mutant("preset_negative", "GreedyColoring.swift", r'                precondition(c >= 0, "The preset colour of \(vertex) is negative")', "", mode="stmt"),
     Mutant("preset_bound", "GreedyColoring.swift", r'                precondition(c < rows.count, "The preset colour of \(vertex) is not below the vertex count")', "", mode="stmt"),
     Mutant("preset_adjacent", "GreedyColoring.swift", '                precondition(preset[rows.targets[k]] != preset[v], "Two adjacent vertices have the same preset colour")', "", mode="stmt"),
-    Mutant("order_twice", "GreedyColoring.swift", r'            precondition(!seen[v], "\(vertex) appears twice in the order")', "", mode="stmt"),
-    Mutant("order_seen", "GreedyColoring.swift", "            seen[v] = true", "", mode="stmt"),
-    Mutant("order_missing", "GreedyColoring.swift", r'        precondition(sequence.count == n, "The order misses \(n - sequence.count) vertices")', "", mode="stmt"),
-    Mutant("order_foreign", "GreedyColoring.swift", r'                precondition(v >= 0 && v < n && self.vertex(atIndex: v) == vertex, "\(vertex) in the order is not a vertex of the graph")', "", mode="stmt"),
 
     # First fit in a given order, over the graph's own rows
     Mutant("ffrows_mark", "GreedyColoring.swift", "                if c >= 0 { used[c] = v }", "", mode="stmt"),
@@ -118,13 +114,11 @@ MUTANTS = [
     Mutant("coloring_classes", "CountingSort.swift", "                    offsets[label] &+= 1", "", mode="stmt", module="GraphProtocols"),
     Mutant("coloring_equal", "Coloring.swift", "lhs._colors == rhs._colors", "lhs._offsets == rhs._offsets"),
     Mutant("coloring_colorof", "Coloring.swift", "            return _colors[v]", "            return _colors[_colors.count - 1 - v]", mode="stmt"),
-    Mutant("coloring_index", "Coloring.swift", "index >= 0 && index < _colors.count", "index < _colors.count"),
 
     # EdgeColoring
     Mutant("ec_classes", "EdgeColoring.swift", "order.map { positions[$0] }", "positions"),
     Mutant("ec_equal", "EdgeColoring.swift", "lhs._colors == rhs._colors", "lhs._offsets == rhs._offsets"),
     Mutant("ec_search", "EdgeColoring.swift", "_positions[mid] < position", "_positions[mid] <= position", nth=0),
-    Mutant("ends_loop", "EdgeColoring.swift", '                precondition(w != v, "edgeColoring() requires a simple graph: the graph has a self-loop")', "", mode="stmt"),
     Mutant("ends_parallel", "EdgeColoring.swift", "                stamp[w] = v", "", mode="stmt"),
 
     # The colour → edge tables
@@ -175,22 +169,18 @@ MUTANTS = [
     Mutant("exact_partsides", "ExactColoring.swift", "Int(sides[i])", "1 - Int(sides[i])"),
     Mutant("exact_components", "ExactColoring.swift", "                component[rows.targets[k]] = count", "", mode="stmt"),
     Mutant("exact_skip", "ExactColoring.swift", "upper > floor", "upper > floor + 1"),
-    Mutant("exact_noskip", "ExactColoring.swift", "lexicographic ? 0 : chi", "0"),
     Mutant("exact_load", "ExactColoring.swift", "local[global.targets[k]] >= 0", "true"),
     Mutant("exact_witness", "ExactColoring.swift", "            for (i, v) in part.enumerated() { colors[v] = witness[i] }", "", mode="stmt"),
     Mutant("exact_renumber", "ExactColoring.swift", "            colors[v] = renumbered[c]", "", mode="stmt"),
 
     # Exact search: bounds and clique seeding
     Mutant("exact_lower", "ExactColoring.swift", "lower ..< upper", "lower + 1 ..< upper"),
-    Mutant("exact_three", "ExactColoring.swift", "max(3, clique.count)", "clique.count"),
     Mutant("exact_seed", "ExactColoring.swift", "        for (i, v) in clique.enumerated() { preset[v] = i }", "        for v in clique { preset[v] = 0 }", mode="stmt"),
 
     # Exact search: DSatur branch and bound
     Mutant("bb_count", "ExactColoring.swift", "            counts[slot] += 1", "", mode="stmt"),
     Mutant("bb_unmask", "ExactColoring.swift", "                masks[w &* words &+ word] &= ~bit", "", mode="stmt"),
     Mutant("bb_newcolor", "ExactColoring.swift", "min(colors - 1, base + 1)", "min(colors - 1, base)"),
-    Mutant("bb_interchange", "ExactColoring.swift", "min(colors - 1, base + 1)", "colors - 1"),
-    Mutant("bb_deadend", "ExactColoring.swift", "bestSaturation >= colors", "false"),
     Mutant("bb_prefer", "ExactColoring.swift", "after == first ? 0 : after + 1", "after + 1"),
 
     # Exact search: conflict-directed backjumping
@@ -200,7 +190,6 @@ MUTANTS = [
     Mutant("cbj_level", "ExactColoring.swift", "                level[v] = t", "", mode="stmt"),
 
     # Exact search: the lexicographic pass
-    Mutant("lex_fastpath", "ExactColoring.swift", "        if !fit.contains(where: { $0 >= chi }) { return fit }", "", mode="stmt"),
     Mutant("lex_clash", "ExactColoring.swift", "                    clash = true", "", mode="stmt"),
     Mutant("kempe_fixed", "ExactColoring.swift", "                    if x < v { fixed = true }", "", mode="stmt"),
     Mutant("kempe_chain", "ExactColoring.swift", "witness[y] != c && witness[y] != d", "witness[y] != c"),
@@ -210,13 +199,10 @@ MUTANTS = [
     Mutant("region_witness", "ExactColoring.swift", "                    for (j, y) in members.enumerated() where y > v { witness[y] = region.color[j] }", "", mode="stmt"),
     Mutant("region_chosen", "ExactColoring.swift", "                    chosen = c", "", mode="stmt", nth=1),
     Mutant("lex_high", "ExactColoring.swift", "            high = max(high, chosen)", "", mode="stmt"),
-    Mutant("lex_initial", "ExactColoring.swift", "        _restrictGrowth(&witness, from: 0, high: -1, scratch: &scratch)", "", mode="stmt"),
     Mutant("lex_keep", "ExactColoring.swift", "        if c <= high { continue }", "", mode="stmt"),
 
     # The checked: spellings
     Mutant("checked_color", "Coloring.swift", "        guard _graph.contains(vertex) else { throw VertexNotFound() }", "", mode="stmt"),
-    Mutant("checked_edge_range", "EdgeColoring.swift", "edges.startIndex <= position && position < edges.endIndex", "true"),
-    Mutant("checked_edge_index", "EdgeColoring.swift", "            guard e >= 0 && e < _colors.count else { throw EdgeNotFound() }", "", mode="stmt"),
     Mutant("checked_edge_value", "EdgeColoring.swift", "            return _colors[e]", "            return _colors[0]", mode="stmt", nth=1),
     Mutant("checked_edge_search", "EdgeColoring.swift", "low < _positions.count && _positions[low] == position", "low < _positions.count", nth=1),
     Mutant("checked_edge_found", "EdgeColoring.swift", "        return _colors[low]", "        return _colors[0]", mode="stmt", nth=1),

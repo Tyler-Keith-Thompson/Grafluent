@@ -57,10 +57,6 @@ verify: test spm-test
 modules:
     python3 scripts/modules.py
 
-[doc('Plant the bugs in scripts/mutants/<module>.py and report survivors; only mutants whose code or tests changed run (--all: every one; --select: coverage-based test selection). Performance tests run only for survivors of the rest, and their kills count once confirmed against an unmutated run, e.g. just mutate ShortestPaths')]
-mutate module *args="":
-    python3 {{PROJECT_ROOT}}/scripts/mutate.py {{module}} {{args}}
-
 [doc('Refresh the checked-in copies of generated sources (GENERATED_SOURCES in scripts/modules.py) that SwiftPM compiles')]
 sources:
     #!/usr/bin/env bash
@@ -84,13 +80,9 @@ docs:
     rm -rf {{PROJECT_ROOT}}/.build/docs && mkdir -p {{PROJECT_ROOT}}/.build
     cp -RL {{PROJECT_ROOT}}/bazel-bin/docs {{PROJECT_ROOT}}/.build/docs && chmod -R u+w {{PROJECT_ROOT}}/.build/docs
 
-[doc('Build the browser explorer (Explore/) as size-optimized release WebAssembly into Explore/dist; EXPLORE_XCODE=/Applications/Xcode-<older>.app if the toolchain crashes on a newer SDK')]
-explore:
-    {{PROJECT_ROOT}}/Explore/build.sh
-
-[doc('SwiftPM tests on wasm32-wasi under wasmtime, a 32-bit Int, in groups of targets, e.g. just wasi-test, just wasi-test -c release, or just wasi-test --targets SemiringsTests')]
-wasi-test *args="":
-    python3 -u {{PROJECT_ROOT}}/scripts/wasi_test.py {{args}}
+[doc('Mutation testing: plant the bugs in scripts/mutants/<Module>.py and check the tests catch each, e.g. just mutate ShortestPaths, or just mutate ShortestPaths --all')]
+mutate module *args="":
+    python3 {{PROJECT_ROOT}}/scripts/mutate.py {{module}} {{args}}
 
 [doc('Fuzz with libFuzzer, time-boxed (a swift.org toolchain through swiftly; Fuzz/README.md), e.g. just fuzz, or just fuzz FuzzShortestPaths -t 600')]
 fuzz *args="":
@@ -108,9 +100,20 @@ fuzz-repro target input:
 diff *args="":
     python3 {{PROJECT_ROOT}}/scripts/differential.py {{args}}
 
+[doc('SwiftPM tests on wasm32-wasi under wasmtime, a 32-bit Int, in groups of targets, e.g. just wasi-test, just wasi-test -c release, just wasi-test --targets SemiringsTests, or just wasi-test --executables (WASI_EXECUTABLES alone)')]
+wasi-test *args="":
+    python3 -u {{PROJECT_ROOT}}/scripts/wasi_test.py {{args}}
+
+[doc('Build the browser explorer (Explore/) as size-optimized release WebAssembly into Explore/dist; EXPLORE_XCODE=/Applications/Xcode-<older>.app if the toolchain crashes on a newer SDK')]
+explore:
+    {{PROJECT_ROOT}}/Explore/build.sh
+
+# The benchmark recipes pass their arguments as "$@" ([positional-arguments]), not {{args}}, which
+# just joins with spaces: a --filter regex such as "BASELINE raw write" stays one argument.
 [doc('Run the benchmarks, e.g. just bench, or just bench --target CompressedSparseRowBenchmarks')]
-bench *args="":
-    cd {{PROJECT_ROOT}}/Benchmarks && {{SWIFT}} package --allow-writing-to-package-directory benchmark {{args}}
+[positional-arguments]
+bench *args:
+    cd {{PROJECT_ROOT}}/Benchmarks && {{SWIFT}} package --allow-writing-to-package-directory benchmark "$@"
 
 [doc('Record the current results as the baseline named main')]
 bench-baseline:
@@ -120,16 +123,16 @@ bench-baseline:
 bench-compare:
     cd {{PROJECT_ROOT}}/Benchmarks && {{SWIFT}} package --allow-writing-to-package-directory benchmark baseline compare main
 
-[doc("Record the benchmarks' simulated counts (Callgrind in a Linux VM; steady on a busy machine) as the simulated baseline, measuring only targets whose code changed (Bazel caches the rest), e.g. just bench-simulated, or just bench-simulated --target X")]
-bench-simulated *args="": (_simulated-baseline "simulated" args)
+[doc("Record the benchmarks' simulated counts (Callgrind in a Linux VM; steady on a busy machine) as the simulated baseline, measuring only targets whose code changed (Bazel caches the rest), e.g. just bench-simulated, or just bench-simulated --target X; --remeasure measures again uncached")]
+[positional-arguments]
+bench-simulated *args:
+    BENCHMARK_HARNESS={{BENCHMARK_HARNESS}} python3 {{PROJECT_ROOT}}/scripts/bench_simulated.py simulated "$@"
 
 [doc("Record simulated counts as simulated-current and compare them against the simulated baseline, e.g. just bench-simulated-compare --target X")]
-bench-simulated-compare *args="": (_simulated-baseline "simulated-current" "--fresh " + args)
-    cd {{PROJECT_ROOT}}/Benchmarks && {{SWIFT}} package --allow-writing-to-package-directory benchmark baseline compare simulated simulated-current {{args}}
-
-[private]
-_simulated-baseline name args:
-    BENCHMARK_HARNESS={{BENCHMARK_HARNESS}} python3 {{PROJECT_ROOT}}/scripts/bench_simulated.py {{name}} {{args}}
+[positional-arguments]
+bench-simulated-compare *args:
+    BENCHMARK_HARNESS={{BENCHMARK_HARNESS}} python3 {{PROJECT_ROOT}}/scripts/bench_simulated.py simulated-current --fresh "$@"
+    cd {{PROJECT_ROOT}}/Benchmarks && {{SWIFT}} package --allow-writing-to-package-directory benchmark baseline compare simulated simulated-current "$@"
 
 [doc('Generate an Xcode project from the Bazel graph and open it')]
 generate *args="":

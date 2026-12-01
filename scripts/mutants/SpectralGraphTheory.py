@@ -1,7 +1,7 @@
 # Planted bugs for SpectralGraphTheory; run with `just mutate SpectralGraphTheory`. See
 # scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   rowoverflow   The row pass's overflow check: the degree pass checks the same sums again, so the
 #                 trap only moves.
 #   withoutloops  Keeping the loops in the shifted operators' rows: the degrees taken from those rows
@@ -49,9 +49,6 @@ MUTANTS = [
     Mutant("loopflagunweighted", "GraphRows.swift",
            "if w == v { loop = true }",
            "", mode="stmt", nth=1),
-    Mutant("rowoverflow", "GraphRows.swift",
-           'precondition(sum.isFinite, "A sum of weights overflows Double")',
-           "", mode="stmt"),
 
     # Matrices and operators (WeightedAdjacency.swift)
     Mutant("mergezero", "WeightedAdjacency.swift",
@@ -72,9 +69,6 @@ MUTANTS = [
     Mutant("randomwalk", "WeightedAdjacency.swift",
            "entry = -w / d[v]",
            "entry = -w / d[u]", mode="stmt"),
-    Mutant("withoutloops", "WeightedAdjacency.swift",
-           "guard hasLoop else { return self }",
-           "return self", mode="stmt"),
     Mutant("densenormalized", "WeightedAdjacency.swift",
            "a[v * n + v] = d[v] > 0 ? dl[v] / d[v] : 0",
            "a[v * n + v] = d[v] > 0 ? 1 : 0", mode="stmt"),
@@ -86,21 +80,12 @@ MUTANTS = [
            "null[v] = d[v]", mode="stmt"),
 
     # Lanczos
-    Mutant("earlycheck", "Lanczos.swift",
-           "abs(beta * y[(j - 1) * j + j - 1]) <= rule.threshold(theta)",
-           "abs(beta * y[(j - 1) * j]) <= rule.threshold(theta)"),
     Mutant("relative", "Lanczos.swift",
            "tolerance * max(floor, abs(theta - shift))",
            "tolerance * max(floor, abs(theta))"),
-    Mutant("coupling", "Lanczos.swift",
-           "beta * y[(top - i) * size + size - 1]",
-           "beta * y[(top - i) * size]"),
     Mutant("sign", "Lanczos.swift",
            "y[row] = sign * sum",
            "y[row] = sum", mode="stmt", nth=0),
-    Mutant("dgks", "Lanczos.swift",
-           "beta < _dgksRatio * before",
-           "false"),
     # Iteration limits (NoConvergence)
     Mutant("budgetstep", "Lanczos.swift",
            "if products >= rule.budget { break }",
@@ -116,21 +101,12 @@ MUTANTS = [
     Mutant("icpivot", "GroundedLaplacian.swift",
            "toGround[i]",
            "0.0", nth=1),
-    Mutant("icfill", "GroundedLaplacian.swift",
-           "values[slot[b]] += fill",
-           "values[slot[b]] -= fill", mode="stmt"),
-    Mutant("icground", "GroundedLaplacian.swift",
-           "toGround[a] += ca * toGround[i] / p",
-           "", mode="stmt"),
     Mutant("primorder", "GroundedLaplacian.swift",
            "reached[size - 1 - i]",
            "reached[i]"),
     Mutant("cgstep", "GroundedLaplacian.swift",
            "_axpy(alpha, p, x, n)",
            "_axpy(0.5 * alpha, p, x, n)", mode="stmt"),
-    Mutant("truecheck", "GroundedLaplacian.swift",
-           "trueNorm <= target || trueNorm > 0.5 * lastTrueNorm",
-           "true"),
     Mutant("noswitch", "GroundedLaplacian.swift",
            "!useFactor && sinceStart >= _jacobiIterations",
            "false"),
@@ -143,9 +119,6 @@ MUTANTS = [
     Mutant("breakdown", "GroundedLaplacian.swift",
            "pq > 0",
            "pq > 1e300"),
-    Mutant("jacobi", "GroundedLaplacian.swift",
-           "inverse[v] = 1 / d[v]",
-           "inverse[v] = 1", mode="stmt"),
 
     # GTH elimination and the exact count (GroundedElimination.swift)
     Mutant("gthpivot", "GroundedElimination.swift",
@@ -166,9 +139,6 @@ MUTANTS = [
     Mutant("carry", "GroundedElimination.swift",
            "hi &+ mp.high &+ (lo != 0 ? 1 : 0)",
            "hi &+ mp.high"),
-    Mutant("swapsign", "GroundedElimination.swift",
-           "negated.toggle()",
-           "", mode="stmt"),
     Mutant("crt", "GroundedElimination.swift",
            "a2 >= a1 % p2 ? a2 - a1 % p2 : a2 + (p2 - a1 % p2)",
            "a1 % p2 >= a2 ? a1 % p2 - a2 : a1 % p2 + (p2 - a2)"),
@@ -296,9 +266,6 @@ MUTANTS = [
     Mutant("deflate", "SymmetricEigensolver.swift",
            "abs(e[m]) <= eps2 * abs(d[m] * d[m + 1])",
            "abs(e[m]) <= 1e-6 * abs(d[m] * d[m + 1])"),
-    Mutant("unscale", "SymmetricEigensolver.swift",
-           "for i in start ... endStart { d[i] /= scale }",
-           "", mode="stmt"),
     Mutant("sterflimitql", "SymmetricEigensolver.swift",
            "iterations < maximumIterations",
            "iterations <= maximumIterations", nth=0),

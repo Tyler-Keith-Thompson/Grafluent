@@ -1,6 +1,6 @@
 # Planted bugs for Multigraphs; run with `just mutate Multigraphs`. See scripts/mutate.py.
 #
-# Known equivalent mutants:
+# Known equivalent mutants, left out of MUTANTS:
 #   outoforder  `>` for `>=` between positions of one class: positions are distinct, so they agree.
 
 TESTS = ["MultigraphsTests"]
@@ -15,7 +15,6 @@ MUTANTS = [
     Mutant("movelone", "ParallelClasses.swift", "            classes.setValue(target, at: index)", "", mode="stmt"),
     Mutant("rename", "ParallelClasses.swift", "if let moved = classes.removeValue(forKey: old) { classes.insert(new, moved) }", "", mode="stmt"),
     Mutant("reorderlast", "ParallelClasses.swift", "        multi[c].last = order[order.count - 1]", "", mode="stmt"),
-    Mutant("outoforder", "ParallelClasses.swift", "$0 >= $1", "$0 > $1"),
 
     # Pseudograph
     Mutant("newest", "Pseudograph.swift", "_parallel.last(at: index)", "(_parallel.classes.value(at: index) >= 0 ? _parallel.classes.value(at: index) : _parallel.multi[~_parallel.classes.value(at: index)].first)", nth=0),

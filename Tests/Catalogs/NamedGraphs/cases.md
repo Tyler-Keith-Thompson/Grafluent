@@ -285,3 +285,4 @@ Conventions:
 | NG-264 | Paley | 0 is not prime | `UndirectedAdjacencyList<Int>.paley(prime: 0)` | **trap**: a Paley graph needs a prime, not 0 |
 | NG-265 | Paley | 15 is not prime | `UndirectedAdjacencyList<Int>.paley(prime: 15)` | **trap**: a Paley graph needs a prime, not 15 |
 | NG-266 | Paley | directed: 1 is not prime | `CompressedSparseRow.paley(prime: 1)` | **trap**: a Paley graph needs a prime, not 1 |
+| NG-267 | Kneser | KG(4, 2): n = 2k, each subset's one neighbor is its complement | `UndirectedAdjacencyList<Int>.kneser(setSize: 4, subsetSize: 2)` | n 6; m 3; deg [1, 1, 1, 1, 1, 1]; E [0–5, 1–4, 2–3] |

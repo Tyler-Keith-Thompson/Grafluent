@@ -1,0 +1,1895 @@
+{
+  "planehyperedgeof": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalConformer()",
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphEdgeCaseTests/directedViewMembership()",
+      "HypergraphEdgeCaseTests/undirectedViewMembership()",
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()",
+      "IncidenceGraphViewCheckedTests/directed()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()",
+      "UndirectedIncidenceListAlgorithmTests/hg061()"
+    ]
+  },
+  "planefillincidence": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalConformer()",
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()",
+      "UndirectedIncidenceListAlgorithmTests/hg061()"
+    ]
+  },
+  "planecheckedgelow": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/hyperedgeIndexRange()"
+    ]
+  },
+  "planecheckedgehigh": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/hyperedgeIndexRange()"
+    ]
+  },
+  "planeappendhyperedgeof": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)"
+    ]
+  },
+  "sortuniqueascending": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/codableRoundTrips(seed:)",
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "HypergraphPropertyTests/undirectedMutationAgainstModel()",
+      "IncidenceListConstructionTests/dh004()"
+    ]
+  },
+  "sortuniquededupe": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/codableRoundTrips(seed:)",
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "HypergraphPropertyTests/undirectedMutationAgainstModel()",
+      "IncidenceListConstructionTests/dh004()",
+      "UndirectedIncidenceListConstructionTests/hg006()"
+    ]
+  },
+  "rowsduplicate": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListConstructionTests/dh004()",
+      "UndirectedIncidenceListConstructionTests/hg006()"
+    ]
+  },
+  "rowsequal": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListConstructionTests/dh004()",
+      "UndirectedIncidenceListConstructionTests/hg006()"
+    ]
+  },
+  "rowssort": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/longUnsortedHyperedge()"
+    ]
+  },
+  "rowsdedupe": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/longUnsortedHyperedge()"
+    ]
+  },
+  "rowsgrow": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/longUnsortedHyperedge()"
+    ]
+  },
+  "uinsertflag": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/reinsertAddsNoRow()",
+      "HypergraphPropertyTests/undirectedMutationAgainstModel()",
+      "UndirectedIncidenceListConstructionTests/hg035()"
+    ]
+  },
+  "uinsertsort": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/codableRoundTrips(seed:)",
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "HypergraphPropertyTests/undirectedMutationAgainstModel()",
+      "UndirectedIncidenceListConstructionTests/hg003()",
+      "UndirectedIncidenceListConstructionTests/hg004()",
+      "UndirectedIncidenceListConstructionTests/hg005()",
+      "UndirectedIncidenceListConstructionTests/hg006()",
+      "UndirectedIncidenceListConstructionTests/hg007()",
+      "UndirectedIncidenceListConstructionTests/hg036()",
+      "UndirectedIncidenceListConstructionTests/hg037()",
+      "UndirectedIncidenceListConstructionTests/hg042()"
+    ]
+  },
+  "ucheckedsort": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedMutationAgainstModel()"
+    ]
+  },
+  "umembersubscript": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/copyOnWrite()",
+      "HypergraphConformanceTests/directedFromGraph()",
+      "HypergraphConformanceTests/initFromConformers()",
+      "HypergraphConformanceTests/minimalConformer()",
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphEdgeCaseTests/copyWithoutIndices()",
+      "HypergraphMapTests/directedSeveralMapsCopiesAndReversal()",
+      "HypergraphPreconditionTests/dh013()",
+      "HypergraphPreconditionTests/dh014()",
+      "HypergraphPreconditionTests/dh015()",
+      "HypergraphPreconditionTests/dh016()",
+      "HypergraphPreconditionTests/dh017()",
+      "HypergraphPreconditionTests/directedRanges()",
+      "HypergraphPreconditionTests/hg025()",
+      "HypergraphPreconditionTests/hg026()",
+      "HypergraphPreconditionTests/hg027()",
+      "HypergraphPreconditionTests/hg028()",
+      "HypergraphPreconditionTests/hg029()",
+      "HypergraphPreconditionTests/hg030()",
+      "HypergraphPreconditionTests/hg031()",
+      "HypergraphPreconditionTests/hg032()",
+      "HypergraphPreconditionTests/hg033()",
+      "HypergraphPreconditionTests/hg034()",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "HypergraphPropertyTests/undirectedMutationAgainstModel()",
+      "IncidenceListAlgorithmTests/dh022()",
+      "IncidenceListAlgorithmTests/dh023()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()",
+      "IncidenceListAlgorithmTests/dh027()",
+      "IncidenceListAlgorithmTests/dh028()",
+      "IncidenceListAlgorithmTests/dh029()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()",
+      "IncidenceListAlgorithmTests/dh038()",
+      "IncidenceListAlgorithmTests/dh039()",
+      "IncidenceListAlgorithmTests/dh041()",
+      "IncidenceListAlgorithmTests/dh042()",
+      "IncidenceListAlgorithmTests/dh043()",
+      "IncidenceListAlgorithmTests/dh044()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh003()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh005()",
+      "IncidenceListConstructionTests/dh006()",
+      "IncidenceListConstructionTests/dh007()",
+      "IncidenceListConstructionTests/dh018()",
+      "IncidenceListConstructionTests/dh019()",
+      "IncidenceListMapConcurrencyTests/directedCopies()",
+      "IncidenceListReadTests/dh008()",
+      "IncidenceListReadTests/dh009()",
+      "IncidenceListReadTests/dh010()",
+      "IncidenceListReadTests/dh011()",
+      "IncidenceListReadTests/dh012()",
+      "IncidenceListReadTests/dh057()",
+      "IncidenceListValueTests/dh051()",
+      "IncidenceListValueTests/dh052()",
+      "IncidenceListValueTests/dh053()",
+      "UndirectedIncidenceListAlgorithmTests/hg043()",
+      "UndirectedIncidenceListAlgorithmTests/hg046()",
+      "UndirectedIncidenceListAlgorithmTests/hg047()",
+      "UndirectedIncidenceListAlgorithmTests/hg048()",
+      "UndirectedIncidenceListAlgorithmTests/hg050()",
+      "UndirectedIncidenceListAlgorithmTests/hg051()",
+      "UndirectedIncidenceListAlgorithmTests/hg052()",
+      "UndirectedIncidenceListAlgorithmTests/hg054()",
+      "UndirectedIncidenceListAlgorithmTests/hg055()",
+      "UndirectedIncidenceListAlgorithmTests/hg056()",
+      "UndirectedIncidenceListAlgorithmTests/hg058()",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()",
+      "UndirectedIncidenceListAlgorithmTests/hg061()",
+      "UndirectedIncidenceListAlgorithmTests/hg062()",
+      "UndirectedIncidenceListAlgorithmTests/hg063()",
+      "UndirectedIncidenceListAlgorithmTests/hg064()",
+      "UndirectedIncidenceListAlgorithmTests/hg065()",
+      "UndirectedIncidenceListAlgorithmTests/hg066()",
+      "UndirectedIncidenceListAlgorithmTests/hg067()",
+      "UndirectedIncidenceListAlgorithmTests/hg068()",
+      "UndirectedIncidenceListAlgorithmTests/hg069()",
+      "UndirectedIncidenceListAlgorithmTests/hg070()",
+      "UndirectedIncidenceListAlgorithmTests/hg073()",
+      "UndirectedIncidenceListAlgorithmTests/hg074()",
+      "UndirectedIncidenceListAlgorithmTests/hg075()",
+      "UndirectedIncidenceListAlgorithmTests/hg076()",
+      "UndirectedIncidenceListAlgorithmTests/hg077()",
+      "UndirectedIncidenceListConstructionTests/hg003()",
+      "UndirectedIncidenceListConstructionTests/hg004()",
+      "UndirectedIncidenceListConstructionTests/hg005()",
+      "UndirectedIncidenceListConstructionTests/hg006()",
+      "UndirectedIncidenceListConstructionTests/hg007()",
+      "UndirectedIncidenceListConstructionTests/hg008()",
+      "UndirectedIncidenceListConstructionTests/hg011()",
+      "UndirectedIncidenceListConstructionTests/hg036()",
+      "UndirectedIncidenceListConstructionTests/hg037()",
+      "UndirectedIncidenceListConstructionTests/hg039()",
+      "UndirectedIncidenceListConstructionTests/hg042()",
+      "UndirectedIncidenceListReadTests/hg012()",
+      "UndirectedIncidenceListReadTests/hg013()",
+      "UndirectedIncidenceListReadTests/hg014()",
+      "UndirectedIncidenceListReadTests/hg015()",
+      "UndirectedIncidenceListReadTests/hg016()",
+      "UndirectedIncidenceListReadTests/hg017()",
+      "UndirectedIncidenceListReadTests/hg018()",
+      "UndirectedIncidenceListReadTests/hg019()",
+      "UndirectedIncidenceListReadTests/hg020()",
+      "UndirectedIncidenceListReadTests/hg021()",
+      "UndirectedIncidenceListReadTests/hg022()",
+      "UndirectedIncidenceListReadTests/hg023()",
+      "UndirectedIncidenceListReadTests/hg024()",
+      "UndirectedIncidenceListValueTests/hg086()",
+      "UndirectedIncidenceListValueTests/hg088()",
+      "UndirectedIncidenceListValueTests/hg089()",
+      "UndirectedIncidenceListValueTests/hg090()"
+    ]
+  },
+  "udegreechecked": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "UndirectedIncidenceListReadTests/hg023()"
+    ]
+  },
+  "ucontainsempty": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedMutationAgainstModel()",
+      "UndirectedIncidenceListReadTests/hg020()"
+    ]
+  },
+  "ucontainsprefix": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "UndirectedIncidenceListReadTests/hg018()"
+    ]
+  },
+  "uhyperedgeindexcheck": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/hyperedgeIndexRange()"
+    ]
+  },
+  "uforeach": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalConformer()",
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "HypergraphPropertyTests/oneComponentsAreTheDualsComponents()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg069()",
+      "UndirectedIncidenceListAlgorithmTests/hg070()",
+      "UndirectedIncidenceListAlgorithmTests/hg073()"
+    ]
+  },
+  "ueqfastmembers": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/equalityNearMisses()"
+    ]
+  },
+  "ueqsameorder": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/equalityUnderReordering()"
+    ]
+  },
+  "ueqmissing": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/equalityNearMisses()",
+      "HypergraphEdgeCaseTests/hashValuesSeparate()"
+    ]
+  },
+  "ueqmap": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphHashTests/buildingIsAmortized()",
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "UndirectedIncidenceListValueTests/hg079()",
+      "UndirectedIncidenceListValueTests/hg084()"
+    ]
+  },
+  "ueqsort": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphHashTests/buildingIsAmortized()",
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "UndirectedIncidenceListValueTests/hg079()",
+      "UndirectedIncidenceListValueTests/hg084()"
+    ]
+  },
+  "uhashvertexorder": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "UndirectedIncidenceListValueTests/hg079()",
+      "UndirectedIncidenceListValueTests/hg084()"
+    ]
+  },
+  "uhashedgeorder": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "UndirectedIncidenceListValueTests/hg079()",
+      "UndirectedIncidenceListValueTests/hg084()"
+    ]
+  },
+  "uhashedges": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/hashValuesSeparate()"
+    ]
+  },
+  "uhashvertices": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/hashValuesSeparate()"
+    ]
+  },
+  "udecoderepeat": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "UndirectedIncidenceListValueTests/hg091()"
+    ]
+  },
+  "udecodeprevious": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "UndirectedIncidenceListValueTests/hg093()",
+      "UndirectedIncidenceListValueTests/hg094()"
+    ]
+  },
+  "udescription": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "UndirectedIncidenceListValueTests/hg086()",
+      "UndirectedIncidenceListValueTests/hg087()",
+      "UndirectedIncidenceListValueTests/hg088()"
+    ]
+  },
+  "dgraphswap": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedFromGraph()"
+    ]
+  },
+  "dinsertflag": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/directedMutationAgainstModel()"
+    ]
+  },
+  "dinserttargetsfirst": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/resetsAndCapacity()",
+      "HypergraphMapPropertyTests/directedAgainstModel()",
+      "HypergraphMapTests/directedValues()",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh005()",
+      "IncidenceListConstructionTests/dh007()",
+      "IncidenceListConstructionTests/dh018()"
+    ]
+  },
+  "dinsertsortsources": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/codableRoundTrips(seed:)",
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh003()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh018()"
+    ]
+  },
+  "dinsertsorttargets": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/codableRoundTrips(seed:)",
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "IncidenceListConstructionTests/dh003()",
+      "IncidenceListConstructionTests/dh004()"
+    ]
+  },
+  "dinserttargetplane": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh003()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh005()",
+      "IncidenceListConstructionTests/dh006()",
+      "IncidenceListConstructionTests/dh007()",
+      "IncidenceListConstructionTests/dh018()"
+    ]
+  },
+  "dcheckedsort": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/directedMutationAgainstModel()"
+    ]
+  },
+  "dreversed": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphMapTests/directedSeveralMapsCopiesAndReversal()",
+      "HypergraphPropertyTests/directedDualAndReversal()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh022()"
+    ]
+  },
+  "dbulktargetsfirst": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/initFromConformers()",
+      "HypergraphConformanceTests/resetsAndCapacity()",
+      "HypergraphEdgeCaseTests/directedViewMembership()",
+      "HypergraphEdgeCaseTests/expansionTables()",
+      "HypergraphMapTests/directedValues()",
+      "HypergraphPreconditionTests/directedMaps()",
+      "HypergraphPreconditionTests/directedNonVertices()",
+      "HypergraphPreconditionTests/directedRanges()",
+      "IncidenceListAlgorithmTests/dh029()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh005()",
+      "IncidenceListConstructionTests/dh007()",
+      "IncidenceListValueTests/dh050()",
+      "IncidenceListValueTests/dh051()",
+      "IncidenceListValueTests/dh052()"
+    ]
+  },
+  "dcopysidesunindexed": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/copyWithoutIndices()"
+    ]
+  },
+  "dhyperedgestargets": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedFromGraph()",
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphEdgeCaseTests/copyWithoutIndices()",
+      "HypergraphPreconditionTests/dh013()",
+      "HypergraphPreconditionTests/dh014()",
+      "HypergraphPreconditionTests/dh015()",
+      "HypergraphPreconditionTests/dh016()",
+      "HypergraphPreconditionTests/dh017()",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "IncidenceListAlgorithmTests/dh022()",
+      "IncidenceListAlgorithmTests/dh023()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()",
+      "IncidenceListAlgorithmTests/dh027()",
+      "IncidenceListAlgorithmTests/dh028()",
+      "IncidenceListAlgorithmTests/dh029()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()",
+      "IncidenceListAlgorithmTests/dh038()",
+      "IncidenceListAlgorithmTests/dh039()",
+      "IncidenceListAlgorithmTests/dh041()",
+      "IncidenceListAlgorithmTests/dh042()",
+      "IncidenceListAlgorithmTests/dh043()",
+      "IncidenceListAlgorithmTests/dh044()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh003()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh005()",
+      "IncidenceListConstructionTests/dh006()",
+      "IncidenceListConstructionTests/dh007()",
+      "IncidenceListConstructionTests/dh018()",
+      "IncidenceListConstructionTests/dh019()",
+      "IncidenceListReadTests/dh008()",
+      "IncidenceListReadTests/dh009()",
+      "IncidenceListReadTests/dh010()",
+      "IncidenceListReadTests/dh011()",
+      "IncidenceListReadTests/dh012()",
+      "IncidenceListReadTests/dh057()",
+      "IncidenceListValueTests/dh051()",
+      "IncidenceListValueTests/dh052()",
+      "IncidenceListValueTests/dh053()"
+    ]
+  },
+  "dtargets": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPreconditionTests/dh013()",
+      "HypergraphPreconditionTests/dh014()",
+      "HypergraphPreconditionTests/dh015()",
+      "HypergraphPreconditionTests/dh016()",
+      "HypergraphPreconditionTests/dh017()",
+      "HypergraphPreconditionTests/directedRanges()",
+      "IncidenceListAlgorithmTests/dh022()",
+      "IncidenceListAlgorithmTests/dh023()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()",
+      "IncidenceListAlgorithmTests/dh027()",
+      "IncidenceListAlgorithmTests/dh028()",
+      "IncidenceListAlgorithmTests/dh029()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()",
+      "IncidenceListAlgorithmTests/dh038()",
+      "IncidenceListAlgorithmTests/dh039()",
+      "IncidenceListAlgorithmTests/dh041()",
+      "IncidenceListAlgorithmTests/dh042()",
+      "IncidenceListAlgorithmTests/dh043()",
+      "IncidenceListAlgorithmTests/dh044()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh003()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh005()",
+      "IncidenceListConstructionTests/dh006()",
+      "IncidenceListConstructionTests/dh007()",
+      "IncidenceListConstructionTests/dh018()",
+      "IncidenceListConstructionTests/dh019()",
+      "IncidenceListReadTests/dh008()",
+      "IncidenceListReadTests/dh009()",
+      "IncidenceListReadTests/dh010()",
+      "IncidenceListReadTests/dh011()",
+      "IncidenceListReadTests/dh012()",
+      "IncidenceListReadTests/dh057()",
+      "IncidenceListValueTests/dh051()",
+      "IncidenceListValueTests/dh052()",
+      "IncidenceListValueTests/dh053()"
+    ]
+  },
+  "dtargetindices": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedFromGraph()",
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphEdgeCaseTests/expansionTables()",
+      "HypergraphEdgeCaseTests/longUnsortedHyperedge()",
+      "HypergraphHashTests/visitsHashOnlyTheirArgument()",
+      "HypergraphPreconditionTests/dh013()",
+      "HypergraphPreconditionTests/dh014()",
+      "HypergraphPreconditionTests/dh015()",
+      "HypergraphPreconditionTests/dh016()",
+      "HypergraphPreconditionTests/dh017()",
+      "HypergraphPreconditionTests/directedNonVertices()",
+      "HypergraphPreconditionTests/directedRanges()",
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "HypergraphPropertyTests/directedDualAndReversal()",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceGraphViewCheckedTests/directed()",
+      "IncidenceListAlgorithmTests/dh022()",
+      "IncidenceListAlgorithmTests/dh023()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()",
+      "IncidenceListAlgorithmTests/dh027()",
+      "IncidenceListAlgorithmTests/dh028()",
+      "IncidenceListAlgorithmTests/dh029()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()",
+      "IncidenceListAlgorithmTests/dh038()",
+      "IncidenceListAlgorithmTests/dh039()",
+      "IncidenceListAlgorithmTests/dh041()",
+      "IncidenceListAlgorithmTests/dh042()",
+      "IncidenceListAlgorithmTests/dh043()",
+      "IncidenceListAlgorithmTests/dh044()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh003()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh005()",
+      "IncidenceListConstructionTests/dh006()",
+      "IncidenceListConstructionTests/dh007()",
+      "IncidenceListConstructionTests/dh018()",
+      "IncidenceListConstructionTests/dh019()",
+      "IncidenceListReadTests/dh008()",
+      "IncidenceListReadTests/dh009()",
+      "IncidenceListReadTests/dh010()",
+      "IncidenceListReadTests/dh011()",
+      "IncidenceListReadTests/dh012()",
+      "IncidenceListReadTests/dh057()",
+      "IncidenceListValueTests/dh051()",
+      "IncidenceListValueTests/dh052()",
+      "IncidenceListValueTests/dh053()"
+    ]
+  },
+  "dinindex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphEdgeCaseTests/directedContainsBothSides()",
+      "HypergraphEdgeCaseTests/inSideCheckedReads()",
+      "HypergraphPreconditionTests/dh013()",
+      "HypergraphPreconditionTests/dh014()",
+      "HypergraphPreconditionTests/dh015()",
+      "HypergraphPreconditionTests/dh016()",
+      "HypergraphPreconditionTests/dh017()",
+      "HypergraphPreconditionTests/directedNonVertices()",
+      "HypergraphPropertyTests/directedDualAndReversal()",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "IncidenceListAlgorithmTests/dh022()",
+      "IncidenceListAlgorithmTests/dh023()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()",
+      "IncidenceListAlgorithmTests/dh027()",
+      "IncidenceListAlgorithmTests/dh028()",
+      "IncidenceListAlgorithmTests/dh029()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()",
+      "IncidenceListAlgorithmTests/dh038()",
+      "IncidenceListAlgorithmTests/dh039()",
+      "IncidenceListAlgorithmTests/dh041()",
+      "IncidenceListAlgorithmTests/dh042()",
+      "IncidenceListAlgorithmTests/dh043()",
+      "IncidenceListAlgorithmTests/dh044()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh003()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh005()",
+      "IncidenceListConstructionTests/dh006()",
+      "IncidenceListConstructionTests/dh007()",
+      "IncidenceListConstructionTests/dh018()",
+      "IncidenceListConstructionTests/dh019()",
+      "IncidenceListReadTests/dh008()",
+      "IncidenceListReadTests/dh009()",
+      "IncidenceListReadTests/dh010()",
+      "IncidenceListReadTests/dh011()",
+      "IncidenceListReadTests/dh012()",
+      "IncidenceListReadTests/dh057()",
+      "IncidenceListValueTests/dh051()",
+      "IncidenceListValueTests/dh052()",
+      "IncidenceListValueTests/dh053()"
+    ]
+  },
+  "dinchecked": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/inSideCheckedReads()",
+      "IncidenceListReadTests/dh057()"
+    ]
+  },
+  "ddegree": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphPreconditionTests/dh013()",
+      "HypergraphPreconditionTests/dh014()",
+      "HypergraphPreconditionTests/dh015()",
+      "HypergraphPreconditionTests/dh016()",
+      "HypergraphPreconditionTests/dh017()",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "IncidenceListAlgorithmTests/dh022()",
+      "IncidenceListAlgorithmTests/dh023()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()",
+      "IncidenceListAlgorithmTests/dh027()",
+      "IncidenceListAlgorithmTests/dh028()",
+      "IncidenceListAlgorithmTests/dh029()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()",
+      "IncidenceListAlgorithmTests/dh038()",
+      "IncidenceListAlgorithmTests/dh039()",
+      "IncidenceListAlgorithmTests/dh041()",
+      "IncidenceListAlgorithmTests/dh042()",
+      "IncidenceListAlgorithmTests/dh043()",
+      "IncidenceListAlgorithmTests/dh044()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh003()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh005()",
+      "IncidenceListConstructionTests/dh006()",
+      "IncidenceListConstructionTests/dh007()",
+      "IncidenceListConstructionTests/dh018()",
+      "IncidenceListConstructionTests/dh019()",
+      "IncidenceListReadTests/dh008()",
+      "IncidenceListReadTests/dh009()",
+      "IncidenceListReadTests/dh010()",
+      "IncidenceListReadTests/dh011()",
+      "IncidenceListReadTests/dh012()",
+      "IncidenceListReadTests/dh057()",
+      "IncidenceListValueTests/dh051()",
+      "IncidenceListValueTests/dh052()",
+      "IncidenceListValueTests/dh053()"
+    ]
+  },
+  "ddegreechecked": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/inSideCheckedReads()",
+      "IncidenceListReadTests/dh057()"
+    ]
+  },
+  "dindegreechecked": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/inSideCheckedReads()",
+      "IncidenceListReadTests/dh057()"
+    ]
+  },
+  "dindegreeindex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphEdgeCaseTests/directedViewMembership()",
+      "HypergraphPreconditionTests/dh013()",
+      "HypergraphPreconditionTests/dh014()",
+      "HypergraphPreconditionTests/dh015()",
+      "HypergraphPreconditionTests/dh016()",
+      "HypergraphPreconditionTests/dh017()",
+      "HypergraphPreconditionTests/directedRanges()",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "IncidenceListAlgorithmTests/dh022()",
+      "IncidenceListAlgorithmTests/dh023()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()",
+      "IncidenceListAlgorithmTests/dh027()",
+      "IncidenceListAlgorithmTests/dh028()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()",
+      "IncidenceListAlgorithmTests/dh038()",
+      "IncidenceListAlgorithmTests/dh039()",
+      "IncidenceListAlgorithmTests/dh041()",
+      "IncidenceListAlgorithmTests/dh042()",
+      "IncidenceListAlgorithmTests/dh043()",
+      "IncidenceListAlgorithmTests/dh044()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh003()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh005()",
+      "IncidenceListConstructionTests/dh006()",
+      "IncidenceListConstructionTests/dh007()",
+      "IncidenceListConstructionTests/dh018()",
+      "IncidenceListConstructionTests/dh019()",
+      "IncidenceListReadTests/dh008()",
+      "IncidenceListReadTests/dh009()",
+      "IncidenceListReadTests/dh010()",
+      "IncidenceListReadTests/dh011()",
+      "IncidenceListReadTests/dh012()",
+      "IncidenceListReadTests/dh057()",
+      "IncidenceListValueTests/dh051()",
+      "IncidenceListValueTests/dh052()",
+      "IncidenceListValueTests/dh053()"
+    ]
+  },
+  "dindegree": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPreconditionTests/dh013()",
+      "HypergraphPreconditionTests/dh014()",
+      "HypergraphPreconditionTests/dh015()",
+      "HypergraphPreconditionTests/dh016()",
+      "HypergraphPreconditionTests/dh017()",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "IncidenceListAlgorithmTests/dh022()",
+      "IncidenceListAlgorithmTests/dh023()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()",
+      "IncidenceListAlgorithmTests/dh027()",
+      "IncidenceListAlgorithmTests/dh028()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()",
+      "IncidenceListAlgorithmTests/dh038()",
+      "IncidenceListAlgorithmTests/dh039()",
+      "IncidenceListAlgorithmTests/dh041()",
+      "IncidenceListAlgorithmTests/dh042()",
+      "IncidenceListAlgorithmTests/dh043()",
+      "IncidenceListAlgorithmTests/dh044()",
+      "IncidenceListConstructionTests/dh002()",
+      "IncidenceListConstructionTests/dh003()",
+      "IncidenceListConstructionTests/dh004()",
+      "IncidenceListConstructionTests/dh005()",
+      "IncidenceListConstructionTests/dh006()",
+      "IncidenceListConstructionTests/dh007()",
+      "IncidenceListConstructionTests/dh018()",
+      "IncidenceListConstructionTests/dh019()",
+      "IncidenceListReadTests/dh008()",
+      "IncidenceListReadTests/dh009()",
+      "IncidenceListReadTests/dh010()",
+      "IncidenceListReadTests/dh011()",
+      "IncidenceListReadTests/dh012()",
+      "IncidenceListReadTests/dh057()",
+      "IncidenceListValueTests/dh051()",
+      "IncidenceListValueTests/dh052()",
+      "IncidenceListValueTests/dh053()"
+    ]
+  },
+  "dcontainstargetcandidates": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/directedContainsBothSides()",
+      "HypergraphPropertyTests/directedMutationAgainstModel()",
+      "IncidenceListAlgorithmTests/dh023()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh042()",
+      "IncidenceListConstructionTests/dh006()",
+      "IncidenceListValueTests/dh052()",
+      "IncidenceListValueTests/dh053()"
+    ]
+  },
+  "dcontainsempty": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/directedContainsBothSides()"
+    ]
+  },
+  "dcontainstargets": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/directedContainsBothSides()"
+    ]
+  },
+  "dhyperedgeindexcheck": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/hyperedgeIndexRange()"
+    ]
+  },
+  "dsourcesize": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh038()",
+      "IncidenceListAlgorithmTests/dh044()"
+    ]
+  },
+  "dtargetsize": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphHashTests/visitsHashOnlyTheirArgument()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()",
+      "IncidenceListAlgorithmTests/dh038()",
+      "IncidenceListAlgorithmTests/dh044()"
+    ]
+  },
+  "dforeachsources": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "IncidenceListAlgorithmTests/dh027()"
+    ]
+  },
+  "dforeachtargets": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "IncidenceListAlgorithmTests/dh027()"
+    ]
+  },
+  "deqseparator": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/equalityNearMisses()"
+    ]
+  },
+  "deqfasttargets": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/equalityNearMisses()"
+    ]
+  },
+  "deqmap": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "IncidenceListValueTests/dh050()"
+    ]
+  },
+  "deqmapped": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "IncidenceListValueTests/dh047()",
+      "IncidenceListValueTests/dh050()"
+    ]
+  },
+  "dhashedgeorder": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "IncidenceListValueTests/dh046()"
+    ]
+  },
+  "dhashsides": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/hashValuesSeparate()"
+    ]
+  },
+  "dhashtargets": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/hashValuesSeparate()"
+    ]
+  },
+  "dencodetargets": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/codableRoundTrips(seed:)",
+      "HypergraphPropertyTests/equalityUnderReordering()",
+      "IncidenceListValueTests/dh052()",
+      "IncidenceListValueTests/dh053()"
+    ]
+  },
+  "ddecodeascending": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "IncidenceListValueTests/dh055()"
+    ]
+  },
+  "ddecoderepeat": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/hostilePayloads()"
+    ]
+  },
+  "ddescription": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "IncidenceListValueTests/dh051()"
+    ]
+  },
+  "vnumbersrange": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()",
+      "UndirectedIncidenceListAlgorithmTests/hg061()"
+    ]
+  },
+  "vnumberscount": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()",
+      "UndirectedIncidenceListAlgorithmTests/hg061()"
+    ]
+  },
+  "vchecklow": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/undirectedViewMembership()"
+    ]
+  },
+  "vcheckhigh": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/undirectedViewMembership()"
+    ]
+  },
+  "vopposite": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/undirectedViewMembership()"
+    ]
+  },
+  "vedgesplane": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalConformer()",
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()"
+    ]
+  },
+  "vedgesfallback": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalConformer()",
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()"
+    ]
+  },
+  "vneighborsshift": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()",
+      "UndirectedIncidenceListAlgorithmTests/hg061()"
+    ]
+  },
+  "vneighborsvertex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()",
+      "UndirectedIncidenceListAlgorithmTests/hg061()"
+    ]
+  },
+  "vneighborsedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()"
+    ]
+  },
+  "vcomputedrank": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalConformer()"
+    ]
+  },
+  "vincidentedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()",
+      "UndirectedIncidenceListAlgorithmTests/hg061()"
+    ]
+  },
+  "vincidentvertex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalConformer()",
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()",
+      "UndirectedIncidenceListAlgorithmTests/hg061()"
+    ]
+  },
+  "vdegreeedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "IncidenceGraphViewCheckedTests/undirected()",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()",
+      "UndirectedIncidenceListAlgorithmTests/hg061()"
+    ]
+  },
+  "vcontainsshift": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/undirectedViewMembership()"
+    ]
+  },
+  "vendpointsplane": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/undirectedViewMembership()",
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()",
+      "UndirectedIncidenceListAlgorithmTests/hg059()",
+      "UndirectedIncidenceListAlgorithmTests/hg060()",
+      "UndirectedIncidenceListAlgorithmTests/hg061()"
+    ]
+  },
+  "vendpointsfallback": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()"
+    ]
+  },
+  "vedgeindexcheck": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/undirectedViewMembership()"
+    ]
+  },
+  "vrowsshift": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)"
+    ]
+  },
+  "wdegree": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/directedViewMembership()"
+    ]
+  },
+  "wedgesdirection": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)"
+    ]
+  },
+  "wneighborsshift": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "wsuccessorsvertex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "wpredecessorsvertex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "wsuccessorsedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "IncidenceGraphViewCheckedTests/directed()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "wpredecessorsedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "wcomputedoffset": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalDirectedConformer()"
+    ]
+  },
+  "wincidencesplane": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "wendpointssource": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/directedViewMembership()",
+      "IncidenceGraphViewCheckedTests/directed()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "wendpointstarget": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/directedViewMembership()",
+      "IncidenceGraphViewCheckedTests/directed()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "woutedgesedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "winedgesvertex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "winedgesedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "woutdegreevertex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphEdgeCaseTests/directedViewMembership()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "woutdegreeedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "windegreevertex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphEdgeCaseTests/directedViewMembership()",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "windegreeedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "IncidenceListAlgorithmTests/dh025()",
+      "IncidenceListAlgorithmTests/dh026()"
+    ]
+  },
+  "wcontainsshift": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/directedViewMembership()"
+    ]
+  },
+  "wcontainsin": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/directedViewMembership()"
+    ]
+  },
+  "wcheckedtargetbound": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "IncidenceGraphViewCheckedTests/directed()"
+    ]
+  },
+  "neighborssort": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/neighborsOverForwardOnlyHyperedges()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListReadTests/hg024()"
+    ]
+  },
+  "rank": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg043()"
+    ]
+  },
+  "uniform": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg046()",
+      "UndirectedIncidenceListAlgorithmTests/hg047()",
+      "UndirectedIncidenceListAlgorithmTests/hg048()",
+      "UndirectedIncidenceListAlgorithmTests/hg050()"
+    ]
+  },
+  "degreehistogram": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "UndirectedIncidenceListAlgorithmTests/hg051()"
+    ]
+  },
+  "sizehistogram": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "UndirectedIncidenceListAlgorithmTests/hg052()"
+    ]
+  },
+  "dualvertices": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/dualOfDual()",
+      "HypergraphPropertyTests/oneComponentsAreTheDualsComponents()",
+      "UndirectedIncidenceListAlgorithmTests/hg055()",
+      "UndirectedIncidenceListAlgorithmTests/hg056()",
+      "UndirectedIncidenceListAlgorithmTests/hg058()"
+    ]
+  },
+  "cliquerepeat": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg062()"
+    ]
+  },
+  "cliquesort": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()"
+    ]
+  },
+  "cliquevertices": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/expansionTables()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg062()",
+      "UndirectedIncidenceListAlgorithmTests/hg063()",
+      "UndirectedIncidenceListAlgorithmTests/hg064()"
+    ]
+  },
+  "linethreshold": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg065()",
+      "UndirectedIncidenceListAlgorithmTests/hg066()",
+      "UndirectedIncidenceListAlgorithmTests/hg067()",
+      "UndirectedIncidenceListAlgorithmTests/hg068()",
+      "UndirectedIncidenceListAlgorithmTests/hg074()",
+      "UndirectedIncidenceListAlgorithmTests/hg077()"
+    ]
+  },
+  "linereset": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg065()",
+      "UndirectedIncidenceListAlgorithmTests/hg066()",
+      "UndirectedIncidenceListAlgorithmTests/hg074()",
+      "UndirectedIncidenceListAlgorithmTests/hg077()"
+    ]
+  },
+  "linevertices": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg065()",
+      "UndirectedIncidenceListAlgorithmTests/hg066()",
+      "UndirectedIncidenceListAlgorithmTests/hg067()",
+      "UndirectedIncidenceListAlgorithmTests/hg068()"
+    ]
+  },
+  "components": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/undirectedViewAgainstCopy(seed:)",
+      "HypergraphPropertyTests/oneComponentsAreTheDualsComponents()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg069()",
+      "UndirectedIncidenceListAlgorithmTests/hg070()",
+      "UndirectedIncidenceListAlgorithmTests/hg073()"
+    ]
+  },
+  "connectedcount": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "UndirectedIncidenceListAlgorithmTests/hg071()"
+    ]
+  },
+  "scomponents": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg074()",
+      "UndirectedIncidenceListAlgorithmTests/hg075()",
+      "UndirectedIncidenceListAlgorithmTests/hg077()"
+    ]
+  },
+  "scomponentspositions": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/oneComponentsAreTheDualsComponents()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg074()",
+      "UndirectedIncidenceListAlgorithmTests/hg075()",
+      "UndirectedIncidenceListAlgorithmTests/hg076()",
+      "UndirectedIncidenceListAlgorithmTests/hg077()"
+    ]
+  },
+  "neighborsself": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/neighborsOverForwardOnlyHyperedges()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListConstructionTests/hg009()",
+      "UndirectedIncidenceListReadTests/hg024()"
+    ]
+  },
+  "neighborsrepeat": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/neighborsOverForwardOnlyHyperedges()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListReadTests/hg024()"
+    ]
+  },
+  "neighborsposition": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/neighborsOverForwardOnlyHyperedges()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListReadTests/hg024()"
+    ]
+  },
+  "dualrows": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/dualOfDual()",
+      "HypergraphPropertyTests/oneComponentsAreTheDualsComponents()",
+      "UndirectedIncidenceListAlgorithmTests/hg055()",
+      "UndirectedIncidenceListAlgorithmTests/hg056()",
+      "UndirectedIncidenceListAlgorithmTests/hg058()"
+    ]
+  },
+  "cliquepositions": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/expansionTables()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg062()",
+      "UndirectedIncidenceListAlgorithmTests/hg063()"
+    ]
+  },
+  "lineself": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg065()",
+      "UndirectedIncidenceListAlgorithmTests/hg066()",
+      "UndirectedIncidenceListAlgorithmTests/hg067()",
+      "UndirectedIncidenceListAlgorithmTests/hg068()"
+    ]
+  },
+  "lineordered": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg065()",
+      "UndirectedIncidenceListAlgorithmTests/hg066()"
+    ]
+  },
+  "scomponentsone": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/oneComponentsAreTheDualsComponents()",
+      "HypergraphPropertyTests/undirectedAlgorithmsAgainstModel()",
+      "UndirectedIncidenceListAlgorithmTests/hg074()",
+      "UndirectedIncidenceListAlgorithmTests/hg076()",
+      "UndirectedIncidenceListAlgorithmTests/hg077()"
+    ]
+  },
+  "ddualsources": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/directedDualAndReversal()",
+      "IncidenceListAlgorithmTests/dh023()"
+    ]
+  },
+  "outhistogram": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "IncidenceListAlgorithmTests/dh043()"
+    ]
+  },
+  "inhistogram": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "IncidenceListAlgorithmTests/dh043()"
+    ]
+  },
+  "histogramgrow": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "IncidenceListAlgorithmTests/dh043()",
+      "IncidenceListAlgorithmTests/dh044()"
+    ]
+  },
+  "dcliqueself": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedFromGraph()",
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "IncidenceListAlgorithmTests/dh041()"
+    ]
+  },
+  "dcliquerepeat": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedFromGraph()",
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "IncidenceListAlgorithmTests/dh041()"
+    ]
+  },
+  "dcliquesort": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/directedComponentsAgainstModel()"
+    ]
+  },
+  "ddualstars": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/directedDualAndReversal()",
+      "IncidenceListAlgorithmTests/dh023()"
+    ]
+  },
+  "bclass": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/visitsAgainstFixpoint()"
+    ]
+  },
+  "fclass": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh038()"
+    ]
+  },
+  "bfclass": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh038()"
+    ]
+  },
+  "sourcehistogram": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "IncidenceListAlgorithmTests/dh044()"
+    ]
+  },
+  "targethistogram": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "IncidenceListAlgorithmTests/dh044()"
+    ]
+  },
+  "dcliquetargets": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedFromGraph()",
+      "HypergraphEdgeCaseTests/expansionTables()",
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "IncidenceListAlgorithmTests/dh041()",
+      "IncidenceListAlgorithmTests/dh042()"
+    ]
+  },
+  "dcliquestar": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedFromGraph()",
+      "HypergraphEdgeCaseTests/expansionTables()",
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "IncidenceListAlgorithmTests/dh041()",
+      "IncidenceListAlgorithmTests/dh042()"
+    ]
+  },
+  "strongheads": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "IncidenceListAlgorithmTests/dh028()",
+      "IncidenceListAlgorithmTests/dh029()"
+    ]
+  },
+  "strongtest": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "IncidenceListAlgorithmTests/dh028()"
+    ]
+  },
+  "stronggroups": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "IncidenceListAlgorithmTests/dh028()"
+    ]
+  },
+  "weak": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "IncidenceListAlgorithmTests/dh027()"
+    ]
+  },
+  "strongarcs": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphPropertyTests/directedComponentsAgainstModel()",
+      "IncidenceListAlgorithmTests/dh028()",
+      "IncidenceListAlgorithmTests/dh029()"
+    ]
+  },
+  "visitdecrement": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedFromGraph()",
+      "HypergraphHashTests/visitsHashOnlyTheirArgument()",
+      "HypergraphPreconditionTests/directedNonVertices()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()"
+    ]
+  },
+  "visitany": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()"
+    ]
+  },
+  "visitreach": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedFromGraph()",
+      "HypergraphHashTests/visitsHashOnlyTheirArgument()",
+      "HypergraphPreconditionTests/directedNonVertices()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()"
+    ]
+  },
+  "visitrepeat": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh034()"
+    ]
+  },
+  "visitstart": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedFromGraph()",
+      "HypergraphHashTests/visitsHashOnlyTheirArgument()",
+      "HypergraphPreconditionTests/directedNonVertices()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()"
+    ]
+  },
+  "isbconnected": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPreconditionTests/directedNonVertices()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh032()"
+    ]
+  },
+  "isfconnected": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh036()"
+    ]
+  },
+  "fconnected": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphHashTests/visitsHashOnlyTheirArgument()",
+      "HypergraphPreconditionTests/directedNonVertices()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh037()"
+    ]
+  },
+  "visitcounter": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphHashTests/visitsHashOnlyTheirArgument()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh032()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()"
+    ]
+  },
+  "visitstar": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/directedFromGraph()",
+      "HypergraphConformanceTests/directedViewAgainstCopy(seed:)",
+      "HypergraphHashTests/visitsHashOnlyTheirArgument()",
+      "HypergraphPreconditionTests/directedNonVertices()",
+      "HypergraphPropertyTests/visitsAgainstFixpoint()",
+      "IncidenceListAlgorithmTests/dh031()",
+      "IncidenceListAlgorithmTests/dh033()",
+      "IncidenceListAlgorithmTests/dh034()",
+      "IncidenceListAlgorithmTests/dh035()",
+      "IncidenceListAlgorithmTests/dh036()",
+      "IncidenceListAlgorithmTests/dh037()"
+    ]
+  },
+  "ugenbuilt": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/copiesAndConstruction()"
+    ]
+  },
+  "ugenvertex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/copiesAndConstruction()",
+      "HypergraphGenerationTests/undirectedDivergence()",
+      "HypergraphGenerationTests/undirectedMutations()"
+    ]
+  },
+  "ugenvertexwriting": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "ugenedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/copiesAndConstruction()",
+      "HypergraphGenerationTests/undirectedDivergence()",
+      "HypergraphGenerationTests/undirectedMutations()"
+    ]
+  },
+  "ugencheckededge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/undirectedDivergence()",
+      "HypergraphGenerationTests/undirectedMutations()"
+    ]
+  },
+  "umapremoveallvertices": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphMapPropertyTests/undirectedAgainstModel()",
+      "HypergraphMapTests/copiesMutatedInTurn()",
+      "HypergraphMapTests/undirectedRemoveAll()"
+    ]
+  },
+  "umapremovealledges": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphMapPropertyTests/undirectedAgainstModel()",
+      "HypergraphMapTests/copiesMutatedInTurn()",
+      "HypergraphMapTests/undirectedRemoveAll()"
+    ]
+  },
+  "ugenremoveall": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/undirectedDivergence()",
+      "HypergraphGenerationTests/undirectedMutations()"
+    ]
+  },
+  "ugeneration": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/copiesAndConstruction()",
+      "HypergraphGenerationTests/undirectedMutations()"
+    ]
+  },
+  "umapsetedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphMapPropertyTests/undirectedAgainstModel()",
+      "HypergraphMapTests/copiesMutatedInTurn()",
+      "HypergraphMapTests/undirectedSeveralMapsAndCopies()",
+      "HypergraphMapTests/undirectedValues()",
+      "HypergraphPreconditionTests/undirectedMaps()"
+    ]
+  },
+  "umapsetvertexindex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphMapPropertyTests/undirectedAgainstModel()",
+      "HypergraphPreconditionTests/undirectedMaps()"
+    ]
+  },
+  "umapvertexbyvertex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphMapPropertyTests/undirectedAgainstModel()",
+      "HypergraphMapTests/copiesMutatedInTurn()",
+      "HypergraphMapTests/undirectedRemoveAll()",
+      "HypergraphMapTests/undirectedSeveralMapsAndCopies()",
+      "HypergraphMapTests/undirectedValues()",
+      "HypergraphPreconditionTests/undirectedMaps()"
+    ]
+  },
+  "dgenbuilt": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/copiesAndConstruction()"
+    ]
+  },
+  "dgenlisted": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/copiesAndConstruction()"
+    ]
+  },
+  "dgenvertex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/copiesAndConstruction()",
+      "HypergraphGenerationTests/directedDivergence()",
+      "HypergraphGenerationTests/directedMutations()"
+    ]
+  },
+  "dgenvertexwriting": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/directedDivergence()"
+    ]
+  },
+  "dgenedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/copiesAndConstruction()",
+      "HypergraphGenerationTests/directedDivergence()",
+      "HypergraphGenerationTests/directedMutations()"
+    ]
+  },
+  "dgencheckededge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/directedDivergence()",
+      "HypergraphGenerationTests/directedMutations()"
+    ]
+  },
+  "dmapremoveallvertices": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphMapPropertyTests/directedAgainstModel()",
+      "HypergraphMapTests/copiesMutatedInTurn()",
+      "HypergraphMapTests/directedRemoveAll()"
+    ]
+  },
+  "dmapremovealledges": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphMapPropertyTests/directedAgainstModel()",
+      "HypergraphMapTests/copiesMutatedInTurn()",
+      "HypergraphMapTests/directedRemoveAll()"
+    ]
+  },
+  "dgenremoveall": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/directedDivergence()",
+      "HypergraphGenerationTests/directedMutations()"
+    ]
+  },
+  "dreversedgeneration": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/copiesAndConstruction()"
+    ]
+  },
+  "dgeneration": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphGenerationTests/copiesAndConstruction()",
+      "HypergraphGenerationTests/directedMutations()"
+    ]
+  },
+  "dmapsetedge": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphMapPropertyTests/directedAgainstModel()",
+      "HypergraphMapTests/copiesMutatedInTurn()",
+      "HypergraphMapTests/directedSeveralMapsCopiesAndReversal()",
+      "HypergraphMapTests/directedValues()",
+      "HypergraphPreconditionTests/directedMaps()",
+      "IncidenceListMapConcurrencyTests/directedCopies()"
+    ]
+  },
+  "dmapsetvertexindex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphMapPropertyTests/directedAgainstModel()",
+      "HypergraphMapTests/directedValues()",
+      "HypergraphPreconditionTests/directedMaps()"
+    ]
+  },
+  "dmapvertexbyvertex": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphMapPropertyTests/directedAgainstModel()",
+      "HypergraphMapTests/copiesMutatedInTurn()",
+      "HypergraphMapTests/directedRemoveAll()",
+      "HypergraphMapTests/directedSeveralMapsCopiesAndReversal()",
+      "HypergraphMapTests/directedValues()",
+      "HypergraphPreconditionTests/directedMaps()",
+      "IncidenceListMapConcurrencyTests/directedCopies()"
+    ]
+  },
+  "hdegree": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalConformer()"
+    ]
+  },
+  "hcontainssize": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalConformer()",
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()"
+    ]
+  },
+  "hforeach": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalConformer()"
+    ]
+  },
+  "transposecount": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()"
+    ]
+  },
+  "transposestart": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()"
+    ]
+  },
+  "transposeincidence": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()"
+    ]
+  },
+  "gindegree": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalDirectedConformer()"
+    ]
+  },
+  "gdegree": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalDirectedConformer()"
+    ]
+  },
+  "gforeachtargets": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalDirectedConformer()"
+    ]
+  },
+  "gcontainstargets": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()"
+    ]
+  },
+  "gcontainscount": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/viewsThroughTheDefaults()"
+    ]
+  },
+  "slotsdirected": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/expansionTables()"
+    ]
+  },
+  "slotsundirected": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/expansionTables()"
+    ]
+  },
+  "pairsdirected": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalDirectedConformer()",
+      "HypergraphEdgeCaseTests/expansionTables()"
+    ]
+  },
+  "pairsundirected": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphConformanceTests/minimalConformer()",
+      "HypergraphEdgeCaseTests/expansionTables()"
+    ]
+  },
+  "indirected": {
+    "//Tests/HypergraphsTests:HypergraphsTests": [
+      "HypergraphEdgeCaseTests/expansionTables()"
+    ]
+  }
+}

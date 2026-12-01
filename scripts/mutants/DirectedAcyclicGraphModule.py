@@ -4,7 +4,7 @@
 # ShortestPaths (module=...). Mutants in other modules run DirectedAcyclicGraphTests first, then
 # ShortestPathsTests and the bases' own suites.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   backwardbound     the backward search without its bound (label > lower): a vertex it then
 #                     reaches placed before the target does not descend from the target, so it is
 #                     never in the forward set, and the merge hands it back its own label (the
@@ -82,7 +82,6 @@ ST = "StableDirectedGraph+Conformances.swift"
 MUTANTS = [
     # The places: the slots and labels themselves without holes, or a compacted copy.
     Mutant("placesstale", K, "        if _order.holes == 0 { return _Places(keys: _order.slots, start: _order.first, table: _table) }", "        return _Places(keys: _order.slots, start: _order.first, table: _table)", mode="stmt"),
-    Mutant("placesfresh", K, "        if _order.holes == 0 { return _Places(keys: _order.slots, start: _order.first, table: _table) }", "", mode="stmt"),
     Mutant("placesstart", K, "        if _order.holes == 0 { return _Places(keys: _order.slots, start: _order.first, table: _table) }", "        if _order.holes == 0 { return _Places(keys: _order.slots, start: 0, table: _table) }", mode="stmt"),
     Mutant("placescopylabel", K, "for (place, key) in keys.enumerated() { table.setLabel(key, place) }", "for (place, key) in keys.enumerated() { table.setLabel(key, place &+ 1) }", mode="stmt"),
 
@@ -99,32 +98,26 @@ MUTANTS = [
     Mutant("holesbeforestep", K, "            j &= j &- 1", "            j &-= 1", mode="stmt"),
     Mutant("selectfirst", K, "first &+ place &+ 1", "place &+ 1"),
     Mutant("selectstep", K, "open < remaining", "open <= remaining"),
-    Mutant("selectfast", K, "if holes == 0 { return first &+ place }", "", mode="stmt"),
     Mutant("addholesstep", K, "            j &+= j & (0 &- j)", "            j &+= 1", mode="stmt"),
     Mutant("buildparent", K, "            if parent <= size { rank[parent &- 1] &+= rank[j &- 1] }", "", mode="stmt"),
     Mutant("buildleaf", K, "            if slots[slot] < 0 { rank[slot] = 1 }", "", mode="stmt"),
     Mutant("trimlastrank", K, "                addHoles(-1, at: slots.count &- 1)", "", mode="stmt"),
     Mutant("trimlastcount", K, "                holes &-= 1\n                slots.removeLast()", "                slots.removeLast()", mode="stmt"),
     Mutant("trimfirstrank", K, "                addHoles(-1, at: first)", "", mode="stmt"),
-    Mutant("trimfirst", K, "slot == first", "false"),
     Mutant("trimlast", K, "slot == slots.count &- 1", "false"),
     Mutant("holecount", K, "            holes &+= 1", "", mode="stmt"),
-    Mutant("holerankbuild", K, "if slot < rank.count { addHoles(1, at: slot) } else { buildRank() }", "buildRank()", mode="stmt"),
     Mutant("holerankadd", K, "if slot < rank.count { addHoles(1, at: slot) } else { buildRank() }", "addHoles(1, at: slot)", mode="stmt"),
 
     # The paged table.
     Mutant("slotoffset", K, "pages[(key &>> _PositionPage.shift) &- firstPage] &<< _PositionPage.shift | (key & _PositionPage.mask)", "pages[(key &>> _PositionPage.shift) &- firstPage] &<< _PositionPage.shift"),
     Mutant("slotfirstpage", K, "(key &>> _PositionPage.shift) &- firstPage", "key &>> _PositionPage.shift", nth=2),
-    Mutant("flatread", K, "        if flat { return key }", "", mode="stmt"),
     Mutant("flatkept", K, "            if block != page || firstPage != 0 { flat = false }", "", mode="stmt"),
     Mutant("pagegrow", K, "k >= pages.count", "k > pages.count"),
     Mutant("blockreuse", K, "free.popLast()", "free.last"),
-    Mutant("blocklive", K, "        live[block] &+= 1", "        live[block] &+= 2", mode="stmt"),
     Mutant("blockfreeearly", K, "guard live[block] == 0 else { return }", "guard live[block] <= 1 else { return }", mode="stmt"),
     Mutant("blockunlink", K, "        pages[k] = -1\n        free.append(block)", "        free.append(block)", mode="stmt"),
     Mutant("fronttrim", K, "            firstPage &+= front\n            front = 0", "            front = 0", mode="stmt"),
     Mutant("insertlabel", K, "        labels[slot] = label", "", mode="stmt"),
-    Mutant("insertmark", K, "        marks[slot] = 0", "", mode="stmt"),
     Mutant("tableclear", K, "        pages.removeAll(keepingCapacity: keepingCapacity)", "", mode="stmt"),
 
     # Vertex insertion.
@@ -150,7 +143,6 @@ MUTANTS = [
 
     # Pearce–Kelly: the forward search.
     Mutant("stamp", M, "        _stamp &+= 2", "", mode="stmt"),
-    Mutant("sharedmark", M, "_stamp &+ 1", "_stamp"),
     Mutant("cycle", M, "                if next == source { return false }", "", mode="stmt"),
     Mutant("forwardbound", M, "label < upper", "true"),
     Mutant("forwardrevisit", M, "_table.marks[slot] != forwardMark", "true"),
@@ -159,7 +151,6 @@ MUTANTS = [
     Mutant("forwardscratch", M, "        _forward.removeAll(keepingCapacity: true)", "", mode="stmt"),
 
     # Pearce–Kelly: the backward search.
-    Mutant("backwardbound", M, "label > lower", "true"),
     Mutant("backwardrevisit", M, "_table.marks[slot] != backwardMark", "true"),
     Mutant("backwardseed", M, "        _backward.append(_Placed(label: upper, key: source))", "", mode="stmt"),
     Mutant("backwardscratch", M, "        _backward.removeAll(keepingCapacity: true)", "", mode="stmt"),
@@ -168,8 +159,6 @@ MUTANTS = [
     # Pearce–Kelly: reordering and slot assignment.
     Mutant("sortforward", M, "        Self._sortByLabel(&_forward)", "", mode="stmt"),
     Mutant("sortbackward", M, "        Self._sortByLabel(&_backward)", "", mode="stmt"),
-    Mutant("sortsmallonly", M, "placed.count > 24", "false"),
-    Mutant("sortlargeonly", M, "placed.count > 24", "true"),
     Mutant("insertionsortshift", M, "                    placed[j] = placed[j &- 1]", "", mode="stmt"),
     Mutant("insertionsortorder", M, "placed[j &- 1].label > moving.label", "placed[j &- 1].label < moving.label"),
     Mutant("mergeorder", M, "_forward[f].label < _backward[b].label", "_forward[f].label > _backward[b].label"),
@@ -181,12 +170,8 @@ MUTANTS = [
 
     # Removal: the hole, and re-keying the base's swap-removed vertex.
     Mutant("removeorder", M, "        _order.remove(at: slot)", "", mode="stmt"),
-    Mutant("removetable", M, "            _table.remove(key)", "", mode="stmt"),
     Mutant("movedlabel", M, "            _table.setLabel(key, movedSlot)", "", mode="stmt"),
     Mutant("movedplace", M, "            _order.slots[movedSlot] = key", "", mode="stmt"),
-    Mutant("movedunlink", M, "            _table.remove(moved)", "", mode="stmt"),
-    Mutant("compactnever", M, "(_order.holes > 0 && _order.holes >= live) || _order.first > live &* 2 &+ 16", "false"),
-    Mutant("compactalways", M, "(_order.holes > 0 && _order.holes >= live) || _order.first > live &* 2 &+ 16", "true"),
     Mutant("removeresult", M, "return removed", "return _base._vertex(atKey: key)", mode="stmt"),
     Mutant("removeallorder", M, "        _order.removeAll(keepingCapacity: keepingCapacity)", "", mode="stmt"),
     Mutant("removealltable", M, "        _table.removeAll(keepingCapacity: keepingCapacity)", "", mode="stmt"),
@@ -195,15 +180,11 @@ MUTANTS = [
     Mutant("hasPathsame", A, "if start == goal { return true }", "", mode="stmt"),
     Mutant("hasPathbackward", A, "if lower > upper { return false }", "", mode="stmt"),
     Mutant("hasPathgoal", A, "if next == goal { return true }", "", mode="stmt"),
-    Mutant("hasPathbound", A, "label < upper", "label <= upper"),
-    Mutant("hasPathrevisit", A, "seen[word] & mask == 0", "true"),
-    Mutant("hasPathmark", A, "                        seen[word] |= mask", "", mode="stmt"),
     Mutant("hasPathbit", A, "UInt64(1) &<< UInt64(bit & 63)", "UInt64(1) &<< UInt64(bit & 31)"),
 
     # Reachability bit rows.
     Mutant("reachdirect", A, "                    rows[row &+ q &>> 6] |= UInt64(1) &<< UInt64(q & 63)", "", mode="stmt"),
     Mutant("reachunion", A, "                        rows[row &+ w] |= rows[other &+ w]", "", mode="stmt"),
-    Mutant("reachfirstword", A, "q &>> 6", "0", nth=1),
     Mutant("reachskipword", A, "q &>> 6", "(q &>> 6) &+ 1", nth=1),
 
     # Transitive closure.
@@ -227,7 +208,6 @@ MUTANTS = [
     Mutant("longestrestart", A, "d >= .zero", "d > .zero"),
     Mutant("longestnegative", A, "d >= .zero", "true"),
     Mutant("longestfirstend", A, "if distance[p] > distance[best] { best = p }", "if distance[p] >= distance[best] { best = p }", mode="stmt"),
-    Mutant("longestunit", A, "_longestPath { _ in 1 }", "_longestPath { _ in 2 }"),
 
     # Longest-path layering and distances.
     Mutant("layeringrestart", A, "if candidate > d { d = candidate }", "if candidate > d || d == .zero { d = candidate }", mode="stmt"),
@@ -245,7 +225,6 @@ MUTANTS = [
     Mutant("kahncycle", B, "        guard order.count == base.vertexCount else { return nil }", "", mode="stmt"),
     Mutant("kahnplaces", B, "        for (place, key) in order.enumerated() { table.setLabel(key, place) }", "", mode="stmt"),
     Mutant("kahnlifo", B, "order[next]", "order[order.count &- 1 &- next]"),
-    Mutant("buildrepeat", B, "for vertex in vertices where base._key(of: vertex) == nil { _ = base._insertVertex(vertex) }", "for vertex in vertices { _ = base.insert(vertex) }", mode="stmt"),
     Mutant("convertsame", B, "graph as? Self", "Optional<Self>.none"),
     Mutant("convertbase", B, "graph as? Base", "Optional<Base>.none"),
 
@@ -265,9 +244,7 @@ MUTANTS = [
     # The order view and checked: lookups.
     Mutant("positionchecked", D, "return _position(ofKey: key)", "return 0", nth=1, mode="stmt"),
     Mutant("orderfirstindex", D, "base._key(of: element).map { order.place(ofSlot: table.label($0)) }", "base._key(of: element).map { _ in 0 }"),
-    Mutant("ordersubscriptcheck", D, '            precondition(UInt(bitPattern: position) < UInt(bitPattern: order.count), "Index out of range")', "", mode="stmt"),
     Mutant("orderiteratorholes", D, "                    if key >= 0 { return base._vertex(atKey: key) }", "                    return base._vertex(atKey: key)", mode="stmt"),
-    Mutant("orderiteratorstart", D, "Iterator(base: base, slots: order.slots, slot: order.first)", "Iterator(base: base, slots: order.slots, slot: 0)"),
     Mutant("ordercontains", D, "base._key(of: element) != nil", "true"),
     Mutant("checkedsuccessors", D, "return _base._successors(ofKey: key)", "throw VertexNotFound()", mode="stmt"),
     Mutant("checkedoutedges", D, "return _base._outEdges(ofKey: key)", "throw VertexNotFound()", mode="stmt"),
@@ -305,7 +282,6 @@ MUTANTS = [
     Mutant("altargetkey", AL, "_records[position].target", "_records[_records.count - 1 - position].target", nth=1, module="AdjacencyListModule"),
     Mutant("alinsertedge", AL, "_insertEdge(slots: source, target)", "_insertEdge(slots: target, source)", nth=1, module="AdjacencyListModule"),
     Mutant("almovednil", AL, "key == last ? nil : last", "nil", module="AdjacencyListModule"),
-    Mutant("almovedlast", AL, "key == last ? nil : last", "last", module="AdjacencyListModule"),
 
     # MutableDirectedGraph hooks: DirectedPseudograph.
     Mutant("psvertex", PS, "_vertices[key]", "_vertices[_vertices.count - 1 - key]", nth=0, module="Multigraphs"),
@@ -319,7 +295,6 @@ MUTANTS = [
     Mutant("pstargetkey", PS, "_records[position].target", "_records[_records.count - 1 - position].target", nth=1, module="Multigraphs"),
     Mutant("psinsertedge", PS, "_insertEdge(slots: source, target)", "_insertEdge(slots: target, source)", nth=1, module="Multigraphs"),
     Mutant("psmovednil", PS, "key == last ? nil : last", "nil", module="Multigraphs"),
-    Mutant("psmovedlast", PS, "key == last ? nil : last", "last", module="Multigraphs"),
 
     # MutableDirectedGraph hooks: StableDirectedGraph.
     Mutant("stsuccessors", ST, "Neighbors(pages: _vertexPages, base: _vertexBase, row: _outRow(key))", "Neighbors(pages: _vertexPages, base: _vertexBase, row: _inRow(key))", module="StableGraphs"),

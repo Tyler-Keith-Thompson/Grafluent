@@ -1,6 +1,6 @@
 # Planted bugs for Trees; run with `just mutate Trees`. See scripts/mutate.py.
 #
-# Known equivalent mutants (defensive checks that an earlier or later check covers):
+# Known equivalent mutants, left out of MUTANTS (defensive checks another check covers):
 #   edgecount, istreecount  fewer than n − 1 edges cannot reach every vertex anyway.
 #   forestcount             more than n − 1 edges always meet the cycle check.
 #   orientation/oneincoming each implies the other for n − 1 arcs with one root.
@@ -29,18 +29,9 @@ TESTS = ["TreesTests"]
 
 MUTANTS = [
     # Validation
-    Mutant("edgecount", "TreeLayout.swift", "m == n - 1", "m <= n - 1", nth=0),
-    Mutant("forestcount", "TreeLayout.swift", "m <= max(n - 1, 0)", "m <= n"),
     Mutant("cycle", "TreeLayout.swift", "                                                guard !reached[w] else { return false }", "                                                guard !reached[w] else { continue }", mode="stmt"),
-    Mutant("parentskip", "TreeLayout.swift", "e == nodes[v].parentEdge", "rowNeighbors[k] == nodes[v].parent"),
-    Mutant("orientation", "TreeLayout.swift", "                                                if oriented, ends[2 &* e] != v { return false }", "", mode="stmt"),
     Mutant("reachall", "TreeLayout.swift", "count == n", "true"),
-    Mutant("endrange", "TreeLayout.swift", "                    guard UInt(bitPattern: x) < UInt(bitPattern: n) else { return false }", "", mode="stmt"),
-    Mutant("oneincoming", "Arborescence.swift", "            if incoming[t] > 1 { return nil }", "", mode="stmt"),
-    Mutant("tworoots", "RootedTree.swift", "                guard root < 0 else { return nil }", "", mode="stmt"),
-    Mutant("selfparent", "RootedTree.swift", "                guard p != v else { return nil }", "", mode="stmt"),
     Mutant("parentrange", "RootedTree.swift", "            guard p >= 0, p < n else { return nil }", "            guard p < n else { return nil }", mode="stmt"),
-    Mutant("istreecount", "Recognition.swift", "edgeCount == n - 1", "edgeCount <= n - 1", nth=0),
     Mutant("treereach", "Recognition.swift", "reached == n", "true", nth=0),
     Mutant("arbreach", "Recognition.swift", "reached == n", "true", nth=1),
 
@@ -60,7 +51,6 @@ MUTANTS = [
     Mutant("pathorder", "TreeLayout.swift", "up.append(contentsOf: down.dropLast().reversed())", "up.append(contentsOf: down.dropLast())"),
     Mutant("pathcomponent", "TreeLayout.swift", "        guard nodes[a].component == nodes[b].component else { return nil }", "", mode="stmt"),
     Mutant("arbpath", "Arborescence.swift", "a == b || _layout.isAncestor(a, of: b)", "true", nth=0),
-    Mutant("containsedge", "Tree.swift", "a != b && (nodes[a].parent == b || nodes[b].parent == a)", "nodes[a].parent == b || nodes[b].parent == a"),
     Mutant("arbsource", "Arborescence.swift", "DirectedEdge(from: _layout.vertices[_layout.nodes[c].parent], to: _layout.vertices[c])", "DirectedEdge(from: _layout.vertices[c], to: _layout.vertices[_layout.nodes[c].parent])"),
 
     # Equality and hashing
@@ -70,10 +60,8 @@ MUTANTS = [
 
     # Forest
     Mutant("treelocal", "Forest.swift", "ends.append(_localIndex[_layout.ends[2 * e + 1]])", "ends.append(_localIndex[_layout.ends[2 * e]])"),
-    Mutant("forestsingle", "Forest.swift", "_layout.roots.count == 1", "_layout.roots.count <= 1"),
 
     # Prüfer
-    Mutant("pruferleaf", "Prufer.swift", "next < pointer", "next <= pointer"),
     Mutant("pruferdecode", "Prufer.swift", "v < pointer", "true"),
     Mutant("prufermin", "Prufer.swift", "n >= 2", "n >= 3"),
     Mutant("pruferrange", "Prufer.swift", "x < n", "true"),
@@ -86,7 +74,6 @@ MUTANTS = [
 
     # Input
     Mutant("orient", "TreeLayout.swift", "edge.u != vertices[ends[2 * e]]", "false"),
-    Mutant("firstappear", "TreeLayout.swift", "b == count", "false"),
     Mutant("firstrange", "TreeLayout.swift", "UInt(bitPattern: a) >= UInt(bitPattern: count)", "false"),
     Mutant("smalllookup", "TreeLayout.swift", "vertices.firstIndex(of: vertex)", "vertices.isEmpty ? nil : 0"),
     Mutant("singletree", "Forest.swift", "_vertexStart[t + 1] - _vertexStart[t] == 1", "_vertexStart[t + 1] - _vertexStart[t] <= 2"),
@@ -157,26 +144,17 @@ MUTANTS += [
     Mutant("binaryequalsides", B, "lhs._sides[lhs._layout.preorder[i]] != rhs._sides[rhs._layout.preorder[i]]", "false"),
     Mutant("binaryhashsides", B, "        for v in _layout.preorder { hasher.combine(_sides[v]) }", "", mode="stmt"),
     Mutant("algobreset", B, "_left[j] = j + 1", "_left[j] = 0", mode="stmt"),
-    Mutant("algobspine", B, "_right[y] > 0", "_right[y] > 1"),
     Mutant("algobpromote", B, "if k > 0 { _right[k] = 0 } else { _left[j] = 0 }", "if k > 0 { _right[k] = 0 }", mode="stmt"),
     Mutant("algobsplice", B, "_right[y] = _right[j]", "_right[y] = 0", mode="stmt"),
     Mutant("algobstart", B, "_done = n == 0", "_done = n <= 1", mode="stmt"),
     Mutant("huffmantie", B, "weight[leaves[head]] <= joined[joinedHead]", "weight[leaves[head]] < joined[joinedHead]"),
-    Mutant("huffmanorder", B, "(weight[$0] == weight[$1] && $0 < $1)", "false"),
     Mutant("huffmanedges", B, "ends[2 * e + 1] = children[2 * t]", "ends[2 * e + 1] = children[2 * t + 1]", mode="stmt"),
     Mutant("huffmansides", B, "for v in n ..< count { sides[v] = 3 }", "for v in n ..< count { sides[v] = 1 }", mode="stmt"),
-    Mutant("arrayleftparent", B, "!hasParent[c]", "true", nth=0),
-    Mutant("arrayrightparent", B, "!hasParent[c]", "true", nth=1),
     Mutant("arrayleftrange", B, "UInt(bitPattern: c) < UInt(bitPattern: n)", "c < n", nth=0),
     Mutant("arrayrightrange", B, "UInt(bitPattern: c) < UInt(bitPattern: n)", "c < n", nth=1),
     Mutant("arrayleftside", B, "sides[v] = 1", "sides[v] = 0", mode="stmt", nth=0),
     Mutant("arrayrightside", B, "sides[v] |= 2", "sides[v] = 2", mode="stmt"),
-    Mutant("arrayoneroot", B, "!hasParent[(root + 1)...].contains(false)", "true"),
-    Mutant("arrayempty", B, "guard n >= 1 else { return nil }", "guard n >= 0 else { return nil }", mode="stmt"),
     Mutant("labeledrepeat", "TreeLayout.swift", "            guard slots.updateValue(i, forKey: v) == nil else { return nil }", "            slots[v] = i", mode="stmt"),
-    Mutant("labeleddense", "TreeLayout.swift", "        if isDense(vertices) { return ([:], true) }", "", mode="stmt", nth=1),
-    Mutant("labeledsmall", "TreeLayout.swift", "vertices.count <= smallCount ? [:] : slots", "slots"),
-    Mutant("labeledparentrange", "RootedTree.swift", "            guard p >= 0, p < n else { return nil }", "            guard p >= 0 else { return nil }", mode="stmt"),
     Mutant("binarytruncate", B, "for t in stack.reversed() where t == -1 { text += \")\" }", "", mode="stmt"),
 ]
 
@@ -186,7 +164,6 @@ MUTANTS += [
     Mutant("prefixfollow", P, "v = w", "v = 0", mode="stmt", nth=0),
     Mutant("prefixnew", P, "child[key] = w", "child[_PrefixTreeKey(0, symbol)] = w", mode="stmt"),
     Mutant("prefixend", P, "for v in ends { isEnd[v] = true }", "for v in ends.dropLast() { isEnd[v] = true }", mode="stmt"),
-    Mutant("prefixrange", P, "position < _symbols.count", "position <= _symbols.count", nth=0),
     Mutant("prefixcheckedrange", P, "guard position >= 0 && position < _symbols.count else { throw EdgeNotFound() }", "guard position < _symbols.count else { throw EdgeNotFound() }", mode="stmt"),
     Mutant("prefixendrange", P, "guard vertex >= 0 && vertex < _isEnd.count else { throw VertexNotFound() }", "guard vertex < _isEnd.count else { throw VertexNotFound() }", mode="stmt"),
     Mutant("prefixequal", P, "lhs.sequenceEnds == rhs.sequenceEnds", "true"),

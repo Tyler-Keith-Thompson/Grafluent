@@ -1,0 +1,624 @@
+{
+  "insertplace": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListBulkBuildTests/directedLookups(edgeCount:)",
+      "AdjacencyListCheckedTests/checkedInsertMatchesPlainInsert()",
+      "AdjacencyListCheckedTests/directedCheckedInsert()",
+      "AdjacencyListCodableTests/roundTripAfterMutation()",
+      "AdjacencyListConstructionTests/constructionMatchesInsertion(_:)",
+      "AdjacencyListEdgeMutationTests/insertNew(isShared:)",
+      "AdjacencyListEdgeMutationTests/insertReportsAbsence(_:)",
+      "AdjacencyListEdgeMutationTests/selfLoop(isShared:)",
+      "AdjacencyListEdgesConnectingTests/followsMovedEdge()",
+      "AdjacencyListEdgesConnectingTests/randomMutations()",
+      "AdjacencyListEqualityTests/equivalenceClassLaws()",
+      "AdjacencyListGenerationTests/copiesAndConstruction()",
+      "AdjacencyListGenerationTests/directed()",
+      "AdjacencyListGenerationTests/undirected()",
+      "AdjacencyListLifetimeTests/removeEdgesKeepsVertices()",
+      "AdjacencyListMapPropertyTests/directed()",
+      "AdjacencyListMapPropertyTests/undirected()",
+      "AdjacencyListModelTests/collidingVertices(seed:)",
+      "AdjacencyListModelTests/intVertices(seed:)",
+      "AdjacencyListModelTests/largeUniverse(seed:)",
+      "AdjacencyListModelTests/stringVertices(seed:)",
+      "AdjacencyListOutIndexRowsTests/compressedRows()",
+      "AdjacencyListOutIndexRowsTests/lentRows()",
+      "AdjacencyListOverloadTests/anyHashableVertices()",
+      "AdjacencyListPackedConstructionTests/directedMatchesInsertion()",
+      "AdjacencyListPackedConstructionTests/directedProperty()",
+      "AdjacencyListPackedConstructionTests/empty()",
+      "AdjacencyListPackedConstructionTests/sharedTableAfterInsertion()",
+      "AdjacencyListPackedConstructionTests/undirectedMatchesInsertion()",
+      "AdjacencyListPackedConstructionTests/undirectedProperty()",
+      "AdjacencyListVertexTypeTests/singletonType()",
+      "UndirectedAdjacencyListEdgesConnectingTests/randomMutations()"
+    ]
+  },
+  "resizeprobe": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListEdgesConnectingTests/randomMutations()",
+      "AdjacencyListLifetimeTests/removeEdgesKeepsVertices()",
+      "AdjacencyListModelTests/collidingVertices(seed:)",
+      "AdjacencyListModelTests/intVertices(seed:)",
+      "AdjacencyListModelTests/largeUniverse(seed:)",
+      "AdjacencyListModelTests/stringVertices(seed:)",
+      "AdjacencyListPackedConstructionTests/directedProperty()",
+      "AdjacencyListPackedConstructionTests/undirectedProperty()",
+      "UndirectedAdjacencyListEdgesConnectingTests/randomMutations()"
+    ]
+  },
+  "removereachwrap": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListEdgeMutationTests/removeEdgesWhileIterating(_:)",
+      "AdjacencyListEdgeMutationTests/removeSucceedsOnce(_:)",
+      "AdjacencyListEdgeMutationTests/removingEdgesKeepsVertices(_:)",
+      "AdjacencyListEdgesConnectingTests/randomMutations()"
+    ]
+  },
+  "removereachwrapstart": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListModelTests/stringVertices(seed:)"
+    ]
+  },
+  "removecount": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphConformanceTests/hashing()",
+      "MultigraphConformanceTests/roundTrips()",
+      "MultigraphPropertyTests/codableRoundTrips()",
+      "MultigraphPropertyTests/directedMultigraphAgainstModel()",
+      "MultigraphPropertyTests/directedPseudographAgainstModel()",
+      "MultigraphPropertyTests/equalityIgnoresOrders()",
+      "MultigraphPropertyTests/multigraphAgainstModel()",
+      "MultigraphPropertyTests/pseudographAgainstModel()"
+    ]
+  },
+  "removeallcount": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphPropertyTests/pseudographAgainstModel()"
+    ]
+  },
+  "checkedsourceend": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListCheckedTests/checkedEndpoints()"
+    ]
+  },
+  "checkeddegree": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListCheckedTests/directedLookupsOfAVertex()"
+    ]
+  },
+  "checkedpredecessors": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListCheckedTests/directedLookupsAfterRemoval()",
+      "AdjacencyListCheckedTests/directedLookupsOfAVertex()"
+    ]
+  },
+  "checkedinedges": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListCheckedTests/directedLookupsOfAVertex()"
+    ]
+  },
+  "checkedindex": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListCheckedTests/directedLookupsAfterRemoval()",
+      "AdjacencyListCheckedTests/directedLookupsOfAVertex()"
+    ]
+  },
+  "checkedinsert": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListCheckedTests/directedCheckedInsert()",
+      "AdjacencyListCheckedTests/directedCheckedStrings()"
+    ]
+  },
+  "ucheckeddegree": {
+    "//Tests/UndirectedAdjacencyListTests:UndirectedAdjacencyListTests": [
+      "UndirectedAdjacencyListCheckedTests/checkedInsert()",
+      "UndirectedAdjacencyListCheckedTests/lookupsAfterRemoval()",
+      "UndirectedAdjacencyListCheckedTests/lookupsOfAVertex()"
+    ]
+  },
+  "ucheckedincident": {
+    "//Tests/UndirectedAdjacencyListTests:UndirectedAdjacencyListTests": [
+      "UndirectedAdjacencyListCheckedTests/lookupsOfAVertex()"
+    ]
+  },
+  "ucheckedindex": {
+    "//Tests/UndirectedAdjacencyListTests:UndirectedAdjacencyListTests": [
+      "UndirectedAdjacencyListCheckedTests/lookupsAfterRemoval()",
+      "UndirectedAdjacencyListCheckedTests/lookupsOfAVertex()"
+    ]
+  },
+  "ucheckedinsert": {
+    "//Tests/UndirectedAdjacencyListTests:UndirectedAdjacencyListTests": [
+      "UndirectedAdjacencyListCheckedTests/checkedInsert()"
+    ]
+  },
+  "mapsdetach": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPropertyTests/directed()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()",
+      "AdjacencyListMapTests/vertexRemovalMovesValues()"
+    ]
+  },
+  "mapsremoveedge": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapConcurrencyTests/directedCopies()",
+      "AdjacencyListMapPropertyTests/directed()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()",
+      "AdjacencyListMapTests/edgeRemovalMovesValues()",
+      "AdjacencyListMapTests/handlesAndCopies()",
+      "AdjacencyListMapTests/valuesSnapshot()"
+    ]
+  },
+  "mapsremoveedgeat": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapTests/copiesMutatedInTurn()"
+    ]
+  },
+  "mapsremoveslot": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPropertyTests/directed()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()",
+      "AdjacencyListMapTests/vertexRemovalMovesValues()"
+    ]
+  },
+  "mapsremoveallvertex": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPropertyTests/directed()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()",
+      "AdjacencyListMapTests/removeAllKeepsMaps()"
+    ]
+  },
+  "mapsremovealledge": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPropertyTests/directed()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()"
+    ]
+  },
+  "mapsremovealledges": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPropertyTests/directed()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()",
+      "AdjacencyListMapTests/removeAllKeepsMaps()"
+    ]
+  },
+  "umapsdetach": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPropertyTests/undirected()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()",
+      "AdjacencyListMapTests/vertexRemovalMovesValues()"
+    ]
+  },
+  "umapsremoveedge": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapConcurrencyTests/undirectedCopies()",
+      "AdjacencyListMapPropertyTests/undirected()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()",
+      "AdjacencyListMapTests/edgeRemovalMovesValues()"
+    ]
+  },
+  "umapsremoveslot": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPropertyTests/undirected()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()",
+      "AdjacencyListMapTests/vertexRemovalMovesValues()"
+    ]
+  },
+  "umapsremoveallvertex": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPropertyTests/undirected()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()"
+    ]
+  },
+  "umapsremovealledge": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPropertyTests/undirected()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()"
+    ]
+  },
+  "umapsremovealledges": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPropertyTests/undirected()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()"
+    ]
+  },
+  "geninsertedge": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/copiesAndConstruction()",
+      "AdjacencyListGenerationTests/directed()",
+      "AdjacencyListGenerationTests/directedDivergence()"
+    ]
+  },
+  "genremoveslot": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/directed()",
+      "AdjacencyListGenerationTests/directedDivergence()"
+    ]
+  },
+  "genremoveedge": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/copiesAndConstruction()",
+      "AdjacencyListGenerationTests/directed()",
+      "AdjacencyListGenerationTests/directedDivergence()"
+    ]
+  },
+  "genremovealledges": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/directed()",
+      "AdjacencyListGenerationTests/directedDivergence()"
+    ]
+  },
+  "genappendslot": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/directed()",
+      "AdjacencyListGenerationTests/directedDivergence()"
+    ]
+  },
+  "genremoveedgeat": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/directed()",
+      "AdjacencyListGenerationTests/directedDivergence()"
+    ]
+  },
+  "genremoveall": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/directed()",
+      "AdjacencyListGenerationTests/directedDivergence()"
+    ]
+  },
+  "genremoveallempty": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/directed()"
+    ]
+  },
+  "ugenremove": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/undirected()",
+      "AdjacencyListGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "ugenremoveedge": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/undirected()",
+      "AdjacencyListGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "ugenremovealledges": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/undirected()",
+      "AdjacencyListGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "ugenappendslot": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/undirected()",
+      "AdjacencyListGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "ugeninsertedge": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/undirected()",
+      "AdjacencyListGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "ugenreverse": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/undirected()",
+      "AdjacencyListGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "ugenreversewriting": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "ugenremoveall": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/undirected()",
+      "AdjacencyListGenerationTests/undirectedDivergence()"
+    ]
+  },
+  "ugenremoveallempty": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/undirected()"
+    ]
+  },
+  "ownsappend": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapConcurrencyTests/directedCopies()",
+      "AdjacencyListMapConcurrencyTests/undirectedCopies()",
+      "AdjacencyListMapPropertyTests/directed()",
+      "AdjacencyListMapPropertyTests/undirected()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()"
+    ]
+  },
+  "ownsappendinline": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapConcurrencyTests/undirectedCopies()",
+      "AdjacencyListMapPropertyTests/undirected()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()"
+    ]
+  },
+  "gensorted": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/copiesAndConstruction()"
+    ]
+  },
+  "ugensorted": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/copiesAndConstruction()"
+    ]
+  },
+  "genslotted": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/copiesAndConstruction()"
+    ]
+  },
+  "ugenslotted": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/copiesAndConstruction()"
+    ]
+  },
+  "genbuilt": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/copiesAndConstruction()"
+    ]
+  },
+  "ugenbuilt": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListGenerationTests/copiesAndConstruction()"
+    ]
+  },
+  "edgesfromsource": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListEdgesConnectingTests/absentEndpoint()",
+      "AdjacencyListEdgesConnectingTests/randomMutations()"
+    ]
+  },
+  "edgesfromtarget": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListEdgesConnectingTests/absentEndpoint()",
+      "AdjacencyListEdgesConnectingTests/randomMutations()"
+    ]
+  },
+  "edgesfromposition": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListEdgesConnectingTests/bulkBuilt()",
+      "AdjacencyListEdgesConnectingTests/fixtures(_:)",
+      "AdjacencyListEdgesConnectingTests/followsMovedEdge()",
+      "AdjacencyListEdgesConnectingTests/positionOfEdge()",
+      "AdjacencyListEdgesConnectingTests/randomMutations()",
+      "AdjacencyListEdgesConnectingTests/valueSemantics()"
+    ]
+  },
+  "edgesconnectingend": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListEdgesConnectingTests/absentEndpoint()",
+      "AdjacencyListEdgesConnectingTests/bulkBuilt()",
+      "AdjacencyListEdgesConnectingTests/fixtures(_:)",
+      "AdjacencyListEdgesConnectingTests/followsMovedEdge()",
+      "AdjacencyListEdgesConnectingTests/positionOfEdge()",
+      "AdjacencyListEdgesConnectingTests/randomMutations()",
+      "AdjacencyListEdgesConnectingTests/valueSemantics()",
+      "UndirectedAdjacencyListEdgesConnectingTests/absentEndpoint()",
+      "UndirectedAdjacencyListEdgesConnectingTests/bulkBuilt()",
+      "UndirectedAdjacencyListEdgesConnectingTests/fixtures(_:)",
+      "UndirectedAdjacencyListEdgesConnectingTests/followsMovedEdge()",
+      "UndirectedAdjacencyListEdgesConnectingTests/positionOfEdge()",
+      "UndirectedAdjacencyListEdgesConnectingTests/randomMutations()"
+    ]
+  },
+  "edgesconnectingindex": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListEdgesConnectingTests/subscriptTraps()",
+      "UndirectedAdjacencyListEdgesConnectingTests/subscriptTraps()"
+    ]
+  },
+  "edgesconnectingempty": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListEdgesConnectingTests/subscriptTraps()",
+      "UndirectedAdjacencyListEdgesConnectingTests/subscriptTraps()"
+    ]
+  },
+  "edgesbetweenorder": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "UndirectedAdjacencyListEdgesConnectingTests/absentEndpoint()",
+      "UndirectedAdjacencyListEdgesConnectingTests/bulkBuilt()",
+      "UndirectedAdjacencyListEdgesConnectingTests/fixtures(_:)",
+      "UndirectedAdjacencyListEdgesConnectingTests/followsMovedEdge()",
+      "UndirectedAdjacencyListEdgesConnectingTests/positionOfEdge()",
+      "UndirectedAdjacencyListEdgesConnectingTests/randomMutations()"
+    ]
+  },
+  "edgesbetweenu": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "UndirectedAdjacencyListEdgesConnectingTests/absentEndpoint()",
+      "UndirectedAdjacencyListEdgesConnectingTests/randomMutations()"
+    ]
+  },
+  "edgesbetweenv": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "UndirectedAdjacencyListEdgesConnectingTests/absentEndpoint()",
+      "UndirectedAdjacencyListEdgesConnectingTests/randomMutations()"
+    ]
+  },
+  "edgesbetweenposition": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "UndirectedAdjacencyListEdgesConnectingTests/bulkBuilt()",
+      "UndirectedAdjacencyListEdgesConnectingTests/fixtures(_:)",
+      "UndirectedAdjacencyListEdgesConnectingTests/followsMovedEdge()",
+      "UndirectedAdjacencyListEdgesConnectingTests/positionOfEdge()",
+      "UndirectedAdjacencyListEdgesConnectingTests/randomMutations()"
+    ]
+  },
+  "mapremoveedge": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPreconditionTests/staleHandles()"
+    ]
+  },
+  "mapremovevertex": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPreconditionTests/staleHandles()"
+    ]
+  },
+  "mapofvertex": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapConcurrencyTests/directedCopies()",
+      "AdjacencyListMapPreconditionTests/readRemovedVertex()",
+      "AdjacencyListMapPropertyTests/directed()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()",
+      "AdjacencyListMapTests/defaults()",
+      "AdjacencyListMapTests/vertexRemovalMovesValues()"
+    ]
+  },
+  "umapremoveedge": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPreconditionTests/staleHandles()"
+    ]
+  },
+  "umapremovevertex": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapPreconditionTests/staleHandles()"
+    ]
+  },
+  "umapcheckedvertex": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapTests/throughViews()"
+    ]
+  },
+  "umapofvertex": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListMapConcurrencyTests/undirectedCopies()",
+      "AdjacencyListMapPropertyTests/undirected()",
+      "AdjacencyListMapTests/copiesMutatedInTurn()",
+      "AdjacencyListMapTests/removeAllKeepsMaps()",
+      "AdjacencyListMapTests/throughViews()",
+      "AdjacencyListMapTests/vertexRemovalMovesValues()"
+    ]
+  },
+  "outrowsedges": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListOutIndexRowsTests/compressedRows()",
+      "AdjacencyListOutIndexRowsTests/lentRows()",
+      "AdjacencyListPackedConstructionTests/directedProperty()",
+      "AdjacencyListPackedConstructionTests/sharedTableAfterInsertion()"
+    ]
+  },
+  "pooledloops": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListOutIndexRowsTests/compressedRows()"
+    ]
+  },
+  "pooledbulkedges": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListOutIndexRowsTests/compressedRows()"
+    ]
+  },
+  "pooledloopedges": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListOutIndexRowsTests/compressedRows()"
+    ]
+  },
+  "pairsdedupe": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListBuilderTests/edgesAndVertices()",
+      "AdjacencyListCodableTests/jsonRoundTrip(_:)",
+      "AdjacencyListCollectionTests/collidingViews()",
+      "AdjacencyListCollectionTests/edgesView(_:)",
+      "AdjacencyListCollectionTests/neighborhoodViews(_:)",
+      "AdjacencyListCollectionTests/sharedAcrossTasks(_:)",
+      "AdjacencyListCollectionTests/viewsAreValues(_:)",
+      "AdjacencyListConstructionTests/antiparallelEdgesAreDistinct()",
+      "AdjacencyListConstructionTests/constructionMatchesInsertion(_:)",
+      "AdjacencyListConstructionTests/dictionaryLiteral()",
+      "AdjacencyListConstructionTests/everyEdgeOrder()",
+      "AdjacencyListConstructionTests/fromEdgesOnly(_:)",
+      "AdjacencyListConstructionTests/fromVerticesAndEdges(_:)",
+      "AdjacencyListConstructionTests/networkXFunctionGraphFromMapping()",
+      "AdjacencyListConstructionTests/shuffledInput(seed:)",
+      "AdjacencyListConstructionTests/singlePassEdges(_:)",
+      "AdjacencyListConstructionTests/symmetricMapping()",
+      "AdjacencyListDirectedGraphTests/agreesWithFixture(_:)",
+      "AdjacencyListEdgeMutationTests/insertExisting(_:isShared:)",
+      "AdjacencyListEdgeMutationTests/insertReportsAbsence(_:)",
+      "AdjacencyListEdgeMutationTests/removeEdgesWhileIterating(_:)",
+      "AdjacencyListEdgeMutationTests/removeOneDirection(isShared:)",
+      "AdjacencyListEdgeMutationTests/removeSelfLoopsWhileIterating(_:)",
+      "AdjacencyListEdgeMutationTests/removeSucceedsOnce(_:)",
+      "AdjacencyListEdgeMutationTests/removingEdgesKeepsVertices(_:)",
+      "AdjacencyListEqualityTests/allGraphsOnThreeVertices()",
+      "AdjacencyListEqualityTests/collidingVertices()",
+      "AdjacencyListEqualityTests/equivalenceClassLaws()",
+      "AdjacencyListPackedConstructionTests/directedMatchesInsertion()",
+      "AdjacencyListPackedConstructionTests/directedOtherInitializers()",
+      "AdjacencyListPackedConstructionTests/directedProperty()",
+      "AdjacencyListQueryTests/fixtureQueries(_:)",
+      "AdjacencyListQueryTests/selfLoopInNeighborhoods()",
+      "AdjacencyListValueSemanticsTests/insertEdge(_:)",
+      "AdjacencyListValueSemanticsTests/insertVertex(_:)",
+      "AdjacencyListValueSemanticsTests/mutatingCopyLeavesOriginal(_:)",
+      "AdjacencyListValueSemanticsTests/removeAll(_:keepingCapacity:)",
+      "AdjacencyListValueSemanticsTests/removeAllEdges(_:keepingCapacity:)",
+      "AdjacencyListValueSemanticsTests/removeEdge(_:)",
+      "AdjacencyListValueSemanticsTests/removeVertex(_:)",
+      "AdjacencyListValueSemanticsTests/reserveCapacity(_:)",
+      "AdjacencyListValueSemanticsTests/swapExchangesValues()",
+      "AdjacencyListVertexMutationTests/reinsertAfterRemoval()",
+      "AdjacencyListVertexMutationTests/removeAllVerticesOneByOne(seed:)",
+      "AdjacencyListVertexMutationTests/removeEachVertex(_:isShared:)",
+      "AdjacencyListVertexTypeTests/collidingHashes(_:)",
+      "AdjacencyListVertexTypeTests/enumVertices()",
+      "AdjacencyListVertexTypeTests/extremeInts()",
+      "AdjacencyListVertexTypeTests/optionalVertices()"
+    ]
+  },
+  "ubulkvertices": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListPackedConstructionTests/empty()",
+      "AdjacencyListPackedConstructionTests/undirectedMatchesInsertion()"
+    ]
+  },
+  "ubulkcopyvertices": {
+    "//Tests/UndirectedAdjacencyListTests:UndirectedAdjacencyListTests": [
+      "UndirectedAdjacencyListConstructionTests/fromAnyGraph()"
+    ]
+  },
+  "ubulkadjacencykey": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListPackedConstructionTests/undirectedOtherInitializers()"
+    ]
+  },
+  "decoderepeat": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListPackedConstructionTests/directedDecodingRejects()"
+    ]
+  },
+  "udecoderepeat": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListPackedConstructionTests/undirectedDecodingRejects()"
+    ]
+  },
+  "udecodeorient": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListPackedConstructionTests/undirectedDecodingRejects()"
+    ]
+  },
+  "urowsrows": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListPackedConstructionTests/undirectedProperty()"
+    ]
+  },
+  "prowsrows": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphLawTests/multigraphLaws()",
+      "MultigraphLawTests/pseudographLaws()"
+    ]
+  },
+  "dpoutrowsedges": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphOutIndexRowsTests/directedMultigraph()",
+      "MultigraphOutIndexRowsTests/directedPseudograph()"
+    ]
+  }
+}

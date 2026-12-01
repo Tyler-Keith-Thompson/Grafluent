@@ -1,0 +1,95 @@
+{
+  "lcapplymin": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreeTests/againstParentArray()",
+      "LinkCutTreeTests/doubleCostsAndTies()"
+    ]
+  },
+  "lcapplysub": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreeTests/againstParentArray()",
+      "LinkCutTreeTests/subtractUnsigned()"
+    ]
+  },
+  "lcapplyadd": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreeTests/againstParentArray()"
+    ]
+  },
+  "lcpushright": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreeTests/againstParentArray()"
+    ]
+  },
+  "lcpushrev": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreeTests/againstParentArray()",
+      "LinkCutTreeTests/makeRoot()"
+    ]
+  },
+  "lcpullleft": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreeTests/addCost()",
+      "LinkCutTreeTests/againstParentArray()",
+      "LinkCutTreeTests/cut()",
+      "LinkCutTreeTests/linkAndQuery()",
+      "LinkCutTreeTests/longPath()",
+      "LinkCutTreeTests/subtractUnsigned()"
+    ]
+  },
+  "lcpullright": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreeTests/againstParentArray()",
+      "LinkCutTreeTests/cut()",
+      "LinkCutTreeTests/linkAndQuery()"
+    ]
+  },
+  "lcpullarg": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreeTests/againstParentArray()",
+      "LinkCutTreeTests/cut()",
+      "LinkCutTreeTests/linkAndQuery()"
+    ]
+  },
+  "lcrotatepull": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreeTests/againstParentArray()",
+      "LinkCutTreeTests/cut()",
+      "LinkCutTreeTests/linkAndQuery()",
+      "LinkCutTreeTests/longPath()",
+      "LinkCutTreeTests/subtractUnsigned()"
+    ]
+  },
+  "lcparentright": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreeTests/againstParentArray()",
+      "LinkCutTreeTests/makeRoot()"
+    ]
+  },
+  "lclinkcheck": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreePreconditionTests/linkSameTree()"
+    ]
+  },
+  "lclinkroot": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreePreconditionTests/linkNonRoot()"
+    ]
+  },
+  "lccutcheck": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreePreconditionTests/cutRoot()"
+    ]
+  },
+  "lccostsplay": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreeTests/addCost()",
+      "LinkCutTreeTests/subtractUnsigned()"
+    ]
+  },
+  "lcrange": {
+    "//Tests/LinkCutTreeTests:LinkCutTreeTests": [
+      "LinkCutTreePreconditionTests/outOfRange()"
+    ]
+  }
+}

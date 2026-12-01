@@ -1131,6 +1131,9 @@ def expander_rows(U, C):
     for p in (0, 15):
         row("Paley", f"{p} is not prime", f"{U}.paley(prime: {p})", lambda p=p: paley(p))
     row("Paley", "directed: 1 is not prime", f"{C}.paley(prime: 1)", lambda: paley(1, True))
+    # Kneser at n = 2k, last so that the rows above keep their IDs
+    row("Kneser", "KG(4, 2): n = 2k, each subset's one neighbor is its complement", f"{U}.kneser(setSize: 4, subsetSize: 2)",
+        lambda: kneser(4, 2), family="kneser", args=(4, 2))
 
 
 # ---------------------------------------------------------------- catalog

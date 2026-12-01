@@ -1,7 +1,7 @@
 # Planted bugs for PriorityQueueModule's RadixHeap; run with `just mutate PriorityQueueModule`.
 # See scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design): none.
+# Known equivalent mutants: none.
 
 TESTS = ["PriorityQueueTests"]
 

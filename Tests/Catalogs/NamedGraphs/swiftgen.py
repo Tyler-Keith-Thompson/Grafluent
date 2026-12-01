@@ -32,7 +32,7 @@ for line in TEXT.splitlines():
         parts = [p.strip() for p in line.strip().strip("|").split(" | ")]
         CELLS[int(parts[0][3:])] = parts
 N = len(CELLS)
-assert N == 266
+assert N == 267
 
 
 def group(n): return CELLS[n][1]
@@ -499,7 +499,7 @@ FILES = [
      "// order, parent → child when directed, and as a Tree."),
     ("CirculantKneserWindmillTests.swift", "NamedGraphs circulant, generalized Petersen, Kneser and windmill graphs",
      ids("Circulant", "GeneralizedPetersen", "Kneser", "Windmill"),
-     "Circulant, generalized Petersen, Kneser and windmill graphs (catalog NG-136 – NG-165): offsets mod n,\n"
+     "Circulant, generalized Petersen, Kneser and windmill graphs (catalog NG-136 – NG-165, NG-267): offsets mod n,\n"
      "// each edge once; GP(n, k) as outer cycle, spokes and inner star polygon; k-subsets in lexicographic\n"
      "// order, adjacent when disjoint; cliques sharing hub 0. Both arcs when directed."),
     ("BinomialFullRaryTreeTests.swift", "NamedGraphs binomial and full r-ary trees", ids("BinomialTree", "FullRaryTree"),

@@ -1,7 +1,7 @@
 # Planted bugs for RandomGraphs and the known-order DirectedAcyclicGraph initializer the random DAGs
 # build through (module=...). Run with `just mutate RandomGraphs`; see scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #
 # Removed checks that leave a trap at the same call (an exit test passes either way):
 #   gnmcount, gnpcount, gnpdicount, dagcount — a negative n reaches `0 ..< n` in the sort, or
@@ -137,24 +137,20 @@ MUTANTS = [
     # G(n, p): the Batagelj–Brandes sweep.
     Mutant("gnplimit", ER, "Double(n) * Double(n)", "Double(n)"),
     Mutant("gnplog", ER, "_log(1 - _uniform01(&g)) / lp", "_log(_uniform01(&g)) / lp"),
-    Mutant("gnpend", ER, "skip < limit", "true"),
     Mutant("gnpstep", ER, "        w = w &+ 1 &+ Int(skip)", "        w = w &+ Int(skip)", mode="stmt"),
     Mutant("gnpwrap", ER, "w >= v", "w > v"),
     Mutant("gnpwrapby", ER, "            w &-= v", "            w &-= v &+ 1", mode="stmt"),
     Mutant("gnplarger", ER, "largerFirst ? DirectedEdge(from: v, to: w) : DirectedEdge(from: w, to: v)", "DirectedEdge(from: w, to: v)"),
-    Mutant("gnpzero", ER, "    guard p > 0 else { return [] }", "", mode="stmt"),
     Mutant("gnpround", ER, "    guard lp != 0 else { return [] }", "", mode="stmt"),
     Mutant("gnpsort", ER, "_sortedBySource(n, first, [])", "first"),
     Mutant("gnpsweeps", ER, "_sortedBySource(n, second, first)", "_sortedBySource(n, first, second)"),
 
     # G(n, m): the rejection loop and the complement.
-    Mutant("gnmcount", ER, "_checkCount(n)", "", mode="stmt", nth=0),
     Mutant("orderedcount", "Preconditions.swift", "_productFits(n, n - 1) ? n * (n - 1) : nil", "_productFits(n, n - 1) ? n * (n - 1) / 2 : nil", module="NamedGraphs"),
     Mutant("gnmtotal", ER, "directed ? _orderedPairCount(n) : _unorderedPairCount(n)", "directed ? _unorderedPairCount(n) : _orderedPairCount(n)"),
     Mutant("gnmlow", ER, "m >= 0 && m <= total", "m <= total"),
     Mutant("gnmhigh", ER, "m >= 0 && m <= total", "m >= 0"),
     Mutant("gnmcomplement", ER, "m <= total - m ? m : total - m", "m"),
-    Mutant("gnmhalf", ER, "m <= total - m ? m : total - m", "m < total - m ? m : total - m"),
     Mutant("gnmself", ER, "        if u == v { continue }", "", mode="stmt"),
     Mutant("gnmorient", ER, "directed || u < v ? (u, v) : (v, u)", "(u, v)"),
     Mutant("gnmsort", ER, "_sortedRowMajor(n, drawn)", "drawn"),
@@ -163,16 +159,12 @@ MUTANTS = [
     Mutant("gnmrestout", ER, "!chosen.contains(u, v)", "chosen.contains(u, v)"),
 
     # The public G(n, p) entries and the random DAG.
-    Mutant("gnpcount", ER, "_checkCount(n)", "", mode="stmt", nth=1),
-    Mutant("gnpdicount", ER, "_checkCount(n)", "", mode="stmt", nth=2),
-    Mutant("dagcount", ER, "_checkCount(n)", "", mode="stmt", nth=3),
     Mutant("gnpcheck", ER, '_checkProbability(p, "edgeProbability")', "", mode="stmt", nth=0),
     Mutant("gnpdicheck", ER, '_checkProbability(p, "edgeProbability")', "", mode="stmt", nth=1),
     Mutant("dagcheck", ER, '_checkProbability(p, "edgeProbability")', "", mode="stmt", nth=2),
     Mutant("gnpone", ER, "        if p >= 1 { return complete(vertexCount: n) }", "", mode="stmt", nth=0),
     Mutant("gnpdione", ER, "        if p >= 1 { return complete(vertexCount: n) }", "", mode="stmt", nth=1),
     Mutant("dagone", ER, "        if p >= 1 {\n            precondition(_unorderedPairCount(n) != nil, \"edge count overflows Int\")\n            return Self(_vertexOrderedBase: Base(_vertexCount: n, sortedEdges: _AscendingPairs(n), _ConstructionToken()))\n        }", "", mode="stmt"),
-    Mutant("dagoverflow", ER, "            precondition(_unorderedPairCount(n) != nil, \"edge count overflows Int\")", "", mode="stmt"),
     Mutant("dagorient", ER, "_gnpPairs(n, p, directed: false, &generator)", "_gnpPairs(n, p, directed: true, &generator)", nth=1),
     Mutant("daggnmorient", ER, "_gnmPairs(n, m, directed: false, &generator)", "_gnmPairs(n, m, directed: true, &generator)", nth=1),
 
@@ -181,17 +173,12 @@ MUTANTS = [
     Mutant("dagorder", "DirectedAcyclicGraph+KnownOrder.swift", "            order.append(key)", "            order.insert(key, at: 0)", mode="stmt", module="DirectedAcyclicGraphModule"),
 
     # Barabási–Albert.
-    Mutant("bacount", BA, "    _checkCount(n)", "", mode="stmt"),
-    Mutant("balow", BA, "m >= 1 && m < n", "m >= 0 && m < n"),
-    Mutant("bahigh", BA, "m >= 1 && m < n", "m >= 1 && m <= n"),
-    Mutant("baoverflow", BA, "_productFits(m, n - m) && m * (n - m) <= Int.max / 2", "true"),
     Mutant("bastar", BA, "directed ? DirectedEdge(from: i, to: 0) : DirectedEdge(from: 0, to: i)", "DirectedEdge(from: 0, to: i)"),
     Mutant("bahub", BA, "    repeated.append(contentsOf: repeatElement(0, count: m))", "    repeated.append(contentsOf: repeatElement(0, count: 1))", mode="stmt"),
     Mutant("baleaves", BA, "    repeated.append(contentsOf: 1 ... m)", "", mode="stmt"),
     Mutant("barepeat", BA, "chosen[t] != s", "true"),
     Mutant("bamark", BA, "                chosen[t] = s", "", mode="stmt"),
     Mutant("badraw", BA, "repeated[_below(count, &g)]", "repeated[_below(count - 1, &g)]"),
-    Mutant("bainsertion", BA, "m <= 16", "false"),
     Mutant("bainsertless", BA, "targets[b - 1] > value", "targets[b - 1] < value"),
     Mutant("bainsertshift", BA, "                    targets[b] = targets[b - 1]", "", mode="stmt"),
     Mutant("bainsertplace", BA, "                targets[b] = value", "", mode="stmt"),
@@ -202,8 +189,6 @@ MUTANTS = [
     Mutant("basorted", BA, "directed ? pairs : _sortedBySource(n, pairs, [])", "pairs"),
 
     # Watts–Strogatz.
-    Mutant("wscount", WS, "    _checkCount(n)", "", mode="stmt"),
-    Mutant("wsnegative", WS, "k >= 0 && k.isMultiple(of: 2)", "k.isMultiple(of: 2)", nth=0),
     Mutant("wsodd", WS, "k >= 0 && k.isMultiple(of: 2)", "k >= 0", nth=0),
     Mutant("wslarge", WS, "k <= n", "true", nth=0),
     Mutant("wsprob", WS, '    _checkProbability(p, "rewiringProbability")', "", mode="stmt", nth=0),
@@ -226,10 +211,6 @@ MUTANTS = [
     # Random geometric graphs: checks, the brute pass, the cell walk.
     Mutant("rgradius", RG, "r >= 0", "true"),
     Mutant("rgdimension", RG, "dimension >= 1", "dimension >= 0"),
-    Mutant("rgoverflow", RG, "_productFits(n, dimension)", "true"),
-    Mutant("rgmargin", RG, "(1 - 0x1p-20) / (r + 0x1p-50)", "1 / (r + 0x1p-50)"),
-    Mutant("rgcells", RG, "        while c > 1, !_powerAtMost(c, d, n) { c -= 1 }", "", mode="stmt"),
-    Mutant("rgbrute", RG, "_powerAtMost(3, d, n)", "true"),
     Mutant("rgbrutefrom", RG, "u + 1 ..< n", "u ..< n"),
     Mutant("rgbruteclose", RG, "s <= r2", "s < r2", nth=0),
     Mutant("rgcellcount", RG, "            cellStart[cell + 1] += 1", "", mode="stmt"),
@@ -249,7 +230,6 @@ MUTANTS = [
     Mutant("rgneighbor", RG, "cell + linear[o]", "cell - linear[o]"),
     Mutant("rgsort", RG, "_sortedRowMajor(n, pairs)", "pairs"),
     Mutant("rgpowerstep", RG, "power <= limit / base", "true"),
-    Mutant("rgpowerend", RG, "return power <= limit", "return power < limit", mode="stmt"),
 
     # Both arcs of each pair (the directed symmetric families).
     Mutant("botharcsorder", EO, "_sortedBySource(n, pairs.map { DirectedEdge(from: $0.target, to: $0.source) }, pairs)", "_sortedBySource(n, pairs, pairs.map { DirectedEdge(from: $0.target, to: $0.source) })"),
@@ -258,7 +238,6 @@ MUTANTS = [
     Mutant("rgdirected", RG, "_bothArcs(n, pairs)", "pairs"),
 
     # Random regular graphs.
-    Mutant("rrrange", RR, "d >= 0 && d < n", "d >= 0 && d <= n"),
     Mutant("rrodd", RR, "(n * d).isMultiple(of: 2)", "true"),
     Mutant("rrshuffle", RR, "stubs.swapAt(i, _below(i + 1, &g))", "stubs.swapAt(i, _below(i, &g))", mode="stmt"),
     Mutant("rrshuffleend", RR, "i >= 1", "i >= 2"),
@@ -290,28 +269,22 @@ MUTANTS = [
     Mutant("rbsides", RB, "BipartiteGraph(_leftCount: a, graph: UndirectedAdjacencyList<Int>.randomBipartite(\n            leftCount: a, rightCount: b, edgeProbability: p, using: &generator))", "BipartiteGraph(_leftCount: b, graph: UndirectedAdjacencyList<Int>.randomBipartite(\n            leftCount: a, rightCount: b, edgeProbability: p, using: &generator))"),
 
     # Random trees.
-    Mutant("treecheck", RT, "n >= 1", "n >= 0"),
     Mutant("treesingle", RT, "        if n == 1 { return Tree(_vertexCount: 1, treeEnds: []) }", "", mode="stmt"),
     Mutant("treedraw", RT, "_below(n, &generator)", "_below(n - 1, &generator)"),
 
     # The stochastic block model.
-    Mutant("sbmsize", SB, "size >= 0", "true"),
     Mutant("sbmrows", SB, "probabilities.count == blocks && probabilities.allSatisfy { $0.count == blocks }", "probabilities.allSatisfy { $0.count == blocks }"),
     Mutant("sbmcolumns", SB, "probabilities.count == blocks && probabilities.allSatisfy { $0.count == blocks }", "probabilities.count == blocks"),
     Mutant("sbmprob", SB, '        for p in row { _checkProbability(p, "edge probability") }', "", mode="stmt"),
     Mutant("sbmsymmetric", SB, "probabilities[i][j] == probabilities[j][i]", "true"),
-    Mutant("sbmoverflow", SB, "starts[starts.count - 1] <= Int.max - size", "true"),
     Mutant("sbmblockpairs", SB, "(directed ? 0 : i)", "0"),
     Mutant("sbmblockpairsdirected", SB, "(directed ? 0 : i)", "i"),
-    Mutant("sbmzero", SB, "            guard p > 0 else { continue }", "", mode="stmt"),
     Mutant("sbmwithin", SB, "directed ? _orderedPairCount(a) : _unorderedPairCount(a)", "directed ? _unorderedPairCount(a) : _orderedPairCount(a)"),
-    Mutant("sbmbetweenoverflow", SB, '                precondition(_productFits(a, b), "edge count overflows Int")', "", mode="stmt"),
     Mutant("sbmbetween", SB, "                total = a * b", "                total = a * b - 1", mode="stmt"),
     Mutant("sbmfullfrom", SB, "(within && !directed ? x + 1 : 0)", "0"),
     Mutant("sbmfullself", SB, "!(within && x == y)", "true"),
     Mutant("sbmlp", SB, "_log(1 - p)", "_log(p)"),
     Mutant("sbmround", SB, "            guard lp != 0 else { continue }", "", mode="stmt"),
-    Mutant("sbmlogzero", SB, "                if u == 0 { break }", "", mode="stmt"),
     Mutant("sbmskip", SB, "(_log(u) / lp).rounded(.down)", "(_log(1 - u) / lp).rounded(.down)"),
     Mutant("sbmend", SB, "skip < Double(total - t)", "skip <= Double(total - t)"),
     Mutant("sbmadvance", SB, "                t += s", "", mode="stmt"),
@@ -321,7 +294,6 @@ MUTANTS = [
     Mutant("sbmcolumn", SB, "                    column += rest", "", mode="stmt"),
     Mutant("sbmpair", SB, "                    (x, y) = (row, column)", "                    (x, y) = (column, row)", mode="stmt"),
     Mutant("sbmcolumnnext", SB, "                    column += 1", "", mode="stmt"),
-    Mutant("sbmrowend", SB, "column >= a", "column > a"),
     Mutant("sbmdirectedrow", SB, "                    x = t / (a - 1)", "                    x = t / a", mode="stmt"),
     Mutant("sbmdirectedcolumn", SB, "r < x ? r : r + 1", "r <= x ? r : r + 1"),
     Mutant("sbmbetweenrow", SB, "                    x = t / b", "                    x = t % b", mode="stmt"),
@@ -331,9 +303,7 @@ MUTANTS = [
     Mutant("egrange", DS, "d < 0 || d >= p", "d < 0 || d > p"),
     Mutant("egnegative", DS, "d < 0 || d >= p", "d >= p"),
     Mutant("egparity", DS, "!sum.isMultiple(of: 2) || sum > n64 * (n64 - 1)", "sum > n64 * (n64 - 1)"),
-    Mutant("egbound", DS, "!sum.isMultiple(of: 2) || sum > n64 * (n64 - 1)", "!sum.isMultiple(of: 2)"),
     Mutant("egaccept", DS, "Int64(largest + smallest + 1)", "Int64(largest + smallest)"),
-    Mutant("egdurfee", DS, "        if d < k + 1 { return true }", "        if d < k { return true }", mode="stmt"),
     Mutant("egrun", DS, "d < k + run ? d - k : run", "run"),
     Mutant("egleading", DS, "            leading += Int64(taken) * Int64(d)", "            leading += Int64(taken) * Int64(d - 1)", mode="stmt"),
     Mutant("egbelow", DS, "                below += counts[k + v]", "", mode="stmt"),
@@ -345,9 +315,8 @@ MUTANTS = [
     Mutant("fcarangein", DS, "d < 0 || d >= n", "d < 0 || d > n", nth=0),
     Mutant("fcarangeout", DS, "d < 0 || d >= n", "d < 0 || d > n", nth=1),
     Mutant("fcasums", DS, "sumIn != sumOut", "false"),
-    Mutant("fcabyout", DS, "        let slot = offsets[n - 1 - a[v]]\n        offsets[n - 1 - a[v]] = slot + 1\n        order[slot] = v", "        let slot = offsets[n - 1 - a[v]]\n        offsets[n - 1 - a[v]] = slot + 1\n        order[n - 1 - slot] = v", mode="stmt"),
+    Mutant("fcabyout", DS, "        order[slot] = v", "        order[n - 1 - slot] = v", mode="stmt"),
     Mutant("fcacount", DS, "    for d in a { offsets[n - 1 - d + 1] += 1 }", "    for d in a { offsets[d + 1] += 1 }", mode="stmt"),
-    Mutant("nwsorder", NWS, "(side == 0 ? up : down) > u", "(side == 0 ? down : up) > u"),
     Mutant("fcaatleast", DS, "    for d in stride(from: n - 1, through: 0, by: -1) { atLeast[d] += atLeast[d + 1] }", "", mode="stmt"),
     Mutant("fcacoveredout", DS, "        covered -= prefixCounts[k - 1]", "", mode="stmt"),
     Mutant("fcacoveredin", DS, "b[v] >= k", "b[v] > k"),
@@ -357,7 +326,6 @@ MUTANTS = [
     # Havel–Hakimi on stacks, Kleitman–Wang on heaps.
     Mutant("hhgraphical", DS, 'precondition(isGraphical(degrees), "degreeSequence is not graphical")', "", mode="stmt"),
     Mutant("hhstackpush", DS, "        next[v] = head[d]\n        head[d] = v", "        if head[d] < 0 { head[d] = v }", mode="stmt", nth=0),
-    Mutant("hhlowered", DS, "if k > 1 { lowered.append((k - 1, target)) }", "if k > 0 { lowered.append((k - 1, target)) }", mode="stmt"),
     Mutant("hhorient", DS, "source < target ? DirectedEdge(from: source, to: target) : DirectedEdge(from: target, to: source)", "DirectedEdge(from: source, to: target)"),
     Mutant("keyorder", DS, "(a.negatedOut, a.negatedIn, a.vertex) < (b.negatedOut, b.negatedIn, b.vertex)", "(a.negatedIn, a.negatedOut, a.vertex) < (b.negatedIn, b.negatedOut, b.vertex)"),
     Mutant("keyvertex", DS, "(a.negatedOut, a.negatedIn, a.vertex) < (b.negatedOut, b.negatedIn, b.vertex)", "(a.negatedOut, a.negatedIn, -a.vertex) < (b.negatedOut, b.negatedIn, -b.vertex)"),
@@ -370,14 +338,11 @@ MUTANTS = [
     Mutant("kwdigraphical", DS, 'precondition(isDigraphical(inDegrees: inDegrees, outDegrees: outDegrees), "the degree sequences are not digraphical")', "", mode="stmt"),
 
     # The configuration models.
-    Mutant("stubnegative", CM, "d >= 0", "true"),
     Mutant("stubvertex", CM, "        v += 1", "        v += 2", mode="stmt"),
     Mutant("shufflebound", CM, "_below(i + 1, &g)", "_below(i, &g)"),
     Mutant("shuffleend", CM, "i >= 1", "i >= 2"),
-    Mutant("cmodd", CM, "stubs.count.isMultiple(of: 2)", "true"),
     Mutant("cmhalves", CM, "Array(stubs[half...])", "Array(stubs[..<half])"),
     Mutant("dcmorder", CM, "        _shuffle(&sources, &generator)\n        _shuffle(&targets, &generator)", "        _shuffle(&targets, &generator)\n        _shuffle(&sources, &generator)", mode="stmt"),
-    Mutant("dcmsums", CM, "sources.count == targets.count", "true"),
     Mutant("dcmcounts", CM, "outDegrees.count == n", "true"),
 
     # Chung–Lu by Miller–Hagberg.
@@ -389,8 +354,6 @@ MUTANTS = [
     Mutant("clratio", CL, "_uniform01(&g) < q / p", "_uniform01(&g) < q"),
     Mutant("clnext", CL, "                p = q", "", mode="stmt"),
     Mutant("clnegative", CL, "w >= 0 && w.isFinite", "w.isFinite"),
-    Mutant("clinfinite", CL, "w >= 0 && w.isFinite", "w >= 0"),
-    Mutant("clzero", CL, "    guard n > 0, largest > 0 else { return [] }", "    guard n > 0 else { return [] }", mode="stmt"),
     Mutant("clends", CL, "order[u]", "u"),
 
     # Holme–Kim.
@@ -431,7 +394,6 @@ MUTANTS = [
     Mutant("cwsunion", WS, "        parent[b] = a", "        parent[a] = a", mode="stmt"),
     Mutant("cwsfind", WS, "        while parent[b] != b {\n            parent[b] = parent[parent[b]]\n            b = parent[b]\n        }", "", mode="stmt"),
     Mutant("cwsvertex", WS, "n >= 1", "n >= 0"),
-    Mutant("cwstries", WS, "tries >= 0", "true"),
     Mutant("cwsupfront", WS, "    precondition(k >= 0 && k.isMultiple(of: 2), \"nearestNeighborCount \\(k) is not even\")\n    precondition(k <= n, \"nearestNeighborCount \\(k) > vertexCount \\(n)\")\n    _checkProbability(p, \"rewiringProbability\")", "", mode="stmt"),
 
     # Random k-out.
@@ -455,13 +417,11 @@ MUTANTS = [
     Mutant("sfbranch", SF, "r < alpha + beta", "r < beta"),
     Mutant("sfends", SF, "[0, 1, 2]", "[1, 2, 0]", nth=1),
     Mutant("sfsum", SF, "abs(alpha + beta + gamma - 1) < 1e-9", "true"),
-    Mutant("sfsmall", SF, "n >= 3", "n >= 2"),
     Mutant("sfdeltain", SF, "deltaIn >= 0 && deltaIn.isFinite", "deltaIn.isFinite"),
 
     # G(a, b, m).
     Mutant("bipmrange", RB, "m >= 0 && m <= total", "m >= 0 && m <= cross"),
     Mutant("bipmhalf", RB, "m <= total - m ? m : total - m", "m"),
-    Mutant("bipmside", RB, "r < cross ? r : r - cross", "r % cross"),
     Mutant("bipmright", RB, "DirectedEdge(from: u, to: a + v)", "DirectedEdge(from: u, to: a + b - 1 - v)"),
     Mutant("bipmswap", RB, "DirectedEdge(from: a + s % b, to: s / b)", "DirectedEdge(from: s / b, to: a + s % b)"),
     Mutant("bipmcomplement", RB, "        for v in a ..< a + b where !chosen.contains(u, v) { pairs.append(DirectedEdge(from: u, to: v)) }", "        for v in a ..< a + b { pairs.append(DirectedEdge(from: u, to: v)) }", mode="stmt"),

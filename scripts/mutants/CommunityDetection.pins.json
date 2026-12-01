@@ -1,0 +1,1537 @@
+{
+  "membershiptwice": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionPreconditionTests/directedQualityTwice()",
+      "CommunityDetectionPreconditionTests/modularity156()",
+      "CommunityDetectionPreconditionTests/qualityVertexTwice()",
+      "InfomapTests/traps()",
+      "LeidenPreconditionTests/pottsTwice()",
+      "MapEquationCatalogTests/codeLength261()"
+    ]
+  },
+  "membershipmissing": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenPreconditionTests/componentsMissing()"
+    ]
+  },
+  "loopsonce": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionReviewTests/thresholdAtTheGain()",
+      "LouvainEventsTests/chain()",
+      "LouvainEventsTests/property()",
+      "LouvainEventsTests/ring()"
+    ]
+  },
+  "emptygraph": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDegenerateGraphTests/modularity010()",
+      "CommunityDegenerateGraphTests/modularity016()",
+      "CommunityDetectionPropertyTests/modularity()",
+      "CommunityDetectionPropertyTests/modularityOptimizers()",
+      "CommunityDetectionPropertyTests/scaling()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix010()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix016()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix035()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow010()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow016()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow035()",
+      "LeidenPropertyTests/componentsWithin()"
+    ]
+  },
+  "emptyrows": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDegenerateGraphTests/asynchronousLabelPropagation014()",
+      "CommunityDegenerateGraphTests/asynchronousLabelPropagation020()",
+      "CommunityDegenerateGraphTests/greedy012()",
+      "CommunityDegenerateGraphTests/greedy018()",
+      "CommunityDegenerateGraphTests/labelPropagation013()",
+      "CommunityDegenerateGraphTests/labelPropagation019()",
+      "CommunityDegenerateGraphTests/louvain011()",
+      "CommunityDegenerateGraphTests/louvain017()",
+      "CommunityDegenerateGraphTests/modularity010()",
+      "CommunityDegenerateGraphTests/modularity016()",
+      "CommunityDetectionPropertyTests/modularity()",
+      "CommunityDetectionPropertyTests/modularityOptimizers()",
+      "CommunityDetectionPropertyTests/scaling()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList010()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList016()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList035()",
+      "CommunityMethodsCatalogTests/kernighanLin222()",
+      "CommunityMethodsCatalogTests/leadingEigenvector239()",
+      "CommunityMethodsCatalogTests/walktrap234()",
+      "CommunityWeightReadingTests/edgeless()",
+      "GirvanNewmanTests/girvanNewman176()",
+      "GreedyModularityTests/greedy173()",
+      "LeidenCatalogTests/leiden207()",
+      "LeidenCatalogTests/louvainLevels217()",
+      "LeidenPropertyTests/componentsWithin()",
+      "LouvainTests/louvain174()",
+      "OverlappingAndWalkCommunitiesTests/partitions()"
+    ]
+  },
+  "rowhalf": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDegenerateGraphTests/asynchronousLabelPropagation028()",
+      "CommunityDegenerateGraphTests/asynchronousLabelPropagation032()",
+      "CommunityDegenerateGraphTests/greedy026()",
+      "CommunityDegenerateGraphTests/greedy030()",
+      "CommunityDegenerateGraphTests/labelPropagation027()",
+      "CommunityDegenerateGraphTests/labelPropagation031()",
+      "CommunityDegenerateGraphTests/louvain025()",
+      "CommunityDegenerateGraphTests/louvain029()",
+      "CommunityDegenerateGraphTests/modularity023()",
+      "CommunityDegenerateGraphTests/modularity024()",
+      "CommunityDetectionConformanceTests/anyCollection()",
+      "CommunityDetectionConformanceTests/colliders()",
+      "CommunityDetectionConformanceTests/genericCode()",
+      "CommunityDetectionPropertyTests/modularity()",
+      "CommunityDetectionPropertyTests/modularityOptimizers()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList023()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList024()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList029()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList035()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList040()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList042()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList051()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList052()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList053()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList054()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList059()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList060()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList068()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList087()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList096()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList099()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList101()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList102()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList103()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList104()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList112()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList139()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList150()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList154()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList188()",
+      "CommunityDetectionReviewTests/thresholdAtTheGain()",
+      "CommunityMethodsCatalogTests/kernighanLin218()",
+      "CommunityMethodsCatalogTests/kernighanLin219()",
+      "CommunityMethodsCatalogTests/kernighanLin220()",
+      "CommunityMethodsCatalogTests/kernighanLin221()",
+      "CommunityMethodsCatalogTests/leadingEigenvector236()",
+      "CommunityMethodsCatalogTests/leadingEigenvector237()",
+      "CommunityMethodsCatalogTests/leadingEigenvector238()",
+      "CommunityMethodsCatalogTests/leadingEigenvector240()",
+      "CommunityMethodsCatalogTests/walktrap230()",
+      "CommunityMethodsCatalogTests/walktrap231()",
+      "CommunityMethodsCatalogTests/walktrap232()",
+      "CommunityMethodsCatalogTests/walktrap233()",
+      "CommunityWeightReadingTests/floatWeights()",
+      "CommunityWeightReadingTests/negativeZero()",
+      "GirvanNewmanTests/girvanNewman177()",
+      "GirvanNewmanTests/girvanNewman178()",
+      "GirvanNewmanTests/girvanNewman179()",
+      "GirvanNewmanTests/girvanNewman181()",
+      "GirvanNewmanTests/girvanNewman182()",
+      "GirvanNewmanTests/girvanNewman183()",
+      "GirvanNewmanTests/girvanNewman184()",
+      "GirvanNewmanTests/girvanNewman185()",
+      "GirvanNewmanTests/girvanNewman186()",
+      "GirvanNewmanTests/girvanNewman187()",
+      "GirvanNewmanTests/girvanNewman188()",
+      "GirvanNewmanTests/girvanNewman189()",
+      "GirvanNewmanTests/girvanNewman190()",
+      "GreedyModularityTests/greedy115()",
+      "GreedyModularityTests/greedy116()",
+      "GreedyModularityTests/greedy117()",
+      "GreedyModularityTests/greedy118()",
+      "GreedyModularityTests/greedy119()",
+      "GreedyModularityTests/greedy121()",
+      "GreedyModularityTests/greedy122()",
+      "GreedyModularityTests/greedy123()",
+      "GreedyModularityTests/greedy124()",
+      "GreedyModularityTests/greedy125()",
+      "GreedyModularityTests/greedy126()",
+      "GreedyModularityTests/greedy127()",
+      "GreedyModularityTests/greedy128()",
+      "GreedyModularityTests/greedy129()",
+      "GreedyModularityTests/greedy130()",
+      "LabelPropagationTests/asynchronousLabelPropagation143()",
+      "LabelPropagationTests/asynchronousLabelPropagation144()",
+      "LabelPropagationTests/asynchronousLabelPropagation145()",
+      "LabelPropagationTests/asynchronousLabelPropagation146()",
+      "LabelPropagationTests/asynchronousLabelPropagation147()",
+      "LabelPropagationTests/asynchronousLabelPropagation148()",
+      "LabelPropagationTests/asynchronousLabelPropagation149()",
+      "LabelPropagationTests/asynchronousLabelPropagation150()",
+      "LabelPropagationTests/asynchronousLabelPropagation151()",
+      "LabelPropagationTests/asynchronousLabelPropagation152()",
+      "LabelPropagationTests/asynchronousLabelPropagation153()",
+      "LabelPropagationTests/asynchronousLabelPropagation154()",
+      "LabelPropagationTests/labelPropagation133()",
+      "LabelPropagationTests/labelPropagation134()",
+      "LabelPropagationTests/labelPropagation135()",
+      "LabelPropagationTests/labelPropagation136()",
+      "LabelPropagationTests/labelPropagation138()",
+      "LabelPropagationTests/labelPropagation139()",
+      "LabelPropagationTests/labelPropagation140()",
+      "LabelPropagationTests/labelPropagation141()",
+      "LabelPropagationTests/labelPropagation142()",
+      "LeadingEigenvectorTests/indivisible()",
+      "LeadingEigenvectorTests/karate()",
+      "LeidenCatalogTests/leiden200()",
+      "LeidenCatalogTests/leiden201()",
+      "LeidenCatalogTests/leiden202()",
+      "LeidenCatalogTests/leiden203()",
+      "LeidenCatalogTests/leiden204()",
+      "LeidenCatalogTests/leiden205()",
+      "LeidenCatalogTests/leiden208()",
+      "LeidenCatalogTests/leiden209()",
+      "LeidenCatalogTests/louvainLevels213()",
+      "LeidenCatalogTests/louvainLevels214()",
+      "LeidenCatalogTests/louvainLevels215()",
+      "LeidenTests/karate()",
+      "LeidenTests/twoTriangles()",
+      "LouvainEventsTests/chain()",
+      "LouvainEventsTests/property()",
+      "LouvainTests/louvain083()",
+      "LouvainTests/louvain084()",
+      "LouvainTests/louvain085()",
+      "LouvainTests/louvain086()",
+      "LouvainTests/louvain087()",
+      "LouvainTests/louvain088()",
+      "LouvainTests/louvain091()",
+      "LouvainTests/louvain092()",
+      "LouvainTests/louvain093()",
+      "LouvainTests/louvain094()",
+      "LouvainTests/louvain095()",
+      "LouvainTests/louvain096()",
+      "LouvainTests/louvain097()",
+      "LouvainTests/louvain098()",
+      "LouvainTests/louvain099()",
+      "LouvainTests/louvain100()",
+      "LouvainTests/louvain101()",
+      "LouvainTests/louvain102()",
+      "LouvainTests/louvain103()",
+      "LouvainTests/louvain104()",
+      "LouvainTests/louvain105()",
+      "LouvainTests/louvain106()",
+      "LouvainTests/louvain107()",
+      "LouvainTests/louvain112()",
+      "LouvainTests/louvain113()",
+      "LouvainTests/louvain114()",
+      "ModularityTests/modularity035()",
+      "ModularityTests/modularity036()",
+      "ModularityTests/modularity038()",
+      "ModularityTests/modularity039()",
+      "ModularityTests/modularity040()",
+      "ModularityTests/modularity041()",
+      "ModularityTests/modularity042()",
+      "ModularityTests/modularity043()",
+      "ModularityTests/modularity044()",
+      "ModularityTests/modularity045()",
+      "ModularityTests/modularity046()",
+      "ModularityTests/modularity047()",
+      "ModularityTests/modularity048()",
+      "ModularityTests/modularity049()",
+      "ModularityTests/modularity050()",
+      "ModularityTests/modularity051()",
+      "ModularityTests/modularity052()",
+      "ModularityTests/modularity053()",
+      "ModularityTests/modularity054()",
+      "ModularityTests/modularity055()",
+      "ModularityTests/modularity056()",
+      "ModularityTests/modularity058()",
+      "ModularityTests/modularity059()",
+      "ModularityTests/modularity060()",
+      "ModularityTests/modularity061()",
+      "ModularityTests/modularity068()",
+      "OverlappingAndWalkCommunitiesTests/walktrap()",
+      "SpectralClusteringCatalogTests/spectralClustering241()",
+      "SpectralClusteringCatalogTests/spectralClustering242()",
+      "SpectralClusteringCatalogTests/spectralClustering243()",
+      "SpectralClusteringCatalogTests/spectralClustering244()",
+      "SpectralClusteringCatalogTests/spectralClustering245()",
+      "SpectralClusteringCatalogTests/spectralClustering246()"
+    ]
+  },
+  "rowresolution": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionPropertyTests/modularity()",
+      "CommunityDetectionPropertyTests/modularityOptimizers()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList042()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList051()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "GreedyModularityTests/greedy122()",
+      "GreedyModularityTests/greedy123()",
+      "GreedyModularityTests/greedy128()",
+      "LeidenCatalogTests/leiden204()",
+      "LeidenCatalogTests/leiden205()",
+      "LeidenCatalogTests/leiden206()",
+      "LouvainTests/louvain092()",
+      "LouvainTests/louvain093()",
+      "LouvainTests/louvain094()",
+      "ModularityTests/modularity044()",
+      "ModularityTests/modularity045()",
+      "ModularityTests/modularity046()"
+    ]
+  },
+  "resolution": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionPropertyTests/modularity()",
+      "CommunityDetectionPropertyTests/modularityOptimizers()",
+      "CommunityDetectionRepresentationTests/adjacencyList065()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix042()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix051()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix065()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow042()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow051()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow065()",
+      "LouvainEventsTests/property()",
+      "ModularityTests/modularity044()",
+      "ModularityTests/modularity045()",
+      "ModularityTests/modularity046()",
+      "ModularityTests/modularity066()"
+    ]
+  },
+  "directednorm": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDegenerateGraphTests/modularity023()",
+      "CommunityDegenerateGraphTests/modularity024()",
+      "CommunityDegenerateGraphTests/modularity034()",
+      "CommunityDetectionConformanceTests/anyCollection()",
+      "CommunityDetectionConformanceTests/genericCode()",
+      "CommunityDetectionPropertyTests/modularity()",
+      "CommunityDetectionPropertyTests/modularityOptimizers()",
+      "CommunityDetectionRepresentationTests/adjacencyList033()",
+      "CommunityDetectionRepresentationTests/adjacencyList063()",
+      "CommunityDetectionRepresentationTests/adjacencyList064()",
+      "CommunityDetectionRepresentationTests/adjacencyList065()",
+      "CommunityDetectionRepresentationTests/adjacencyList067()",
+      "CommunityDetectionRepresentationTests/adjacencyList109()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix029()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix033()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix035()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix040()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix042()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix051()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix052()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix053()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix054()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix059()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix063()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix064()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix065()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix067()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix087()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix101()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix102()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix103()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix104()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix109()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix112()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow029()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow033()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow035()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow040()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow042()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow051()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow052()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow053()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow054()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow059()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow063()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow064()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow065()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow067()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow087()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow101()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow102()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow103()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow104()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow109()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow112()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList042()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList060()",
+      "CommunityWeightReadingTests/representations()",
+      "GreedyModularityTests/greedy131()",
+      "GreedyModularityTests/greedy132()",
+      "GreedyModularityTests/greedyZeroGainArc()",
+      "LeidenCatalogTests/leiden210()",
+      "LeidenCatalogTests/louvainLevels216()",
+      "LeidenTests/directed()",
+      "LouvainEventsTests/property()",
+      "LouvainTests/louvain108()",
+      "LouvainTests/louvain109()",
+      "LouvainTests/louvain110()",
+      "LouvainTests/louvain111()",
+      "ModularityTests/modularity035()",
+      "ModularityTests/modularity036()",
+      "ModularityTests/modularity037()",
+      "ModularityTests/modularity038()",
+      "ModularityTests/modularity039()",
+      "ModularityTests/modularity040()",
+      "ModularityTests/modularity041()",
+      "ModularityTests/modularity042()",
+      "ModularityTests/modularity043()",
+      "ModularityTests/modularity045()",
+      "ModularityTests/modularity046()",
+      "ModularityTests/modularity047()",
+      "ModularityTests/modularity048()",
+      "ModularityTests/modularity049()",
+      "ModularityTests/modularity050()",
+      "ModularityTests/modularity051()",
+      "ModularityTests/modularity052()",
+      "ModularityTests/modularity053()",
+      "ModularityTests/modularity054()",
+      "ModularityTests/modularity055()",
+      "ModularityTests/modularity056()",
+      "ModularityTests/modularity057()",
+      "ModularityTests/modularity058()",
+      "ModularityTests/modularity059()",
+      "ModularityTests/modularity060()",
+      "ModularityTests/modularity061()",
+      "ModularityTests/modularity062()",
+      "ModularityTests/modularity063()",
+      "ModularityTests/modularity064()",
+      "ModularityTests/modularity065()",
+      "ModularityTests/modularity066()",
+      "ModularityTests/modularity067()",
+      "ModularityTests/modularity068()"
+    ]
+  },
+  "coveragecount": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionConformanceTests/anyCollection()",
+      "CommunityDetectionConformanceTests/genericCode()",
+      "CommunityDetectionConformanceTests/resultTypes()",
+      "CommunityDetectionPropertyTests/modularity()",
+      "CommunityDetectionPropertyTests/partitionQuality()",
+      "CommunityDetectionRepresentationTests/adjacencyList064()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix042()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix064()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow042()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow064()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList042()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList060()",
+      "PartitionQualityIntWidthTests/performancePastInt32()",
+      "PartitionQualityTests/quality069()",
+      "PartitionQualityTests/quality070()",
+      "PartitionQualityTests/quality071()",
+      "PartitionQualityTests/quality072()",
+      "PartitionQualityTests/quality073()",
+      "PartitionQualityTests/quality074()",
+      "PartitionQualityTests/quality075()",
+      "PartitionQualityTests/quality076()",
+      "PartitionQualityTests/quality077()",
+      "PartitionQualityTests/quality078()",
+      "PartitionQualityTests/quality079()",
+      "PartitionQualityTests/quality082()"
+    ]
+  },
+  "qualityloops": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionPropertyTests/partitionQuality()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList060()",
+      "PartitionQualityTests/quality078()",
+      "PartitionQualityTests/quality079()"
+    ]
+  },
+  "qualityrepeats": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionPropertyTests/partitionQuality()",
+      "PartitionQualityTests/quality076()",
+      "PartitionQualityTests/quality077()"
+    ]
+  },
+  "orderedpairs": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDegenerateGraphTests/quality021()",
+      "CommunityDegenerateGraphTests/quality022()",
+      "CommunityDetectionPropertyTests/partitionQuality()",
+      "CommunityDetectionRepresentationTests/adjacencyList063()",
+      "CommunityDetectionRepresentationTests/adjacencyList064()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix016()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix042()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix063()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix064()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow016()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow042()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow063()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow064()",
+      "PartitionQualityTests/quality069()",
+      "PartitionQualityTests/quality070()",
+      "PartitionQualityTests/quality073()",
+      "PartitionQualityTests/quality074()",
+      "PartitionQualityTests/quality075()",
+      "PartitionQualityTests/quality076()",
+      "PartitionQualityTests/quality077()",
+      "PartitionQualityTests/quality078()",
+      "PartitionQualityTests/quality079()",
+      "PartitionQualityTests/quality080()",
+      "PartitionQualityTests/quality081()",
+      "PartitionQualityTests/quality082()"
+    ]
+  },
+  "neighbormerge": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDegenerateGraphTests/louvain029()",
+      "CommunityDetectionConformanceTests/directedWithoutIndices()",
+      "CommunityDetectionPropertyTests/representationIndependence()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix029()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix101()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix102()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix103()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow029()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow101()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow102()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow103()",
+      "CommunityDetectionReviewTests/roundingDoesNotCycle()",
+      "LeidenDrawTests/case18()",
+      "LeidenPropertyTests/nodeOptimal()",
+      "LouvainEventsTests/property()",
+      "LouvainTests/louvain088()",
+      "LouvainTests/louvain091()",
+      "LouvainTests/louvain092()",
+      "LouvainTests/louvain093()",
+      "LouvainTests/louvain095()",
+      "LouvainTests/louvain096()",
+      "LouvainTests/louvain099()",
+      "LouvainTests/louvain101()",
+      "LouvainTests/louvain102()",
+      "LouvainTests/louvain103()",
+      "LouvainTests/louvain105()",
+      "LouvainTests/louvain106()",
+      "LouvainTests/louvain107()",
+      "LouvainTests/louvain110()"
+    ]
+  },
+  "greatestlabel": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionConformanceTests/collection()",
+      "CommunityDetectionConformanceTests/withoutIndices()",
+      "CommunityDetectionRepresentationTests/adjacencyList109()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix102()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix109()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow102()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow109()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList102()",
+      "CommunityDetectionReviewTests/matchesFullSweeps()",
+      "LouvainEventsTests/chain()",
+      "LouvainTests/louvain093()",
+      "LouvainTests/louvain102()",
+      "LouvainTests/louvain105()",
+      "LouvainTests/louvain106()",
+      "LouvainTests/louvain109()"
+    ]
+  },
+  "threshold": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionReviewTests/thresholdAtTheGain()",
+      "LouvainTests/louvain095()"
+    ]
+  },
+  "roundingties": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionReviewTests/roundingDoesNotCycle()"
+    ]
+  },
+  "remarkall": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionConformanceTests/withoutIndices()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionReviewTests/matchesFullSweeps()",
+      "LouvainTests/louvain092()",
+      "LouvainTests/louvain105()"
+    ]
+  },
+  "marknothing": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionReviewTests/matchesFullSweeps()"
+    ]
+  },
+  "shuffle": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionConformanceTests/genericCode()",
+      "CommunityDetectionConformanceTests/usingChangesOrder()",
+      "InfomapTests/seededDraws()",
+      "LeidenDrawTests/case10()",
+      "LeidenDrawTests/case11()",
+      "LeidenDrawTests/case15()",
+      "LeidenDrawTests/case3()",
+      "LeidenDrawTests/case5()",
+      "LeidenDrawTests/case6()"
+    ]
+  },
+  "lvgain": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LouvainEventsTests/property()"
+    ]
+  },
+  "lvemoved": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LouvainEventsTests/chain()",
+      "LouvainEventsTests/property()",
+      "LouvainEventsTests/ring()",
+      "LouvainEventsTests/trivial()"
+    ]
+  },
+  "lveorder": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LouvainEventsTests/property()",
+      "LouvainEventsTests/ring()"
+    ]
+  },
+  "greedytie": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionConformanceTests/directedWithoutIndices()",
+      "CommunityDetectionConformanceTests/withoutIndices()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix102()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow102()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList102()",
+      "GreedyModularityTests/greedy126()",
+      "GreedyModularityTests/greedy129()",
+      "GreedyModularityTests/greedy130()",
+      "GreedyModularityTests/greedy132()"
+    ]
+  },
+  "greedystop": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "GreedyModularityTests/greedyZeroGainArc()",
+      "GreedyModularityTests/greedyZeroGainBridge()"
+    ]
+  },
+  "greedystale": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionConformanceTests/deterministic()",
+      "CommunityDetectionConformanceTests/directedWithoutIndices()",
+      "CommunityDetectionConformanceTests/withoutIndices()",
+      "CommunityDetectionPropertyTests/modularityOptimizers()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix101()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix102()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow101()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow102()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList096()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList101()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList102()",
+      "GreedyModularityTests/greedy119()",
+      "GreedyModularityTests/greedy123()",
+      "GreedyModularityTests/greedy124()",
+      "GreedyModularityTests/greedy125()",
+      "GreedyModularityTests/greedy126()",
+      "GreedyModularityTests/greedy129()",
+      "GreedyModularityTests/greedy130()",
+      "GreedyModularityTests/greedy132()"
+    ]
+  },
+  "greedycommon": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionConformanceTests/deterministic()",
+      "CommunityDetectionConformanceTests/directedWithoutIndices()",
+      "CommunityDetectionConformanceTests/withoutIndices()",
+      "CommunityDetectionPropertyTests/modularityOptimizers()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "GreedyModularityTests/greedy119()",
+      "GreedyModularityTests/greedy120()",
+      "GreedyModularityTests/greedy121()",
+      "GreedyModularityTests/greedy122()",
+      "GreedyModularityTests/greedy123()",
+      "GreedyModularityTests/greedy127()",
+      "GreedyModularityTests/greedy129()",
+      "GreedyModularityTests/greedy130()",
+      "GreedyModularityTests/greedy132()"
+    ]
+  },
+  "greedyonlyv": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionConformanceTests/deterministic()",
+      "CommunityDetectionConformanceTests/directedWithoutIndices()",
+      "CommunityDetectionConformanceTests/withoutIndices()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix101()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix102()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow101()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow102()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList096()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList101()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList102()",
+      "GreedyModularityTests/greedy119()",
+      "GreedyModularityTests/greedy120()",
+      "GreedyModularityTests/greedy122()",
+      "GreedyModularityTests/greedy123()",
+      "GreedyModularityTests/greedy124()",
+      "GreedyModularityTests/greedy125()",
+      "GreedyModularityTests/greedy126()",
+      "GreedyModularityTests/greedy129()",
+      "GreedyModularityTests/greedy130()",
+      "GreedyModularityTests/greedy132()"
+    ]
+  },
+  "greedydegrees": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionConformanceTests/deterministic()",
+      "CommunityDetectionConformanceTests/directedWithoutIndices()",
+      "CommunityDetectionConformanceTests/withoutIndices()",
+      "CommunityDetectionPropertyTests/representationIndependence()",
+      "CommunityDetectionRepresentationTests/adjacencyMatrix055()",
+      "CommunityDetectionRepresentationTests/compressedSparseRow055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList054()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList087()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList096()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList102()",
+      "GreedyModularityTests/greedy117()",
+      "GreedyModularityTests/greedy118()",
+      "GreedyModularityTests/greedy119()",
+      "GreedyModularityTests/greedy120()",
+      "GreedyModularityTests/greedy121()",
+      "GreedyModularityTests/greedy122()",
+      "GreedyModularityTests/greedy123()",
+      "GreedyModularityTests/greedy124()",
+      "GreedyModularityTests/greedy126()",
+      "GreedyModularityTests/greedy129()",
+      "GreedyModularityTests/greedy130()",
+      "GreedyModularityTests/greedy132()"
+    ]
+  },
+  "selfvote": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionPropertyTests/labelPropagationStops()",
+      "LabelPropagationTests/asynchronousLabelPropagation151()",
+      "LabelPropagationTests/labelPropagation140()"
+    ]
+  },
+  "votesweight": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionPropertyTests/labelPropagationStops()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionReviewTests/zeroWeightPendant()",
+      "CommunityDetectionReviewTests/zeroWeightsDoNotVote()",
+      "LabelPropagationTests/asynchronousLabelPropagation147()",
+      "LabelPropagationTests/labelPropagation138()"
+    ]
+  },
+  "zerovote": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionReviewTests/zeroWeightPendant()",
+      "CommunityDetectionReviewTests/zeroWeightsDoNotVote()"
+    ]
+  },
+  "coloring": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionConformanceTests/withoutIndices()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList139()",
+      "LabelPropagationTests/labelPropagation136()",
+      "LabelPropagationTests/labelPropagation139()",
+      "LabelPropagationTests/labelPropagation142()"
+    ]
+  },
+  "greatest": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionConformanceTests/colliders()",
+      "CommunityDetectionConformanceTests/equatable()",
+      "CommunityDetectionConformanceTests/genericCode()",
+      "CommunityDetectionConformanceTests/withoutIndices()",
+      "CommunityDetectionPropertyTests/scaling()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList042()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList052()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList139()",
+      "LabelPropagationTests/asynchronousLabelPropagation143()",
+      "LabelPropagationTests/asynchronousLabelPropagation144()",
+      "LabelPropagationTests/asynchronousLabelPropagation146()",
+      "LabelPropagationTests/asynchronousLabelPropagation148()",
+      "LabelPropagationTests/asynchronousLabelPropagation152()"
+    ]
+  },
+  "gntie": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList042()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList087()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList188()",
+      "GirvanNewmanSequenceTests/unindexed()",
+      "GirvanNewmanTests/girvanNewman179()",
+      "GirvanNewmanTests/girvanNewman183()",
+      "GirvanNewmanTests/girvanNewman188()",
+      "GirvanNewmanTests/girvanNewman189()"
+    ]
+  },
+  "gnleast": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList042()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList052()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList053()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList087()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList096()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList188()",
+      "GirvanNewmanPropertyTests/levels()",
+      "GirvanNewmanSequenceTests/unindexed()",
+      "GirvanNewmanTests/girvanNewman178()",
+      "GirvanNewmanTests/girvanNewman179()",
+      "GirvanNewmanTests/girvanNewman181()",
+      "GirvanNewmanTests/girvanNewman182()",
+      "GirvanNewmanTests/girvanNewman183()",
+      "GirvanNewmanTests/girvanNewman184()",
+      "GirvanNewmanTests/girvanNewman185()",
+      "GirvanNewmanTests/girvanNewman186()",
+      "GirvanNewmanTests/girvanNewman187()",
+      "GirvanNewmanTests/girvanNewman188()",
+      "GirvanNewmanTests/girvanNewman189()"
+    ]
+  },
+  "gnzero": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList042()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "GirvanNewmanPropertyTests/levels()",
+      "GirvanNewmanTests/girvanNewman179()",
+      "GirvanNewmanTests/girvanNewman184()",
+      "GirvanNewmanTests/girvanNewman185()",
+      "GirvanNewmanTests/girvanNewman186()"
+    ]
+  },
+  "gnlabel": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList042()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList052()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList053()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList087()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList096()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList188()",
+      "GirvanNewmanPropertyTests/levels()",
+      "GirvanNewmanSequenceTests/karateLength()",
+      "GirvanNewmanSequenceTests/parallel()",
+      "GirvanNewmanSequenceTests/sequence()",
+      "GirvanNewmanSequenceTests/unindexed()",
+      "GirvanNewmanTests/girvanNewman178()",
+      "GirvanNewmanTests/girvanNewman179()",
+      "GirvanNewmanTests/girvanNewman180()",
+      "GirvanNewmanTests/girvanNewman181()",
+      "GirvanNewmanTests/girvanNewman182()",
+      "GirvanNewmanTests/girvanNewman183()",
+      "GirvanNewmanTests/girvanNewman184()",
+      "GirvanNewmanTests/girvanNewman185()",
+      "GirvanNewmanTests/girvanNewman186()",
+      "GirvanNewmanTests/girvanNewman187()",
+      "GirvanNewmanTests/girvanNewman188()",
+      "GirvanNewmanTests/girvanNewman189()",
+      "GirvanNewmanTests/girvanNewman190()",
+      "GirvanNewmanTests/girvanNewman191()"
+    ]
+  },
+  "gnbest": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList042()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList052()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList053()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList055()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList087()",
+      "CommunityDetectionRepresentationTests/undirectedAdjacencyList096()",
+      "GirvanNewmanPropertyTests/levels()",
+      "GirvanNewmanSequenceTests/parallel()",
+      "GirvanNewmanSequenceTests/unindexed()",
+      "GirvanNewmanTests/girvanNewman178()",
+      "GirvanNewmanTests/girvanNewman181()",
+      "GirvanNewmanTests/girvanNewman182()",
+      "GirvanNewmanTests/girvanNewman183()",
+      "GirvanNewmanTests/girvanNewman184()",
+      "GirvanNewmanTests/girvanNewman185()",
+      "GirvanNewmanTests/girvanNewman186()",
+      "GirvanNewmanTests/girvanNewman187()",
+      "GirvanNewmanTests/girvanNewman190()"
+    ]
+  },
+  "ckcommunitylookup": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "PartitionCheckedTests/community()",
+      "SpectralClusteringTests/lookups()"
+    ]
+  },
+  "ckcommunityvalue": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "PartitionCheckedTests/community()",
+      "SpectralClusteringTests/lookups()"
+    ]
+  },
+  "ckcommunitythrow": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "PartitionCheckedTests/community()",
+      "SpectralClusteringTests/lookups()"
+    ]
+  },
+  "ldemptychoice": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case1()",
+      "LeidenDrawTests/case2()",
+      "LeidenDrawTests/case3()",
+      "LeidenDrawTests/case4()",
+      "LeidenDrawTests/case6()",
+      "LeidenPropertyTests/nodeOptimal()"
+    ]
+  },
+  "ldrequeue": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case2()"
+    ]
+  },
+  "ldwellconnected": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case3()"
+    ]
+  },
+  "ldrefinedwell": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case3()"
+    ]
+  },
+  "ldnegativegain": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case5()"
+    ]
+  },
+  "ldexternal": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case4()",
+      "LeidenDrawTests/case6()"
+    ]
+  },
+  "ldnorefine": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case2()",
+      "LeidenDrawTests/case3()",
+      "LeidenDrawTests/case4()",
+      "LeidenTests/karate()"
+    ]
+  },
+  "ldnofallback": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case4()"
+    ]
+  },
+  "ldgammapotts": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenCatalogTests/leiden204()",
+      "LeidenCatalogTests/leiden205()",
+      "LeidenDrawTests/case17()",
+      "LeidenDrawTests/case21()",
+      "LeidenDrawTests/case23()",
+      "LeidenDrawTests/case25()",
+      "LeidenDrawTests/case31()",
+      "LeidenDrawTests/case8()",
+      "LeidenPropertyTests/nodeOptimal()",
+      "LeidenTests/cliques()",
+      "LeidenTests/degenerate()",
+      "LeidenTests/resolution()",
+      "LeidenTests/twoTriangles()"
+    ]
+  },
+  "ldgammamod": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenTests/checked()",
+      "HierarchicalLeidenTests/representations()",
+      "HierarchicalLeidenTests/ringDirected()",
+      "LeidenCatalogTests/leiden210()",
+      "LeidenDrawTests/case18()",
+      "LeidenDrawTests/case28()",
+      "LeidenDrawTests/case32()",
+      "LeidenDrawTests/case7()",
+      "LeidenPropertyTests/nodeOptimal()",
+      "LeidenTests/directed()",
+      "LeidenTests/representations()"
+    ]
+  },
+  "ldsizes": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenCatalogTests/leiden204()",
+      "LeidenCatalogTests/leiden205()",
+      "LeidenDrawTests/case13()",
+      "LeidenDrawTests/case15()",
+      "LeidenDrawTests/case16()",
+      "LeidenDrawTests/case17()",
+      "LeidenDrawTests/case2()",
+      "LeidenDrawTests/case21()",
+      "LeidenDrawTests/case23()",
+      "LeidenDrawTests/case25()",
+      "LeidenDrawTests/case3()",
+      "LeidenDrawTests/case30()",
+      "LeidenDrawTests/case31()",
+      "LeidenDrawTests/case8()",
+      "LeidenPropertyTests/nodeOptimal()",
+      "LeidenTests/cliques()",
+      "LeidenTests/directed()",
+      "LeidenTests/resolution()",
+      "LeidenTests/twoTriangles()"
+    ]
+  },
+  "ldpottsscale": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenCatalogTests/constantPottsModel196()",
+      "LeidenTests/constantPottsModelValues()"
+    ]
+  },
+  "ldpottsinside": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenCatalogTests/constantPottsModel192()",
+      "LeidenCatalogTests/constantPottsModel193()",
+      "LeidenCatalogTests/constantPottsModel196()",
+      "LeidenCatalogTests/constantPottsModel197()",
+      "LeidenTests/constantPottsModelValues()"
+    ]
+  },
+  "ldrandomness": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPreconditionTests/randomnessZero()",
+      "LeidenCatalogTests/leiden211()",
+      "LeidenPreconditionTests/randomnessNegative()",
+      "LeidenPreconditionTests/randomnessZero()"
+    ]
+  },
+  "lditerations": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPreconditionTests/iterationsZero()",
+      "LeidenCatalogTests/leiden212()",
+      "LeidenPreconditionTests/iterationsNegative()",
+      "LeidenPreconditionTests/iterationsZero()"
+    ]
+  },
+  "ldpick": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case3()"
+    ]
+  },
+  "hlcap": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPropertyTests/replay()"
+    ]
+  },
+  "hlnextcap": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPropertyTests/replay()"
+    ]
+  },
+  "hlnext": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPropertyTests/replay()"
+    ]
+  },
+  "hlparent": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPropertyTests/replay()",
+      "HierarchicalLeidenTests/equality()",
+      "HierarchicalLeidenTests/representations()",
+      "HierarchicalLeidenTests/ringDirected()",
+      "HierarchicalLeidenTests/ringOfCliques()",
+      "HierarchicalLeidenTests/weights()"
+    ]
+  },
+  "hlweights": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPropertyTests/replay()"
+    ]
+  },
+  "hlemptylevel": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPropertyTests/replay()",
+      "HierarchicalLeidenTests/degenerate()",
+      "HierarchicalLeidenTests/unsplittable()"
+    ]
+  },
+  "hlcheckcap": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPreconditionTests/capZero()"
+    ]
+  },
+  "hllevel": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPropertyTests/replay()",
+      "HierarchicalLeidenTests/ringOfCliques()"
+    ]
+  },
+  "hlleaves": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPropertyTests/replay()",
+      "HierarchicalLeidenTests/equality()",
+      "HierarchicalLeidenTests/representations()",
+      "HierarchicalLeidenTests/ringDirected()",
+      "HierarchicalLeidenTests/ringOfCliques()",
+      "HierarchicalLeidenTests/weights()"
+    ]
+  },
+  "hlcanonical": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPropertyTests/replay()",
+      "HierarchicalLeidenTests/checked()",
+      "HierarchicalLeidenTests/degenerate()",
+      "HierarchicalLeidenTests/equality()",
+      "HierarchicalLeidenTests/oneLevel()",
+      "HierarchicalLeidenTests/representations()",
+      "HierarchicalLeidenTests/ringDirected()",
+      "HierarchicalLeidenTests/ringOfCliques()",
+      "HierarchicalLeidenTests/unsplittable()",
+      "HierarchicalLeidenTests/weights()"
+    ]
+  },
+  "hllocal": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPropertyTests/replay()",
+      "HierarchicalLeidenTests/degenerate()",
+      "HierarchicalLeidenTests/equality()",
+      "HierarchicalLeidenTests/representations()",
+      "HierarchicalLeidenTests/ringDirected()",
+      "HierarchicalLeidenTests/ringOfCliques()",
+      "HierarchicalLeidenTests/unsplittable()",
+      "HierarchicalLeidenTests/weights()"
+    ]
+  },
+  "hlempty": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenPropertyTests/replay()",
+      "HierarchicalLeidenTests/degenerate()"
+    ]
+  },
+  "hlcheckedlookup": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "HierarchicalLeidenTests/checked()"
+    ]
+  },
+  "klstamp": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "KernighanLinTests/networkXTies()"
+    ]
+  },
+  "klstale": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/kernighanLin219()",
+      "KernighanLinTests/degenerate()",
+      "KernighanLinTests/karate()",
+      "KernighanLinTests/networkXTies()",
+      "KernighanLinTests/properties()"
+    ]
+  },
+  "klsign": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "KernighanLinTests/networkXTies()"
+    ]
+  },
+  "klprefix": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "KernighanLinTests/networkXTies()"
+    ]
+  },
+  "klstop": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/kernighanLin222()",
+      "KernighanLinTests/degenerate()",
+      "KernighanLinTests/networkXTies()"
+    ]
+  },
+  "klswap": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/kernighanLin218()",
+      "CommunityMethodsCatalogTests/kernighanLin219()",
+      "CommunityMethodsCatalogTests/kernighanLin220()",
+      "KernighanLinTests/degenerate()",
+      "KernighanLinTests/karate()",
+      "KernighanLinTests/networkXTies()",
+      "KernighanLinTests/properties()",
+      "KernighanLinTests/randomStart()",
+      "KernighanLinTests/twoTriangles()"
+    ]
+  },
+  "klinitial": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/kernighanLin218()",
+      "CommunityMethodsCatalogTests/kernighanLin219()",
+      "CommunityMethodsCatalogTests/kernighanLin220()",
+      "KernighanLinTests/degenerate()",
+      "KernighanLinTests/karate()",
+      "KernighanLinTests/networkXTies()",
+      "KernighanLinTests/twoTriangles()"
+    ]
+  },
+  "klmerge": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "KernighanLinTests/degenerate()",
+      "KernighanLinTests/properties()",
+      "LeadingEigenvectorTests/indivisible()"
+    ]
+  },
+  "klsides": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "KernighanLinTests/networkXTies()"
+    ]
+  },
+  "kcshared": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/kClique224()",
+      "CommunityMethodsCatalogTests/kClique227()",
+      "CommunityMethodsCatalogTests/kClique228()",
+      "OverlappingAndWalkCommunitiesTests/kClique()",
+      "OverlappingAndWalkCommunitiesTests/kCliqueKarate()",
+      "OverlappingAndWalkCommunitiesTests/kCliqueOracle()"
+    ]
+  },
+  "kcsize": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/kClique224()",
+      "CommunityMethodsCatalogTests/kClique225()",
+      "CommunityMethodsCatalogTests/kClique226()",
+      "CommunityMethodsCatalogTests/kClique227()",
+      "CommunityMethodsCatalogTests/kClique228()",
+      "OverlappingAndWalkCommunitiesTests/kClique()",
+      "OverlappingAndWalkCommunitiesTests/kCliqueKarate()",
+      "OverlappingAndWalkCommunitiesTests/kCliqueOracle()"
+    ]
+  },
+  "kcstamp": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/kClique224()",
+      "CommunityMethodsCatalogTests/kClique228()",
+      "OverlappingAndWalkCommunitiesTests/kClique()",
+      "OverlappingAndWalkCommunitiesTests/kCliqueKarate()",
+      "OverlappingAndWalkCommunitiesTests/kCliqueOracle()"
+    ]
+  },
+  "kcorder": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/kClique225()",
+      "OverlappingAndWalkCommunitiesTests/kCliqueKarate()"
+    ]
+  },
+  "flkeep": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case10()",
+      "LeidenDrawTests/case11()",
+      "LeidenDrawTests/case9()",
+      "OverlappingAndWalkCommunitiesTests/fluidByHand()"
+    ]
+  },
+  "fltie": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case10()"
+    ]
+  },
+  "fldensity": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case10()",
+      "LeidenDrawTests/case11()",
+      "OverlappingAndWalkCommunitiesTests/fluidByHand()"
+    ]
+  },
+  "flconnected": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "BisectionAndOverlapPreconditionTests/fluidDisconnected()"
+    ]
+  },
+  "flsweeps": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case10()",
+      "OverlappingAndWalkCommunitiesTests/fluid()",
+      "OverlappingAndWalkCommunitiesTests/fluidByHand()",
+      "OverlappingAndWalkCommunitiesTests/partitions()"
+    ]
+  },
+  "wtloop": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/walktrap231()",
+      "OverlappingAndWalkCommunitiesTests/walktrap()",
+      "OverlappingAndWalkCommunitiesTests/walktrapDetails()"
+    ]
+  },
+  "wtscale": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "OverlappingAndWalkCommunitiesTests/walktrapDetails()"
+    ]
+  },
+  "wtlance": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/walktrap231()",
+      "OverlappingAndWalkCommunitiesTests/walktrap()",
+      "OverlappingAndWalkCommunitiesTests/walktrapDetails()"
+    ]
+  },
+  "wtmean": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "OverlappingAndWalkCommunitiesTests/walktrapDetails()"
+    ]
+  },
+  "wtbest": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "OverlappingAndWalkCommunitiesTests/walktrapDetails()"
+    ]
+  },
+  "wtinside": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/walktrap230()",
+      "CommunityMethodsCatalogTests/walktrap231()",
+      "CommunityMethodsCatalogTests/walktrap232()",
+      "CommunityMethodsCatalogTests/walktrap233()",
+      "OverlappingAndWalkCommunitiesTests/walktrap()",
+      "OverlappingAndWalkCommunitiesTests/walktrapDetails()"
+    ]
+  },
+  "wtzero": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "OverlappingAndWalkCommunitiesTests/walktrapDetails()"
+    ]
+  },
+  "lediagonal": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/leadingEigenvector237()",
+      "LeadingEigenvectorTests/indivisible()",
+      "LeadingEigenvectorTests/karate()"
+    ]
+  },
+  "leloops": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeadingEigenvectorTests/indivisible()"
+    ]
+  },
+  "leempty": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/leadingEigenvector239()",
+      "LeadingEigenvectorTests/small()"
+    ]
+  },
+  "lerecurse": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "CommunityMethodsCatalogTests/leadingEigenvector237()",
+      "LeadingEigenvectorTests/budget()",
+      "LeadingEigenvectorTests/indivisible()",
+      "LeadingEigenvectorTests/karate()"
+    ]
+  },
+  "njwnormalize": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "SpectralClusteringCatalogTests/spectralClustering244()",
+      "SpectralClusteringTests/rowNormalization()",
+      "SpectralClusteringTests/seeding()"
+    ]
+  },
+  "kmnearest": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "SpectralClusteringCatalogTests/spectralClustering241()",
+      "SpectralClusteringCatalogTests/spectralClustering242()",
+      "SpectralClusteringCatalogTests/spectralClustering244()",
+      "SpectralClusteringCatalogTests/spectralClustering245()",
+      "SpectralClusteringCatalogTests/spectralClustering246()",
+      "SpectralClusteringPropertyTests/plantedCliques()",
+      "SpectralClusteringTests/barbell()",
+      "SpectralClusteringTests/components()",
+      "SpectralClusteringTests/lookups()",
+      "SpectralClusteringTests/plantedBlocks()",
+      "SpectralClusteringTests/rowNormalization()",
+      "SpectralClusteringTests/seeding()",
+      "SpectralClusteringTests/weights()"
+    ]
+  },
+  "kmmeans": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "SpectralClusteringPropertyTests/plantedCliques()",
+      "SpectralClusteringTests/seeding()"
+    ]
+  },
+  "kmbest": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "SpectralClusteringTests/rowNormalization()",
+      "SpectralClusteringTests/seeding()"
+    ]
+  },
+  "kmseed": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "SpectralClusteringTests/seeding()"
+    ]
+  },
+  "kmempty": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "KMeansTests/identicalPointsFillEveryCluster()"
+    ]
+  },
+  "kmruns": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "SpectralClusteringTests/rowNormalization()",
+      "SpectralClusteringTests/seeding()"
+    ]
+  },
+  "sctolerance": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "SpectralClusteringTrapTests/preconditions()"
+    ]
+  },
+  "scweights": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "SpectralClusteringTrapTests/preconditions()"
+    ]
+  },
+  "ldsplit": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "LeidenDrawTests/case7()"
+    ]
+  },
+  "implogp": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/againstFormula()",
+      "InfomapTests/cliques()",
+      "InfomapTests/degenerate()",
+      "InfomapTests/karate()",
+      "InfomapTests/twoTriangles()",
+      "MapEquationCatalogTests/codeLength249()",
+      "MapEquationCatalogTests/codeLength250()",
+      "MapEquationCatalogTests/codeLength251()",
+      "MapEquationCatalogTests/codeLength252()",
+      "MapEquationCatalogTests/codeLength253()",
+      "MapEquationCatalogTests/codeLength254()",
+      "MapEquationCatalogTests/codeLength256()",
+      "MapEquationCatalogTests/codeLength257()"
+    ]
+  },
+  "imloopflow": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/againstFormula()",
+      "InfomapTests/degenerate()",
+      "MapEquationCatalogTests/codeLength256()"
+    ]
+  },
+  "imscale": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/againstFormula()",
+      "InfomapTests/cliques()",
+      "InfomapTests/degenerate()",
+      "InfomapTests/karate()",
+      "InfomapTests/seededDraws()",
+      "InfomapTests/twoTriangles()",
+      "MapEquationCatalogTests/codeLength249()",
+      "MapEquationCatalogTests/codeLength250()",
+      "MapEquationCatalogTests/codeLength251()",
+      "MapEquationCatalogTests/codeLength252()",
+      "MapEquationCatalogTests/codeLength253()",
+      "MapEquationCatalogTests/codeLength254()",
+      "MapEquationCatalogTests/codeLength256()",
+      "MapEquationCatalogTests/codeLength257()"
+    ]
+  },
+  "imexitterm": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/againstFormula()",
+      "InfomapTests/karate()",
+      "InfomapTests/twoTriangles()",
+      "MapEquationCatalogTests/codeLength249()",
+      "MapEquationCatalogTests/codeLength251()",
+      "MapEquationCatalogTests/codeLength252()",
+      "MapEquationCatalogTests/codeLength253()",
+      "MapEquationCatalogTests/codeLength254()",
+      "MapEquationCatalogTests/codeLength257()"
+    ]
+  },
+  "imsourceexit": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/karate()",
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "imtargetexit": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/karate()",
+      "InfomapTests/pathTies()",
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "imapplyexit": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "imnoempty": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "imshuffle": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/pathTies()",
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "imonesweep": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "imnoaggregate": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "iminterlinks": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/karate()",
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "imtune": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "imcoarse": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "imsubloop": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "imparent": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/seededDraws()"
+    ]
+  },
+  "imbest": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/againstFormula()",
+      "InfomapTests/cliques()",
+      "InfomapTests/degenerate()",
+      "InfomapTests/karate()",
+      "InfomapTests/pathTies()",
+      "InfomapTests/representations()",
+      "InfomapTests/seededDraws()",
+      "InfomapTests/twoTriangles()"
+    ]
+  },
+  "imtrials": {
+    "//Tests/CommunityDetectionTests:CommunityDetectionTests": [
+      "InfomapTests/seededDraws()"
+    ]
+  }
+}

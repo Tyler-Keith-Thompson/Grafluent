@@ -1,0 +1,1235 @@
+{
+  "walkloops": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeConformanceTests/weightCallCounts()",
+      "SpanningTreeEventTests/kruskalMultigraph()"
+    ]
+  },
+  "rownan": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/kruskalPreconditions()",
+      "SpanningTreeReviewTests/nanEdgeNeverTakenTraps()"
+    ]
+  },
+  "walknan": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "BelowTheDenseThresholdTests/nanWithoutEdgeIndices()"
+    ]
+  },
+  "totalnan": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeConformanceTests/nanTotal()",
+      "WeightEdgeCaseTests/nanTotal()"
+    ]
+  },
+  "forestsum": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/boruvkaRounds()",
+      "AgreementTests/everyCaseEveryAlgorithm()",
+      "AgreementTests/igraphMultigraphs(seed:)",
+      "AgreementTests/randomDense(seed:)",
+      "AgreementTests/randomMultigraphs(k:)",
+      "BelowTheDenseThresholdTests/heapTotalOrder()",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "ForestTests/isolatedVertexLast()",
+      "ForestTests/jgraphtDisconnected()",
+      "ForestTests/petgraphDisjoint()",
+      "ForestTests/plantedPath(n:)",
+      "ForestTests/primRoots()",
+      "ForestTests/scipyGraph()",
+      "ForestTests/twoComponents()",
+      "HeapCanonicalPrimTests/betweenThresholds(seed:)",
+      "MaximumSpanningTreeTests/doubledMaximum()",
+      "MaximumSpanningTreeTests/heavierCopy()",
+      "MaximumSpanningTreeTests/iteratorFirstTree()",
+      "MaximumSpanningTreeTests/lemonMaximum()",
+      "MaximumSpanningTreeTests/negativeInfinityBridge()",
+      "MaximumSpanningTreeTests/negativeInfinityChord()",
+      "MaximumSpanningTreeTests/tieToEarlierPosition()",
+      "MaximumSpanningTreeTests/unsignedMaximum()",
+      "MaximumSpanningTreeTests/wikipedia()",
+      "RepresentationTests/digraphThroughUndirected()",
+      "RepresentationTests/parallelEdgesAndLoops()",
+      "RepresentationTests/stringVertices()",
+      "RepresentationTests/undirectedAdjacencyList()",
+      "RepresentationTests/withoutEdgeIndices()",
+      "RepresentationTests/withoutVertexIndices()",
+      "SpanningForestEnumerationTests/bruteForce(n:)",
+      "SpanningForestEnumerationTests/triangle()",
+      "SpanningTreeBasicsTests/boostKruskalDoc()",
+      "SpanningTreeBasicsTests/boostPrimDoc()",
+      "SpanningTreeBasicsTests/boostPrimExample()",
+      "SpanningTreeBasicsTests/igraphFrucht()",
+      "SpanningTreeBasicsTests/jgraphtConnected()",
+      "SpanningTreeBasicsTests/lemonConstantCost()",
+      "SpanningTreeBasicsTests/lemonNegativeCosts()",
+      "SpanningTreeBasicsTests/networkXAttributes()",
+      "SpanningTreeBasicsTests/oneEdge()",
+      "SpanningTreeBasicsTests/petgraphDocExample()",
+      "SpanningTreeBasicsTests/petgraphOrder10()",
+      "SpanningTreeBasicsTests/petgraphOrder15()",
+      "SpanningTreeBasicsTests/petgraphOrder20()",
+      "SpanningTreeBasicsTests/petgraphOrder9()",
+      "SpanningTreeBasicsTests/petgraphPrim()",
+      "SpanningTreeBasicsTests/sorensenJanssens()",
+      "SpanningTreeBasicsTests/wikipedia()",
+      "SpanningTreeConformanceTests/conformances()",
+      "SpanningTreeConformanceTests/digraphThroughUndirected()",
+      "SpanningTreeConformanceTests/existentials()",
+      "SpanningTreeConformanceTests/nanTotal()",
+      "SpanningTreeConformanceTests/noVertexHashing()",
+      "SpanningTreeConformanceTests/overflow()",
+      "SpanningTreeConformanceTests/valueSemantics()",
+      "SpanningTreeEventTests/kruskalProperty()",
+      "SpanningTreePropertyTests/bruteForce(seed:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/defaultTotalOrder()",
+      "SpanningTreeReviewTests/densePathDoubleTotal()",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeShrinkingPropertyTests/lawsWithShrinking()",
+      "SpanningTreeStressTests/completeGraph()",
+      "SpanningTreeStressTests/equalWeights()",
+      "SpanningTreeStressTests/grid()",
+      "SpanningTreeStressTests/insideATask()",
+      "SpanningTreeStressTests/longPath()",
+      "SpanningTreeStressTests/realWorld(fixture:)",
+      "SpanningTreeStressTests/star()",
+      "SteinerTreePropertyTests/exactCases()",
+      "TiesAndMultigraphTests/boostKruskalExample()",
+      "TiesAndMultigraphTests/doubledMultigraph()",
+      "TiesAndMultigraphTests/equalParallelCopies()",
+      "TiesAndMultigraphTests/equalTriangle()",
+      "TiesAndMultigraphTests/lightSelfLoops()",
+      "TiesAndMultigraphTests/networkXKeyData()",
+      "TiesAndMultigraphTests/networkXWeightAttribute()",
+      "TiesAndMultigraphTests/parallelPair()",
+      "TiesAndMultigraphTests/positionsNotNames()",
+      "TiesAndMultigraphTests/uniformK4()",
+      "WeightEdgeCaseTests/infiniteBridge()",
+      "WeightEdgeCaseTests/infiniteChord()",
+      "WeightEdgeCaseTests/nanFilteredOut()",
+      "WeightEdgeCaseTests/nanParallelCopyFiltered()",
+      "WeightEdgeCaseTests/nanSelfLoop()",
+      "WeightEdgeCaseTests/nanTotal()",
+      "WeightEdgeCaseTests/negativeInfinity()",
+      "WeightEdgeCaseTests/negativeWeights()",
+      "WeightEdgeCaseTests/networkXNegative()",
+      "WeightEdgeCaseTests/otherWeightTypes()",
+      "WeightEdgeCaseTests/overflowTraps()",
+      "WeightEdgeCaseTests/sumAtTheLimit()",
+      "WeightEdgeCaseTests/unsignedWeights()",
+      "WeightEdgeCaseTests/weightCalls()"
+    ]
+  },
+  "walkids": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "RepresentationTests/stringVertices()",
+      "RepresentationTests/withoutVertexIndices()",
+      "SpanningTreeConformanceTests/existentials()",
+      "SpanningTreeConformanceTests/weightCallCounts()",
+      "SpanningTreeEventTests/kruskalMultigraph()",
+      "SpanningTreeEventTests/kruskalWiki()",
+      "SpanningTreeEventTests/primProperty()",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()"
+    ]
+  },
+  "kruskaltie": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/everyCaseEveryAlgorithm()",
+      "AgreementTests/randomMultigraphs(k:)",
+      "BelowTheDenseThresholdTests/heapTotalOrder()",
+      "BelowTheDenseThresholdTests/matrixBetweenThresholds()",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "ForestTests/isolatedVertexLast()",
+      "ForestTests/jgraphtDisconnected()",
+      "ForestTests/petgraphDisjoint()",
+      "ForestTests/plantedPath(n:)",
+      "ForestTests/scipyGraph()",
+      "HeapCanonicalPrimTests/betweenThresholds(seed:)",
+      "MaximumSpanningTreeTests/maximumIsNegatedMinimum(k:)",
+      "RepresentationTests/parallelEdgesAndLoops()",
+      "RepresentationTests/stringVertices()",
+      "RepresentationTests/undirectedAdjacencyList()",
+      "RepresentationTests/withoutEdgeIndices()",
+      "RepresentationTests/withoutVertexIndices()",
+      "SpanningForestEnumerationTests/bruteForce(n:)",
+      "SpanningTreeBasicsTests/boostKruskalDoc()",
+      "SpanningTreeBasicsTests/boostPrimDoc()",
+      "SpanningTreeBasicsTests/boostPrimExample()",
+      "SpanningTreeBasicsTests/igraphFrucht()",
+      "SpanningTreeBasicsTests/jgraphtConnected()",
+      "SpanningTreeBasicsTests/lemonConstantCost()",
+      "SpanningTreeBasicsTests/networkXAttributes()",
+      "SpanningTreeBasicsTests/petgraphDocExample()",
+      "SpanningTreeBasicsTests/petgraphPrim()",
+      "SpanningTreeBasicsTests/sorensenJanssens()",
+      "SpanningTreeBasicsTests/wikipedia()",
+      "SpanningTreeConformanceTests/noVertexHashing()",
+      "SpanningTreeEventTests/kruskalProperty()",
+      "SpanningTreeEventTests/kruskalWiki()",
+      "SpanningTreePropertyTests/edgeOrder(n:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeReviewTests/nanEdgeIsNeverTaken()",
+      "SpanningTreeShrinkingPropertyTests/lawsWithShrinking()",
+      "SpanningTreeStressTests/equalWeights()",
+      "SpanningTreeStressTests/grid()",
+      "SpanningTreeStressTests/longPath()",
+      "SpanningTreeStressTests/realWorld(fixture:)",
+      "TiesAndMultigraphTests/boostKruskalExample()",
+      "TiesAndMultigraphTests/doubledMultigraph()",
+      "TiesAndMultigraphTests/equalParallelCopies()",
+      "TiesAndMultigraphTests/equalTriangle()",
+      "TiesAndMultigraphTests/networkXKeyData()",
+      "TiesAndMultigraphTests/networkXWeightAttribute()",
+      "TiesAndMultigraphTests/positionsNotNames()",
+      "TiesAndMultigraphTests/uniformK4()",
+      "TiesAndMultigraphTests/zeroWeights()",
+      "WeightEdgeCaseTests/nanFilteredOut()",
+      "WeightEdgeCaseTests/otherWeightTypes()"
+    ]
+  },
+  "kruskalorder": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/everyCaseEveryAlgorithm()",
+      "AgreementTests/randomMultigraphs(k:)",
+      "BelowTheDenseThresholdTests/heapTotalOrder()",
+      "BelowTheDenseThresholdTests/matrixBetweenThresholds()",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "ForestTests/isolatedVertexLast()",
+      "ForestTests/jgraphtDisconnected()",
+      "ForestTests/petgraphDisjoint()",
+      "ForestTests/plantedPath(n:)",
+      "ForestTests/scipyGraph()",
+      "HeapCanonicalPrimTests/betweenThresholds(seed:)",
+      "MaximumSpanningTreeTests/maximumIsNegatedMinimum(k:)",
+      "RepresentationTests/parallelEdgesAndLoops()",
+      "RepresentationTests/stringVertices()",
+      "RepresentationTests/undirectedAdjacencyList()",
+      "RepresentationTests/withoutEdgeIndices()",
+      "RepresentationTests/withoutVertexIndices()",
+      "SpanningForestEnumerationTests/bruteForce(n:)",
+      "SpanningTreeBasicsTests/boostKruskalDoc()",
+      "SpanningTreeBasicsTests/boostPrimDoc()",
+      "SpanningTreeBasicsTests/boostPrimExample()",
+      "SpanningTreeBasicsTests/igraphFrucht()",
+      "SpanningTreeBasicsTests/jgraphtConnected()",
+      "SpanningTreeBasicsTests/lemonConstantCost()",
+      "SpanningTreeBasicsTests/networkXAttributes()",
+      "SpanningTreeBasicsTests/petgraphDocExample()",
+      "SpanningTreeBasicsTests/petgraphPrim()",
+      "SpanningTreeBasicsTests/sorensenJanssens()",
+      "SpanningTreeBasicsTests/wikipedia()",
+      "SpanningTreeConformanceTests/noVertexHashing()",
+      "SpanningTreeEventTests/kruskalProperty()",
+      "SpanningTreeEventTests/kruskalWiki()",
+      "SpanningTreePropertyTests/edgeOrder(n:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeReviewTests/nanEdgeIsNeverTaken()",
+      "SpanningTreeShrinkingPropertyTests/lawsWithShrinking()",
+      "SpanningTreeStressTests/equalWeights()",
+      "SpanningTreeStressTests/grid()",
+      "SpanningTreeStressTests/longPath()",
+      "SpanningTreeStressTests/realWorld(fixture:)",
+      "TiesAndMultigraphTests/boostKruskalExample()",
+      "TiesAndMultigraphTests/doubledMultigraph()",
+      "TiesAndMultigraphTests/equalParallelCopies()",
+      "TiesAndMultigraphTests/equalTriangle()",
+      "TiesAndMultigraphTests/networkXKeyData()",
+      "TiesAndMultigraphTests/networkXWeightAttribute()",
+      "TiesAndMultigraphTests/positionsNotNames()",
+      "TiesAndMultigraphTests/uniformK4()",
+      "TiesAndMultigraphTests/zeroWeights()",
+      "WeightEdgeCaseTests/nanFilteredOut()",
+      "WeightEdgeCaseTests/otherWeightTypes()"
+    ]
+  },
+  "maximumtie": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/randomMultigraphs(k:)",
+      "MaximumSpanningTreeTests/doubledMaximum()",
+      "MaximumSpanningTreeTests/iteratorFirstTree()",
+      "MaximumSpanningTreeTests/maximumIsNegatedMinimum(k:)",
+      "MaximumSpanningTreeTests/tieToEarlierPosition()",
+      "MaximumSpanningTreeTests/unsignedMaximum()",
+      "MaximumSpanningTreeTests/wikipedia()",
+      "RepresentationTests/undirectedAdjacencyList()",
+      "RepresentationTests/withoutEdgeIndices()",
+      "RepresentationTests/withoutVertexIndices()",
+      "SpanningTreeBasicsTests/igraphFrucht()",
+      "SpanningTreePropertyTests/edgeOrder(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreeStressTests/equalWeights()",
+      "TiesAndMultigraphTests/doubledMultigraph()",
+      "TiesAndMultigraphTests/equalParallelCopies()",
+      "TiesAndMultigraphTests/networkXWeightAttribute()",
+      "TiesAndMultigraphTests/positionsNotNames()",
+      "WeightEdgeCaseTests/otherWeightTypes()"
+    ]
+  },
+  "unweightedskip": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/igraphMultigraphs(seed:)",
+      "ForestTests/twoComponents()",
+      "RepresentationTests/undirectedAdjacencyList()",
+      "RepresentationTests/withoutEdgeIndices()",
+      "RepresentationTests/withoutVertexIndices()",
+      "SpanningTreeBasicsTests/lemonConstantCost()",
+      "SpanningTreeConformanceTests/existentials()",
+      "SpanningTreeConformanceTests/valueSemantics()",
+      "SpanningTreePropertyTests/forestLaws(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeStressTests/equalWeights()",
+      "SpanningTreeStressTests/longPath()",
+      "SpanningTreeStressTests/realWorld(fixture:)",
+      "TiesAndMultigraphTests/equalTriangle()",
+      "TiesAndMultigraphTests/lightSelfLoops()",
+      "TiesAndMultigraphTests/uniformK4()",
+      "TiesAndMultigraphTests/zeroWeights()"
+    ]
+  },
+  "unweightedstop": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/igraphMultigraphs(seed:)",
+      "RepresentationTests/undirectedAdjacencyList()",
+      "RepresentationTests/withoutEdgeIndices()",
+      "RepresentationTests/withoutVertexIndices()",
+      "SpanningTreeBasicsTests/lemonConstantCost()",
+      "SpanningTreeBasicsTests/oneEdge()",
+      "SpanningTreeConformanceTests/digraphThroughUndirected()",
+      "SpanningTreeConformanceTests/existentials()",
+      "SpanningTreeConformanceTests/noVertexHashing()",
+      "SpanningTreeConformanceTests/valueSemantics()",
+      "SpanningTreePropertyTests/forestLaws(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeStressTests/longPath()",
+      "TiesAndMultigraphTests/equalParallelCopies()",
+      "TiesAndMultigraphTests/equalTriangle()",
+      "TiesAndMultigraphTests/lightSelfLoops()",
+      "TiesAndMultigraphTests/uniformK4()",
+      "TiesAndMultigraphTests/zeroWeights()"
+    ]
+  },
+  "earlyexit": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/boruvkaRounds()",
+      "AgreementTests/everyCaseEveryAlgorithm()",
+      "AgreementTests/igraphMultigraphs(seed:)",
+      "AgreementTests/randomDense(seed:)",
+      "AgreementTests/randomMultigraphs(k:)",
+      "BelowTheDenseThresholdTests/heapTotalOrder()",
+      "BelowTheDenseThresholdTests/matrixBetweenThresholds()",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "ForestTests/plantedPath(n:)",
+      "HeapCanonicalPrimTests/betweenThresholds(seed:)",
+      "MaximumSpanningTreeTests/doubledMaximum()",
+      "MaximumSpanningTreeTests/heavierCopy()",
+      "MaximumSpanningTreeTests/iteratorFirstTree()",
+      "MaximumSpanningTreeTests/lemonMaximum()",
+      "MaximumSpanningTreeTests/negativeInfinityBridge()",
+      "MaximumSpanningTreeTests/negativeInfinityChord()",
+      "MaximumSpanningTreeTests/unsignedMaximum()",
+      "MaximumSpanningTreeTests/wikipedia()",
+      "RepresentationTests/digraphThroughUndirected()",
+      "RepresentationTests/parallelEdgesAndLoops()",
+      "RepresentationTests/stringVertices()",
+      "RepresentationTests/undirectedAdjacencyList()",
+      "RepresentationTests/withoutEdgeIndices()",
+      "RepresentationTests/withoutVertexIndices()",
+      "SpanningForestConversionTests/everyAlgorithm()",
+      "SpanningForestConversionTests/wrongGraph()",
+      "SpanningForestEnumerationTests/bruteForce(n:)",
+      "SpanningForestEnumerationTests/triangle()",
+      "SpanningTreeBasicsTests/boostKruskalDoc()",
+      "SpanningTreeBasicsTests/boostPrimDoc()",
+      "SpanningTreeBasicsTests/boostPrimExample()",
+      "SpanningTreeBasicsTests/igraphFrucht()",
+      "SpanningTreeBasicsTests/jgraphtConnected()",
+      "SpanningTreeBasicsTests/lemonConstantCost()",
+      "SpanningTreeBasicsTests/lemonNegativeCosts()",
+      "SpanningTreeBasicsTests/networkXAttributes()",
+      "SpanningTreeBasicsTests/oneEdge()",
+      "SpanningTreeBasicsTests/petgraphDocExample()",
+      "SpanningTreeBasicsTests/petgraphOrder10()",
+      "SpanningTreeBasicsTests/petgraphOrder15()",
+      "SpanningTreeBasicsTests/petgraphOrder20()",
+      "SpanningTreeBasicsTests/petgraphOrder9()",
+      "SpanningTreeBasicsTests/petgraphPrim()",
+      "SpanningTreeBasicsTests/sorensenJanssens()",
+      "SpanningTreeBasicsTests/wikipedia()",
+      "SpanningTreeConformanceTests/conformances()",
+      "SpanningTreeConformanceTests/digraphThroughUndirected()",
+      "SpanningTreeConformanceTests/existentials()",
+      "SpanningTreeConformanceTests/nanTotal()",
+      "SpanningTreeConformanceTests/noVertexHashing()",
+      "SpanningTreeConformanceTests/overflow()",
+      "SpanningTreeConformanceTests/valueSemantics()",
+      "SpanningTreeEventTests/kruskalProperty()",
+      "SpanningTreeEventTests/kruskalWiki()",
+      "SpanningTreePropertyTests/bruteForce(seed:)",
+      "SpanningTreePropertyTests/forestLaws(n:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/optimality(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/defaultTotalOrder()",
+      "SpanningTreeReviewTests/densePathDoubleTotal()",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeReviewTests/nanEdgeIsNeverTaken()",
+      "SpanningTreeShrinkingPropertyTests/lawsWithShrinking()",
+      "SpanningTreeStressTests/completeGraph()",
+      "SpanningTreeStressTests/grid()",
+      "SpanningTreeStressTests/insideATask()",
+      "SpanningTreeStressTests/longPath()",
+      "SpanningTreeStressTests/star()",
+      "SteinerTreePropertyTests/exactCases()",
+      "TiesAndMultigraphTests/boostKruskalExample()",
+      "TiesAndMultigraphTests/doubledMultigraph()",
+      "TiesAndMultigraphTests/equalParallelCopies()",
+      "TiesAndMultigraphTests/equalTriangle()",
+      "TiesAndMultigraphTests/lightSelfLoops()",
+      "TiesAndMultigraphTests/networkXKeyData()",
+      "TiesAndMultigraphTests/parallelPair()",
+      "TiesAndMultigraphTests/positionsNotNames()",
+      "TiesAndMultigraphTests/uniformK4()",
+      "TiesAndMultigraphTests/zeroWeights()",
+      "WeightEdgeCaseTests/infiniteBridge()",
+      "WeightEdgeCaseTests/infiniteChord()",
+      "WeightEdgeCaseTests/nanParallelCopyFiltered()",
+      "WeightEdgeCaseTests/nanSelfLoop()",
+      "WeightEdgeCaseTests/nanTotal()",
+      "WeightEdgeCaseTests/negativeInfinity()",
+      "WeightEdgeCaseTests/negativeWeights()",
+      "WeightEdgeCaseTests/networkXNegative()",
+      "WeightEdgeCaseTests/otherWeightTypes()",
+      "WeightEdgeCaseTests/overflowTraps()",
+      "WeightEdgeCaseTests/sumAtTheLimit()",
+      "WeightEdgeCaseTests/unsignedWeights()",
+      "WeightEdgeCaseTests/weightCalls()"
+    ]
+  },
+  "primbest": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/boruvkaRounds()",
+      "AgreementTests/everyCaseEveryAlgorithm()",
+      "AgreementTests/igraphMultigraphs(seed:)",
+      "AgreementTests/primRootIndependence()",
+      "AgreementTests/randomDense(seed:)",
+      "AgreementTests/randomMultigraphs(k:)",
+      "BelowTheDenseThresholdTests/heapTotalOrder()",
+      "ForestTests/isolatedVertexLast()",
+      "ForestTests/jgraphtDisconnected()",
+      "ForestTests/petgraphDisjoint()",
+      "ForestTests/plantedPath(n:)",
+      "ForestTests/primRoots()",
+      "ForestTests/twoComponents()",
+      "HeapCanonicalPrimTests/betweenThresholds(seed:)",
+      "RepresentationTests/parallelEdgesAndLoops()",
+      "RepresentationTests/stringVertices()",
+      "RepresentationTests/undirectedAdjacencyList()",
+      "RepresentationTests/withoutEdgeIndices()",
+      "RepresentationTests/withoutVertexIndices()",
+      "SpanningTreeBasicsTests/boostKruskalDoc()",
+      "SpanningTreeBasicsTests/boostPrimDoc()",
+      "SpanningTreeBasicsTests/boostPrimExample()",
+      "SpanningTreeBasicsTests/igraphFrucht()",
+      "SpanningTreeBasicsTests/jgraphtConnected()",
+      "SpanningTreeBasicsTests/lemonConstantCost()",
+      "SpanningTreeBasicsTests/lemonNegativeCosts()",
+      "SpanningTreeBasicsTests/networkXAttributes()",
+      "SpanningTreeBasicsTests/oneEdge()",
+      "SpanningTreeBasicsTests/petgraphDocExample()",
+      "SpanningTreeBasicsTests/petgraphOrder10()",
+      "SpanningTreeBasicsTests/petgraphOrder15()",
+      "SpanningTreeBasicsTests/petgraphOrder20()",
+      "SpanningTreeBasicsTests/petgraphOrder9()",
+      "SpanningTreeBasicsTests/petgraphPrim()",
+      "SpanningTreeBasicsTests/sorensenJanssens()",
+      "SpanningTreeBasicsTests/wikipedia()",
+      "SpanningTreeConformanceTests/conformances()",
+      "SpanningTreeConformanceTests/existentials()",
+      "SpanningTreeConformanceTests/nanTotal()",
+      "SpanningTreeConformanceTests/noVertexHashing()",
+      "SpanningTreeConformanceTests/overflow()",
+      "SpanningTreeConformanceTests/valueSemantics()",
+      "SpanningTreeEventTests/primProperty()",
+      "SpanningTreePropertyTests/bruteForce(seed:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeReviewTests/primFromRootOrder()",
+      "SpanningTreeShrinkingPropertyTests/lawsWithShrinking()",
+      "SpanningTreeStressTests/completeGraph()",
+      "SpanningTreeStressTests/grid()",
+      "SpanningTreeStressTests/insideATask()",
+      "SpanningTreeStressTests/longPath()",
+      "SpanningTreeStressTests/realWorld(fixture:)",
+      "SpanningTreeStressTests/star()",
+      "TiesAndMultigraphTests/boostKruskalExample()",
+      "TiesAndMultigraphTests/doubledMultigraph()",
+      "TiesAndMultigraphTests/equalParallelCopies()",
+      "TiesAndMultigraphTests/equalTriangle()",
+      "TiesAndMultigraphTests/lightSelfLoops()",
+      "TiesAndMultigraphTests/networkXKeyData()",
+      "TiesAndMultigraphTests/networkXWeightAttribute()",
+      "TiesAndMultigraphTests/parallelPair()",
+      "TiesAndMultigraphTests/positionsNotNames()",
+      "TiesAndMultigraphTests/uniformK4()",
+      "WeightEdgeCaseTests/infiniteBridge()",
+      "WeightEdgeCaseTests/infiniteChord()",
+      "WeightEdgeCaseTests/nanFilteredOut()",
+      "WeightEdgeCaseTests/nanSelfLoop()",
+      "WeightEdgeCaseTests/nanTotal()",
+      "WeightEdgeCaseTests/negativeInfinity()",
+      "WeightEdgeCaseTests/negativeWeights()",
+      "WeightEdgeCaseTests/networkXNegative()",
+      "WeightEdgeCaseTests/otherWeightTypes()",
+      "WeightEdgeCaseTests/overflowTraps()",
+      "WeightEdgeCaseTests/sumAtTheLimit()",
+      "WeightEdgeCaseTests/unsignedWeights()",
+      "WeightEdgeCaseTests/weightCalls()"
+    ]
+  },
+  "primnan": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeReviewTests/nanEdgeNeverTakenTraps()"
+    ]
+  },
+  "canonicalkey": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "BelowTheDenseThresholdTests/matrixBetweenThresholds()",
+      "HeapCanonicalPrimTests/betweenThresholds(seed:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()"
+    ]
+  },
+  "canonicalrank": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "BelowTheDenseThresholdTests/matrixBetweenThresholds()",
+      "HeapCanonicalPrimTests/betweenThresholds(seed:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeStressTests/realWorld(fixture:)"
+    ]
+  },
+  "primindexedranks": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "BelowTheDenseThresholdTests/matrixBetweenThresholds()"
+    ]
+  },
+  "primwalkranks": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeReviewTests/densePathOnEveryConformer()"
+    ]
+  },
+  "boruvkatie": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/everyCaseEveryAlgorithm()",
+      "AgreementTests/randomMultigraphs(k:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreeShrinkingPropertyTests/lawsWithShrinking()",
+      "SpanningTreeStressTests/equalWeights()",
+      "TiesAndMultigraphTests/positionsNotNames()"
+    ]
+  },
+  "boruvkatieother": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/everyCaseEveryAlgorithm()",
+      "AgreementTests/randomMultigraphs(k:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreeShrinkingPropertyTests/lawsWithShrinking()",
+      "SpanningTreeStressTests/equalWeights()",
+      "SpanningTreeStressTests/realWorld(fixture:)",
+      "TiesAndMultigraphTests/equalTriangle()",
+      "TiesAndMultigraphTests/zeroWeights()"
+    ]
+  },
+  "dp_pick_tie": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()"
+    ]
+  },
+  "dp_pick_weight": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/randomDense(seed:)",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/keyDecreases()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "ForestTests/plantedPath(n:)",
+      "SpanningTreePropertyTests/bruteForce(seed:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/optimality(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreeReviewTests/densePathDoubleTotal()",
+      "SpanningTreeStressTests/completeGraph()",
+      "SpanningTreeStressTests/realWorld(fixture:)"
+    ]
+  },
+  "dp_pick_unkeyed": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/randomDense(seed:)",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/allTied()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "ForestTests/plantedPath(n:)",
+      "SpanningTreePropertyTests/forestLaws(n:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/optimality(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/defaultTotalOrder()",
+      "SpanningTreeReviewTests/densePathDoubleTotal()",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeStressTests/completeGraph()",
+      "SpanningTreeStressTests/realWorld(fixture:)"
+    ]
+  },
+  "dp_taken": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/randomDense(seed:)",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/allTied()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "ForestTests/plantedPath(n:)",
+      "SpanningTreePropertyTests/forestLaws(n:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/optimality(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/defaultTotalOrder()",
+      "SpanningTreeReviewTests/densePathDoubleTotal()",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeStressTests/completeGraph()",
+      "SpanningTreeStressTests/realWorld(fixture:)"
+    ]
+  },
+  "dp_swap_slot": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/randomDense(seed:)",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/allTied()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/keyDecreases()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "ForestTests/plantedPath(n:)",
+      "SpanningTreePropertyTests/bruteForce(seed:)",
+      "SpanningTreePropertyTests/forestLaws(n:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/optimality(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/defaultTotalOrder()",
+      "SpanningTreeReviewTests/densePathDoubleTotal()",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeStressTests/completeGraph()",
+      "SpanningTreeStressTests/realWorld(fixture:)"
+    ]
+  },
+  "dp_swap_weight": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/randomDense(seed:)",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/keyDecreases()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "ForestTests/plantedPath(n:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/optimality(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/densePathDoubleTotal()",
+      "SpanningTreeStressTests/completeGraph()",
+      "SpanningTreeStressTests/realWorld(fixture:)"
+    ]
+  },
+  "dp_swap_rank": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/randomDense(seed:)",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/allTied()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "SpanningTreePropertyTests/bruteForce(seed:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/defaultTotalOrder()",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeStressTests/realWorld(fixture:)"
+    ]
+  },
+  "dp_spanned": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/randomDense(seed:)",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/allTied()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/keyDecreases()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "ForestTests/plantedPath(n:)",
+      "SpanningTreePropertyTests/bruteForce(seed:)",
+      "SpanningTreePropertyTests/forestLaws(n:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/optimality(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/densePathDoubleTotal()",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeStressTests/completeGraph()",
+      "SpanningTreeStressTests/realWorld(fixture:)"
+    ]
+  },
+  "dp_nan": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "DensePrimTests/nan()",
+      "SpanningTreeReviewTests/nanEdgeNeverTakenTraps()"
+    ]
+  },
+  "dp_key_first": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/randomDense(seed:)",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/allTied()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/keyDecreases()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "ForestTests/plantedPath(n:)",
+      "SpanningTreePropertyTests/bruteForce(seed:)",
+      "SpanningTreePropertyTests/forestLaws(n:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/defaultTotalOrder()",
+      "SpanningTreeReviewTests/densePathDoubleTotal()",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeStressTests/completeGraph()",
+      "SpanningTreeStressTests/realWorld(fixture:)"
+    ]
+  },
+  "dp_key_tie": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/allTied()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeReviewTests/nanEdgeIsNeverTaken()"
+    ]
+  },
+  "dp_key_rank": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "AgreementTests/randomDense(seed:)",
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/allTied()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/hiddenPath()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/keyDecreases()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "ForestTests/plantedPath(n:)",
+      "SpanningTreePropertyTests/bruteForce(seed:)",
+      "SpanningTreePropertyTests/forestLaws(n:)",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/optimality(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreePropertyTests/totals(n:)",
+      "SpanningTreeReviewTests/defaultTotalOrder()",
+      "SpanningTreeReviewTests/densePathDoubleTotal()",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()",
+      "SpanningTreeStressTests/completeGraph()",
+      "SpanningTreeStressTests/realWorld(fixture:)"
+    ]
+  },
+  "dp_edge_ranks": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "DensePrimPropertyTests/againstReference()",
+      "DensePrimTests/allTied()",
+      "DensePrimTests/completeGraphs(n:)",
+      "DensePrimTests/disconnected()",
+      "DensePrimTests/infinities()",
+      "DensePrimTests/parallelAndLoops()",
+      "DensePrimTests/withoutEdgeIndices()",
+      "SpanningTreePropertyTests/invariance(n:)",
+      "SpanningTreePropertyTests/tieRule(n:)",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()"
+    ]
+  },
+  "dp_offset_ranks": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "DensePrimTests/withoutEdgeIndices()",
+      "SpanningTreeReviewTests/densePathOnEveryConformer()"
+    ]
+  },
+  "fc_edges": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningForestConversionTests/everyAlgorithm()",
+      "SpanningForestConversionTests/roundTrip()"
+    ]
+  },
+  "ed_rootedges": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescenceTests/weighedOnce()"
+    ]
+  },
+  "ed_finite": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescenceTests/traps()"
+    ]
+  },
+  "ed_filter_max": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)"
+    ]
+  },
+  "ed_filter_min": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescencePropertyTests/unsignedWeights()"
+    ]
+  },
+  "ed_addedoffset": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescencePropertyTests/unrootedIsBestRoot()",
+      "ArborescenceTests/networkXGraph()"
+    ]
+  },
+  "ed_branchoffset": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescencePropertyTests/unrootedIsBestRoot()",
+      "ArborescenceTests/networkXGraph()",
+      "ArborescenceTests/unindexed()"
+    ]
+  },
+  "ed_onlyone": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescencePropertyTests/unrootedIsBestRoot()",
+      "ArborescenceTests/emptyGraph()",
+      "ArborescenceTests/unreachable()"
+    ]
+  },
+  "ed_total": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescenceTests/adjacencyMatrix()",
+      "ArborescenceTests/checked()",
+      "ArborescenceTests/everyRoot(root:maximumWeight:maximumEdges:minimumWeight:minimumEdges:)",
+      "ArborescenceTests/forcedRoot()",
+      "ArborescenceTests/networkXGraph()",
+      "ArborescenceTests/parallelEdges()",
+      "ArborescenceTests/unindexed()"
+    ]
+  },
+  "ed_settleleft": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescencePropertyTests/unrootedIsBestRoot()",
+      "ArborescenceShrinkingPropertyTests/exchangeOptimality()",
+      "ArborescenceTests/everyRoot(root:maximumWeight:maximumEdges:minimumWeight:minimumEdges:)",
+      "ArborescenceTests/networkXGraph()",
+      "ArborescenceTests/parallelEdges()",
+      "ArborescenceTests/unindexed()"
+    ]
+  },
+  "ed_settleright": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescencePropertyTests/unrootedIsBestRoot()",
+      "ArborescenceTests/everyRoot(root:maximumWeight:maximumEdges:minimumWeight:minimumEdges:)",
+      "ArborescenceTests/networkXGraph()",
+      "ArborescenceTests/unindexed()"
+    ]
+  },
+  "ed_settlekey": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescencePropertyTests/unrootedIsBestRoot()",
+      "ArborescenceTests/everyRoot(root:maximumWeight:maximumEdges:minimumWeight:minimumEdges:)",
+      "ArborescenceTests/networkXGraph()",
+      "ArborescenceTests/parallelEdges()",
+      "ArborescenceTests/unindexed()"
+    ]
+  },
+  "ed_popsettle": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescencePropertyTests/unrootedIsBestRoot()",
+      "ArborescenceTests/everyRoot(root:maximumWeight:maximumEdges:minimumWeight:minimumEdges:)",
+      "ArborescenceTests/networkXGraph()",
+      "ArborescenceTests/parallelEdges()",
+      "ArborescenceTests/unindexed()"
+    ]
+  },
+  "ed_reduce": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescencePropertyTests/unrootedIsBestRoot()",
+      "ArborescenceTests/everyRoot(root:maximumWeight:maximumEdges:minimumWeight:minimumEdges:)",
+      "ArborescenceTests/networkXGraph()",
+      "ArborescenceTests/parallelEdges()",
+      "ArborescenceTests/unindexed()"
+    ]
+  },
+  "ed_entering": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescencePropertyTests/unrootedIsBestRoot()",
+      "ArborescenceTests/adjacencyMatrix()",
+      "ArborescenceTests/everyRoot(root:maximumWeight:maximumEdges:minimumWeight:minimumEdges:)",
+      "ArborescenceTests/forcedRoot()",
+      "ArborescenceTests/networkXGraph()",
+      "ArborescenceTests/parallelEdges()",
+      "ArborescenceTests/unindexed()"
+    ]
+  },
+  "ra_indexpath": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "ArborescencePropertyTests/bruteForce(n:)",
+      "ArborescenceShrinkingPropertyTests/exchangeOptimality()",
+      "ArborescenceTests/adjacencyMatrix()",
+      "ArborescenceTests/weighedOnce()"
+    ]
+  },
+  "st_negative": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreeTests/traps()"
+    ]
+  },
+  "st_toward": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreePropertyTests/bruteForce(n:)",
+      "SteinerTreePropertyTests/exactCases()",
+      "SteinerTreePropertyTests/tiedGrids(side:)",
+      "SteinerTreeTests/detour()",
+      "SteinerTreeTests/kouUnionCycle()",
+      "SteinerTreeTests/multigraph()",
+      "SteinerTreeTests/networkXGraphs(index:)",
+      "SteinerTreeTests/trivial()",
+      "SteinerTreeTests/zeroWeights()"
+    ]
+  },
+  "st_joinlength": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreePropertyTests/bruteForce(n:)",
+      "SteinerTreePropertyTests/exactCases()",
+      "SteinerTreePropertyTests/tiedGrids(side:)",
+      "SteinerTreeTests/networkXGraphs(index:)"
+    ]
+  },
+  "st_joinsort": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreePropertyTests/bruteForce(n:)",
+      "SteinerTreePropertyTests/exactCases()",
+      "SteinerTreePropertyTests/tiedGrids(side:)",
+      "SteinerTreeTests/detour()",
+      "SteinerTreeTests/networkXGraphs(index:)",
+      "SteinerTreeTests/zeroWeights()"
+    ]
+  },
+  "st_pathedge": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreePropertyTests/bruteForce(n:)",
+      "SteinerTreePropertyTests/exactCases()",
+      "SteinerTreePropertyTests/tiedGrids(side:)",
+      "SteinerTreeTests/detour()",
+      "SteinerTreeTests/kouUnionCycle()",
+      "SteinerTreeTests/multigraph()",
+      "SteinerTreeTests/networkXGraphs(index:)",
+      "SteinerTreeTests/trivial()",
+      "SteinerTreeTests/zeroWeights()"
+    ]
+  },
+  "st_bridge": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreePropertyTests/bruteForce(n:)",
+      "SteinerTreePropertyTests/exactCases()",
+      "SteinerTreePropertyTests/tiedGrids(side:)",
+      "SteinerTreeTests/detour()",
+      "SteinerTreeTests/disconnected()",
+      "SteinerTreeTests/kouUnionCycle()",
+      "SteinerTreeTests/multigraph()",
+      "SteinerTreeTests/networkXGraphs(index:)",
+      "SteinerTreeTests/trivial()",
+      "SteinerTreeTests/zeroWeights()"
+    ]
+  },
+  "st_disconnected": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreePropertyTests/bruteForce(n:)",
+      "SteinerTreePropertyTests/exactCases()",
+      "SteinerTreeTests/disconnected()"
+    ]
+  },
+  "st_few": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreeTests/trivial()"
+    ]
+  },
+  "kmb_reset": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreePropertyTests/exactCases()",
+      "SteinerTreePropertyTests/tiedGrids(side:)",
+      "SteinerTreeTests/kouUnionCycle()",
+      "SteinerTreeTests/networkXGraphs(index:)"
+    ]
+  },
+  "kmb_prim": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreePropertyTests/exactCases()",
+      "SteinerTreePropertyTests/tiedGrids(side:)",
+      "SteinerTreeTests/kouUnionCycle()",
+      "SteinerTreeTests/networkXGraphs(index:)"
+    ]
+  },
+  "kmb_relax": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreePropertyTests/exactCases()",
+      "SteinerTreePropertyTests/tiedGrids(side:)",
+      "SteinerTreeTests/kouUnionCycle()",
+      "SteinerTreeTests/networkXGraphs(index:)"
+    ]
+  },
+  "kmb_hull": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreePropertyTests/bruteForce(n:)",
+      "SteinerTreePropertyTests/exactCases()",
+      "SteinerTreePropertyTests/tiedGrids(side:)",
+      "SteinerTreeTests/checked()",
+      "SteinerTreeTests/detour()",
+      "SteinerTreeTests/disconnected()",
+      "SteinerTreeTests/kouUnionCycle()",
+      "SteinerTreeTests/multigraph()",
+      "SteinerTreeTests/networkXGraphs(index:)",
+      "SteinerTreeTests/trivial()",
+      "SteinerTreeTests/zeroWeights()"
+    ]
+  },
+  "kmb_disconnected": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreePropertyTests/bruteForce(n:)",
+      "SteinerTreePropertyTests/exactCases()",
+      "SteinerTreeTests/disconnected()"
+    ]
+  },
+  "kmb_mst": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreeTests/kouUnionCycle()",
+      "SteinerTreeTests/networkXGraphs(index:)"
+    ]
+  },
+  "kmb_mstorder": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreeTests/kouUnionCycle()"
+    ]
+  },
+  "kmb_prune": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreeTests/kouUnionCycle()",
+      "SteinerTreeTests/networkXGraphs(index:)"
+    ]
+  },
+  "kmb_prunemore": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SteinerTreeTests/kouUnionCycle()"
+    ]
+  },
+  "ws_cumulative": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "RandomSpanningTreeTests/proportionalToProduct()"
+    ]
+  },
+  "ws_weightcheck": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "RandomSpanningTreeTests/traps()"
+    ]
+  },
+  "ke_sort": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/kruskalProperty()",
+      "SpanningTreeEventTests/kruskalTrivial()"
+    ]
+  },
+  "ke_same": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/kruskalMultigraph()",
+      "SpanningTreeEventTests/kruskalProperty()",
+      "SpanningTreeEventTests/kruskalWiki()"
+    ]
+  },
+  "ke_stop": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/kruskalTrivial()",
+      "SpanningTreeEventTests/kruskalWiki()"
+    ]
+  },
+  "ke_count": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/kruskalTrivial()",
+      "SpanningTreeEventTests/kruskalWiki()"
+    ]
+  },
+  "ke_kept": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/kruskalMultigraph()",
+      "SpanningTreeEventTests/kruskalProperty()",
+      "SpanningTreeEventTests/kruskalTrivial()",
+      "SpanningTreeEventTests/kruskalValueSemantics()"
+    ]
+  },
+  "pe_parent": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/primMultigraph()",
+      "SpanningTreeEventTests/primProperty()",
+      "SpanningTreeEventTests/primWiki()"
+    ]
+  },
+  "pe_best": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/primMultigraph()",
+      "SpanningTreeEventTests/primProperty()",
+      "SpanningTreeEventTests/primTrivial()",
+      "SpanningTreeEventTests/primWiki()"
+    ]
+  },
+  "pe_notrelaxed": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/primProperty()",
+      "SpanningTreeEventTests/primWiki()"
+    ]
+  },
+  "pe_restart": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/primMultigraph()",
+      "SpanningTreeEventTests/primProperty()",
+      "SpanningTreeEventTests/primTrivial()",
+      "SpanningTreeEventTests/primWiki()"
+    ]
+  },
+  "pe_oneroot": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/primMultigraph()",
+      "SpanningTreeEventTests/primProperty()"
+    ]
+  },
+  "sf_included": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningForestEnumerationTests/bruteForce(n:)",
+      "SpanningForestEnumerationTests/cayley()",
+      "SpanningForestEnumerationTests/triangle()"
+    ]
+  },
+  "sf_size": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningForestEnumerationTests/bruteForce(n:)",
+      "SpanningForestEnumerationTests/cayley()",
+      "SpanningForestEnumerationTests/multigraphAndForests()",
+      "SpanningForestEnumerationTests/triangle()"
+    ]
+  },
+  "sf_order": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningForestEnumerationTests/bruteForce(n:)",
+      "SpanningForestEnumerationTests/triangle()"
+    ]
+  },
+  "sf_heapup": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningForestEnumerationTests/bruteForce(n:)",
+      "SpanningForestEnumerationTests/triangle()"
+    ]
+  },
+  "sf_stamp": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningForestEnumerationTests/bruteForce(n:)",
+      "SpanningForestEnumerationTests/cayley()",
+      "SpanningForestEnumerationTests/multigraphAndForests()",
+      "SpanningForestEnumerationTests/triangle()"
+    ]
+  },
+  "pe_nan": {
+    "//Tests/SpanningTreesTests:SpanningTreesTests": [
+      "SpanningTreeEventTests/primPreconditions()"
+    ]
+  }
+}

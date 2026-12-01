@@ -1,6 +1,6 @@
 # Planted bugs for TreeAlgorithms; run with `just mutate TreeAlgorithms`. See scripts/mutate.py.
 #
-# Known equivalent mutants:
+# Known equivalent mutants, left out of MUTANTS:
 #   nancheck  NaN >= .zero is already false, so `w == w` never decides on its own.
 
 TESTS = ["TreeAlgorithmsTests"]
@@ -40,7 +40,6 @@ MUTANTS = [
     Mutant("sideways", "CenterAndDiameter.swift", "through[p] == v ? down2[p] : down1[p]", "down1[p]"),
     Mutant("upchain", "CenterAndDiameter.swift", "max(up[p], sideways)", "sideways"),
     Mutant("weightcheck", "CenterAndDiameter.swift", "w >= .zero && w == w", "w == w"),
-    Mutant("nancheck", "CenterAndDiameter.swift", "w >= .zero && w == w", "w >= .zero"),
     Mutant("diameterend", "CenterAndDiameter.swift", "distance[x] > distance[v]", "distance[x] >= distance[v]"),
     Mutant("diameterstart", "CenterAndDiameter.swift", "eccentricity.firstIndex(of: greatest)!", "eccentricity.lastIndex(of: greatest)!"),
 

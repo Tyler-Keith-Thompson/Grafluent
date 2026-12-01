@@ -1,7 +1,7 @@
 # Planted bugs for IncidenceMatrixModule; run with `just mutate IncidenceMatrixModule`. See
 # scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   storagenegative   the column half of the negative-shape check: every column count is the other
 #                     plane's row count, which the same check traps on first.
 #   storagebytes      the byte-count overflow check: allocating that many words traps the same; the
@@ -34,27 +34,19 @@ OP = "OrientedIncidenceMatrix+PropertyGraph.swift"
 MUTANTS = [
     # The bit planes.
     Mutant("wordsneeded", R, "(columns + UInt.bitWidth - 1) / UInt.bitWidth", "columns / UInt.bitWidth"),
-    Mutant("storagenegative", R, "rows >= 0 && columns >= 0", "rows >= 0"),
-    Mutant("storagebytes", R, "rows <= Int.max / MemoryLayout<UInt>.size / wordsPerRow", "rows <= Int.max / wordsPerRow"),
     Mutant("mask", R, "column & (UInt.bitWidth - 1)", "column & (UInt.bitWidth - 2)"),
     Mutant("wordindex", R, "row &* wordsPerRow &+ (column / UInt.bitWidth)", "row &* wordsPerRow"),
     Mutant("setunchanged", R, "        guard new != old else { return false }", "", mode="stmt"),
     Mutant("setclear", R, "value ? old | mask : old & ~mask", "old ^ mask"),
-    Mutant("rowspare", R, "return BitSet(words: words[start ..< start &+ Self.wordsNeeded(columnCount)])", "return BitSet(words: words[start ..< start &+ wordsPerRow])", mode="stmt"),
-    Mutant("appendrowwidth", R, "words.append(contentsOf: repeatElement(0, count: wordsPerRow))", "words.append(contentsOf: repeatElement(0, count: wordsPerRow &+ 1))", mode="stmt"),
     Mutant("appendcolumngrow", R, "columnCount &+ 1 > wordsPerRow &* UInt.bitWidth", "columnCount > wordsPerRow &* UInt.bitWidth"),
-    Mutant("restrideskip", R, "        guard newWordsPerRow != wordsPerRow else { return }", "", mode="stmt"),
     Mutant("restrideused", R, "Swift.min(Self.wordsNeeded(columnCount), newWordsPerRow)", "Swift.min(Self.wordsNeeded(columnCount), newWordsPerRow) &- 1"),
     Mutant("restridestride", R, "moved[r &* newWordsPerRow &+ w] = words[r &* wordsPerRow &+ w]", "moved[r &* newWordsPerRow &+ w] = words[r &* newWordsPerRow &+ w]", mode="stmt"),
     Mutant("removerows", R, "        rowCount = 0", "", mode="stmt"),
-    Mutant("removestride", R, "        if !keepingCapacity { wordsPerRow = 0 }", "", mode="stmt"),
-    Mutant("reservestride", R, "        if needed > wordsPerRow { restride(needed) }", "", mode="stmt"),
     Mutant("samecolumns", R, "columnCount == other.columnCount", "true"),
     Mutant("samestride", R, "other.words[r &* other.wordsPerRow &+ w]", "other.words[r &* wordsPerRow &+ w]"),
     Mutant("hashspare", R, "            for w in 0 ..< used { hasher.combine(words[r &* wordsPerRow &+ w]) }", "            for w in 0 ..< wordsPerRow { hasher.combine(words[r &* wordsPerRow &+ w]) }", mode="stmt"),
     Mutant("hashwords", R, "            for w in 0 ..< used { hasher.combine(words[r &* wordsPerRow &+ w]) }", "", mode="stmt"),
 
-    Mutant("unionwords", R, "words[r &* stride &+ w] |= otherWords[r &* otherStride &+ w]", "words[r &* stride &+ w] |= otherWords[r &* stride &+ w]", mode="stmt"),
     Mutant("rankpartial", R, "(words[start &+ whole] & (Self.mask(partial) &- 1)).nonzeroBitCount", "(words[start &+ whole] & Self.mask(partial)).nonzeroBitCount"),
     Mutant("rankskipwords", R, "for w in 0 ..< whole { count &+= words[start &+ w].nonzeroBitCount }", "", mode="stmt"),
     Mutant("selectskip", R, "remaining >= count", "remaining > count"),
@@ -66,7 +58,6 @@ MUTANTS = [
     Mutant("buildcolumn", M, "for k in offsets[p] ..< offsets[p + 1] { _setCell(flat[k], p, to: true) }", "for k in offsets[p] ..< offsets[p + 1] { _setCell(flat[k], 0, to: true) }", mode="stmt"),
     Mutant("graphsecond", M, "            _setCell(v, p, to: true)", "            _setCell(u, p, to: true)", mode="stmt"),
     Mutant("digraphtarget", M, "_setCell(graph.targetIndex(ofEdgeAt: position), p, to: true)", "_setCell(graph.sourceIndex(ofEdgeAt: position), p, to: true)", mode="stmt"),
-    Mutant("copysame", M, "hypergraph as? IncidenceMatrix", "Optional<IncidenceMatrix>.none"),
     Mutant("copycolumn", M, "for v in hypergraph.memberIndices(ofHyperedgeAt: position) { _setCell(v, p, to: true) }", "for v in hypergraph.memberIndices(ofHyperedgeAt: position) { _setCell(v, 0, to: true) }", mode="stmt"),
     Mutant("copydirectedtargets", M, "for v in hypergraph.targetIndices(ofHyperedgeAt: position) { _setCell(v, p, to: true) }", "", mode="stmt"),
 
@@ -97,7 +88,6 @@ MUTANTS = [
     Mutant("containshigh", M, "vertex >= 0 && vertex < _rows.rowCount", "vertex >= 0", nth=1),
     Mutant("containsempty", M, "_sizes.contains(0)", "false"),
     Mutant("containscolumn", M, "_sizes[p] == count && _columns.row(p) == wanted", "_sizes[p] == count"),
-    Mutant("containssize", M, "_sizes[p] == count && _columns.row(p) == wanted", "_columns.row(p) == wanted", nth=0),
     Mutant("containsrange", M, "            guard contains(v) else { return false }", "", mode="stmt"),
     Mutant("vertexindexcheck", M, "        _checkVertex(vertex)\n        return vertex", "        return vertex", mode="stmt"),
     Mutant("vertexatcheck", M, "        _checkVertex(index)\n        return index", "        return index", mode="stmt"),
@@ -108,11 +98,8 @@ MUTANTS = [
     Mutant("incidentindices", M, "MemberIndices(_words: _rows.words(ofRow: index))", "MemberIndices(_words: _columns.words(ofRow: index))"),
     Mutant("incidentindicescheck", M, "        _checkVertex(index)", "", mode="stmt", nth=0),
     Mutant("memberrank", M, "return _columns.popCount(ofRow: position, before: index)", "return _columns.popCount(ofRow: position, before: index &+ 1)", mode="stmt"),
-    Mutant("memberrankcheck", M, '        precondition(_columns.bit(position, index), "Vertex \\(index) is not a member of column \\(position)")', "", mode="stmt"),
     Mutant("memberindex", M, "return _columns.column(ofRow: position, atRank: rank)", "return _columns.column(ofRow: position, atRank: 0)", mode="stmt"),
-    Mutant("memberindexcheck", M, "rank >= 0 && rank < _sizes[position]", "rank >= 0"),
     Mutant("foreachword", M, "body(k &* UInt.bitWidth &+ word.trailingZeroBitCount)", "body(word.trailingZeroBitCount)", mode="stmt", nth=0),
-    Mutant("foreachcheck", M, "        _checkHyperedge(position)", "", mode="stmt", nth=5),
 
     # SetBits.
     Mutant("setbitsclear", M, "_current &= _current &- 1", "_current &= _current &- 2", mode="stmt"),
@@ -133,9 +120,7 @@ MUTANTS = [
     Mutant("transposedcounts", M, "IncidenceMatrix(_rows: _columns, _columns: _rows, _degrees: _sizes, _sizes: _degrees, _cellCount: _cellCount)", "IncidenceMatrix(_rows: _columns, _columns: _rows, _degrees: _degrees, _sizes: _sizes, _cellCount: _cellCount)"),
 
     # IncidenceMatrix: equality, hashing, Codable and the description.
-    Mutant("eqcells", M, "lhs._cellCount == rhs._cellCount && lhs._rows.sameBits(as: rhs._rows)", "lhs._rows.sameBits(as: rhs._rows)"),
     Mutant("eqbits", M, "lhs._cellCount == rhs._cellCount && lhs._rows.sameBits(as: rhs._rows)", "lhs._cellCount == rhs._cellCount", nth=0),
-    Mutant("hashcolumns", M, "        _rows.hashBits(into: &hasher)", "        _columns.hashBits(into: &hasher)", mode="stmt"),
     Mutant("encodecolumns", M, "(0 ..< hyperedgeCount).map { Array(_columns.row($0)) }", "(0 ..< hyperedgeCount).map { Array(_columns.row($0).dropFirst()) }"),
     Mutant("decodecolumns", M, "            try Self._checkDecodedColumn(column, vertexCount: n, key: .hyperedges, in: container)", "", mode="stmt"),
     Mutant("decodenegative", M, '        guard n >= 0 else {\n            throw DecodingError.dataCorruptedError(forKey: key, in: container, debugDescription: "Negative vertex count")\n        }', "", mode="stmt"),
@@ -187,8 +172,6 @@ MUTANTS = [
     Mutant("omemberrank", O, "targets ? _targets._memberRank(ofIndex: index, inHyperedgeAt: position) : _sources._memberRank(ofIndex: index, inHyperedgeAt: position)", "_sources._memberRank(ofIndex: index, inHyperedgeAt: position)"),
     Mutant("omemberindex", O, "targets ? _targets._memberIndex(atRank: rank, inHyperedgeAt: position) : _sources._memberIndex(atRank: rank, inHyperedgeAt: position)", "_sources._memberIndex(atRank: rank, inHyperedgeAt: position)"),
     Mutant("oforeachunion", O, "sourceWords[sourceStart &+ k] | targetWords[targetStart &+ k]", "sourceWords[sourceStart &+ k]"),
-    Mutant("oforeachstride", O, "position &* targets.wordsPerRow", "position &* sources.wordsPerRow"),
-    Mutant("oforeachcheck", O, "        _sources._checkHyperedge(position)", "", mode="stmt", nth=0),
 
     # OrientedIncidenceMatrix: mutation.
     Mutant("oappendvertex", O, "        _ = _sources._appendRow()", "", mode="stmt"),

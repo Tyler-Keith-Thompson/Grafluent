@@ -7,7 +7,7 @@
 # isolation: choosing the minor and the marking of each of A, B, C, D, E and E1–E4. A caught
 # marking mutant proves its case is reached, since the witness then fails the subgraph checks.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   checkedfacerange, checkedfaceedge
 #                 the range checks in `_checkedSlot`: every representation tested maps an
 #                 out-of-range Int position to an out-of-range edge number without trapping, and
@@ -60,7 +60,6 @@ MUTANTS = [
 
     # Left-right: the nesting order.
     Mutant("shortsort", LR, "nesting[ordered[j]] > key", "nesting[ordered[j]] < key"),
-    Mutant("countingsort", LR, "longest <= 24", "longest <= 0"),
     Mutant("insertionsort", LR, "longest <= 24", "true"),
     Mutant("countingstable", LR, "scratch[keyCounts[slot]] = k", "scratch[keyCounts[slot]] = s - 1 - k", mode="stmt"),
 
@@ -79,12 +78,10 @@ MUTANTS = [
     Mutant("trimright", LR, "while rightHigh != -1 && target(rightHigh) == u { rightHigh = ref[rightHigh] }", "if rightHigh != -1 && target(rightHigh) == u { rightHigh = ref[rightHigh] }", mode="stmt"),
     Mutant("trimleftside", LR, "                ref[leftLow] = rightLow\n                side[leftLow] = -1", "                ref[leftLow] = rightLow", mode="stmt"),
     Mutant("trimrightside", LR, "                ref[rightLow] = leftLow\n                side[rightLow] = -1", "                ref[rightLow] = leftLow", mode="stmt"),
-    Mutant("highestleft", LR, "lowpt[highLeft] > lowpt[highRight]", "lowpt[highLeft] < lowpt[highRight]"),
 
     # Left-right: the sides and the embedding search.
     Mutant("sideproduct", LR, "side[y] *= side[ref[y]]", "side[y] = side[ref[y]]", mode="stmt"),
     Mutant("sideunresolved", LR, "resolvedSide(k) < 0", "side[k] < 0"),
-    Mutant("rightorder", LR, "side[ordered[i]] > 0", "side[ordered[i]] >= 0"),
     Mutant("backright", LR, "side[k] == 1", "side[k] != 1"),
     Mutant("leftrefupdate", LR, "                        leftRef[w] = atW", "", mode="stmt"),
     Mutant("treefirst", LR, "insertFirst(atW, at: w)", "insert(atW, after: firstHalf[w] == -1 ? atW : firstHalf[w])", mode="stmt"),
@@ -114,9 +111,7 @@ MUTANTS = [
     Mutant("bmlowpoint", BM, "if lowpoint[c] < low { low = lowpoint[c] }", "if lowpoint[c] > low { low = lowpoint[c] }", mode="stmt"),
 
     # Boyer–Myrvold: Walkup.
-    Mutant("walkupstop", BM, "if visitedIndex[zig] == v || visitedIndex[zag] == v { break }", "if visitedIndex[zig] == v && visitedIndex[zag] == v { break }", mode="stmt"),
     Mutant("walkuproots", BM, "lowpoint[c] < v", "lowpoint[c] >= v", nth=1),
-    Mutant("walkupmark", BM, "            visitedIndex[zag] = v", "", mode="stmt"),
 
     # Boyer–Myrvold: Walkdown.
     Mutant("walkdownorder", BM, "isPertinent(x) && !isFuturePertinent(x, v)", "isPertinent(x)"),
@@ -167,9 +162,7 @@ MUTANTS = [
 
     # The checked: face spellings.
     Mutant("checkedfacevertex", "PlanarEmbedding.swift", "try? _vertices.number(checked: vertex)", "Optional((try? _vertices.number(checked: vertex)) ?? 0)"),
-    Mutant("checkedfacerange", "PlanarEmbedding.swift", "edges.startIndex <= position && position < edges.endIndex", "true"),
     Mutant("checkedfacenumber", "PlanarEmbedding.swift", "_edgeNumbers[position]", "Optional(_edgeNumbers[position] ?? 0)", nth=1),
-    Mutant("checkedfaceedge", "PlanarEmbedding.swift", "e >= 0 && e < _layout.edgeCount", "true", nth=1),
     Mutant("checkedfaceslot", "PlanarEmbedding.swift", "_layout.face(fromSlot: try _checkedSlot(from: vertex, alongEdgeAt: position))", "_layout.face(fromSlot: try _checkedSlot(from: vertex, alongEdgeAt: position) ^ 1)"),
     Mutant("checkedrightface", "PlanarEmbedding.swift", "Int(_layout.faceOfSlot[try _checkedSlot(from: vertex, alongEdgeAt: position)])", "Int(_layout.faceOfSlot[0])"),
     # The dual graph

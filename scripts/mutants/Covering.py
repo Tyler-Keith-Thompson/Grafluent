@@ -1,6 +1,6 @@
 # Planted bugs for Covering; run with `just mutate Covering`. See scripts/mutate.py.
 #
-# Known equivalent mutants:
+# Known equivalent mutants, left out of MUTANTS:
 #   dominating_noallowed, dominating_bound
 #                         pruning removed from the dominating search: it still exhausts the same
 #                         tree within the budget and finds the same least set (and the same γ).
@@ -31,9 +31,6 @@ MUTANTS = [
     Mutant("hk_side", "ExactCovering.swift", "side[$0] >= 0", "true"),
     Mutant("hk_seed", "ExactCovering.swift", "side[w] >= 0 && pairRight[w] < 0", "pairRight[w] < 0"),
     Mutant("hk_mate", "ExactCovering.swift", "        mate[w] = v", "", mode="stmt"),
-    Mutant("dominating_noallowed", "ExactCovering.swift", "if count == 0 { return -1 }", "", mode="stmt"),
-    Mutant("dominating_bound", "ExactCovering.swift", "if most * remaining < undominated { return -1 }", "", mode="stmt"),
-    Mutant("dominating_budget", "ExactCovering.swift", "if remaining <= 0 { return -1 }", "", mode="stmt"),
 
     # The greatest maximum independent set (the least minimum vertex cover's complement)
     Mutant("last_goal", "ExactCovering.swift", "goal == .lexicographicallyLast", "false"),
@@ -56,10 +53,6 @@ MUTANTS = [
     # Kernel reductions and the sparse dominating search
     Mutant("kernel_triangle", "ExactCovering.swift", "adjacent(a, b)", "false", nth=0),
     Mutant("kernel_leaf", "ExactCovering.swift", "                if a >= 0 { delete(a) }", "", mode="stmt"),
-    Mutant("sparse_forced", "ExactCovering.swift", "                    forced.append(x)", "", mode="stmt", nth=0),
-    Mutant("sparse_infeasible", "ExactCovering.swift", "                    infeasible = true", "", mode="stmt", nth=0),
-    Mutant("sparse_sum", "ExactCovering.swift", "if sum < open { return -1 }", "", mode="stmt"),
-    Mutant("sparse_packing", "ExactCovering.swift", "if packing(limit: left) > left { return -1 }", "", mode="stmt"),
 
     # Bar-Yehuda–Even
     Mutant("bye_subtract", "Approximations.swift", "                cost[b] -= cost[a]", "", mode="stmt"),
@@ -76,7 +69,6 @@ MUTANTS = [
     Mutant("mis_loop", "MaximalAndKonig.swift", "if looped { continue }", "", mode="stmt"),
 
     # König
-    Mutant("konig_matched", "MaximalAndKonig.swift", "mate[v] != u", "true"),
     Mutant("konig_back", "MaximalAndKonig.swift", "mate[v] >= 0", "false"),
     Mutant("konig_sides", "MaximalAndKonig.swift", "cover[v] = isLeft[v] != reached[v]", "cover[v] = isLeft[v] == reached[v]", mode="stmt"),
 

@@ -13,7 +13,7 @@ let package = Package(
         .package(name: "Grafluent", path: ".."),
         .package(url: "https://github.com/ordo-one/benchmark", from: "1.27.0"),
         .package(url: "https://github.com/apple/swift-collections", from: "1.3.0"),
-        .package(url: "https://github.com/Tyler-Keith-Thompson/SwiftPRNG", from: "0.0.4"),
+        .package(url: "https://github.com/Tyler-Keith-Thompson/SwiftPRNG", .upToNextMinor(from: "0.0.4")),
     ],
     targets: [
         // Shared by the benchmark targets (BENCHMARK_SUPPORT in scripts/modules.py).

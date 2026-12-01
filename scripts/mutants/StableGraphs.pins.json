@@ -1,0 +1,780 @@
+{
+  "vertexlivecount": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphMapTests/sg141()",
+      "StableGraphPreconditionTests/keyHooksOutOfRange()"
+    ]
+  },
+  "changesame": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "insertorder": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/churnAgainstModel()",
+      "StableGraphEdgeChangeTests/sg124()",
+      "StableGraphEdgeChangeTests/sg125()",
+      "StableGraphPropertyTests/againstModel()"
+    ]
+  },
+  "checkedmissingtarget": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphEdgeChangeTests/sg130()",
+      "StableGraphPropertyTests/againstModel()"
+    ]
+  },
+  "checkedmissingsource": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphPropertyTests/againstModel()"
+    ]
+  },
+  "checkederrororder": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphEdgeChangeTests/sg130()",
+      "StableGraphPropertyTests/againstModel()"
+    ]
+  },
+  "checkeddegree": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphCheckedDispatchTests/ownReads()",
+      "StableGraphQueryTests/sg135()"
+    ]
+  },
+  "checkedindexholes": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphCheckedDispatchTests/ownVertexIndexChecked()",
+      "StableGraphPreconditionTests/sg138()"
+    ]
+  },
+  "edgeboundnil": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/copyOnWriteByPage()",
+      "StableGraphCodableTests/sg084()",
+      "StableGraphCodableTests/sg108()",
+      "StableGraphCodableTests/sg110()",
+      "StableGraphConformanceTests/builderAndInitializers()",
+      "StableGraphConformanceTests/resets()",
+      "StableGraphConstructionTests/sg001()",
+      "StableGraphConstructionTests/sg002()",
+      "StableGraphConstructionTests/sg003()",
+      "StableGraphConstructionTests/sg004()",
+      "StableGraphConstructionTests/sg005()",
+      "StableGraphConstructionTests/sg006()",
+      "StableGraphEdgeChangeTests/sg123()",
+      "StableGraphEdgeChangeTests/sg124()",
+      "StableGraphEdgeChangeTests/sg125()",
+      "StableGraphEdgeChangeTests/sg126()",
+      "StableGraphEdgeRemovalTests/sg018()",
+      "StableGraphEdgeRemovalTests/sg019()",
+      "StableGraphEdgeRemovalTests/sg022()",
+      "StableGraphEdgeRemovalTests/sg098()",
+      "StableGraphIndexTests/sg066()",
+      "StableGraphIndexTests/sg067()",
+      "StableGraphIndexTests/sg069()",
+      "StableGraphIndexTests/sg073()",
+      "StableGraphIndexTests/sg074()",
+      "StableGraphInsertionTests/sg007()",
+      "StableGraphInsertionTests/sg008()",
+      "StableGraphInsertionTests/sg009()",
+      "StableGraphInsertionTests/sg010()",
+      "StableGraphInsertionTests/sg103()",
+      "StableGraphInsertionTests/sg104()",
+      "StableGraphMapTests/sg132()",
+      "StableGraphMapTests/sg133()",
+      "StableGraphMapTests/sg141()",
+      "StableGraphPagingTests/sg121()",
+      "StableGraphPreconditionTests/sg050()",
+      "StableGraphPreconditionTests/sg052()",
+      "StableGraphPreconditionTests/sg054()",
+      "StableGraphPreconditionTests/sg055()",
+      "StableGraphPreconditionTests/sg058()",
+      "StableGraphPreconditionTests/sg059()",
+      "StableGraphPreconditionTests/sg060()",
+      "StableGraphPreconditionTests/sg063()",
+      "StableGraphPreconditionTests/sg128()",
+      "StableGraphPreconditionTests/sg138()",
+      "StableGraphPropertyTests/againstModel()",
+      "StableGraphQueryTests/sg041()",
+      "StableGraphQueryTests/sg043()",
+      "StableGraphQueryTests/sg047()",
+      "StableGraphQueryTests/sg049()",
+      "StableGraphQueryTests/sg105()",
+      "StableGraphSequenceTests/sg035()",
+      "StableGraphSequenceTests/sg036()",
+      "StableGraphSequenceTests/sg039()",
+      "StableGraphSequenceTests/sg040()",
+      "StableGraphVertexRemovalTests/sg026()",
+      "StableGraphVertexRemovalTests/sg029()",
+      "StableGraphVertexRemovalTests/sg030()"
+    ]
+  },
+  "numberedinward": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphConformanceTests/algorithmsWithManyHoles(seed:)",
+      "StableGraphSparseConformerTests/oneVertexHole()"
+    ]
+  },
+  "eqnosort": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/churnAgainstModel()",
+      "StableGraphPropertyTests/codableRoundTrip()",
+      "StableGraphPropertyTests/equalityIgnoresPositions()"
+    ]
+  },
+  "eqslots": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/freedPageInTheMiddle()",
+      "StableGraphConformanceTests/hashing()",
+      "StableGraphPropertyTests/equalityIgnoresPositions()"
+    ]
+  },
+  "encodeslot": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/directedWithHoles()",
+      "StableGraphChurnTests/churnAgainstModel()",
+      "StableGraphChurnTests/everyPageFreed()",
+      "StableGraphChurnTests/freedPageInTheMiddle()",
+      "StableGraphCodableTests/sg082()",
+      "StableGraphCodableTests/sg083()",
+      "StableGraphConformanceTests/roundTrips()",
+      "StableGraphPropertyTests/codableRoundTrip()"
+    ]
+  },
+  "vertexend": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/directedWithHoles()",
+      "StableGraphChurnTests/churnAgainstModel()",
+      "StableGraphChurnTests/everyPageFreed()",
+      "StableGraphChurnTests/freedPageInTheMiddle()",
+      "StableGraphCodableTests/sg082()",
+      "StableGraphCodableTests/sg083()",
+      "StableGraphCodableTests/sg085()",
+      "StableGraphConformanceTests/roundTrips()",
+      "StableGraphPropertyTests/codableRoundTrip()"
+    ]
+  },
+  "edgeend": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/directedWithHoles()",
+      "StableGraphChurnTests/churnAgainstModel()",
+      "StableGraphChurnTests/everyPageFreed()",
+      "StableGraphChurnTests/freedPageInTheMiddle()",
+      "StableGraphCodableTests/sg082()",
+      "StableGraphCodableTests/sg083()",
+      "StableGraphCodableTests/sg085()",
+      "StableGraphConformanceTests/roundTrips()",
+      "StableGraphPropertyTests/codableRoundTrip()"
+    ]
+  },
+  "repeatedvertex": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphCodableTests/sg087()",
+      "StableUndirectedGraphConformanceTests/codable()"
+    ]
+  },
+  "oddedges": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphCodableTests/sg086()"
+    ]
+  },
+  "decodeincreasing": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphCodableTests/sg093()"
+    ]
+  },
+  "plausiblespan": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphCodableTests/sg113()",
+      "StableGraphCodableTests/sg114()"
+    ]
+  },
+  "plausiblefirst": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphCodableTests/sg108()",
+      "StableGraphCodableTests/sg109()",
+      "StableGraphCodableTests/sg116()",
+      "StableGraphPreconditionTests/edgePositionsExhausted()"
+    ]
+  },
+  "vindicescontains": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphConformanceTests/collectionsSkipHoles()",
+      "StableGraphPropertyTests/againstModel()",
+      "StableUndirectedGraphPropertyTests/againstModel()",
+      "StableUndirectedGraphStorageTests/sparseLaws()"
+    ]
+  },
+  "eindicescontains": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/churnAgainstModel()",
+      "StableGraphConformanceTests/collectionsSkipHoles()",
+      "StableGraphPropertyTests/againstModel()",
+      "StableUndirectedGraphPropertyTests/againstModel()",
+      "StableUndirectedGraphTests/removals()"
+    ]
+  },
+  "connecting": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphConstructionTests/sg005()",
+      "StableGraphEdgeChangeTests/sg123()",
+      "StableGraphEdgeChangeTests/sg125()",
+      "StableGraphEdgeChangeTests/sg126()",
+      "StableGraphIndexTests/sg070()",
+      "StableGraphIndexTests/sg072()",
+      "StableGraphInsertionTests/sg103()",
+      "StableGraphPropertyTests/againstModel()",
+      "StableGraphQueryTests/sg045()",
+      "StableGraphQueryTests/sg105()",
+      "StableGraphSequenceTests/sg038()"
+    ]
+  },
+  "mapgetlive": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphPreconditionTests/mapHandleMisuse()"
+    ]
+  },
+  "mapsetlive": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphPreconditionTests/mapHandleMisuse()"
+    ]
+  },
+  "vmapgetlive": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphPreconditionTests/mapHandleMisuse()"
+    ]
+  },
+  "vmapsetlive": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphPreconditionTests/mapHandleMisuse()"
+    ]
+  },
+  "mapchecked": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/directedWithHoles()",
+      "StableGraphChurnTests/churnAgainstModel()",
+      "StableGraphMapTests/sg131()",
+      "StableGraphMapTests/sg132()",
+      "StableGraphMapTests/sg134()",
+      "StableGraphMapTests/sg139()",
+      "StableGraphMapTests/sg140()",
+      "StableGraphPropertyTests/againstModel()"
+    ]
+  },
+  "vmapchecked": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapsAcrossPages()",
+      "StableGraphMapTests/sg139()",
+      "StableGraphMapTests/sg141()",
+      "StableGraphPropertyTests/againstModel()"
+    ]
+  },
+  "vmapcheckedof": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapsAcrossPages()",
+      "StableGraphMapTests/sg133()",
+      "StableGraphMapTests/sg139()"
+    ]
+  },
+  "unlinkrelease": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()"
+    ]
+  },
+  "unlinkfreepage": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphMapTests/sg140()"
+    ]
+  },
+  "holerelease": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()"
+    ]
+  },
+  "holefreepage": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapPagesFreedByEveryRemovalPath()"
+    ]
+  },
+  "releaseflagadd": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()"
+    ]
+  },
+  "killrelease": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()"
+    ]
+  },
+  "killfreepage": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapPagesFreedByEveryRemovalPath()"
+    ]
+  },
+  "vertexrelease": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()"
+    ]
+  },
+  "vertexfreepage": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphMapTests/sg141()"
+    ]
+  },
+  "resetedgemaps": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphPropertyTests/againstModel()"
+    ]
+  },
+  "resetvertexmaps": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()",
+      "StableGraphMapTests/sg141()",
+      "StableGraphPropertyTests/againstModel()"
+    ]
+  },
+  "edgesresetmaps": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphMapTests/sg132()",
+      "StableGraphPropertyTests/againstModel()"
+    ]
+  },
+  "geninsertedge": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/copiesAndConstruction()",
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "genappendslot": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "genremoveslot": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "genchangetarget": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "genchangesource": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "genkillall": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "genunlink": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/copiesAndConstruction()",
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "genremoveall": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "genremovealledges": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/emptiedEdges()",
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "gendecodestamp": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/freedPages()"
+    ]
+  },
+  "genkillallalways": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "pagedfront": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "GraphAdaptorTests/storage()"
+    ]
+  },
+  "pagedresetnoop": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()"
+    ]
+  },
+  "freepagetrimfront": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "GraphAdaptorTests/storage()"
+    ]
+  },
+  "freepagenoop": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapPagesFreedByEveryRemovalPath()",
+      "StableGraphMapTests/sg140()",
+      "StableGraphMapTests/sg141()"
+    ]
+  },
+  "swapremovelast": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()",
+      "AttachedMapUpkeepTests/replacedTables()",
+      "AttachedMapUpkeepTests/trivialUpkeep()",
+      "GraphAdaptorTests/delegatorMaps()",
+      "GraphAdaptorTests/denseMaps()",
+      "GraphAdaptorTests/storage()"
+    ]
+  },
+  "swapremovetyped": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/replacedTables()",
+      "GraphAdaptorTests/denseMaps()"
+    ]
+  },
+  "densetypedreset": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/replacedTables()",
+      "GraphAdaptorTests/storage()"
+    ]
+  },
+  "appenddefault": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()",
+      "AttachedMapUpkeepTests/replacedTables()",
+      "AttachedMapUpkeepTests/trivialUpkeep()"
+    ]
+  },
+  "appendtyped": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/replacedTables()",
+      "AttachedMapUpkeepTests/trivialUpkeep()",
+      "GraphAdaptorTests/denseMaps()"
+    ]
+  },
+  "fastappendvalue": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()",
+      "AttachedMapUpkeepTests/replacedTableSnapshot()",
+      "AttachedMapUpkeepTests/trivialUpkeep()"
+    ]
+  },
+  "fastremovecount": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()"
+    ]
+  },
+  "fastremovemove": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()",
+      "AttachedMapUpkeepTests/replacedTableSnapshot()",
+      "AttachedMapUpkeepTests/trivialUpkeep()"
+    ]
+  },
+  "fastresetvalue": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/trivialUpkeep()"
+    ]
+  },
+  "fastappendshared": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()",
+      "AttachedMapUpkeepTests/replacedTables()",
+      "AttachedMapUpkeepTests/sharedBuffers()"
+    ]
+  },
+  "fastresetshared": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/replacedTables()",
+      "AttachedMapUpkeepTests/sharedBuffers()"
+    ]
+  },
+  "snapshotmarktable": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/sharedBuffers()",
+      "GraphAdaptorTests/delegatorMaps()"
+    ]
+  },
+  "releasesall": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/replacedTables()",
+      "GraphAdaptorTests/storage()"
+    ]
+  },
+  "releasesnone": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()"
+    ]
+  },
+  "hintwrong": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphPreconditionTests/mapHandleMisuse()"
+    ]
+  },
+  "tableshared": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()",
+      "StableGraphChurnTests/mapsAcrossPages()",
+      "StableGraphMapTests/sg134()",
+      "StableGraphPreconditionTests/mapHandleMisuse()",
+      "StableUndirectedGraphConformanceTests/maps()",
+      "StableUndirectedGraphPropertyTests/againstModel()"
+    ]
+  },
+  "tablemark": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()",
+      "StableGraphChurnTests/mapsAcrossPages()",
+      "StableGraphMapTests/sg134()",
+      "StableGraphPreconditionTests/mapHandleMisuse()",
+      "StableUndirectedGraphConformanceTests/maps()",
+      "StableUndirectedGraphPropertyTests/againstModel()"
+    ]
+  },
+  "bufferflag": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()",
+      "StableGraphChurnTests/mapsAcrossPages()",
+      "StableGraphMapTests/sg134()",
+      "StableGraphPreconditionTests/mapHandleMisuse()",
+      "StableUndirectedGraphConformanceTests/maps()",
+      "StableUndirectedGraphPropertyTests/againstModel()"
+    ]
+  },
+  "bufferunique": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()",
+      "StableGraphChurnTests/mapsAcrossPages()",
+      "StableGraphMapTests/sg134()",
+      "StableGraphPreconditionTests/mapHandleMisuse()",
+      "StableUndirectedGraphConformanceTests/maps()",
+      "StableUndirectedGraphPropertyTests/againstModel()"
+    ]
+  },
+  "snapshotmark": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/sharedBuffers()",
+      "GraphAdaptorTests/delegatorMaps()"
+    ]
+  },
+  "valueslayout": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "GraphAdaptorTests/concreteDelegatorForwards()",
+      "GraphAdaptorTests/delegatorMaps()",
+      "GraphAdaptorTests/undirectedDelegatorForwards()",
+      "GraphAdaptorTests/viewMaps()"
+    ]
+  },
+  "gencurrentuntracked": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/everyMutation()"
+    ]
+  },
+  "gencurrentequal": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/copiesAndConstruction()",
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/emptiedEdges()",
+      "StableGraphGenerationTests/everyMutation()",
+      "StableGraphGenerationTests/freedPages()"
+    ]
+  },
+  "genaddressmatch": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/copiesAndConstruction()",
+      "StableGraphGenerationTests/emptiedEdges()",
+      "StableGraphGenerationTests/everyMutation()",
+      "StableUndirectedGraphConformanceTests/generations()"
+    ]
+  },
+  "genaddressmismatch": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/generationStamps()"
+    ]
+  },
+  "genadvanceversion": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/copiesAndConstruction()",
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/emptiedEdges()",
+      "StableGraphGenerationTests/everyMutation()",
+      "StableUndirectedGraphConformanceTests/generations()"
+    ]
+  },
+  "genrestartlineage": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/copiesAndConstruction()",
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/emptiedEdges()",
+      "StableGraphGenerationTests/everyMutation()",
+      "StableUndirectedGraphConformanceTests/generations()"
+    ]
+  },
+  "genemptylineage": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/divergence()",
+      "StableGraphGenerationTests/freedPages()"
+    ]
+  },
+  "genrestartaddress": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/generationStamps()"
+    ]
+  },
+  "genemptymatches": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/freedPages()"
+    ]
+  },
+  "genowning": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/generationStamps()"
+    ]
+  },
+  "genforget": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/generationStamps()"
+    ]
+  },
+  "genstamp": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/freedPages()"
+    ]
+  },
+  "releasesinit": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()"
+    ]
+  },
+  "releasesappend": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/mapValuesReleased()"
+    ]
+  },
+  "fastbuffermark": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()"
+    ]
+  },
+  "singlewordstride": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()"
+    ]
+  },
+  "defaultword": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()"
+    ]
+  },
+  "inlineappendcount": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()"
+    ]
+  },
+  "ownedremovecount": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()",
+      "AttachedMapUpkeepTests/replacedTableSnapshot()",
+      "AttachedMapUpkeepTests/trivialUpkeep()"
+    ]
+  },
+  "ownedremovemove": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()"
+    ]
+  },
+  "ownedremovegeneral": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()"
+    ]
+  },
+  "inlinegeneral": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "AttachedMapUpkeepTests/ownedUpkeep()"
+    ]
+  },
+  "genviewuntracked": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphGenerationTests/copiesAndConstruction()"
+    ]
+  },
+  "idpredoutward": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphConformanceTests/algorithmsWithManyHoles(seed:)",
+      "StableGraphSparseConformerTests/defaultNumberedRows(seed:)"
+    ]
+  },
+  "utrailingdead": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableUndirectedGraphConformanceTests/laws()",
+      "StableUndirectedGraphPropertyTests/againstModel()"
+    ]
+  },
+  "uedgeorient": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableUndirectedGraphTests/construction()"
+    ]
+  },
+  "uequalsort": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableUndirectedGraphConformanceTests/equality()"
+    ]
+  },
+  "uendpoints": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableUndirectedGraphConformanceTests/laws()",
+      "StableUndirectedGraphTests/incidence()"
+    ]
+  },
+  "uindexcheck": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableUndirectedGraphPreconditionTests/indicesWithHoles()"
+    ]
+  },
+  "bfsnumbered": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphConformanceTests/algorithmsWithManyHoles(seed:)",
+      "StableGraphIndexTests/sg071()",
+      "StableGraphPagingTests/sg122()",
+      "StableGraphPropertyTests/algorithmsAgainstCompacted()"
+    ]
+  },
+  "dfsnumbered": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphConformanceTests/algorithmsWithManyHoles(seed:)",
+      "StableGraphPropertyTests/algorithmsAgainstCompacted()"
+    ]
+  },
+  "reachbackward": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphConformanceTests/algorithmsWithManyHoles(seed:)"
+    ]
+  },
+  "sccnumbered": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphConformanceTests/algorithmsWithManyHoles(seed:)"
+    ]
+  },
+  "wccnumbered": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphChurnTests/churnAgainstModel()",
+      "StableGraphChurnTests/everyPageFreed()",
+      "StableGraphChurnTests/freedPageInTheMiddle()",
+      "StableGraphConformanceTests/algorithmsWithManyHoles(seed:)",
+      "StableGraphPropertyTests/algorithmsAgainstCompacted()",
+      "StableGraphSparseConformerTests/defaultNumberedRows(seed:)"
+    ]
+  }
+}

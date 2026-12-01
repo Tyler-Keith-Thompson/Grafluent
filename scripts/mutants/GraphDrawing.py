@@ -7,7 +7,7 @@
 # for each mutant (GRAFLUENT_MUTANT), the layered drawings of 20 000 – 30 000 random digraphs with
 # the unmutated ones.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   fetreeorder     Barnes–Hut repulsion computed for vertex i instead of the tree's i-th vertex:
 #                   each vertex's sum is computed alone, so only the visiting order (cache use)
 #                   changes.
@@ -115,7 +115,6 @@ MUTANTS = [
     Mutant("femovecap", F, "Swift.min(length, t)", "length"),
     Mutant("femoved", F, "moved += (move * move).sum()", "", mode="stmt"),
     Mutant("fereturn", F, "moved.squareRoot() / Double(n)", "moved / Double(n)"),
-    Mutant("fetreeorder", F, "tree.order[i]", "i"),
 
     # Fruchterman–Reingold: the Barnes–Hut quadtree.
     Mutant("qtpad", F, "extent > 0 ? extent * (1 + 1e-9) : 1", "extent > 0 ? extent : 1"),
@@ -233,11 +232,9 @@ MUTANTS = [
     Mutant("eupsweep", L, "if sortLayer(l, &order, &position, start: downStart, neighbors: down) { changed = true }", "", mode="stmt"),
     Mutant("ebest", L, "c < best", "c <= best"),
     Mutant("ebestorder", L, "                bestOrder = order", "", mode="stmt"),
-    Mutant("echangedbreak", L, "            if !changed { break }", "", mode="stmt"),
     Mutant("emaxiter", L, "iteration < maxIterations", "true"),
     Mutant("ekeyown", L, "keys.append((Double(i - s), i - s))", "keys.append((0, i - s))", mode="stmt"),
     Mutant("ekeymean", L, "Double(sum) / Double(b - a)", "Double(sum)"),
-    Mutant("ekeytie", L, "$0.0 < $1.0 || ($0.0 == $1.0 && $0.1 < $1.1)", "$0.0 < $1.0"),
     Mutant("echangedflag", L, "if key.1 != i { changed = true }", "", mode="stmt"),
     Mutant("ecrossend", L, "position[down[slot]] + 1", "position[down[slot]]", nth=0),
     Mutant("ecrossseen", L, "seen += downStart[x + 1] - downStart[x]", "", mode="stmt"),
@@ -248,10 +245,8 @@ MUTANTS = [
     Mutant("bkmiddleab", L, "if a > b { swap(&a, &b) }", "", mode="stmt"),
     Mutant("bkmiddlecd", L, "if c > d { swap(&c, &d) }", "", mode="stmt"),
     Mutant("bkaverage", L, "Double(second + third) / 2", "Double(a + b + c + d) / 4"),
-    Mutant("bknarrow", L, "widths[i] < widths[narrowest]", "widths[i] <= widths[narrowest]"),
     Mutant("bkshift", L, "i % 2 == 0 ? lows[narrowest] - lows[i] : highs[narrowest] - highs[i]", "lows[narrowest] - lows[i]"),
     Mutant("bkleast", L, "for v in 0 ..< nodeCount { x[v] -= least }", "", mode="stmt"),
-    Mutant("bkconflictinner", L, "!(u >= vertexCount && w >= vertexCount)", "true"),
     Mutant("bkconflictright", L, "k < k0 || k > k1", "k < k0"),
     Mutant("bkconflictleft", L, "k < k0 || k > k1", "k > k1", nth=0),
     Mutant("bkk0", L, "                k0 = k1", "", mode="stmt"),
@@ -262,7 +257,7 @@ MUTANTS = [
     Mutant("bkmedians", L, "(d - 1) / 2", "d / 2"),
     Mutant("bkmarked", L, "!marked.contains(key) && r < pu", "r < pu"),
     Mutant("bkr", L, "r < pu", "r <= pu", nth=1),
-    Mutant("bkkey", L, "upward ? u * nodeCount + v : v * nodeCount + u", "u * nodeCount + v"),
+    Mutant("bkkey", L, "upward ? Int64(u) * Int64(nodeCount) + Int64(v) : Int64(v) * Int64(nodeCount) + Int64(u)", "Int64(u) * Int64(nodeCount) + Int64(v)"),
     Mutant("bkroot", L, "root[v] = root[u]", "", mode="stmt"),
     Mutant("bkalign", L, "align[v] = root[v]", "", mode="stmt"),
     Mutant("bkrupdate", L, "                        r = pu", "", mode="stmt"),
@@ -279,15 +274,12 @@ MUTANTS = [
     Mutant("nsentering", NS, "c < least", "c <= least"),
     Mutant("nspotential", NS, "potential[v] - cost[pred[w]]", "potential[v] + cost[pred[w]]"),
     Mutant("nssigma", NS, "potential[vIn] - potential[uIn] - (up[uIn] ? cost[entering] : -cost[entering])", "potential[vIn] - potential[uIn]"),
-    Mutant("nsleavefirst", NS, "flow[pred[u]] < delta", "flow[pred[u]] <= delta"),
-    Mutant("nsleavesecond", NS, "flow[pred[u]] <= delta", "flow[pred[u]] < delta", nth=1),
     Mutant("nsflowfirst", NS, "flow[pred[u]] += up[u] ? -delta : delta", "flow[pred[u]] += up[u] ? delta : -delta", mode="stmt"),
     Mutant("nsflowentering", NS, "            flow[entering] += delta", "", mode="stmt"),
     Mutant("nspotentialupdate", NS, "potential[x] += sigma", "potential[x] -= sigma", mode="stmt"),
     Mutant("nsranks", NS, "rank[v] = -potential[v]", "rank[v] = potential[v]", mode="stmt"),
     Mutant("nsunion", NS, "if a != b { set[a] = b }", "", mode="stmt"),
     Mutant("nsnormalize", NS, "for v in 0 ..< n { rank[v] -= least[_find(v, &set)] }", "", mode="stmt"),
-    Mutant("nslongest", NS, "Swift.max(rank[w], rank[v] + 1)", "rank[v] + 1"),
     Mutant("nstreeflowsign", NS, "upward ? net[v] >= 0 : net[v] < 0", "true"),
     Mutant("nstreeflow", NS, "flow[e] = upward ? net[v] : -net[v]", "flow[e] = net[v]", mode="stmt"),
     Mutant("nsnetup", NS, "net[p] += net[v]", "", mode="stmt"),
@@ -298,7 +290,6 @@ MUTANTS = [
     Mutant("nssuccsub", NS, "succNum[x] -= oldSuccNum", "", mode="stmt"),
     Mutant("nsthreadstem", NS, "thread[vIn] = uIn", "", mode="stmt"),
     Mutant("nsjoin", NS, "succNum[a] < succNum[b]", "succNum[a] > succNum[b]"),
-    Mutant("nsstronglyroot", NS, "net[v] >= 0", "net[v] > 0", nth=1),
 
     # The checked: lookups.
     Mutant("layerchecked", "SugiyamaLayout.swift", "_drawing._offset(of: vertex)", "Optional(_drawing._offset(of: vertex) ?? 0)", nth=1),
@@ -411,7 +402,7 @@ MUTANTS = [
     Mutant("faswing", FA, "totalSwing += masses[v] * (change * change).sum().squareRoot()", "totalSwing += (change * change).sum().squareRoot()", mode="stmt"),
     Mutant("fatraction", FA, "totalTraction += 0.5 * masses[v] * (sum * sum).sum().squareRoot()", "totalTraction += masses[v] * (sum * sum).sum().squareRoot()", mode="stmt"),
     Mutant("fajitteropt", FA, "0.05 * Double(n).squareRoot()", "0.05 * Double(n)"),
-    Mutant("fajittermin", FA, "Swift.max(minimumJitter, Swift.min(10, optimalJitter * totalTraction / Double(n * n)))", "Swift.min(10, optimalJitter * totalTraction / Double(n * n))"),
+    Mutant("fajittermin", FA, "Swift.max(minimumJitter, Swift.min(10, optimalJitter * totalTraction / (Double(n) * Double(n))))", "Swift.min(10, optimalJitter * totalTraction / (Double(n) * Double(n)))"),
     Mutant("faratio", FA, "totalSwing > 2 * totalTraction", "totalSwing >= 2 * totalTraction"),
     Mutant("fahalf", FA, "if speedEfficiency > minimumEfficiency { speedEfficiency *= 0.5 }", "", mode="stmt"),
     Mutant("fajitterfloor", FA, "jitter = Swift.max(jitter, jitterTolerance)", "", mode="stmt"),
@@ -433,7 +424,6 @@ MUTANTS = [
     Mutant("pljoined", PL, "g.isJoined(v1, v3)", "false"),
     Mutant("plchord", PL, "stamp[v2] == mark", "false"),
     Mutant("plchords", PL, "chords[v] += 1", "", mode="stmt", nth=0),
-    Mutant("plready", PL, "    ready[v1] = false", "", mode="stmt"),
     Mutant("plcontourtwo", PL, "contourEnd[k] - contourStart[k] == 2", "contourEnd[k] - contourStart[k] == 3"),
     Mutant("plchordsdown", PL, "chords[x] -= 1", "", mode="stmt"),
     Mutant("plnewface", PL, "newOnFace[y] != k", "true"),

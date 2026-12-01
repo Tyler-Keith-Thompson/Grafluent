@@ -1,0 +1,1254 @@
+{
+  "validindex": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableChecksEachPrecondition()"
+    ]
+  },
+  "validvertex": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableCodingPaths()",
+      "LabeledGraphConstructionTests/lg021()",
+      "LabeledGraphConstructionTests/lg022()",
+      "LabeledGraphPreconditionTests/baseInitOnOtherSequences()"
+    ]
+  },
+  "validcount": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableChecksEachPrecondition()"
+    ]
+  },
+  "caseorder": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableChecksEachPrecondition()",
+      "LabeledGraphConstructionTests/lg021()",
+      "LabeledGraphConstructionTests/lg022()",
+      "LabeledGraphPreconditionTests/baseInitOnOtherSequences()"
+    ]
+  },
+  "casecount": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableChecksEachPrecondition()"
+    ]
+  },
+  "casebound": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableChecksEachPrecondition()",
+      "LabeledGraphConstructionTests/lg023()"
+    ]
+  },
+  "countpayload": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableChecksEachPrecondition()",
+      "LabeledGraphConstructionTests/lg018()",
+      "LabeledGraphConstructionTests/lg019()",
+      "LabeledGraphPreconditionTests/baseInitOnOtherSequences()"
+    ]
+  },
+  "repeatpayload": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConstructionTests/lg020()",
+      "LabeledGraphPreconditionTests/baseInitOnOtherSequences()"
+    ]
+  },
+  "indextrap": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphPreconditionTests/indicesOutOfRange()",
+      "LabeledGraphPreconditionTests/lg030()",
+      "LabeledGraphPreconditionTests/lg031()",
+      "LabeledGraphPreconditionTests/lg032()",
+      "LabeledGraphPreconditionTests/lg040()",
+      "LabeledGraphPreconditionTests/lg041()",
+      "LabeledGraphPreconditionTests/lg042()",
+      "LabeledGraphPreconditionTests/lg052()",
+      "LabeledGraphPreconditionTests/lg067()",
+      "LabeledGraphPreconditionTests/removeEdgesOfNonVertices()",
+      "LabeledGraphPreconditionTests/rowsOfNonVertices()"
+    ]
+  },
+  "indexchecked": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphPreconditionTests/indicesOutOfRange()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()",
+      "LabeledGraphReadTests/lg027()",
+      "LabeledGraphReadTests/lg037()"
+    ]
+  },
+  "numberunindexed": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphHashTests/indexedSourceHashesOnlyVertices()"
+    ]
+  },
+  "numberindexedswap": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/initFromGraph()",
+      "LabeledGraphConstructionTests/lg003()",
+      "LabeledGraphConstructionTests/lg004()",
+      "LabeledGraphConstructionTests/lg005()",
+      "LabeledGraphConstructionTests/lg006()",
+      "LabeledGraphConstructionTests/lg009()",
+      "LabeledGraphConstructionTests/lg010()",
+      "LabeledGraphConstructionTests/lg011()",
+      "LabeledGraphConstructionTests/lg012()",
+      "LabeledGraphConstructionTests/lg015()",
+      "LabeledGraphHashTests/buildingAndGrowing()",
+      "LabeledGraphHashTests/indexedSourceHashesOnlyVertices()",
+      "LabeledGraphPropertyTests/buildsAgainstModel()"
+    ]
+  },
+  "csrvertices": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConstructionTests/lg002()",
+      "LabeledGraphPreconditionTests/indicesOutOfRange()"
+    ]
+  },
+  "matrixvertices": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/edgeCollections()",
+      "LabeledGraphConformanceTests/resetsAndCapacity()",
+      "LabeledGraphConformanceTests/storedLabelInstances()",
+      "LabeledGraphConstructionTests/lg008()"
+    ]
+  },
+  "buildermatrix": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConstructionTests/lg086()"
+    ]
+  },
+  "buildercsr": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConstructionTests/lg085()"
+    ]
+  },
+  "builderedgesmatrix": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConstructionTests/lg086()"
+    ]
+  },
+  "builderedgescsr": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConstructionTests/lg085()"
+    ]
+  },
+  "transposed": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConstructionTests/lg087()"
+    ]
+  },
+  "edgeiterator": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableCorruptPayloads()",
+      "LabeledGraphConformanceTests/copyOnWrite()",
+      "LabeledGraphHashTests/buildingAndGrowing()",
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphPropertyTests/equalityAgainstModel()"
+    ]
+  },
+  "edgescontains": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/edgeCollections()"
+    ]
+  },
+  "predecessorindices": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphBoundaryTests/lg060()",
+      "LabeledGraphConformanceTests/algorithmsOverMatrix(seed:)",
+      "LabeledGraphConstructionTests/lg009()",
+      "LabeledGraphConstructionTests/lg010()",
+      "LabeledGraphConstructionTests/lg011()",
+      "LabeledGraphConstructionTests/lg014()",
+      "LabeledGraphConstructionTests/lg017()",
+      "LabeledGraphConstructionTests/lg086()",
+      "LabeledGraphHashTests/spanningTreesHashNoLabel()",
+      "LabeledGraphMutationTests/lg070()",
+      "LabeledGraphMutationTests/lg071()",
+      "LabeledGraphMutationTests/lg072()",
+      "LabeledGraphMutationTests/lg073()",
+      "LabeledGraphMutationTests/lg074()",
+      "LabeledGraphMutationTests/lg075()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphMutationTests/lg078()",
+      "LabeledGraphMutationTests/lg081()",
+      "LabeledGraphMutationTests/lg082()",
+      "LabeledGraphMutationTests/lg083()",
+      "LabeledGraphMutationTests/lg097()",
+      "LabeledGraphMutationTests/lg098()",
+      "LabeledGraphPreconditionTests/lg040()",
+      "LabeledGraphPreconditionTests/lg041()",
+      "LabeledGraphPreconditionTests/lg042()",
+      "LabeledGraphPreconditionTests/lg043()",
+      "LabeledGraphPreconditionTests/lg044()",
+      "LabeledGraphPreconditionTests/lg048()",
+      "LabeledGraphPreconditionTests/lg049()",
+      "LabeledGraphPreconditionTests/lg052()",
+      "LabeledGraphPreconditionTests/lg061()",
+      "LabeledGraphPreconditionTests/lg064()",
+      "LabeledGraphPreconditionTests/lg067()",
+      "LabeledGraphPreconditionTests/searchesFromNonVertices()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()",
+      "LabeledGraphReadTests/lg035()",
+      "LabeledGraphReadTests/lg036()",
+      "LabeledGraphReadTests/lg037()",
+      "LabeledGraphReadTests/lg038()",
+      "LabeledGraphReadTests/lg039()",
+      "LabeledGraphReadTests/lg047()",
+      "LabeledGraphReadTests/lg050()",
+      "LabeledGraphReadTests/lg051()",
+      "LabeledGraphUndirectedTests/lg062()",
+      "LabeledGraphUndirectedTests/lg063()",
+      "LabeledGraphUndirectedTests/lg065()",
+      "LabeledGraphUndirectedTests/lg066()",
+      "LabeledGraphUndirectedTests/lg068()"
+    ]
+  },
+  "predecessornext": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphBoundaryTests/lg060()",
+      "LabeledGraphConformanceTests/algorithmsOverMatrix(seed:)",
+      "LabeledGraphConstructionTests/lg009()",
+      "LabeledGraphConstructionTests/lg010()",
+      "LabeledGraphConstructionTests/lg011()",
+      "LabeledGraphConstructionTests/lg012()",
+      "LabeledGraphConstructionTests/lg014()",
+      "LabeledGraphConstructionTests/lg017()",
+      "LabeledGraphConstructionTests/lg086()",
+      "LabeledGraphMutationTests/lg069()",
+      "LabeledGraphMutationTests/lg070()",
+      "LabeledGraphMutationTests/lg071()",
+      "LabeledGraphMutationTests/lg072()",
+      "LabeledGraphMutationTests/lg073()",
+      "LabeledGraphMutationTests/lg074()",
+      "LabeledGraphMutationTests/lg075()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphMutationTests/lg078()",
+      "LabeledGraphMutationTests/lg081()",
+      "LabeledGraphMutationTests/lg082()",
+      "LabeledGraphMutationTests/lg083()",
+      "LabeledGraphMutationTests/lg097()",
+      "LabeledGraphMutationTests/lg098()",
+      "LabeledGraphPreconditionTests/lg040()",
+      "LabeledGraphPreconditionTests/lg041()",
+      "LabeledGraphPreconditionTests/lg042()",
+      "LabeledGraphPreconditionTests/lg043()",
+      "LabeledGraphPreconditionTests/lg044()",
+      "LabeledGraphPreconditionTests/lg048()",
+      "LabeledGraphPreconditionTests/lg049()",
+      "LabeledGraphPreconditionTests/lg052()",
+      "LabeledGraphPreconditionTests/lg061()",
+      "LabeledGraphPreconditionTests/lg064()",
+      "LabeledGraphPreconditionTests/lg067()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()",
+      "LabeledGraphReadTests/lg035()",
+      "LabeledGraphReadTests/lg036()",
+      "LabeledGraphReadTests/lg037()",
+      "LabeledGraphReadTests/lg038()",
+      "LabeledGraphReadTests/lg039()",
+      "LabeledGraphReadTests/lg047()",
+      "LabeledGraphReadTests/lg050()",
+      "LabeledGraphReadTests/lg051()",
+      "LabeledGraphReadTests/lg053()",
+      "LabeledGraphUndirectedTests/lg062()",
+      "LabeledGraphUndirectedTests/lg063()",
+      "LabeledGraphUndirectedTests/lg065()",
+      "LabeledGraphUndirectedTests/lg066()",
+      "LabeledGraphUndirectedTests/lg068()"
+    ]
+  },
+  "successornext": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphBoundaryTests/lg054()",
+      "LabeledGraphBoundaryTests/lg055()",
+      "LabeledGraphBoundaryTests/lg056()",
+      "LabeledGraphBoundaryTests/lg057()",
+      "LabeledGraphBoundaryTests/lg058()",
+      "LabeledGraphBoundaryTests/lg059()",
+      "LabeledGraphBoundaryTests/lg060()",
+      "LabeledGraphConformanceTests/algorithmsOverMatrix(seed:)",
+      "LabeledGraphConformanceTests/otherBases()",
+      "LabeledGraphConstructionTests/lg003()",
+      "LabeledGraphConstructionTests/lg004()",
+      "LabeledGraphConstructionTests/lg005()",
+      "LabeledGraphConstructionTests/lg006()",
+      "LabeledGraphConstructionTests/lg009()",
+      "LabeledGraphConstructionTests/lg010()",
+      "LabeledGraphConstructionTests/lg011()",
+      "LabeledGraphConstructionTests/lg012()",
+      "LabeledGraphConstructionTests/lg013()",
+      "LabeledGraphConstructionTests/lg014()",
+      "LabeledGraphConstructionTests/lg015()",
+      "LabeledGraphConstructionTests/lg016()",
+      "LabeledGraphConstructionTests/lg017()",
+      "LabeledGraphConstructionTests/lg085()",
+      "LabeledGraphConstructionTests/lg086()",
+      "LabeledGraphConstructionTests/lg087()",
+      "LabeledGraphConstructionTests/lg088()",
+      "LabeledGraphMutationTests/lg070()",
+      "LabeledGraphMutationTests/lg071()",
+      "LabeledGraphMutationTests/lg072()",
+      "LabeledGraphMutationTests/lg073()",
+      "LabeledGraphMutationTests/lg074()",
+      "LabeledGraphMutationTests/lg075()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphMutationTests/lg078()",
+      "LabeledGraphMutationTests/lg081()",
+      "LabeledGraphMutationTests/lg082()",
+      "LabeledGraphMutationTests/lg083()",
+      "LabeledGraphMutationTests/lg097()",
+      "LabeledGraphMutationTests/lg098()",
+      "LabeledGraphPreconditionTests/lg030()",
+      "LabeledGraphPreconditionTests/lg031()",
+      "LabeledGraphPreconditionTests/lg032()",
+      "LabeledGraphPreconditionTests/lg033()",
+      "LabeledGraphPreconditionTests/lg034()",
+      "LabeledGraphPreconditionTests/lg040()",
+      "LabeledGraphPreconditionTests/lg041()",
+      "LabeledGraphPreconditionTests/lg042()",
+      "LabeledGraphPreconditionTests/lg043()",
+      "LabeledGraphPreconditionTests/lg044()",
+      "LabeledGraphPreconditionTests/lg046()",
+      "LabeledGraphPreconditionTests/lg048()",
+      "LabeledGraphPreconditionTests/lg049()",
+      "LabeledGraphPreconditionTests/lg052()",
+      "LabeledGraphPreconditionTests/lg061()",
+      "LabeledGraphPreconditionTests/lg064()",
+      "LabeledGraphPreconditionTests/lg067()",
+      "LabeledGraphPropertyTests/buildsAgainstModel()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()",
+      "LabeledGraphReadTests/lg025()",
+      "LabeledGraphReadTests/lg026()",
+      "LabeledGraphReadTests/lg027()",
+      "LabeledGraphReadTests/lg028()",
+      "LabeledGraphReadTests/lg029()",
+      "LabeledGraphReadTests/lg035()",
+      "LabeledGraphReadTests/lg036()",
+      "LabeledGraphReadTests/lg037()",
+      "LabeledGraphReadTests/lg038()",
+      "LabeledGraphReadTests/lg039()",
+      "LabeledGraphReadTests/lg045()",
+      "LabeledGraphReadTests/lg047()",
+      "LabeledGraphReadTests/lg050()",
+      "LabeledGraphReadTests/lg051()",
+      "LabeledGraphReadTests/lg053()",
+      "LabeledGraphUndirectedTests/lg062()",
+      "LabeledGraphUndirectedTests/lg063()",
+      "LabeledGraphUndirectedTests/lg065()",
+      "LabeledGraphUndirectedTests/lg066()",
+      "LabeledGraphUndirectedTests/lg068()"
+    ]
+  },
+  "predecessorsubscript": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/rowsByPosition()"
+    ]
+  },
+  "successorsubscript": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/rowsByPosition()"
+    ]
+  },
+  "outedges": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphBoundaryTests/lg054()",
+      "LabeledGraphBoundaryTests/lg055()",
+      "LabeledGraphBoundaryTests/lg056()",
+      "LabeledGraphBoundaryTests/lg057()",
+      "LabeledGraphBoundaryTests/lg058()",
+      "LabeledGraphBoundaryTests/lg059()",
+      "LabeledGraphBoundaryTests/lg060()",
+      "LabeledGraphConformanceTests/algorithmsOverMatrix(seed:)",
+      "LabeledGraphConformanceTests/checkedSpellingsMatchTheTrappingOnes()",
+      "LabeledGraphConstructionTests/lg003()",
+      "LabeledGraphConstructionTests/lg004()",
+      "LabeledGraphConstructionTests/lg005()",
+      "LabeledGraphConstructionTests/lg006()",
+      "LabeledGraphConstructionTests/lg009()",
+      "LabeledGraphConstructionTests/lg010()",
+      "LabeledGraphConstructionTests/lg011()",
+      "LabeledGraphConstructionTests/lg012()",
+      "LabeledGraphConstructionTests/lg013()",
+      "LabeledGraphConstructionTests/lg014()",
+      "LabeledGraphConstructionTests/lg015()",
+      "LabeledGraphConstructionTests/lg016()",
+      "LabeledGraphConstructionTests/lg017()",
+      "LabeledGraphConstructionTests/lg085()",
+      "LabeledGraphConstructionTests/lg086()",
+      "LabeledGraphConstructionTests/lg087()",
+      "LabeledGraphConstructionTests/lg088()",
+      "LabeledGraphMutationTests/lg069()",
+      "LabeledGraphMutationTests/lg070()",
+      "LabeledGraphMutationTests/lg071()",
+      "LabeledGraphMutationTests/lg072()",
+      "LabeledGraphMutationTests/lg073()",
+      "LabeledGraphMutationTests/lg074()",
+      "LabeledGraphMutationTests/lg075()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphMutationTests/lg078()",
+      "LabeledGraphMutationTests/lg081()",
+      "LabeledGraphMutationTests/lg082()",
+      "LabeledGraphMutationTests/lg083()",
+      "LabeledGraphMutationTests/lg097()",
+      "LabeledGraphMutationTests/lg098()",
+      "LabeledGraphPreconditionTests/lg030()",
+      "LabeledGraphPreconditionTests/lg031()",
+      "LabeledGraphPreconditionTests/lg032()",
+      "LabeledGraphPreconditionTests/lg033()",
+      "LabeledGraphPreconditionTests/lg034()",
+      "LabeledGraphPreconditionTests/lg040()",
+      "LabeledGraphPreconditionTests/lg041()",
+      "LabeledGraphPreconditionTests/lg042()",
+      "LabeledGraphPreconditionTests/lg043()",
+      "LabeledGraphPreconditionTests/lg044()",
+      "LabeledGraphPreconditionTests/lg046()",
+      "LabeledGraphPreconditionTests/lg048()",
+      "LabeledGraphPreconditionTests/lg049()",
+      "LabeledGraphPreconditionTests/lg052()",
+      "LabeledGraphPreconditionTests/lg061()",
+      "LabeledGraphPreconditionTests/lg064()",
+      "LabeledGraphPreconditionTests/lg067()",
+      "LabeledGraphPreconditionTests/rowsOfNonVertices()",
+      "LabeledGraphPropertyTests/buildsAgainstModel()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()",
+      "LabeledGraphReadTests/lg025()",
+      "LabeledGraphReadTests/lg026()",
+      "LabeledGraphReadTests/lg027()",
+      "LabeledGraphReadTests/lg028()",
+      "LabeledGraphReadTests/lg029()",
+      "LabeledGraphReadTests/lg035()",
+      "LabeledGraphReadTests/lg036()",
+      "LabeledGraphReadTests/lg037()",
+      "LabeledGraphReadTests/lg038()",
+      "LabeledGraphReadTests/lg039()",
+      "LabeledGraphReadTests/lg045()",
+      "LabeledGraphReadTests/lg047()",
+      "LabeledGraphReadTests/lg050()",
+      "LabeledGraphReadTests/lg051()",
+      "LabeledGraphReadTests/lg053()",
+      "LabeledGraphUndirectedTests/lg062()",
+      "LabeledGraphUndirectedTests/lg063()",
+      "LabeledGraphUndirectedTests/lg065()",
+      "LabeledGraphUndirectedTests/lg066()",
+      "LabeledGraphUndirectedTests/lg068()"
+    ]
+  },
+  "outdegree": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphBoundaryTests/lg054()",
+      "LabeledGraphBoundaryTests/lg055()",
+      "LabeledGraphBoundaryTests/lg056()",
+      "LabeledGraphBoundaryTests/lg057()",
+      "LabeledGraphBoundaryTests/lg058()",
+      "LabeledGraphConformanceTests/checkedSpellingsMatchTheTrappingOnes()",
+      "LabeledGraphConstructionTests/lg004()",
+      "LabeledGraphConstructionTests/lg005()",
+      "LabeledGraphConstructionTests/lg006()",
+      "LabeledGraphConstructionTests/lg010()",
+      "LabeledGraphConstructionTests/lg011()",
+      "LabeledGraphConstructionTests/lg012()",
+      "LabeledGraphConstructionTests/lg015()",
+      "LabeledGraphConstructionTests/lg016()",
+      "LabeledGraphConstructionTests/lg017()",
+      "LabeledGraphConstructionTests/lg085()",
+      "LabeledGraphConstructionTests/lg086()",
+      "LabeledGraphConstructionTests/lg087()",
+      "LabeledGraphConstructionTests/lg088()",
+      "LabeledGraphHashTests/labelSpaceMembersHashOnce()",
+      "LabeledGraphMutationTests/lg069()",
+      "LabeledGraphMutationTests/lg070()",
+      "LabeledGraphMutationTests/lg072()",
+      "LabeledGraphMutationTests/lg073()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphMutationTests/lg078()",
+      "LabeledGraphMutationTests/lg081()",
+      "LabeledGraphMutationTests/lg082()",
+      "LabeledGraphMutationTests/lg083()",
+      "LabeledGraphMutationTests/lg097()",
+      "LabeledGraphMutationTests/lg098()",
+      "LabeledGraphPreconditionTests/lg030()",
+      "LabeledGraphPreconditionTests/lg031()",
+      "LabeledGraphPreconditionTests/lg032()",
+      "LabeledGraphPreconditionTests/lg033()",
+      "LabeledGraphPreconditionTests/lg034()",
+      "LabeledGraphPreconditionTests/lg040()",
+      "LabeledGraphPreconditionTests/lg041()",
+      "LabeledGraphPreconditionTests/lg042()",
+      "LabeledGraphPreconditionTests/lg043()",
+      "LabeledGraphPreconditionTests/lg044()",
+      "LabeledGraphPreconditionTests/lg046()",
+      "LabeledGraphPreconditionTests/lg048()",
+      "LabeledGraphPreconditionTests/lg049()",
+      "LabeledGraphPreconditionTests/lg052()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()",
+      "LabeledGraphReadTests/lg025()",
+      "LabeledGraphReadTests/lg026()",
+      "LabeledGraphReadTests/lg027()",
+      "LabeledGraphReadTests/lg028()",
+      "LabeledGraphReadTests/lg029()",
+      "LabeledGraphReadTests/lg035()",
+      "LabeledGraphReadTests/lg036()",
+      "LabeledGraphReadTests/lg037()",
+      "LabeledGraphReadTests/lg038()",
+      "LabeledGraphReadTests/lg039()",
+      "LabeledGraphReadTests/lg045()",
+      "LabeledGraphReadTests/lg047()",
+      "LabeledGraphReadTests/lg050()",
+      "LabeledGraphReadTests/lg051()",
+      "LabeledGraphReadTests/lg053()",
+      "LabeledGraphUndirectedTests/lg068()"
+    ]
+  },
+  "inedges": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphBoundaryTests/lg060()",
+      "LabeledGraphConformanceTests/algorithmsOverMatrix(seed:)",
+      "LabeledGraphConformanceTests/checkedSpellingsMatchTheTrappingOnes()",
+      "LabeledGraphConstructionTests/lg009()",
+      "LabeledGraphConstructionTests/lg010()",
+      "LabeledGraphConstructionTests/lg011()",
+      "LabeledGraphConstructionTests/lg012()",
+      "LabeledGraphConstructionTests/lg014()",
+      "LabeledGraphConstructionTests/lg017()",
+      "LabeledGraphConstructionTests/lg086()",
+      "LabeledGraphMutationTests/lg070()",
+      "LabeledGraphMutationTests/lg071()",
+      "LabeledGraphMutationTests/lg072()",
+      "LabeledGraphMutationTests/lg073()",
+      "LabeledGraphMutationTests/lg074()",
+      "LabeledGraphMutationTests/lg075()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphMutationTests/lg078()",
+      "LabeledGraphMutationTests/lg081()",
+      "LabeledGraphMutationTests/lg082()",
+      "LabeledGraphMutationTests/lg083()",
+      "LabeledGraphMutationTests/lg097()",
+      "LabeledGraphMutationTests/lg098()",
+      "LabeledGraphPreconditionTests/lg040()",
+      "LabeledGraphPreconditionTests/lg041()",
+      "LabeledGraphPreconditionTests/lg042()",
+      "LabeledGraphPreconditionTests/lg043()",
+      "LabeledGraphPreconditionTests/lg044()",
+      "LabeledGraphPreconditionTests/lg048()",
+      "LabeledGraphPreconditionTests/lg049()",
+      "LabeledGraphPreconditionTests/lg052()",
+      "LabeledGraphPreconditionTests/lg061()",
+      "LabeledGraphPreconditionTests/lg064()",
+      "LabeledGraphPreconditionTests/lg067()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()",
+      "LabeledGraphReadTests/lg035()",
+      "LabeledGraphReadTests/lg036()",
+      "LabeledGraphReadTests/lg037()",
+      "LabeledGraphReadTests/lg038()",
+      "LabeledGraphReadTests/lg039()",
+      "LabeledGraphReadTests/lg047()",
+      "LabeledGraphReadTests/lg050()",
+      "LabeledGraphReadTests/lg051()",
+      "LabeledGraphReadTests/lg053()",
+      "LabeledGraphUndirectedTests/lg062()",
+      "LabeledGraphUndirectedTests/lg063()",
+      "LabeledGraphUndirectedTests/lg065()",
+      "LabeledGraphUndirectedTests/lg066()",
+      "LabeledGraphUndirectedTests/lg068()"
+    ]
+  },
+  "indegree": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphBoundaryTests/lg060()",
+      "LabeledGraphConformanceTests/checkedSpellingsMatchTheTrappingOnes()",
+      "LabeledGraphConstructionTests/lg009()",
+      "LabeledGraphConstructionTests/lg011()",
+      "LabeledGraphConstructionTests/lg017()",
+      "LabeledGraphConstructionTests/lg086()",
+      "LabeledGraphHashTests/labelSpaceMembersHashOnce()",
+      "LabeledGraphMutationTests/lg070()",
+      "LabeledGraphMutationTests/lg072()",
+      "LabeledGraphMutationTests/lg073()",
+      "LabeledGraphMutationTests/lg074()",
+      "LabeledGraphMutationTests/lg075()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphMutationTests/lg078()",
+      "LabeledGraphMutationTests/lg081()",
+      "LabeledGraphMutationTests/lg082()",
+      "LabeledGraphMutationTests/lg083()",
+      "LabeledGraphMutationTests/lg097()",
+      "LabeledGraphMutationTests/lg098()",
+      "LabeledGraphPreconditionTests/lg040()",
+      "LabeledGraphPreconditionTests/lg041()",
+      "LabeledGraphPreconditionTests/lg042()",
+      "LabeledGraphPreconditionTests/lg043()",
+      "LabeledGraphPreconditionTests/lg044()",
+      "LabeledGraphPreconditionTests/lg048()",
+      "LabeledGraphPreconditionTests/lg049()",
+      "LabeledGraphPreconditionTests/lg052()",
+      "LabeledGraphPreconditionTests/lg061()",
+      "LabeledGraphPreconditionTests/rowsOfNonVertices()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()",
+      "LabeledGraphReadTests/lg035()",
+      "LabeledGraphReadTests/lg036()",
+      "LabeledGraphReadTests/lg037()",
+      "LabeledGraphReadTests/lg038()",
+      "LabeledGraphReadTests/lg039()",
+      "LabeledGraphReadTests/lg047()",
+      "LabeledGraphReadTests/lg050()",
+      "LabeledGraphReadTests/lg051()",
+      "LabeledGraphUndirectedTests/lg068()"
+    ]
+  },
+  "degree": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphBoundaryTests/lg060()",
+      "LabeledGraphConformanceTests/algorithmsOverMatrix(seed:)",
+      "LabeledGraphConformanceTests/checkedSpellingsMatchTheTrappingOnes()",
+      "LabeledGraphConstructionTests/lg009()",
+      "LabeledGraphConstructionTests/lg010()",
+      "LabeledGraphConstructionTests/lg012()",
+      "LabeledGraphConstructionTests/lg086()",
+      "LabeledGraphMutationTests/lg069()",
+      "LabeledGraphMutationTests/lg074()",
+      "LabeledGraphMutationTests/lg075()",
+      "LabeledGraphMutationTests/lg081()",
+      "LabeledGraphMutationTests/lg097()",
+      "LabeledGraphMutationTests/lg098()",
+      "LabeledGraphPreconditionTests/lg061()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()",
+      "LabeledGraphReadTests/lg053()",
+      "LabeledGraphUndirectedTests/lg068()"
+    ]
+  },
+  "sourceindex": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphHashTests/spanningTreesHashNoLabel()"
+    ]
+  },
+  "targetindex": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphHashTests/spanningTreesHashNoLabel()"
+    ]
+  },
+  "outdegreeindex": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/checkedSpellingsMatchTheTrappingOnes()"
+    ]
+  },
+  "indegreeindex": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/checkedSpellingsMatchTheTrappingOnes()"
+    ]
+  },
+  "containsedge": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphBoundaryTests/lg054()",
+      "LabeledGraphBoundaryTests/lg055()",
+      "LabeledGraphBoundaryTests/lg056()",
+      "LabeledGraphBoundaryTests/lg057()",
+      "LabeledGraphBoundaryTests/lg058()",
+      "LabeledGraphBoundaryTests/lg059()",
+      "LabeledGraphBoundaryTests/lg060()",
+      "LabeledGraphConstructionTests/lg003()",
+      "LabeledGraphConstructionTests/lg004()",
+      "LabeledGraphConstructionTests/lg005()",
+      "LabeledGraphConstructionTests/lg006()",
+      "LabeledGraphConstructionTests/lg009()",
+      "LabeledGraphConstructionTests/lg010()",
+      "LabeledGraphConstructionTests/lg011()",
+      "LabeledGraphConstructionTests/lg012()",
+      "LabeledGraphConstructionTests/lg015()",
+      "LabeledGraphConstructionTests/lg016()",
+      "LabeledGraphConstructionTests/lg017()",
+      "LabeledGraphConstructionTests/lg085()",
+      "LabeledGraphConstructionTests/lg086()",
+      "LabeledGraphConstructionTests/lg087()",
+      "LabeledGraphMutationTests/lg069()",
+      "LabeledGraphMutationTests/lg070()",
+      "LabeledGraphMutationTests/lg072()",
+      "LabeledGraphMutationTests/lg073()",
+      "LabeledGraphMutationTests/lg074()",
+      "LabeledGraphMutationTests/lg075()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphMutationTests/lg078()",
+      "LabeledGraphMutationTests/lg081()",
+      "LabeledGraphMutationTests/lg082()",
+      "LabeledGraphMutationTests/lg083()",
+      "LabeledGraphMutationTests/lg098()",
+      "LabeledGraphPreconditionTests/lg030()",
+      "LabeledGraphPreconditionTests/lg031()",
+      "LabeledGraphPreconditionTests/lg032()",
+      "LabeledGraphPreconditionTests/lg033()",
+      "LabeledGraphPreconditionTests/lg034()",
+      "LabeledGraphPreconditionTests/lg040()",
+      "LabeledGraphPreconditionTests/lg041()",
+      "LabeledGraphPreconditionTests/lg042()",
+      "LabeledGraphPreconditionTests/lg043()",
+      "LabeledGraphPreconditionTests/lg044()",
+      "LabeledGraphPreconditionTests/lg046()",
+      "LabeledGraphPreconditionTests/lg048()",
+      "LabeledGraphPreconditionTests/lg049()",
+      "LabeledGraphPreconditionTests/lg052()",
+      "LabeledGraphPreconditionTests/lg061()",
+      "LabeledGraphPreconditionTests/lg064()",
+      "LabeledGraphPreconditionTests/lg067()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()",
+      "LabeledGraphReadTests/lg025()",
+      "LabeledGraphReadTests/lg026()",
+      "LabeledGraphReadTests/lg027()",
+      "LabeledGraphReadTests/lg028()",
+      "LabeledGraphReadTests/lg029()",
+      "LabeledGraphReadTests/lg035()",
+      "LabeledGraphReadTests/lg036()",
+      "LabeledGraphReadTests/lg037()",
+      "LabeledGraphReadTests/lg038()",
+      "LabeledGraphReadTests/lg039()",
+      "LabeledGraphReadTests/lg045()",
+      "LabeledGraphReadTests/lg047()",
+      "LabeledGraphReadTests/lg050()",
+      "LabeledGraphReadTests/lg051()",
+      "LabeledGraphReadTests/lg053()",
+      "LabeledGraphUndirectedTests/lg062()",
+      "LabeledGraphUndirectedTests/lg063()",
+      "LabeledGraphUndirectedTests/lg065()",
+      "LabeledGraphUndirectedTests/lg066()"
+    ]
+  },
+  "indexbound": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphBoundaryTests/lg054()",
+      "LabeledGraphBoundaryTests/lg055()",
+      "LabeledGraphBoundaryTests/lg056()",
+      "LabeledGraphBoundaryTests/lg057()",
+      "LabeledGraphBoundaryTests/lg058()",
+      "LabeledGraphBoundaryTests/lg059()",
+      "LabeledGraphBoundaryTests/lg060()",
+      "LabeledGraphConstructionTests/lg001()",
+      "LabeledGraphConstructionTests/lg002()",
+      "LabeledGraphConstructionTests/lg003()",
+      "LabeledGraphConstructionTests/lg004()",
+      "LabeledGraphConstructionTests/lg005()",
+      "LabeledGraphConstructionTests/lg006()",
+      "LabeledGraphConstructionTests/lg007()",
+      "LabeledGraphConstructionTests/lg008()",
+      "LabeledGraphConstructionTests/lg009()",
+      "LabeledGraphConstructionTests/lg010()",
+      "LabeledGraphConstructionTests/lg011()",
+      "LabeledGraphConstructionTests/lg012()",
+      "LabeledGraphConstructionTests/lg013()",
+      "LabeledGraphConstructionTests/lg014()",
+      "LabeledGraphConstructionTests/lg015()",
+      "LabeledGraphConstructionTests/lg016()",
+      "LabeledGraphConstructionTests/lg017()",
+      "LabeledGraphConstructionTests/lg018()",
+      "LabeledGraphConstructionTests/lg019()",
+      "LabeledGraphConstructionTests/lg020()",
+      "LabeledGraphConstructionTests/lg021()",
+      "LabeledGraphConstructionTests/lg022()",
+      "LabeledGraphConstructionTests/lg023()",
+      "LabeledGraphConstructionTests/lg024()",
+      "LabeledGraphConstructionTests/lg085()",
+      "LabeledGraphConstructionTests/lg086()",
+      "LabeledGraphConstructionTests/lg087()",
+      "LabeledGraphConstructionTests/lg088()",
+      "LabeledGraphHashTests/algorithmsHashAtTheBoundary()",
+      "LabeledGraphHashTests/degreeCentralityHashesNothing()",
+      "LabeledGraphHashTests/indexedSourceHashesOnlyVertices()",
+      "LabeledGraphHashTests/spanningTreesHashNoLabel()",
+      "LabeledGraphHashTests/vertexArgumentsHashOnce()",
+      "LabeledGraphMutationTests/lg069()",
+      "LabeledGraphMutationTests/lg070()",
+      "LabeledGraphMutationTests/lg071()",
+      "LabeledGraphMutationTests/lg072()",
+      "LabeledGraphMutationTests/lg073()",
+      "LabeledGraphMutationTests/lg074()",
+      "LabeledGraphMutationTests/lg075()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphMutationTests/lg077()",
+      "LabeledGraphMutationTests/lg078()",
+      "LabeledGraphMutationTests/lg079()",
+      "LabeledGraphMutationTests/lg080()",
+      "LabeledGraphMutationTests/lg081()",
+      "LabeledGraphMutationTests/lg082()",
+      "LabeledGraphMutationTests/lg083()",
+      "LabeledGraphMutationTests/lg084()",
+      "LabeledGraphMutationTests/lg097()",
+      "LabeledGraphMutationTests/lg098()",
+      "LabeledGraphPreconditionTests/lg030()",
+      "LabeledGraphPreconditionTests/lg031()",
+      "LabeledGraphPreconditionTests/lg032()",
+      "LabeledGraphPreconditionTests/lg033()",
+      "LabeledGraphPreconditionTests/lg034()",
+      "LabeledGraphPreconditionTests/lg040()",
+      "LabeledGraphPreconditionTests/lg041()",
+      "LabeledGraphPreconditionTests/lg042()",
+      "LabeledGraphPreconditionTests/lg043()",
+      "LabeledGraphPreconditionTests/lg044()",
+      "LabeledGraphPreconditionTests/lg046()",
+      "LabeledGraphPreconditionTests/lg048()",
+      "LabeledGraphPreconditionTests/lg049()",
+      "LabeledGraphPreconditionTests/lg052()",
+      "LabeledGraphPreconditionTests/lg061()",
+      "LabeledGraphPreconditionTests/lg064()",
+      "LabeledGraphPreconditionTests/lg067()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()",
+      "LabeledGraphReadTests/lg025()",
+      "LabeledGraphReadTests/lg026()",
+      "LabeledGraphReadTests/lg027()",
+      "LabeledGraphReadTests/lg028()",
+      "LabeledGraphReadTests/lg029()",
+      "LabeledGraphReadTests/lg035()",
+      "LabeledGraphReadTests/lg036()",
+      "LabeledGraphReadTests/lg037()",
+      "LabeledGraphReadTests/lg038()",
+      "LabeledGraphReadTests/lg039()",
+      "LabeledGraphReadTests/lg045()",
+      "LabeledGraphReadTests/lg047()",
+      "LabeledGraphReadTests/lg050()",
+      "LabeledGraphReadTests/lg051()",
+      "LabeledGraphReadTests/lg053()",
+      "LabeledGraphUndirectedTests/lg062()",
+      "LabeledGraphUndirectedTests/lg063()",
+      "LabeledGraphUndirectedTests/lg065()",
+      "LabeledGraphUndirectedTests/lg066()",
+      "LabeledGraphUndirectedTests/lg068()"
+    ]
+  },
+  "inedgesindex": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphBoundaryTests/lg060()",
+      "LabeledGraphConformanceTests/algorithmsOverMatrix(seed:)",
+      "LabeledGraphConstructionTests/lg009()",
+      "LabeledGraphConstructionTests/lg010()",
+      "LabeledGraphConstructionTests/lg011()",
+      "LabeledGraphConstructionTests/lg012()",
+      "LabeledGraphConstructionTests/lg014()",
+      "LabeledGraphConstructionTests/lg017()",
+      "LabeledGraphConstructionTests/lg086()",
+      "LabeledGraphHashTests/spanningTreesHashNoLabel()",
+      "LabeledGraphMutationTests/lg070()",
+      "LabeledGraphMutationTests/lg071()",
+      "LabeledGraphMutationTests/lg072()",
+      "LabeledGraphMutationTests/lg073()",
+      "LabeledGraphMutationTests/lg074()",
+      "LabeledGraphMutationTests/lg075()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphMutationTests/lg078()",
+      "LabeledGraphMutationTests/lg081()",
+      "LabeledGraphMutationTests/lg082()",
+      "LabeledGraphMutationTests/lg083()",
+      "LabeledGraphMutationTests/lg097()",
+      "LabeledGraphMutationTests/lg098()",
+      "LabeledGraphPreconditionTests/lg040()",
+      "LabeledGraphPreconditionTests/lg041()",
+      "LabeledGraphPreconditionTests/lg042()",
+      "LabeledGraphPreconditionTests/lg043()",
+      "LabeledGraphPreconditionTests/lg044()",
+      "LabeledGraphPreconditionTests/lg048()",
+      "LabeledGraphPreconditionTests/lg049()",
+      "LabeledGraphPreconditionTests/lg052()",
+      "LabeledGraphPreconditionTests/lg061()",
+      "LabeledGraphPreconditionTests/lg064()",
+      "LabeledGraphPreconditionTests/lg067()",
+      "LabeledGraphReadTests/lg035()",
+      "LabeledGraphReadTests/lg036()",
+      "LabeledGraphReadTests/lg037()",
+      "LabeledGraphReadTests/lg038()",
+      "LabeledGraphReadTests/lg039()",
+      "LabeledGraphReadTests/lg047()",
+      "LabeledGraphReadTests/lg050()",
+      "LabeledGraphReadTests/lg051()",
+      "LabeledGraphReadTests/lg053()",
+      "LabeledGraphUndirectedTests/lg062()",
+      "LabeledGraphUndirectedTests/lg063()",
+      "LabeledGraphUndirectedTests/lg065()",
+      "LabeledGraphUndirectedTests/lg066()",
+      "LabeledGraphUndirectedTests/lg068()"
+    ]
+  },
+  "checkeddegree": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphPreconditionTests/rowsOfNonVertices()",
+      "LabeledGraphReadTests/lg051()"
+    ]
+  },
+  "checkedindegree": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphReadTests/lg051()"
+    ]
+  },
+  "checkedinedges": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphPreconditionTests/rowsOfNonVertices()",
+      "LabeledGraphReadTests/lg051()"
+    ]
+  },
+  "checkedpredecessors": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphReadTests/lg051()"
+    ]
+  },
+  "checkedoutdegree": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphReadTests/lg029()",
+      "LabeledGraphReadTests/lg039()"
+    ]
+  },
+  "checkedoutedges": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphReadTests/lg029()",
+      "LabeledGraphReadTests/lg039()"
+    ]
+  },
+  "checkedoutdegreevalue": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphReadTests/lg029()",
+      "LabeledGraphReadTests/lg039()"
+    ]
+  },
+  "checkedindegreevalue": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphReadTests/lg051()"
+    ]
+  },
+  "checkeddegreevalue": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/checkedSpellingsMatchTheTrappingOnes()"
+    ]
+  },
+  "checkedoutedgesvalue": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/checkedSpellingsMatchTheTrappingOnes()",
+      "LabeledGraphReadTests/lg029()",
+      "LabeledGraphReadTests/lg039()"
+    ]
+  },
+  "checkedinedgesvalue": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/checkedSpellingsMatchTheTrappingOnes()",
+      "LabeledGraphReadTests/lg051()"
+    ]
+  },
+  "insertflag": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMutationTests/lg070()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "checkedflag": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/storedLabelInstances()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "edgeflag": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMutationTests/lg072()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "edgetargetfirst": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMutationTests/lg073()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "checkedswap": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/storedLabelInstances()",
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "removesource": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "removetarget": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "checkedsource": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "checkedtarget": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMutationTests/lg076()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "removeresult": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/copyOnWrite()",
+      "LabeledGraphConformanceTests/storedLabelInstances()",
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/generation()",
+      "LabeledGraphMutationTests/lg077()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "removeswap": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/copyOnWrite()",
+      "LabeledGraphConformanceTests/storedLabelInstances()",
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/generation()",
+      "LabeledGraphMutationTests/lg077()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "removeedgesto": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMutationTests/lg083()"
+    ]
+  },
+  "removeedgesfrom": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/generation()",
+      "LabeledGraphMutationTests/lg082()"
+    ]
+  },
+  "removeedgesincident": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/adjacencyMatrix()",
+      "LabeledGraphMutationTests/lg084()",
+      "LabeledGraphPreconditionTests/removeEdgesOfNonVertices()"
+    ]
+  },
+  "checkedremovefrom": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMutationTests/lg097()"
+    ]
+  },
+  "checkedremoveto": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMutationTests/lg097()"
+    ]
+  },
+  "checkedremoveincident": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMutationTests/lg097()"
+    ]
+  },
+  "checkedremovefromlookup": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMutationTests/lg098()"
+    ]
+  },
+  "checkedremovetolookup": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMutationTests/lg098()"
+    ]
+  },
+  "checkedremoveincidentlookup": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMutationTests/lg098()"
+    ]
+  },
+  "removealledges": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/resetsAndCapacity()",
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/generation()",
+      "LabeledGraphMutationTests/lg079()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "eqfastskip": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphHashTests/buildingAndGrowing()"
+    ]
+  },
+  "eqfast": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphEqualityTests/lg096()",
+      "LabeledGraphHashTests/hashValuesSeparate()"
+    ]
+  },
+  "eqcount": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/equalityOtherAssignments()"
+    ]
+  },
+  "eqedgecount": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/equalityOtherAssignments()"
+    ]
+  },
+  "eqlabel": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphEqualityTests/lg091()",
+      "LabeledGraphHashTests/hashValuesSeparate()"
+    ]
+  },
+  "eqmap": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/equalityOtherAssignments()",
+      "LabeledGraphConformanceTests/otherBases()",
+      "LabeledGraphConformanceTests/parallelEdgeBaseEquality()",
+      "LabeledGraphEqualityTests/lg090()",
+      "LabeledGraphEqualityTests/lg093()",
+      "LabeledGraphEqualityTests/lg094()",
+      "LabeledGraphEqualityTests/lg095()",
+      "LabeledGraphHashTests/buildingAndGrowing()",
+      "LabeledGraphHashTests/hashValueHashesEachLabelOnce()",
+      "LabeledGraphPropertyTests/equalityAgainstModel()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "eqsetpath": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/parallelEdgeBaseEquality()"
+    ]
+  },
+  "eqmultiswap": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/parallelEdgeBaseEquality()"
+    ]
+  },
+  "eqsetswap": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/otherBases()",
+      "LabeledGraphEqualityTests/lg090()",
+      "LabeledGraphEqualityTests/lg092()",
+      "LabeledGraphEqualityTests/lg094()",
+      "LabeledGraphHashTests/buildingAndGrowing()",
+      "LabeledGraphHashTests/hashValueHashesEachLabelOnce()",
+      "LabeledGraphPropertyTests/equalityAgainstModel()",
+      "LabeledGraphPropertyTests/mutationAgainstModel()"
+    ]
+  },
+  "eqmulticount": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/parallelEdgeBaseEquality()"
+    ]
+  },
+  "eqmultizero": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/parallelEdgeBaseEquality()"
+    ]
+  },
+  "eqmultidecrement": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/parallelEdgeBaseEquality()"
+    ]
+  },
+  "hashedgeends": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphHashTests/hashValuesSeparate()"
+    ]
+  },
+  "hashedges": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphHashTests/hashValuesSeparate()"
+    ]
+  },
+  "hashlabels": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphHashTests/hashValuesSeparate()"
+    ]
+  },
+  "decodekeybound": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableChecksEachPrecondition()"
+    ]
+  },
+  "decodekeyorder": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableChecksEachPrecondition()",
+      "LabeledGraphConformanceTests/codableCodingPaths()"
+    ]
+  },
+  "decodekeycount": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableChecksEachPrecondition()"
+    ]
+  },
+  "decodekeyrepeat": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphConformanceTests/codableCodingPaths()"
+    ]
+  },
+  "maplayout": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/compressedSparseRow()"
+    ]
+  },
+  "mapoffset": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/compressedSparseRow()"
+    ]
+  },
+  "mapbylabel": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/compressedSparseRow()",
+      "LabeledGraphMapTests/intLabels()"
+    ]
+  },
+  "mapsetbylabel": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/compressedSparseRow()",
+      "LabeledGraphMapTests/intLabels()"
+    ]
+  },
+  "mapcheckedlabel": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphMapPropertyTests/adjacencyMatrix()",
+      "LabeledGraphMapTests/compressedSparseRow()",
+      "LabeledGraphMapTests/intLabels()"
+    ]
+  },
+  "requiredsame": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "LenientVertexIndexTests/lenientIndexTraps()"
+    ]
+  },
+  "requiredsparse": {
+    "//Tests/TraversalTests:TraversalTests": [
+      "LenientVertexIndexTests/lenientRowTraps()"
+    ]
+  },
+  "requiredvertexdirected": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestPathReviewTests/lenientIndexTraps()"
+    ]
+  },
+  "requiredvertexundirected": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleReviewTests/lenientIndexRootTraps()"
+    ]
+  },
+  "celltarget": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphPreconditionTests/matrixCellsWithoutEdges()"
+    ]
+  },
+  "cellsource": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphPreconditionTests/lg049()"
+    ]
+  },
+  "cellcheck": {
+    "//Tests/LabeledGraphsTests:LabeledGraphsTests": [
+      "LabeledGraphPreconditionTests/lg049()",
+      "LabeledGraphPreconditionTests/matrixCellsWithoutEdges()"
+    ]
+  }
+}

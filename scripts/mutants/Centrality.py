@@ -1,6 +1,6 @@
 # Planted bugs for Centrality; run with `just mutate Centrality`. See scripts/mutate.py.
 #
-# Known equivalent mutants:
+# Known equivalent mutants, left out of MUTANTS:
 #   grpskip        a source in the group adds nothing without `endpoints` (every pair it starts
 #                  has an end in the group), so skipping it only saves its search.
 #   hitsauthority  the authorities' rescale to greatest 1 each step: h = Aa is rescaled to greatest
@@ -60,7 +60,7 @@ MUTANTS = [
     Mutant("pivotown", "Betweenness.swift", "1 / ((k - 1) * (n - 1))", "1 / (k * (n - 1))"),
     Mutant("pivotownraw", "Betweenness.swift", "n / ((k - 1) * correction)", "n / (k * correction)"),
     Mutant("pivotmatch", "Betweenness.swift", "pivots[next] == v", "false"),
-    Mutant("randomdraw", "Betweenness.swift", "i + Int(generator.next(upperBound: UInt(n - i)))", "Int(generator.next(upperBound: UInt(n)))"),
+    Mutant("randomdraw", "Betweenness.swift", "i + Int(generator.next(upperBound: UInt64(n - i)))", "Int(generator.next(upperBound: UInt64(n)))"),
     Mutant("randomcount", "Betweenness.swift", "k >= 0 && k <= n && (k > 0 || n == 0)", "k <= n"),
     Mutant("pivotrepeat", "Betweenness.swift", "precondition(!chosen[v], \"A pivot is repeated\")", "", mode="stmt"),
     Mutant("pivotnone", "Betweenness.swift", "precondition(k > 0 || n == 0, \"There must be at least one pivot\")", "", mode="stmt"),
@@ -99,7 +99,6 @@ MUTANTS = [
     Mutant("personalization", "PowerIteration.swift", "values.map { $0 / total }", "values"),
     Mutant("hitsedgeless", "PowerIteration.swift", "greatestHub > 0", "true"),
     Mutant("hitsnormalize", "PowerIteration.swift", "                h[i] /= hubTotal", "", mode="stmt"),
-    Mutant("hitsauthority", "PowerIteration.swift", "a[i] *= 1 / greatestAuthority", "", mode="stmt"),
     # NoConvergence: the residual (the last change over n), per measure
     Mutant("eigenresidual", "PowerIteration.swift", "change / Double(n)", "change", nth=0),
     Mutant("katzresidual", "PowerIteration.swift", "change / Double(n)", "change", nth=1),
@@ -126,7 +125,6 @@ MUTANTS = [
     # Group centrality.
     Mutant("grpavoid", "GroupCentrality.swift", "guard k == 0 || !group[v] else { continue }", "", mode="stmt"),
     Mutant("grpends", "GroupCentrality.swift", "if endpoints { sum += 1 }", "", mode="stmt"),
-    Mutant("grpskip", "GroupCentrality.swift", "if !endpoints, group[s] { continue }", "", mode="stmt"),
     Mutant("grpsize", "GroupCentrality.swift", "Double(endpoints ? n : n - k)", "Double(n)"),
     Mutant("grphalf", "GroupCentrality.swift", "return directed ? sum : sum / 2", "return sum", mode="stmt"),
     Mutant("grpclosezero", "GroupCentrality.swift", "return total > 0 ? Double(outside) / total : 0", "return Double(outside) / total", mode="stmt"),

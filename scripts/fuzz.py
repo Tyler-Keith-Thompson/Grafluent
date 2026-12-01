@@ -8,7 +8,7 @@ once).
 
     python3 scripts/fuzz.py run                         # every target, 60 s each, all at once
     python3 scripts/fuzz.py run FuzzShortestPaths -t 600
-    python3 scripts/fuzz.py regress                     # replay every local corpus once
+    python3 scripts/fuzz.py regress                     # replay every seed and corpus input once
     python3 scripts/fuzz.py repro FuzzShortestPaths Fuzz/Crashes/FuzzShortestPaths/crash-…
 
 A run is bounded by time, not by inputs: each target gets `--seconds` of wall time on
@@ -18,6 +18,12 @@ ones that add coverage, so every run starts where the last one stopped. The corp
 few hundred inputs per target, not committed); `regress` replays it after a change. Crashes go
 to Fuzz/Crashes/<target>/ (not committed); a crash becomes a test in the module's suite, and
 then its file is deleted. `repro` replays one and also writes a minimized copy next to it.
+
+A target may also have Fuzz/Seeds/<target>/: hand-picked inputs, committed. `run` passes that
+directory to libFuzzer after the scratch directory and the corpus, so every run starts from the
+seeds too, and only reads it: new inputs go to the scratch directory and then the corpus, never
+into Fuzz/Seeds. `regress` replays the seeds along with the corpus, so it has inputs to replay
+even on a fresh clone.
 """
 
 import argparse
@@ -42,6 +48,12 @@ VERSION = os.environ.get(f"{PROJECT.upper()}_FUZZ_SWIFT", "6.4.3")
 # bytes is already a long sequence of operations; longer inputs only slow each run. The default 2 GB memory
 # limit stops long runs early.
 COMMON = ["-max_len=512", "-rss_limit_mb=4096", "-timeout=10", "-use_value_profile=1", "-print_final_stats=1"]
+
+
+def seeds(target):
+    """The target's committed seed directory as a one-element list, or an empty list when it has none."""
+    directory = os.path.join(FUZZ, "Seeds", target)
+    return [directory] if os.path.isdir(directory) else []
 
 
 def targets():
@@ -79,11 +91,13 @@ def run(target, seconds, jobs):
     log = os.path.join(FUZZ, ".build", f"{target}.log")
     started = time.time()
     with open(log, "w") as out:
-        # The scratch directory comes first, so new inputs land there; the corpus seeds
-        # the run. Fork mode runs from the working directory, so that is the scratch one too.
+        # The scratch directory comes first, so new inputs land there; the corpus and the
+        # committed seeds, which libFuzzer only reads, start the run. Fork mode runs from the
+        # working directory, so that is the scratch one too.
         subprocess.run([os.path.join(BIN, target), f"-fork={jobs}", f"-max_total_time={seconds}",
-                        f"-artifact_prefix={crashes}/", *COMMON, scratch, corpus],
+                        f"-artifact_prefix={crashes}/", *COMMON, scratch, corpus, *seeds(target)],
                        cwd=scratch, stdout=out, stderr=subprocess.STDOUT)
+        # The seeds stay out of the merge: they are committed already, and the corpus is a cache.
         merged = subprocess.run([os.path.join(BIN, target), "-merge=1", *COMMON, corpus, scratch],
                                 cwd=scratch, stdout=out, stderr=subprocess.STDOUT)
     shutil.rmtree(scratch, ignore_errors=True)
@@ -137,10 +151,10 @@ def main():
     if args.command == "regress":
         failed = False
         for target in chosen:
-            corpus = os.path.join(FUZZ, "Corpus", target)
-            files = glob.glob(os.path.join(corpus, "*"))
+            directories = [os.path.join(FUZZ, "Corpus", target), *seeds(target)]
+            files = sorted(f for d in directories for f in glob.glob(os.path.join(d, "*")) if os.path.isfile(f))
             if not files:
-                print(f"{target:<30} no corpus")
+                print(f"{target:<30} no corpus or seeds")
                 continue
             # Given files rather than a directory, libFuzzer runs each one once and stops. In
             # batches, so that a large corpus stays under the system's argument-list limit.

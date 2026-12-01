@@ -1,7 +1,7 @@
 # Planted bugs for LinkCutTreeModule; run with `just mutate LinkCutTreeModule`. See
 # scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   lczigzig    rotating x twice in a zig-zig step instead of its parent first: still rotations
 #               that bring x to the root, so every answer is the same; only the amortized bound
 #               is lost (time only).

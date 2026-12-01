@@ -1,0 +1,2275 @@
+{
+  "utf8surrogate": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsHostileInputTests/invalidUTF8()"
+    ]
+  },
+  "utf8overlong": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf255()"
+    ]
+  },
+  "utf8cut": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsReviewTests/cutScalarInSlice()"
+    ]
+  },
+  "xmlcontrol": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf254()"
+    ]
+  },
+  "wsnbsp": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsAdjacencyListTests/gf240()",
+      "GraphFormatsEdgeListTests/gf238()",
+      "GraphFormatsEdgeListTests/gf239()",
+      "GraphFormatsPajekTests/gf562()",
+      "GraphFormatsWriteErrorTests/listTokenWhitespace()"
+    ]
+  },
+  "wsideographic": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/dictAfterUnicodeSpace()",
+      "GraphFormatsEdgeListTests/gf238()",
+      "GraphFormatsWriteErrorTests/listTokenWhitespace()"
+    ]
+  },
+  "wsvt": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf148()",
+      "GraphFormatsEdgeListTests/gf238()",
+      "GraphFormatsFastPathTests/integerLists()",
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsWriteErrorTests/listTokenWhitespace()"
+    ]
+  },
+  "wsfs": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsAdjacencyListTests/gf240()",
+      "GraphFormatsFastPathTests/integerLists()"
+    ]
+  },
+  "listcomment": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf252()",
+      "GraphFormatsFastPathTests/integerLists()"
+    ]
+  },
+  "listcr": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf253()"
+    ]
+  },
+  "lexinf": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf237()",
+      "GraphFormatsNamedRoundTripTests/delimitedEdgeList()",
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)",
+      "GraphFormatsPajekTests/gf385()"
+    ]
+  },
+  "lexoverflow": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf237()",
+      "GraphFormatsFastPathTests/integerLists()"
+    ]
+  },
+  "listtokenws": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/adjacencyListUnrepresentable()",
+      "GraphFormatsWriteErrorTests/edgeListUnrepresentable()",
+      "GraphFormatsWriteErrorTests/lateFaultWritesNothing()",
+      "GraphFormatsWriteErrorTests/listTokenWhitespace()"
+    ]
+  },
+  "mmlimiteq": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsReviewTests/matrixMarketDefaultBoundEdge()",
+      "GraphFormatsReviewTests/matrixMarketExplicitBound()"
+    ]
+  },
+  "mmfieldcr": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMatrixMarketTests/gf249()"
+    ]
+  },
+  "mmdigits": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMatrixMarketTests/gf146()",
+      "GraphFormatsMatrixMarketTests/gf249()"
+    ]
+  },
+  "mmcomment": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMatrixMarketTests/gf250()"
+    ]
+  },
+  "mmextra": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMatrixMarketTests/gf137()",
+      "GraphFormatsMatrixMarketTests/gf247()"
+    ]
+  },
+  "mmextrapos": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMatrixMarketTests/gf247()"
+    ]
+  },
+  "mmshort": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMatrixMarketTests/gf138()",
+      "GraphFormatsMatrixMarketTests/gf251()"
+    ]
+  },
+  "mmcontentcr": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMatrixMarketTests/gf251()"
+    ]
+  },
+  "mmmirror": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMatrixMarketTests/gf115()",
+      "GraphFormatsRoundTripTests/matrixMarketUndirected()"
+    ]
+  },
+  "mmskew": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsFastPathTests/matrixMarketSkewGeneralPath()"
+    ]
+  },
+  "mmcount": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMatrixMarketTests/gf135()"
+    ]
+  },
+  "elcount": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf154()",
+      "GraphFormatsEdgeListTests/gf239()",
+      "GraphFormatsEdgeListTests/gf313()",
+      "GraphFormatsEdgeListTests/gf321()",
+      "GraphFormatsFastPathTests/integerLists()"
+    ]
+  },
+  "elshort": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf153()",
+      "GraphFormatsEdgeListTests/gf155()",
+      "GraphFormatsEdgeListTests/gf253()",
+      "GraphFormatsEdgeListTests/gf320()",
+      "GraphFormatsEdgeListTests/gf322()",
+      "GraphFormatsFastPathTests/integerLists()"
+    ]
+  },
+  "elcolumns": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf149()",
+      "GraphFormatsRoundTripTests/edgeListDirected()"
+    ]
+  },
+  "alhead": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsAdjacencyListTests/gf156()",
+      "GraphFormatsAdjacencyListTests/gf157()",
+      "GraphFormatsAdjacencyListTests/gf158()",
+      "GraphFormatsAdjacencyListTests/gf159()",
+      "GraphFormatsAdjacencyListTests/gf160()",
+      "GraphFormatsAdjacencyListTests/gf240()",
+      "GraphFormatsFastPathTests/integerLists()",
+      "GraphFormatsInterfaceTests/vertexClosureOncePerID()",
+      "GraphFormatsRoundTripTests/adjacencyListDirected()",
+      "GraphFormatsRoundTripTests/adjacencyListUndirected()"
+    ]
+  },
+  "alline": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsAdjacencyListTests/gf160()",
+      "GraphFormatsFastPathTests/integerLists()"
+    ]
+  },
+  "bulkreplay": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsBulkBuildTests/matchesInsertion(seed:)",
+      "GraphFormatsCytoscapeJSONTests/gf523()",
+      "GraphFormatsDIMACSTests/gf459()",
+      "GraphFormatsDIMACSTests/gf463()",
+      "GraphFormatsEdgeListTests/gf149()",
+      "GraphFormatsEdgeListTests/gf314()",
+      "GraphFormatsFastPathTests/mixedColumnsAndLookups()",
+      "GraphFormatsFastPathTests/nodeLinkNewEdgeKey()",
+      "GraphFormatsGEXFInteropTests/networkx()",
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf596()",
+      "GraphFormatsGEXFTests/gf597()",
+      "GraphFormatsGMLTests/gf330()",
+      "GraphFormatsIndexedRoundTripTests/dimacs()",
+      "GraphFormatsIndexedRoundTripTests/metis()",
+      "GraphFormatsLEDAInteropTests/read()",
+      "GraphFormatsLEDAInteropTests/roundTrip()",
+      "GraphFormatsLEDATests/gf661()",
+      "GraphFormatsLEDATests/gf663()",
+      "GraphFormatsMETISTests/gf490()",
+      "GraphFormatsMETISTests/gf491()",
+      "GraphFormatsMatrixMarketTests/gf112()",
+      "GraphFormatsMatrixMarketTests/gf114()",
+      "GraphFormatsMatrixMarketTests/gf115()",
+      "GraphFormatsMatrixMarketTests/gf118()",
+      "GraphFormatsMermaidTests/gf168()",
+      "GraphFormatsMermaidTests/gf169()",
+      "GraphFormatsMermaidTests/gf170()",
+      "GraphFormatsNamedRoundTripTests/cytoscapeJSON()",
+      "GraphFormatsNamedRoundTripTests/delimitedEdgeList()",
+      "GraphFormatsNamedRoundTripTests/dictData()",
+      "GraphFormatsNamedRoundTripTests/gml()",
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsNodeLinkJSONTests/gf086()",
+      "GraphFormatsNodeLinkJSONTests/gf233()",
+      "GraphFormatsNodeLinkJSONTests/gf248()",
+      "GraphFormatsNodeLinkJSONTests/gf256()",
+      "GraphFormatsNodeLinkJSONTests/gf258()",
+      "GraphFormatsNodeLinkJSONTests/gf259()",
+      "GraphFormatsOnePassTests/graphMLAttributeOrder()",
+      "GraphFormatsOnePassTests/graphMLLateKeyAndNegativeZero()",
+      "GraphFormatsOnePassTests/graphMLValuePieces()",
+      "GraphFormatsOnePassTests/mermaidLabelOrder()",
+      "GraphFormatsOnePassTests/nodeLinkNetworkXLayout()",
+      "GraphFormatsOnePassTests/nodeLinkOnePass(seed:)",
+      "GraphFormatsPajekTests/gf375()",
+      "GraphFormatsPajekTests/gf376()",
+      "GraphFormatsRoundTripTests/edgeListDirected()",
+      "GraphFormatsRoundTripTests/graphMLDirected()",
+      "GraphFormatsRoundTripTests/graphMLUndirected()",
+      "GraphFormatsRoundTripTests/matrixMarketDirected()",
+      "GraphFormatsRoundTripTests/mermaidDirected()",
+      "GraphFormatsRoundTripTests/mermaidUndirected()",
+      "GraphFormatsRoundTripTests/nodeLinkDirected()",
+      "GraphFormatsWriteErrorTests/delimitedEdgeList()"
+    ]
+  },
+  "bulkvertex": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/defaultOnce()",
+      "GraphFormatsGEXFInteropTests/networkx()",
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf595()",
+      "GraphFormatsGEXFTests/gf596()",
+      "GraphFormatsGEXFTests/gf609()",
+      "GraphFormatsGMLTests/gf335()",
+      "GraphFormatsGraphMLTests/gf045()",
+      "GraphFormatsGraphMLTests/gf046()",
+      "GraphFormatsGraphMLTests/gf279()",
+      "GraphFormatsLEDAInteropTests/read()",
+      "GraphFormatsLEDAInteropTests/roundTrip()",
+      "GraphFormatsLEDATests/gf661()",
+      "GraphFormatsLEDATests/gf663()",
+      "GraphFormatsLEDATests/gf667()",
+      "GraphFormatsMETISTests/gf491()",
+      "GraphFormatsMETISTests/gf492()",
+      "GraphFormatsMermaidTests/gf165()",
+      "GraphFormatsNamedRoundTripTests/gml()",
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsOnePassTests/graphMLAttributeOrder()",
+      "GraphFormatsOnePassTests/graphMLLateKeyAndNegativeZero()",
+      "GraphFormatsOnePassTests/graphMLValuePieces()",
+      "GraphFormatsOnePassTests/mermaidLabelOrder()",
+      "GraphFormatsPajekTests/gf375()",
+      "GraphFormatsPajekTests/gf376()",
+      "GraphFormatsRoundTripTests/graphMLDirected()",
+      "GraphFormatsRoundTripTests/graphMLUndirected()",
+      "GraphFormatsRoundTripTests/mermaidDirected()"
+    ]
+  },
+  "bulkvertexspill": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/defaultAmplification()",
+      "GraphFormatsGEXFInteropTests/defaultOnce()",
+      "GraphFormatsGEXFTests/gf595()",
+      "GraphFormatsGEXFTests/gf600()",
+      "GraphFormatsGEXFTests/gf607()",
+      "GraphFormatsGEXFTests/gf608()",
+      "GraphFormatsGEXFTests/gf609()",
+      "GraphFormatsGEXFTests/gf611()",
+      "GraphFormatsGEXFTests/gf613()",
+      "GraphFormatsGMLTests/gf326()",
+      "GraphFormatsGMLTests/gf328()",
+      "GraphFormatsGMLTests/gf335()",
+      "GraphFormatsGraphMLTests/gf045()",
+      "GraphFormatsGraphMLTests/gf052()",
+      "GraphFormatsGraphMLTests/gf053()",
+      "GraphFormatsGraphMLTests/gf054()",
+      "GraphFormatsGraphMLTests/gf279()",
+      "GraphFormatsIdentifierTests/attributeNames()",
+      "GraphFormatsIntWidthTests/gmlIntegerPastInt()",
+      "GraphFormatsInterfaceTests/vertexClosureOncePerID()",
+      "GraphFormatsLEDATests/gf664()",
+      "GraphFormatsLEDATests/gf665()",
+      "GraphFormatsLEDATests/gf667()",
+      "GraphFormatsMETISTests/gf492()",
+      "GraphFormatsMermaidTests/gf165()",
+      "GraphFormatsMermaidTests/gf166()",
+      "GraphFormatsMermaidTests/gf167()",
+      "GraphFormatsNamedRoundTripTests/gml()",
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsOnePassTests/graphMLAttributeOrder()",
+      "GraphFormatsPajekTests/gf375()",
+      "GraphFormatsRoundTripTests/graphMLDirected()",
+      "GraphFormatsRoundTripTests/graphMLUndirected()",
+      "GraphFormatsRoundTripTests/mermaidDirected()"
+    ]
+  },
+  "distinctposition": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsBulkBuildTests/matchesInsertion(seed:)",
+      "GraphFormatsCytoscapeJSONTests/gf525()",
+      "GraphFormatsDIMACSTests/gf462()",
+      "GraphFormatsEdgeListTests/gf319()",
+      "GraphFormatsFastPathTests/mixedColumnsAndLookups()",
+      "GraphFormatsGEXFTests/gf604()",
+      "GraphFormatsGEXFTests/gf605()",
+      "GraphFormatsGMLTests/gf331()",
+      "GraphFormatsGraphMLTests/gf051()",
+      "GraphFormatsLEDATests/gf669()",
+      "GraphFormatsMatrixMarketTests/gf119()",
+      "GraphFormatsMermaidTests/gf245()",
+      "GraphFormatsMermaidTests/gf246()",
+      "GraphFormatsPajekTests/gf384()"
+    ]
+  },
+  "dotdefaultplace": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsReviewTests/dotRepeatedDefault()"
+    ]
+  },
+  "dotdefaultscalar": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsIdentifierTests/attributeNames()",
+      "GraphFormatsIdentifierTests/attributeNamesManyTables()"
+    ]
+  },
+  "dotbudgetvertex": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsReviewTests/defaultAmplification()"
+    ]
+  },
+  "dotbudgetedge": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsReviewTests/defaultAmplification()"
+    ]
+  },
+  "budgetstrict": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/graphMLBudgetCrossing()",
+      "GraphFormatsReviewTests/defaultAmplification()",
+      "GraphFormatsReviewTests/mermaidProduct()"
+    ]
+  },
+  "gmlstamp": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf046()",
+      "GraphFormatsIdentifierTests/attributeNames()"
+    ]
+  },
+  "gmlgroupname": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsIdentifierTests/attributeNames()"
+    ]
+  },
+  "gmldefaultdomain": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf046()",
+      "GraphFormatsOnePassTests/graphMLLateKeyAndNegativeZero()"
+    ]
+  },
+  "gmlboolean": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf241()"
+    ]
+  },
+  "gmlcollapse": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf242()",
+      "GraphFormatsGraphMLTests/gf243()"
+    ]
+  },
+  "nlkeyed": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf233()",
+      "GraphFormatsNodeLinkJSONTests/gf234()",
+      "GraphFormatsNodeLinkJSONTests/gf235()",
+      "GraphFormatsNodeLinkJSONTests/gf248()",
+      "GraphFormatsNodeLinkJSONTests/gf256()",
+      "GraphFormatsNodeLinkJSONTests/gf258()",
+      "GraphFormatsNodeLinkJSONTests/gf259()",
+      "GraphFormatsOnePassTests/nodeLinkNetworkXLayout()"
+    ]
+  },
+  "nlnewkey": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf248()",
+      "GraphFormatsNodeLinkJSONTests/gf258()"
+    ]
+  },
+  "nlprobe": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf248()",
+      "GraphFormatsNodeLinkJSONTests/gf258()"
+    ]
+  },
+  "nlstringkey": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsFastPathTests/nodeLinkNewEdgeKey()",
+      "GraphFormatsNodeLinkJSONTests/gf233()",
+      "GraphFormatsNodeLinkJSONTests/gf256()"
+    ]
+  },
+  "nlnormalize": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf233()"
+    ]
+  },
+  "nlnullkey": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/nodeLinkOnePass(seed:)"
+    ]
+  },
+  "nlcount": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsFastPathTests/nodeLinkNewEdgeKey()",
+      "GraphFormatsNodeLinkJSONTests/gf258()"
+    ]
+  },
+  "nlidtype": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPreconditionTests/nodeLinkIDType()"
+    ]
+  },
+  "nlnumbers": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/nodeLinkOnePass(seed:)"
+    ]
+  },
+  "nlwriterkeycache": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsIdentifierTests/attributeNames()",
+      "GraphFormatsNodeLinkJSONTests/gf202()",
+      "GraphFormatsRoundTripTests/nodeLinkDirected()",
+      "GraphFormatsWriteErrorTests/nodeLinkUnrepresentable()"
+    ]
+  },
+  "nlwriterkeykind": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/nodeLinkUnrepresentable()"
+    ]
+  },
+  "nlwriterkeys": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsInterfaceTests/nodeLinkWriterKeys()",
+      "GraphFormatsNodeLinkJSONTests/gf204()",
+      "GraphFormatsNodeLinkJSONTests/gf205()",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)",
+      "GraphFormatsRoundTripTests/nodeLinkDirected()",
+      "GraphFormatsRoundTripTests/nodeLinkUndirectedInt()"
+    ]
+  },
+  "nl1order": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf093()",
+      "GraphFormatsOnePassTests/nodeLinkNearLayout()"
+    ]
+  },
+  "nl1directed": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf092()",
+      "GraphFormatsOnePassTests/nodeLinkOnePass(seed:)"
+    ]
+  },
+  "nl1edges": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf229()",
+      "GraphFormatsOnePassTests/nodeLinkNearLayout()"
+    ]
+  },
+  "nl1trailing": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/nodeLinkNearLayout()"
+    ]
+  },
+  "nl1trailingat": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/nodeLinkNearLayout()"
+    ]
+  },
+  "nl1graphscalars": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/nodeLinkNearLayout()"
+    ]
+  },
+  "nl1member": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/nodeLinkOnePass(seed:)"
+    ]
+  },
+  "nl1longmember": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/nodeLinkOnePass(seed:)"
+    ]
+  },
+  "nl1finite": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/nodeLinkNearLayout()",
+      "GraphFormatsOnePassTests/nodeLinkOnePass(seed:)"
+    ]
+  },
+  "nl1dupinteger": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/nodeLinkNearLayout()",
+      "GraphFormatsOnePassTests/nodeLinkOnePass(seed:)"
+    ]
+  },
+  "nl1dupstring": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/nodeLinkNearLayout()"
+    ]
+  },
+  "nl1vertexattributes": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf084()",
+      "GraphFormatsOnePassTests/nodeLinkNetworkXLayout()",
+      "GraphFormatsOnePassTests/nodeLinkOnePass(seed:)",
+      "GraphFormatsRoundTripTests/nodeLinkDirected()"
+    ]
+  },
+  "nl1graph": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf084()",
+      "GraphFormatsOnePassTests/nodeLinkNetworkXLayout()",
+      "GraphFormatsOnePassTests/nodeLinkOnePass(seed:)",
+      "GraphFormatsRoundTripTests/nodeLinkDirected()"
+    ]
+  },
+  "gmllookkey": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/graphMLLateKeyAndNegativeZero()"
+    ]
+  },
+  "gmllookbudget": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/graphMLBudgetCrossing()"
+    ]
+  },
+  "gmllookport": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/graphMLLookahead(seed:)"
+    ]
+  },
+  "gmllooktarget": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf043()",
+      "GraphFormatsGraphMLTests/gf044()",
+      "GraphFormatsGraphMLTests/gf046()",
+      "GraphFormatsGraphMLTests/gf050()",
+      "GraphFormatsGraphMLTests/gf051()",
+      "GraphFormatsGraphMLTests/gf066()",
+      "GraphFormatsGraphMLTests/gf277()",
+      "GraphFormatsGraphMLTests/gf278()",
+      "GraphFormatsInterfaceTests/targets()",
+      "GraphFormatsOnePassTests/graphMLLookahead(seed:)",
+      "GraphFormatsRoundTripTests/graphMLDirected()",
+      "GraphFormatsRoundTripTests/graphMLUndirected()"
+    ]
+  },
+  "gmllookvertex": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf045()",
+      "GraphFormatsGraphMLTests/gf046()",
+      "GraphFormatsGraphMLTests/gf047()",
+      "GraphFormatsGraphMLTests/gf052()",
+      "GraphFormatsGraphMLTests/gf053()",
+      "GraphFormatsGraphMLTests/gf054()",
+      "GraphFormatsGraphMLTests/gf279()",
+      "GraphFormatsIdentifierTests/attributeNames()",
+      "GraphFormatsOnePassTests/graphMLAttributeOrder()",
+      "GraphFormatsOnePassTests/graphMLLookahead(seed:)",
+      "GraphFormatsOnePassTests/graphMLValuePieces()",
+      "GraphFormatsRoundTripTests/graphMLDirected()",
+      "GraphFormatsRoundTripTests/graphMLUndirected()"
+    ]
+  },
+  "gmllookview": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf047()",
+      "GraphFormatsGraphMLTests/gf052()",
+      "GraphFormatsGraphMLTests/gf055()",
+      "GraphFormatsGraphMLTests/gf056()",
+      "GraphFormatsGraphMLTests/gf057()",
+      "GraphFormatsGraphMLTests/gf058()",
+      "GraphFormatsGraphMLTests/gf066()",
+      "GraphFormatsGraphMLTests/gf073()",
+      "GraphFormatsGraphMLTests/gf241()",
+      "GraphFormatsGraphMLTests/gf242()",
+      "GraphFormatsGraphMLTests/gf243()",
+      "GraphFormatsIdentifierTests/canonicalEquivalence()",
+      "GraphFormatsInterfaceTests/vertexClosureNil()",
+      "GraphFormatsOnePassTests/graphMLLookahead(seed:)",
+      "GraphFormatsRoundTripTests/graphMLDirected()",
+      "GraphFormatsRoundTripTests/graphMLUndirected()"
+    ]
+  },
+  "gmllookdirected": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf076()",
+      "GraphFormatsOnePassTests/graphMLLookahead(seed:)"
+    ]
+  },
+  "gmllookoffset": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsInterfaceTests/vertexClosureNil()",
+      "GraphFormatsOnePassTests/graphMLLookahead(seed:)"
+    ]
+  },
+  "gmledgeport": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/graphMLEdgePorts()"
+    ]
+  },
+  "gmledgedirected": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf076()"
+    ]
+  },
+  "gmlverbatim": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf053()",
+      "GraphFormatsGraphMLTests/gf054()",
+      "GraphFormatsHostileInputTests/entities()",
+      "GraphFormatsRoundTripTests/graphMLDirected()",
+      "GraphFormatsRoundTripTests/graphMLUndirected()"
+    ]
+  },
+  "gmlnegativezero": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/graphMLLateKeyAndNegativeZero()"
+    ]
+  },
+  "gmltextpieces": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/graphMLValuePieces()"
+    ]
+  },
+  "xmltextdirect": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/defaultOnce()",
+      "GraphFormatsGEXFTests/gf596()",
+      "GraphFormatsGEXFTests/gf598()",
+      "GraphFormatsGEXFTests/gf609()",
+      "GraphFormatsGEXFTests/gf613()",
+      "GraphFormatsGraphMLTests/gf045()",
+      "GraphFormatsGraphMLTests/gf046()",
+      "GraphFormatsGraphMLTests/gf047()",
+      "GraphFormatsGraphMLTests/gf048()",
+      "GraphFormatsGraphMLTests/gf051()",
+      "GraphFormatsGraphMLTests/gf071()",
+      "GraphFormatsGraphMLTests/gf279()",
+      "GraphFormatsIdentifierTests/attributeNames()",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)",
+      "GraphFormatsOnePassTests/graphMLAttributeOrder()",
+      "GraphFormatsOnePassTests/graphMLLateKeyAndNegativeZero()",
+      "GraphFormatsOnePassTests/graphMLValuePieces()",
+      "GraphFormatsRoundTripTests/graphMLDirected()",
+      "GraphFormatsRoundTripTests/graphMLUndirected()"
+    ]
+  },
+  "xmlattributeclear": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/networkx()",
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf593()",
+      "GraphFormatsGEXFTests/gf595()",
+      "GraphFormatsGEXFTests/gf596()",
+      "GraphFormatsGEXFTests/gf597()",
+      "GraphFormatsGEXFTests/gf598()",
+      "GraphFormatsGEXFTests/gf603()",
+      "GraphFormatsGEXFTests/gf604()",
+      "GraphFormatsGEXFTests/gf605()",
+      "GraphFormatsGEXFTests/gf611()",
+      "GraphFormatsGraphMLTests/gf043()",
+      "GraphFormatsGraphMLTests/gf045()",
+      "GraphFormatsGraphMLTests/gf046()",
+      "GraphFormatsGraphMLTests/gf050()",
+      "GraphFormatsGraphMLTests/gf051()",
+      "GraphFormatsGraphMLTests/gf052()",
+      "GraphFormatsGraphMLTests/gf053()",
+      "GraphFormatsGraphMLTests/gf054()",
+      "GraphFormatsGraphMLTests/gf055()",
+      "GraphFormatsGraphMLTests/gf069()",
+      "GraphFormatsGraphMLTests/gf070()",
+      "GraphFormatsGraphMLTests/gf071()",
+      "GraphFormatsGraphMLTests/gf072()",
+      "GraphFormatsGraphMLTests/gf277()",
+      "GraphFormatsGraphMLTests/gf278()",
+      "GraphFormatsGraphMLTests/gf279()",
+      "GraphFormatsGraphMLTests/gf280()",
+      "GraphFormatsGraphMLTests/gf284()",
+      "GraphFormatsIdentifierTests/attributeNames()",
+      "GraphFormatsInterfaceTests/targets()",
+      "GraphFormatsInterfaceTests/vertexClosureOncePerID()",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)",
+      "GraphFormatsOnePassTests/graphMLAttributeOrder()",
+      "GraphFormatsOnePassTests/graphMLLateKeyAndNegativeZero()",
+      "GraphFormatsOnePassTests/graphMLLookahead(seed:)",
+      "GraphFormatsOnePassTests/graphMLValuePieces()",
+      "GraphFormatsReviewTests/defaultAmplification()",
+      "GraphFormatsRoundTripTests/graphMLDirected()",
+      "GraphFormatsRoundTripTests/graphMLUndirected()"
+    ]
+  },
+  "mdgroupclear": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsReviewTests/mermaidProduct()"
+    ]
+  },
+  "mdstylelink": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMermaidTests/gf244()"
+    ]
+  },
+  "mdbudgetunit": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsReviewTests/mermaidProduct()"
+    ]
+  },
+  "idrepeat": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/writerErrors()",
+      "GraphFormatsWriteErrorTests/cytoscapeJSON()",
+      "GraphFormatsWriteErrorTests/gmlKeys()",
+      "GraphFormatsWriteErrorTests/lateFaultWritesNothing()",
+      "GraphFormatsWriteErrorTests/pajekTokens()",
+      "GraphFormatsWriteErrorTests/repeatedDecimalID()",
+      "GraphFormatsWriteErrorTests/repeatedVertexID()"
+    ]
+  },
+  "iddecimalzero": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/repeatedDecimalID()"
+    ]
+  },
+  "outdigit": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDIMACSTests/gf579()",
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGMLTests/gf556()",
+      "GraphFormatsIndexedRoundTripTests/dimacs()",
+      "GraphFormatsIndexedRoundTripTests/metis()",
+      "GraphFormatsIntWidthTests/gmlIntegerBounds()",
+      "GraphFormatsLEDATests/gf698()",
+      "GraphFormatsMETISTests/gf583()",
+      "GraphFormatsMatrixMarketTests/gf208()",
+      "GraphFormatsMatrixMarketTests/gf209()",
+      "GraphFormatsMatrixMarketTests/gf212()",
+      "GraphFormatsNamedRoundTripTests/cytoscapeJSON()",
+      "GraphFormatsNamedRoundTripTests/delimitedEdgeList()",
+      "GraphFormatsNamedRoundTripTests/gml()",
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsNumberTests/pythonLayoutBand()",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)",
+      "GraphFormatsPreconditionTests/edgeListMissingColumn()",
+      "GraphFormatsRoundTripTests/edgeListDirected()",
+      "GraphFormatsRoundTripTests/graphMLDirected()",
+      "GraphFormatsRoundTripTests/matrixMarketDirected()",
+      "GraphFormatsRoundTripTests/matrixMarketUndirected()",
+      "GraphFormatsRoundTripTests/nodeLinkDirected()",
+      "GraphFormatsWriteErrorTests/edgeListUnrepresentable()"
+    ]
+  },
+  "idseparator": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsAdjacencyListTests/gf219()",
+      "GraphFormatsAdjacencyListTests/gf220()",
+      "GraphFormatsAdjacencyListTests/gf221()",
+      "GraphFormatsInterfaceTests/writersOverOtherRepresentations()",
+      "GraphFormatsRoundTripTests/adjacencyListDirected()",
+      "GraphFormatsRoundTripTests/adjacencyListUndirected()"
+    ]
+  },
+  "distinctmany": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPreconditionTests/duplicateKeyInOneElement()"
+    ]
+  },
+  "listtokenplain": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/adjacencyListUnrepresentable()",
+      "GraphFormatsWriteErrorTests/edgeListUnrepresentable()",
+      "GraphFormatsWriteErrorTests/lateFaultWritesNothing()"
+    ]
+  },
+  "nlwriterkeyreset": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsInterfaceTests/nodeLinkWriterKeys()"
+    ]
+  },
+  "heldoutput": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/lateFaultWritesNothing()"
+    ]
+  },
+  "elidtoken": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/delimitedEdgeList()",
+      "GraphFormatsWriteErrorTests/edgeListUnrepresentable()",
+      "GraphFormatsWriteErrorTests/lateFaultWritesNothing()",
+      "GraphFormatsWriteErrorTests/listTokenWhitespace()"
+    ]
+  },
+  "elvaluetoken": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNamedRoundTripTests/delimitedEdgeList()",
+      "GraphFormatsWriteErrorTests/delimitedEdgeList()",
+      "GraphFormatsWriteErrorTests/edgeListUnrepresentable()",
+      "GraphFormatsWriteErrorTests/listTokenWhitespace()"
+    ]
+  },
+  "elboolean": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/delimitedEdgeList()",
+      "GraphFormatsWriteErrorTests/edgeListUnrepresentable()",
+      "GraphFormatsWriteErrorTests/lateFaultWritesNothing()"
+    ]
+  },
+  "alidtoken": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/adjacencyListUnrepresentable()",
+      "GraphFormatsWriteErrorTests/lateFaultWritesNothing()",
+      "GraphFormatsWriteErrorTests/listTokenWhitespace()"
+    ]
+  },
+  "gmlvaluexml": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/graphMLUnrepresentableStrings()",
+      "GraphFormatsWriteErrorTests/lateFaultWritesNothing()"
+    ]
+  },
+  "gmlkeyxml": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/writerErrors()",
+      "GraphFormatsWriteErrorTests/graphMLUnrepresentableStrings()"
+    ]
+  },
+  "gmlidxml": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/graphMLUnrepresentableStrings()"
+    ]
+  },
+  "gmltypeold": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/graphMLMixedKeyTypes()"
+    ]
+  },
+  "gmltypenew": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/writerErrors()",
+      "GraphFormatsWriteErrorTests/graphMLMixedKeyTypes()"
+    ]
+  },
+  "nlfinite": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/cytoscapeJSON()",
+      "GraphFormatsWriteErrorTests/lateFaultWritesNothing()",
+      "GraphFormatsWriteErrorTests/nodeLinkUnrepresentable()"
+    ]
+  },
+  "nlreservedid": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/nodeLinkUnrepresentable()"
+    ]
+  },
+  "nlreservedendpoint": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/lateFaultWritesNothing()",
+      "GraphFormatsWriteErrorTests/nodeLinkUnrepresentable()"
+    ]
+  },
+  "mdidempty": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/mermaidUnrepresentable()"
+    ]
+  },
+  "mdidbytes": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/mermaidUnrepresentable()"
+    ]
+  },
+  "mdidreserved": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/lateFaultWritesNothing()",
+      "GraphFormatsWriteErrorTests/mermaidUnrepresentable()"
+    ]
+  },
+  "dpeightlimit": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/decimalsMatchDoubleInit(seed:)"
+    ]
+  },
+  "dpeightcheck": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsFastPathTests/matrixMarketForms(seed:)",
+      "GraphFormatsNumberTests/decimalsMatchDoubleInit(seed:)",
+      "GraphFormatsNumberTests/longDecimals()",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)",
+      "GraphFormatsRoundTripTests/edgeListDirected()",
+      "GraphFormatsRoundTripTests/graphMLDirected()",
+      "GraphFormatsRoundTripTests/matrixMarketDirected()"
+    ]
+  },
+  "dpdropped": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/decimalsMatchDoubleInit(seed:)",
+      "GraphFormatsNumberTests/longDecimals()"
+    ]
+  },
+  "dpround": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/decimalsMatchDoubleInit(seed:)",
+      "GraphFormatsNumberTests/longDecimals()",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)"
+    ]
+  },
+  "dpsubnormal": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/decimalsMatchDoubleInit(seed:)",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)"
+    ]
+  },
+  "dpsecond": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/decimalsMatchDoubleInit(seed:)",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)"
+    ]
+  },
+  "dplongcut": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/longDecimals()"
+    ]
+  },
+  "dpsticky": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/longDecimals()"
+    ]
+  },
+  "sftie": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)"
+    ]
+  },
+  "sfshorter": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDOTTests/gf191()",
+      "GraphFormatsGMLTests/gf556()",
+      "GraphFormatsMatrixMarketTests/gf209()",
+      "GraphFormatsNumberTests/pythonLayoutBand()",
+      "GraphFormatsNumberTests/smallestSubnormalsShortest()",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)",
+      "GraphFormatsWriteErrorTests/gmlKeys()",
+      "GraphFormatsWriteErrorTests/nodeLinkUnrepresentable()"
+    ]
+  },
+  "sfpower2": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)"
+    ]
+  },
+  "sfodd": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)"
+    ]
+  },
+  "sfsticky": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/smallestSubnormalsShortest()",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)"
+    ]
+  },
+  "pyexponent": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/pythonLayoutBand()",
+      "GraphFormatsNumberTests/writtenDoublesRoundTrip(seed:)",
+      "GraphFormatsRoundTripTests/dotDirected()"
+    ]
+  },
+  "scipyexp": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMatrixMarketTests/gf209()",
+      "GraphFormatsMatrixMarketTests/gf212()"
+    ]
+  },
+  "sftwodigit": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNumberTests/smallestSubnormalsShortest()"
+    ]
+  },
+  "vertexbounddefault": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDIMACSTests/gf475()",
+      "GraphFormatsNautyTests/gf455()",
+      "GraphFormatsPajekTests/gf399()"
+    ]
+  },
+  "nautyheader": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNautyTests/gf422()",
+      "GraphFormatsNautyTests/gf437()",
+      "GraphFormatsNautyTests/gf447()"
+    ]
+  },
+  "nautysizeshort": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/nautySizeBoundary()",
+      "GraphFormatsIndexedRoundTripTests/sparse6()",
+      "GraphFormatsNautyTests/gf425()",
+      "GraphFormatsNautyTests/gf455()",
+      "GraphFormatsNautyTests/gf457()"
+    ]
+  },
+  "nautysizewide": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNautyTests/gf457()"
+    ]
+  },
+  "nautyextra": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNautyTests/gf425()",
+      "GraphFormatsNautyTests/gf430()"
+    ]
+  },
+  "nautyshort": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsIntWidthTests/graph6HugeSize()",
+      "GraphFormatsNautyTests/gf429()",
+      "GraphFormatsNautyTests/gf442()"
+    ]
+  },
+  "nautytrailing": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNautyTests/gf432()",
+      "GraphFormatsNautyTests/gf458()"
+    ]
+  },
+  "nautycrlf": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNautyTests/gf423()"
+    ]
+  },
+  "nautycolumn": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsIndexedRoundTripTests/graph6()",
+      "GraphFormatsNautyTests/gf419()",
+      "GraphFormatsNautyTests/gf422()",
+      "GraphFormatsNautyTests/gf423()",
+      "GraphFormatsNautyTests/gf424()"
+    ]
+  },
+  "sparse6width": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsIndexedRoundTripTests/sparse6()",
+      "GraphFormatsNautyTests/gf448()",
+      "GraphFormatsNautyTests/gf577()"
+    ]
+  },
+  "sparse6orient": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsIndexedRoundTripTests/sparse6()",
+      "GraphFormatsNautyTests/gf444()",
+      "GraphFormatsNautyTests/gf445()",
+      "GraphFormatsNautyTests/gf446()",
+      "GraphFormatsNautyTests/gf447()",
+      "GraphFormatsNautyTests/gf450()",
+      "GraphFormatsWriteErrorTests/nautyUnrepresentableEdges()"
+    ]
+  },
+  "sparse6limit": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNautyTests/gf455()",
+      "GraphFormatsNautyTests/gf456()"
+    ]
+  },
+  "sparse6incremental": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNautyTests/gf451()"
+    ]
+  },
+  "nautyloop": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/nautyUnrepresentableEdges()"
+    ]
+  },
+  "nautyparallel": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/nautyUnrepresentableEdges()"
+    ]
+  },
+  "sparse6pad": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNautyTests/gf575()"
+    ]
+  },
+  "sparse6skip": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsIndexedRoundTripTests/sparse6()"
+    ]
+  },
+  "nautysizeeight": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/nautySizeBoundary()",
+      "GraphFormatsIntWidthTests/sparse6LongSize()"
+    ]
+  },
+  "dimacscomment": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDIMACSTests/gf459()",
+      "GraphFormatsDIMACSTests/gf460()",
+      "GraphFormatsDIMACSTests/gf465()"
+    ]
+  },
+  "dimacskind": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDIMACSTests/gf470()",
+      "GraphFormatsDIMACSTests/gf471()"
+    ]
+  },
+  "dimacsmany": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDIMACSTests/gf484()"
+    ]
+  },
+  "dimacsfew": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDIMACSTests/gf485()"
+    ]
+  },
+  "dimacsweight": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDIMACSTests/gf459()",
+      "GraphFormatsDIMACSTests/gf462()",
+      "GraphFormatsDIMACSTests/gf463()",
+      "GraphFormatsIndexedRoundTripTests/dimacs()",
+      "GraphFormatsIntWidthTests/dimacsTenDigitWeight()"
+    ]
+  },
+  "dimacswidth": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDIMACSTests/gf460()",
+      "GraphFormatsDIMACSTests/gf461()",
+      "GraphFormatsDIMACSTests/gf483()"
+    ]
+  },
+  "dimacslimit": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDIMACSTests/gf475()",
+      "GraphFormatsDIMACSTests/gf476()"
+    ]
+  },
+  "dimacsflow": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDIMACSTests/gf468()"
+    ]
+  },
+  "dimacswriteweight": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDIMACSTests/gf579()",
+      "GraphFormatsIndexedRoundTripTests/dimacs()"
+    ]
+  },
+  "metisfmt": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMETISTests/gf490()",
+      "GraphFormatsMETISTests/gf492()",
+      "GraphFormatsMETISTests/gf501()",
+      "GraphFormatsMETISTests/gf503()",
+      "GraphFormatsMETISTests/gf510()",
+      "GraphFormatsMETISTests/gf511()",
+      "GraphFormatsMETISTests/gf512()",
+      "GraphFormatsMETISTests/gf517()"
+    ]
+  },
+  "metisncon": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMETISTests/gf501()"
+    ]
+  },
+  "metismirror": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMETISTests/gf517()"
+    ]
+  },
+  "metisunconsumed": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/metisFirstUnmirrored()",
+      "GraphFormatsMETISTests/gf515()",
+      "GraphFormatsMETISTests/gf516()"
+    ]
+  },
+  "metiscount": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMETISTests/gf518()"
+    ]
+  },
+  "metisweight": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMETISTests/gf517()"
+    ]
+  },
+  "metissort": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMETISTests/gf489()"
+    ]
+  },
+  "metisorder": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/metisFirstUnmirrored()"
+    ]
+  },
+  "metistrailing": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMETISTests/gf514()"
+    ]
+  },
+  "metiscomment": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMETISTests/gf493()"
+    ]
+  },
+  "metissize": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsMETISTests/gf492()"
+    ]
+  },
+  "metiswriterrepeat": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/metisUnrepresentableEdges()"
+    ]
+  },
+  "metiswriterloop": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/metisUnrepresentableEdges()"
+    ]
+  },
+  "metiswriterheader": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsIndexedRoundTripTests/metis()",
+      "GraphFormatsMETISTests/gf583()",
+      "GraphFormatsWriteErrorTests/metisUnrepresentableEdges()"
+    ]
+  },
+  "gmlcomment": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf328()"
+    ]
+  },
+  "gmlinf": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf326()"
+    ]
+  },
+  "gmlintegral": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf369()"
+    ]
+  },
+  "gmlboundary": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf365()",
+      "GraphFormatsGMLTests/gf366()"
+    ]
+  },
+  "gmldepth": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf371()"
+    ]
+  },
+  "gmlsecond": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf341()"
+    ]
+  },
+  "gmlnograph": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf339()",
+      "GraphFormatsGMLTests/gf340()"
+    ]
+  },
+  "gmldirected": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf344()",
+      "GraphFormatsGMLTests/gf346()"
+    ]
+  },
+  "gmlmissingdirected": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf345()"
+    ]
+  },
+  "gmlundeclared": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf323()",
+      "GraphFormatsGMLTests/gf324()",
+      "GraphFormatsGMLTests/gf325()",
+      "GraphFormatsGMLTests/gf329()",
+      "GraphFormatsGMLTests/gf331()",
+      "GraphFormatsGMLTests/gf332()",
+      "GraphFormatsGMLTests/gf361()",
+      "GraphFormatsNamedRoundTripTests/gml()"
+    ]
+  },
+  "gmldupid": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/gmlRepeatedID()"
+    ]
+  },
+  "gmlname": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/gmlHugeReference()",
+      "GraphFormatsGMLTests/gf323()",
+      "GraphFormatsGMLTests/gf324()",
+      "GraphFormatsGMLTests/gf325()",
+      "GraphFormatsGMLTests/gf326()",
+      "GraphFormatsGMLTests/gf327()",
+      "GraphFormatsGMLTests/gf328()",
+      "GraphFormatsGMLTests/gf329()",
+      "GraphFormatsGMLTests/gf330()",
+      "GraphFormatsGMLTests/gf331()",
+      "GraphFormatsGMLTests/gf333()",
+      "GraphFormatsGMLTests/gf334()",
+      "GraphFormatsGMLTests/gf355()",
+      "GraphFormatsGMLTests/gf356()",
+      "GraphFormatsNamedRoundTripTests/gml()"
+    ]
+  },
+  "gmllabeltext": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf334()"
+    ]
+  },
+  "gmlamp": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf327()"
+    ]
+  },
+  "gmlhex": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf327()"
+    ]
+  },
+  "gmlclamp": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/gmlHugeReference()"
+    ]
+  },
+  "gmlwideint": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf556()",
+      "GraphFormatsNamedRoundTripTests/gml()",
+      "GraphFormatsWriteErrorTests/gmlKeys()"
+    ]
+  },
+  "gmldot": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf556()",
+      "GraphFormatsWriteErrorTests/gmlKeys()"
+    ]
+  },
+  "gmlinfwrite": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf556()"
+    ]
+  },
+  "gmlescape": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf557()",
+      "GraphFormatsNamedRoundTripTests/gml()",
+      "GraphFormatsWriteErrorTests/gmlKeys()"
+    ]
+  },
+  "gmlinvalidkey": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/gmlKeys()"
+    ]
+  },
+  "gmlreserved": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/gmlKeys()"
+    ]
+  },
+  "gmlmultigraph": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGMLTests/gf555()"
+    ]
+  },
+  "pajekdquote": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/pajekBackslash()"
+    ]
+  },
+  "pajekescape": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf377()"
+    ]
+  },
+  "pajeksquote": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/pajekBackslash()",
+      "GraphFormatsPajekTests/gf377()"
+    ]
+  },
+  "pajekcomment": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf380()"
+    ]
+  },
+  "pajekkind": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf408()",
+      "GraphFormatsPajekTests/gf409()"
+    ]
+  },
+  "pajeknetwork": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf380()",
+      "GraphFormatsPajekTests/gf392()"
+    ]
+  },
+  "pajekdup": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf405()"
+    ]
+  },
+  "pajeklabeldefault": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf379()"
+    ]
+  },
+  "pajekunlisted": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf378()",
+      "GraphFormatsPajekTests/gf381()",
+      "GraphFormatsPajekTests/gf382()",
+      "GraphFormatsPajekTests/gf383()"
+    ]
+  },
+  "pajekxy": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsPajekTests/gf375()",
+      "GraphFormatsPajekTests/gf376()",
+      "GraphFormatsPajekTests/gf406()"
+    ]
+  },
+  "pajekpair": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf407()"
+    ]
+  },
+  "pajekweight": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsPajekTests/gf376()",
+      "GraphFormatsPajekTests/gf385()"
+    ]
+  },
+  "pajekfastnoweight": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsPajekTests/gf375()",
+      "GraphFormatsPajekTests/gf376()",
+      "GraphFormatsPajekTests/gf384()",
+      "GraphFormatsPajekTests/gf385()"
+    ]
+  },
+  "pajeklist": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf381()",
+      "GraphFormatsPajekTests/gf382()"
+    ]
+  },
+  "pajeklimit": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf399()",
+      "GraphFormatsPajekTests/gf400()"
+    ]
+  },
+  "pajeksecond": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf417()"
+    ]
+  },
+  "pajeklistkind": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPajekTests/gf381()",
+      "GraphFormatsPajekTests/gf382()"
+    ]
+  },
+  "pajekapostrophe": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsPajekTests/gf562()",
+      "GraphFormatsWriteErrorTests/pajekTokens()"
+    ]
+  },
+  "pajekescapewrite": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsPajekTests/gf562()",
+      "GraphFormatsWriteErrorTests/pajekTokens()"
+    ]
+  },
+  "pajekskipshape": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsPajekTests/gf561()",
+      "GraphFormatsWriteErrorTests/pajekTokens()"
+    ]
+  },
+  "pajeklinefeed": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/pajekTokens()"
+    ]
+  },
+  "cykind": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsCytoscapeJSONTests/gf530()",
+      "GraphFormatsCytoscapeJSONTests/gf531()"
+    ]
+  },
+  "cypairs": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsCytoscapeJSONTests/gf535()"
+    ]
+  },
+  "cygroup": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsCytoscapeJSONTests/gf540()"
+    ]
+  },
+  "cyinferedge": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsCytoscapeJSONTests/gf522()"
+    ]
+  },
+  "cydup": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/cytoscapeOnePass(seed:)"
+    ]
+  },
+  "cyintid": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/cytoscapeOnePass(seed:)"
+    ]
+  },
+  "cy1intid": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsCytoscapeJSONTests/gf519()",
+      "GraphFormatsCytoscapeJSONTests/gf526()",
+      "GraphFormatsCytoscapeJSONTests/gf545()",
+      "GraphFormatsOnePassTests/cytoscapeOnePass(seed:)"
+    ]
+  },
+  "cyunsupported": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsCytoscapeJSONTests/gf549()"
+    ]
+  },
+  "cynodeunsupported": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsCytoscapeJSONTests/gf546()"
+    ]
+  },
+  "cyvalue": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsCytoscapeJSONTests/gf588()",
+      "GraphFormatsNamedRoundTripTests/cytoscapeJSON()",
+      "GraphFormatsWriteErrorTests/cytoscapeJSON()"
+    ]
+  },
+  "cyname": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsCytoscapeJSONTests/gf588()",
+      "GraphFormatsNamedRoundTripTests/cytoscapeJSON()",
+      "GraphFormatsWriteErrorTests/cytoscapeJSON()"
+    ]
+  },
+  "cyreserved": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsWriteErrorTests/cytoscapeJSON()"
+    ]
+  },
+  "cykeys": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsCytoscapeJSONTests/gf589()",
+      "GraphFormatsWriteErrorTests/cytoscapeJSON()"
+    ]
+  },
+  "dictdetect": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/dictScalarPastRange()",
+      "GraphFormatsEdgeListTests/gf294()",
+      "GraphFormatsEdgeListTests/gf295()",
+      "GraphFormatsEdgeListTests/gf296()",
+      "GraphFormatsEdgeListTests/gf297()",
+      "GraphFormatsEdgeListTests/gf298()",
+      "GraphFormatsEdgeListTests/gf299()",
+      "GraphFormatsEdgeListTests/gf300()",
+      "GraphFormatsEdgeListTests/gf301()",
+      "GraphFormatsEdgeListTests/gf302()",
+      "GraphFormatsEdgeListTests/gf303()",
+      "GraphFormatsEdgeListTests/gf304()",
+      "GraphFormatsEdgeListTests/gf305()",
+      "GraphFormatsEdgeListTests/gf306()",
+      "GraphFormatsEdgeListTests/gf307()",
+      "GraphFormatsEdgeListTests/gf308()",
+      "GraphFormatsEdgeListTests/gf309()",
+      "GraphFormatsEdgeListTests/gf310()",
+      "GraphFormatsEdgeListTests/gf317()",
+      "GraphFormatsNamedRoundTripTests/dictData()"
+    ]
+  },
+  "dictdetectint": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/dictAfterUnicodeSpace()"
+    ]
+  },
+  "dicttail": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf304()"
+    ]
+  },
+  "delimblank": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf315()"
+    ]
+  },
+  "delimcr": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/edgeListDictAndDelimiter()"
+    ]
+  },
+  "delimcolumn": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf314()"
+    ]
+  },
+  "delimintcolumn": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/edgeListDictAndDelimiter()"
+    ]
+  },
+  "delimseparator": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf591()",
+      "GraphFormatsEdgeListTests/gf592()",
+      "GraphFormatsNamedRoundTripTests/delimitedEdgeList()",
+      "GraphFormatsPreconditionTests/edgeListDelimiter()",
+      "GraphFormatsWriteErrorTests/delimitedEdgeList()"
+    ]
+  },
+  "delimtoken": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNamedRoundTripTests/delimitedEdgeList()",
+      "GraphFormatsWriteErrorTests/delimitedEdgeList()"
+    ]
+  },
+  "delimascii": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsPreconditionTests/edgeListDelimiter()"
+    ]
+  },
+  "pyquotes": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf296()",
+      "GraphFormatsNamedRoundTripTests/dictData()"
+    ]
+  },
+  "pyhexwidth": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/dictScalarPastRange()",
+      "GraphFormatsEdgeListTests/gf296()"
+    ]
+  },
+  "pyoctal": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf296()"
+    ]
+  },
+  "pyunknown": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf296()"
+    ]
+  },
+  "pysurrogate": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/dictScalarPastRange()"
+    ]
+  },
+  "pytrue": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf295()",
+      "GraphFormatsNamedRoundTripTests/dictData()"
+    ]
+  },
+  "pynone": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf300()"
+    ]
+  },
+  "pyminusinf": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf295()",
+      "GraphFormatsNamedRoundTripTests/dictData()"
+    ]
+  },
+  "pyintegral": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf306()"
+    ]
+  },
+  "pytrailingcomma": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf295()"
+    ]
+  },
+  "pykey": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeListTests/gf302()"
+    ]
+  },
+  "dotsubdepth": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDOTTests/gf272()"
+    ]
+  },
+  "dotsubgraphattr": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDOTTests/gf264()"
+    ]
+  },
+  "dotsubgraphassign": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDOTTests/gf264()"
+    ]
+  },
+  "dottailport": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDOTTests/gf032()",
+      "GraphFormatsDOTTests/gf266()",
+      "GraphFormatsDOTTests/gf268()"
+    ]
+  },
+  "dotcompass": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDOTTests/gf266()"
+    ]
+  },
+  "dotproduct": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDOTTests/gf031()",
+      "GraphFormatsDOTTests/gf261()",
+      "GraphFormatsDOTTests/gf262()",
+      "GraphFormatsEdgeCaseTests/dotGroupBudget()",
+      "GraphFormatsEdgeCaseTests/dotSubgraphMembers()"
+    ]
+  },
+  "dotsubgraphref": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsDOTTests/gf274()"
+    ]
+  },
+  "dotperedge": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsEdgeCaseTests/dotGroupBudget()"
+    ]
+  },
+  "gmlnestedkind": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf283()"
+    ]
+  },
+  "gmlnestedafter": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf284()"
+    ]
+  },
+  "gmlnestedback": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGraphMLTests/gf284()"
+    ]
+  },
+  "nlarrayobject": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf290()"
+    ]
+  },
+  "nlarrayseparator": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf287()",
+      "GraphFormatsNodeLinkJSONTests/gf288()",
+      "GraphFormatsNodeLinkJSONTests/gf289()",
+      "GraphFormatsNodeLinkJSONTests/gf292()"
+    ]
+  },
+  "nlarraynull": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNodeLinkJSONTests/gf289()"
+    ]
+  },
+  "cy1multikey": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsCytoscapeJSONTests/gf524()",
+      "GraphFormatsOnePassTests/cytoscapeOnePass(seed:)"
+    ]
+  },
+  "cy1rawcontrol": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/cytoscapeOnePassRejects()"
+    ]
+  },
+  "cy1end": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsOnePassTests/cytoscapeOnePassRejects()"
+    ]
+  },
+  "pajekfastweight": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsNamedRoundTripTests/pajek()",
+      "GraphFormatsPajekTests/gf375()"
+    ]
+  },
+  "gexfroot": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf614()"
+    ]
+  },
+  "gexfsecondgraph": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf616()"
+    ]
+  },
+  "gexfkind": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf619()",
+      "GraphFormatsGEXFTests/gf620()"
+    ]
+  },
+  "gexfmutual": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf617()",
+      "GraphFormatsGEXFTests/gf644()"
+    ]
+  },
+  "gexfdynamic": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf621()",
+      "GraphFormatsGEXFTests/gf625()"
+    ]
+  },
+  "gexfname": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf602()"
+    ]
+  },
+  "gexfclass": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/networkx()",
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf596()",
+      "GraphFormatsGEXFTests/gf598()",
+      "GraphFormatsGEXFTests/gf604()",
+      "GraphFormatsGEXFTests/gf610()",
+      "GraphFormatsGEXFTests/gf636()"
+    ]
+  },
+  "gexfdupattribute": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf627()"
+    ]
+  },
+  "gexftitle": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf610()"
+    ]
+  },
+  "gexftypeinteger": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf595()",
+      "GraphFormatsGEXFTests/gf598()",
+      "GraphFormatsGEXFTests/gf604()",
+      "GraphFormatsGEXFTests/gf613()",
+      "GraphFormatsGEXFTests/gf630()",
+      "GraphFormatsGEXFTests/gf639()"
+    ]
+  },
+  "gexftypedouble": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/networkx()",
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf595()",
+      "GraphFormatsGEXFTests/gf596()"
+    ]
+  },
+  "gexftypeunknown": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf628()"
+    ]
+  },
+  "gexfdefaultelements": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf629()"
+    ]
+  },
+  "gexfdefaultonce": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/defaultOnce()"
+    ]
+  },
+  "gexfdupnode": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf632()",
+      "GraphFormatsGEXFTests/gf633()"
+    ]
+  },
+  "gexfnodelabel": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/networkx()",
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf597()",
+      "GraphFormatsGEXFTests/gf608()"
+    ]
+  },
+  "gexfedgelabel": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/networkx()",
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf597()",
+      "GraphFormatsGEXFTests/gf598()",
+      "GraphFormatsGEXFTests/gf605()"
+    ]
+  },
+  "gexfnested": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf599()",
+      "GraphFormatsGEXFTests/gf633()"
+    ]
+  },
+  "gexfstamp": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/defaultOnce()",
+      "GraphFormatsGEXFInteropTests/networkx()",
+      "GraphFormatsGEXFTests/gf596()"
+    ]
+  },
+  "gexfundeclaredkey": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf635()",
+      "GraphFormatsGEXFTests/gf636()"
+    ]
+  },
+  "gexfundeclaredvertex": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf641()",
+      "GraphFormatsGEXFTests/gf642()"
+    ]
+  },
+  "gexfedgetype": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf643()",
+      "GraphFormatsGEXFTests/gf644()",
+      "GraphFormatsGEXFTests/gf645()"
+    ]
+  },
+  "gexfweight": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/networkx()",
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf597()",
+      "GraphFormatsGEXFTests/gf598()",
+      "GraphFormatsGEXFTests/gf604()"
+    ]
+  },
+  "gexfweightat": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf646()"
+    ]
+  },
+  "gexfscratch": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/defaultAmplification()",
+      "GraphFormatsGEXFInteropTests/defaultOnce()",
+      "GraphFormatsGEXFInteropTests/networkx()",
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf593()",
+      "GraphFormatsGEXFTests/gf594()",
+      "GraphFormatsGEXFTests/gf595()",
+      "GraphFormatsGEXFTests/gf596()",
+      "GraphFormatsGEXFTests/gf597()",
+      "GraphFormatsGEXFTests/gf598()",
+      "GraphFormatsGEXFTests/gf599()",
+      "GraphFormatsGEXFTests/gf600()",
+      "GraphFormatsGEXFTests/gf601()",
+      "GraphFormatsGEXFTests/gf602()",
+      "GraphFormatsGEXFTests/gf603()",
+      "GraphFormatsGEXFTests/gf604()",
+      "GraphFormatsGEXFTests/gf605()",
+      "GraphFormatsGEXFTests/gf606()",
+      "GraphFormatsGEXFTests/gf607()",
+      "GraphFormatsGEXFTests/gf608()",
+      "GraphFormatsGEXFTests/gf609()",
+      "GraphFormatsGEXFTests/gf610()",
+      "GraphFormatsGEXFTests/gf611()",
+      "GraphFormatsGEXFTests/gf612()",
+      "GraphFormatsGEXFTests/gf613()",
+      "GraphFormatsGEXFTests/gf621()",
+      "GraphFormatsGEXFTests/gf625()",
+      "GraphFormatsGEXFTests/gf626()",
+      "GraphFormatsGEXFTests/gf627()",
+      "GraphFormatsGEXFTests/gf628()",
+      "GraphFormatsGEXFTests/gf629()",
+      "GraphFormatsGEXFTests/gf630()",
+      "GraphFormatsGEXFTests/gf632()",
+      "GraphFormatsGEXFTests/gf633()",
+      "GraphFormatsGEXFTests/gf636()",
+      "GraphFormatsGEXFTests/gf637()",
+      "GraphFormatsGEXFTests/gf638()",
+      "GraphFormatsGEXFTests/gf639()",
+      "GraphFormatsGEXFTests/gf641()",
+      "GraphFormatsGEXFTests/gf643()",
+      "GraphFormatsGEXFTests/gf644()",
+      "GraphFormatsGEXFTests/gf645()",
+      "GraphFormatsGEXFTests/gf646()"
+    ]
+  },
+  "gexfbudget": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/defaultAmplification()"
+    ]
+  },
+  "gexfdefaultgiven": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/defaultOnce()",
+      "GraphFormatsGEXFInteropTests/networkx()",
+      "GraphFormatsGEXFTests/gf596()"
+    ]
+  },
+  "gexfnograph": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf615()"
+    ]
+  },
+  "gexfwlabel": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/writerErrors()"
+    ]
+  },
+  "gexfwweight": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/writerErrors()"
+    ]
+  },
+  "gexfwids": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf655()",
+      "GraphFormatsGEXFTests/gf657()",
+      "GraphFormatsGEXFTests/gf658()",
+      "GraphFormatsGEXFTests/gf659()"
+    ]
+  },
+  "gexfwedgeid": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf655()",
+      "GraphFormatsGEXFTests/gf656()",
+      "GraphFormatsGEXFTests/gf658()",
+      "GraphFormatsGEXFTests/gf660()"
+    ]
+  },
+  "gexfwclass": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf655()",
+      "GraphFormatsGEXFTests/gf657()",
+      "GraphFormatsGEXFTests/gf658()"
+    ]
+  },
+  "gexfwnodelabel": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf655()",
+      "GraphFormatsGEXFTests/gf657()"
+    ]
+  },
+  "gexfwweightattr": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf655()",
+      "GraphFormatsGEXFTests/gf660()"
+    ]
+  },
+  "gexfwnan": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf659()"
+    ]
+  },
+  "gexfwinf": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFTests/gf659()"
+    ]
+  },
+  "gexfwdirected": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsGEXFInteropTests/roundTrip()",
+      "GraphFormatsGEXFTests/gf656()"
+    ]
+  },
+  "ledaheader": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/errors()",
+      "GraphFormatsLEDATests/gf673()"
+    ]
+  },
+  "ledacomment": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/errors()",
+      "GraphFormatsLEDAInteropTests/read()",
+      "GraphFormatsLEDATests/gf661()",
+      "GraphFormatsLEDATests/gf672()",
+      "GraphFormatsLEDATests/gf693()"
+    ]
+  },
+  "ledatypeint": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/errors()",
+      "GraphFormatsLEDATests/gf661()",
+      "GraphFormatsLEDATests/gf664()",
+      "GraphFormatsLEDATests/gf669()",
+      "GraphFormatsLEDATests/gf682()",
+      "GraphFormatsLEDATests/gf683()"
+    ]
+  },
+  "ledatypedouble": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/roundTrip()",
+      "GraphFormatsLEDATests/gf663()",
+      "GraphFormatsLEDATests/gf664()"
+    ]
+  },
+  "ledakind": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/errors()",
+      "GraphFormatsLEDATests/gf676()",
+      "GraphFormatsLEDATests/gf677()"
+    ]
+  },
+  "ledadirection": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/errors()",
+      "GraphFormatsLEDATests/gf675()"
+    ]
+  },
+  "ledabound": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDATests/gf680()"
+    ]
+  },
+  "ledabrackets": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDATests/gf696()"
+    ]
+  },
+  "ledatrim": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDATests/gf667()"
+    ]
+  },
+  "ledavoid": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/roundTrip()",
+      "GraphFormatsLEDATests/gf662()",
+      "GraphFormatsLEDATests/gf667()",
+      "GraphFormatsLEDATests/gf668()",
+      "GraphFormatsLEDATests/gf669()",
+      "GraphFormatsLEDATests/gf670()",
+      "GraphFormatsLEDATests/gf672()"
+    ]
+  },
+  "ledanodelabel": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/read()",
+      "GraphFormatsLEDAInteropTests/roundTrip()",
+      "GraphFormatsLEDATests/gf661()",
+      "GraphFormatsLEDATests/gf663()",
+      "GraphFormatsLEDATests/gf664()",
+      "GraphFormatsLEDATests/gf665()",
+      "GraphFormatsLEDATests/gf666()",
+      "GraphFormatsLEDATests/gf667()"
+    ]
+  },
+  "ledareversal": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/errors()",
+      "GraphFormatsLEDATests/gf690()"
+    ]
+  },
+  "ledaedgelabel": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/read()",
+      "GraphFormatsLEDAInteropTests/roundTrip()",
+      "GraphFormatsLEDATests/gf661()",
+      "GraphFormatsLEDATests/gf663()",
+      "GraphFormatsLEDATests/gf664()",
+      "GraphFormatsLEDATests/gf666()",
+      "GraphFormatsLEDATests/gf669()"
+    ]
+  },
+  "ledaextra": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/errors()",
+      "GraphFormatsLEDATests/gf693()"
+    ]
+  },
+  "ledawnils": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/errors()"
+    ]
+  },
+  "ledawmixed": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/errors()"
+    ]
+  },
+  "ledawpromote": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/roundTrip()",
+      "GraphFormatsLEDATests/gf699()"
+    ]
+  },
+  "ledawlinefeed": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/errors()"
+    ]
+  },
+  "ledawdirected": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/roundTrip()",
+      "GraphFormatsLEDATests/gf700()"
+    ]
+  },
+  "ledawone": {
+    "//Tests/GraphFormatsTests:GraphFormatsTests": [
+      "GraphFormatsLEDAInteropTests/roundTrip()",
+      "GraphFormatsLEDATests/gf697()",
+      "GraphFormatsLEDATests/gf698()",
+      "GraphFormatsLEDATests/gf699()",
+      "GraphFormatsLEDATests/gf700()"
+    ]
+  }
+}

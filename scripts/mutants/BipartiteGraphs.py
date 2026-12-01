@@ -1,6 +1,6 @@
 # Planted bugs for BipartiteGraphs; run with `just mutate BipartiteGraphs`. See scripts/mutate.py.
 #
-# Known equivalent mutants:
+# Known equivalent mutants, left out of MUTANTS:
 #   loopcycle       the self-loop shortcut: the general path closes the same one-vertex cycle
 #                   ([v] and [e]: the climb stops at once, and w's list drops to nothing).
 #   projectiononce  the skip of pairs already found from their earlier end: the second insertion
@@ -15,7 +15,6 @@ MUTANTS = [
     Mutant("conflict", "Recognition.swift", "far == near", "false"),
     Mutant("alternate", "Recognition.swift", "side[w] = 1 - near", "side[w] = near", mode="stmt"),
     Mutant("rootside", "Recognition.swift", "side[root] = 0", "side[root] = 1", mode="stmt"),
-    Mutant("loopcycle", "Recognition.swift", "guard v != w else { return ([v], [e]) }", "", mode="stmt"),
     Mutant("cycleedge", "Recognition.swift", "Array(upEdges.reversed()) + [e] + downEdges", "Array(upEdges.reversed()) + downEdges + [e]"),
     Mutant("rotate", "Cycle.swift", "for i in 1 ..< max(n, 1) where vertices[i] < vertices[r] { r = i }", "", mode="stmt", module="Walks"),
     Mutant("turn", "Cycle.swift", "guard undirected, n >= 2, es[n - 1] < es[0] else { return (vs, es) }", "return (vs, es)", mode="stmt", module="Walks"),
@@ -42,7 +41,6 @@ MUTANTS = [
     Mutant("equalsides", "BipartiteGraph.swift", "for slot in lhs._left where rhs._side[rhs._base.vertexIndex(of: lhs._base.vertex(atIndex: slot))] != .left { return false }", "", mode="stmt"),
     Mutant("hashsides", "BipartiteGraph.swift", "        hasher.combine(leftHashes)", "", mode="stmt"),
     Mutant("projectionself", "BipartiteGraph.swift", "x == u || lastSeen[x] == u", "lastSeen[x] == u"),
-    Mutant("projectiononce", "BipartiteGraph.swift", "if other < k { continue }", "", mode="stmt"),
     Mutant("decodeinside", "BipartiteGraph.swift", "(pairs[i] < leftVertices.count) != (pairs[i + 1] < leftVertices.count)", "true"),
     Mutant("encodeoffset", "BipartiteGraph.swift", "pairs.append(_left.count + _sideOffset[v])", "pairs.append(_sideOffset[v])", mode="stmt"),
     Mutant("equalfast", "BipartiteGraph.swift", "lhs._side == rhs._side", "lhs._left.count == rhs._left.count"),

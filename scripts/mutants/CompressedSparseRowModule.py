@@ -5,7 +5,7 @@
 # The rest of the row form has no mutants; the column form (BidirectionalCompressedSparseRow)
 # has its sources, positions, guards and degrees.
 #
-# Known equivalent mutants (they survive by design): dropping the column form's range guards in
+# Known equivalent mutants, left out of MUTANTS: dropping the column form's range guards in
 # predecessors(of:), inEdges(of:) and inDegree(of:), whose slice index then traps on the same
 # vertex with a worse message.
 

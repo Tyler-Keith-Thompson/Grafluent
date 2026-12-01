@@ -9,7 +9,7 @@
 #
 # The rest of the matrix has no mutants.
 #
-# Known equivalent mutants (they survive by design): none.
+# Known equivalent mutants: none.
 #
 # Not planted, as equivalent: `insertEdges` advancing per cell instead of once (more versions, the
 # same answers), a new lineage starting at another version, the stamp forgetting no address on a

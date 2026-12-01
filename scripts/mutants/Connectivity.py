@@ -1,7 +1,7 @@
 # Planted bugs for Connectivity's undirected half; run with `just mutate Connectivity`. See
 # scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   firsttree    Records every search tree's size, not just the first's. The predicates search
 #                only the first tree (firstTreeOnly), so the size they read is unchanged.
 #   unionbysize  Drops union by size in connected components: the components are the same, only
@@ -50,9 +50,6 @@ MUTANTS = [
     Mutant("biedgepop", "Biconnectivity.swift",
            "                            if x == v { break }",
            "                            break", mode="stmt"),
-    Mutant("firsttree", "Biconnectivity.swift",
-           "            if root == 0 { result.firstTreeSize = treeSize }",
-           "            result.firstTreeSize = treeSize", mode="stmt"),
     Mutant("firsttreeonly", "Biconnectivity.swift",
            "firstTreeOnly && root > 0",
            "false"),
@@ -85,12 +82,6 @@ MUTANTS = [
     Mutant("componentslimit", "UndirectedComponents.swift",
            "joins < limit",
            "joins < limit - 1", nth=0),
-    Mutant("unionbysize", "UndirectedComponents.swift",
-           "                    if parent[a] > parent[b] { swap(&a, &b) }",
-           "", mode="stmt"),
-    Mutant("rowcheck", "UndirectedRows.swift",
-           "nl == el && nl >= 0",
-           "nl >= 0", module="GraphProtocols"),
     Mutant("lazylength", "UndirectedRows.swift",
            '                precondition(edges.count == neighbors.count, "neighborIndices and incidentEdges differ in length")',
            "", mode="stmt", module="GraphProtocols"),

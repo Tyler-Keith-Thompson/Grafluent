@@ -1,0 +1,22 @@
+{
+  "defoutdegreeread": {
+    "//Tests/GraphProductsTests:GraphProductsTests": [
+      "ProductCheckedLookupTests/directed()"
+    ]
+  },
+  "defindegreeread": {
+    "//Tests/GraphProductsTests:GraphProductsTests": [
+      "ProductCheckedLookupTests/directed()"
+    ]
+  },
+  "defdegreeread": {
+    "//Tests/GraphProductsTests:GraphProductsTests": [
+      "ProductCheckedLookupTests/directed()"
+    ]
+  },
+  "defudegreeread": {
+    "//Tests/GraphProductsTests:GraphProductsTests": [
+      "ProductCheckedLookupTests/undirected()"
+    ]
+  }
+}

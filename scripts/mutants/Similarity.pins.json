@@ -1,0 +1,502 @@
+{
+  "jaccardunion": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/unindexed()",
+      "LinkPredictionTests/adjacentPair()",
+      "LinkPredictionTests/completeGraph()",
+      "LinkPredictionTests/disconnected()",
+      "LinkPredictionTests/nonAdjacentPair()",
+      "LinkPredictionTests/samePair()",
+      "LinkPredictionTests/star()",
+      "SimilarityCheckedTests/onePairIndexed()",
+      "SimilarityCheckedTests/onePairUnindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()"
+    ]
+  },
+  "jaccardzero": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/multigraphRows()",
+      "LinkPredictionTests/isolatedVertex()",
+      "LinkPredictionTests/parallelEdgesOnce()",
+      "LinkPredictionTests/selfLoopsIgnored()",
+      "LinkPredictionTests/singleVertex()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityPropertyTests/unindexedAgrees()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "dicedouble": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/unindexed()",
+      "LinkPredictionTests/adjacentPair()",
+      "LinkPredictionTests/completeGraph()",
+      "LinkPredictionTests/nonAdjacentPair()",
+      "LinkPredictionTests/samePair()",
+      "LinkPredictionTests/star()",
+      "SimilarityPropertyTests/measuresAgainstSets()"
+    ]
+  },
+  "dicezero": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/multigraphRows()",
+      "LinkPredictionTests/isolatedVertex()",
+      "LinkPredictionTests/parallelEdgesOnce()",
+      "LinkPredictionTests/selfLoopsIgnored()",
+      "LinkPredictionTests/singleVertex()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/unindexedAgrees()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "cosineroot": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionTests/adjacentPair()",
+      "LinkPredictionTests/completeGraph()",
+      "LinkPredictionTests/nonAdjacentPair()",
+      "LinkPredictionTests/samePair()",
+      "SimilarityPropertyTests/measuresAgainstSets()"
+    ]
+  },
+  "cosinezero": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/multigraphRows()",
+      "LinkPredictionTests/parallelEdgesOnce()",
+      "LinkPredictionTests/selfLoopsIgnored()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/unindexedAgrees()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "adamicadarlog": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/unindexed()",
+      "LinkPredictionTests/adjacentPair()",
+      "LinkPredictionTests/completeGraph()",
+      "LinkPredictionTests/disconnected()",
+      "LinkPredictionTests/nonAdjacentPair()",
+      "LinkPredictionTests/parallelEdgesOnce()",
+      "LinkPredictionTests/samePair()",
+      "LinkPredictionTests/star()",
+      "SimilarityPropertyTests/measuresAgainstSets()"
+    ]
+  },
+  "resourcedegree": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/unindexed()",
+      "LinkPredictionTests/adjacentPair()",
+      "LinkPredictionTests/completeGraph()",
+      "LinkPredictionTests/disconnected()",
+      "LinkPredictionTests/nonAdjacentPair()",
+      "LinkPredictionTests/samePair()",
+      "LinkPredictionTests/star()",
+      "SimilarityPropertyTests/measuresAgainstSets()"
+    ]
+  },
+  "attachmentproduct": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/unindexed()",
+      "LinkPredictionTests/adjacentPair()",
+      "LinkPredictionTests/completeGraph()",
+      "LinkPredictionTests/disjointNeighborhoods()",
+      "LinkPredictionTests/isolatedVertex()",
+      "LinkPredictionTests/nonAdjacentPair()",
+      "LinkPredictionTests/parallelEdgesOnce()",
+      "LinkPredictionTests/samePair()",
+      "LinkPredictionTests/selfLoopsIgnored()",
+      "LinkPredictionTests/star()",
+      "SimilarityCheckedTests/manyPairsUnindexed()",
+      "SimilarityCheckedTests/onePairUnindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "keepsloop": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionTests/parallelEdgesOnce()",
+      "LinkPredictionTests/selfLoopsIgnored()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityPropertyTests/unindexedAgrees()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "keepsrepeat": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionTests/parallelEdgesOnce()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityPropertyTests/unindexedAgrees()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "unsorted": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionTests/parallelEdgesOnce()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityPropertyTests/unindexedAgrees()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "mergestep": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/runsAndAlternation()",
+      "LinkPredictionTests/adjacentPair()",
+      "LinkPredictionTests/completeGraph()",
+      "LinkPredictionTests/disconnected()",
+      "LinkPredictionTests/nonAdjacentPair()",
+      "LinkPredictionTests/parallelEdgesOnce()",
+      "LinkPredictionTests/samePair()",
+      "LinkPredictionTests/star()",
+      "SimilarityCheckedTests/onePairIndexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityPropertyTests/unindexedAgrees()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "termdegree": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/runsAndAlternation()",
+      "LinkPredictionTests/adjacentPair()",
+      "LinkPredictionTests/nonAdjacentPair()",
+      "LinkPredictionTests/parallelEdgesOnce()",
+      "LinkPredictionTests/samePair()",
+      "LinkPredictionTests/star()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityPropertyTests/unindexedAgrees()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "setkeepsloop": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityPropertyTests/unindexedAgrees()"
+    ]
+  },
+  "setcommon": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityCheckedTests/onePairUnindexed()",
+      "SimilarityPropertyTests/unindexedAgrees()"
+    ]
+  },
+  "setmissing": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimilarityPreconditionTests/onePairUnindexed()"
+    ]
+  },
+  "simplechoice": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/multigraphRows()",
+      "LinkPredictionBulkTests/runsAndAlternation()",
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "copyloop": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/multigraphRows()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "copymerge": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/multigraphRows()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "simplestalemark": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/runsAndAlternation()",
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "simplenevermark": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/runsAndAlternation()",
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "sumfilter": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/runsAndAlternation()",
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "sumorder": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "sumdegree": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/runsAndAlternation()",
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "mergedstalemark": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/lazySequence()",
+      "LinkPredictionBulkTests/runsAndAlternation()",
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityCheckedTests/manyPairsUnindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "mergednevermark": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/lazySequence()",
+      "LinkPredictionBulkTests/runsAndAlternation()",
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityCheckedTests/manyPairsUnindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "mergedudistinct": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/multigraphRows()",
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "mergeddureset": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/everyPairEqualsSingles()",
+      "LinkPredictionBulkTests/handValues()",
+      "LinkPredictionBulkTests/runsAndAlternation()",
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "mergedfresh": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/multigraphRows()",
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "mergedshared": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "LinkPredictionBulkTests/multigraphRows()",
+      "LinkPredictionBulkTests/unindexed()",
+      "SimilarityPropertyTests/measuresAgainstSets()",
+      "SimilarityPropertyTests/randomPairOrder()",
+      "SimilarityRepresentationTests/everyRepresentation()"
+    ]
+  },
+  "inrowrepeats": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/parallelEdges()",
+      "SimRankTests/undirectedEqualsDirectedView()"
+    ]
+  },
+  "neighborrepeats": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/selfLoops()",
+      "SimRankTests/undirectedEqualsDirectedView()",
+      "SimilarityPropertyTests/simRankAgainstDefinition()"
+    ]
+  },
+  "factorzero": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimilarityPreconditionTests/importanceFactor()"
+    ]
+  },
+  "factorone": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimilarityPreconditionTests/importanceFactor()"
+    ]
+  },
+  "tolerancezero": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimilarityPreconditionTests/toleranceAndIterations()"
+    ]
+  },
+  "toleranceinfinite": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimilarityPreconditionTests/toleranceAndIterations()"
+    ]
+  },
+  "iterationszero": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimilarityPreconditionTests/toleranceAndIterations()"
+    ]
+  },
+  "diagonal": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/completeBipartite()",
+      "SimRankTests/degenerate()",
+      "SimRankTests/directedStar()",
+      "SimRankTests/disconnected()",
+      "SimRankTests/edgelessOneStep()",
+      "SimRankTests/invariants()",
+      "SimRankTests/noConvergence()",
+      "SimRankTests/parallelEdges()",
+      "SimRankTests/path()",
+      "SimRankTests/selfLoops()",
+      "SimRankTests/unindexed()",
+      "SimilarityCheckedTests/simRank()",
+      "SimilarityPropertyTests/simRankAgainstDefinition()"
+    ]
+  },
+  "partialsum": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/completeBipartite()",
+      "SimRankTests/disconnected()",
+      "SimRankTests/noConvergence()",
+      "SimRankTests/parallelEdges()",
+      "SimRankTests/path()",
+      "SimRankTests/selfLoops()",
+      "SimRankTests/twoCycle()",
+      "SimRankTests/unindexed()",
+      "SimilarityPropertyTests/simRankAgainstDefinition()"
+    ]
+  },
+  "resetsums": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/completeBipartite()",
+      "SimRankTests/directedStar()",
+      "SimRankTests/disconnected()",
+      "SimRankTests/invariants()",
+      "SimRankTests/noConvergence()",
+      "SimRankTests/parallelEdges()",
+      "SimRankTests/path()",
+      "SimRankTests/selfLoops()",
+      "SimRankTests/undirectedEqualsDirectedView()",
+      "SimRankTests/unindexed()",
+      "SimilarityCheckedTests/simRank()",
+      "SimilarityPropertyTests/simRankAgainstDefinition()",
+      "SimilarityRepresentationTests/simRank()"
+    ]
+  },
+  "decay": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/completeBipartite()",
+      "SimRankTests/directedStar()",
+      "SimRankTests/disconnected()",
+      "SimRankTests/noConvergence()",
+      "SimRankTests/parallelEdges()",
+      "SimRankTests/path()",
+      "SimRankTests/selfLoops()",
+      "SimRankTests/unindexed()",
+      "SimilarityCheckedTests/simRank()",
+      "SimilarityPropertyTests/simRankAgainstDefinition()"
+    ]
+  },
+  "normalize": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/directedStar()",
+      "SimRankTests/disconnected()",
+      "SimRankTests/parallelEdges()",
+      "SimRankTests/path()",
+      "SimRankTests/selfLoops()",
+      "SimRankTests/undirectedEqualsDirectedView()",
+      "SimRankTests/unindexed()",
+      "SimilarityCheckedTests/simRank()",
+      "SimilarityPropertyTests/simRankAgainstDefinition()",
+      "SimilarityRepresentationTests/simRank()"
+    ]
+  },
+  "noinneighbor": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/directedStar()",
+      "SimRankTests/disconnected()",
+      "SimRankTests/invariants()",
+      "SimRankTests/undirectedEqualsDirectedView()",
+      "SimilarityPropertyTests/simRankAgainstDefinition()",
+      "SimilarityRepresentationTests/simRank()"
+    ]
+  },
+  "nochange": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/completeBipartite()",
+      "SimRankTests/noConvergence()",
+      "SimRankTests/selfLoops()",
+      "SimilarityPropertyTests/simRankAgainstDefinition()"
+    ]
+  },
+  "nomirror": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/completeBipartite()",
+      "SimRankTests/invariants()",
+      "SimRankTests/noConvergence()",
+      "SimRankTests/path()",
+      "SimRankTests/selfLoops()",
+      "SimRankTests/unindexed()",
+      "SimilarityCheckedTests/simRank()",
+      "SimilarityPropertyTests/simRankAgainstDefinition()"
+    ]
+  },
+  "residual": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/noConvergence()"
+    ]
+  },
+  "skipzerorow": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimRankTests/directedStar()",
+      "SimRankTests/parallelEdges()",
+      "SimRankTests/unindexed()",
+      "SimilarityPropertyTests/simRankAgainstDefinition()"
+    ]
+  },
+  "indexbound": {
+    "//Tests/SimilarityTests:SimilarityTests": [
+      "SimilarityPreconditionTests/lookups()"
+    ]
+  }
+}

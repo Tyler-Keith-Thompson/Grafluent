@@ -4,7 +4,7 @@ The named families are static factories on the representation types, for example
 `CompressedSparseRow.complete(vertexCount: 5)`. This file fixes where those factories live, the
 vertex numbering of every family, the directed forms, the edge order, the traps and the complexity.
 
-`cases.md` (NG-001 – NG-266, 266 rows) pins the values. `ref.py` builds every family from its
+`cases.md` (NG-001 – NG-267, 267 rows) pins the values. `ref.py` builds every family from its
 definition and checks each row against NetworkX 3.7 (exact edge set under the numbering below),
 igraph 1.0 (exact where igraph numbers the same way, isomorphism for Petersen) and the count and
 degree laws. For grids it checks the mapping to NetworkX's `grid_2d_graph(r, c)` (node `(i, j)` is
@@ -140,7 +140,7 @@ extension BipartiteGraph where Vertex == Int {
 | `balancedTree(branchingFactor:height:)` | breadth-first: root 0, children of p are r·p+1 … r·p+r | parent – child | parent → child | 1+r+…+r^h, n−1 | NG-126 – NG-135 |
 | `circulant(vertexCount:offsets:)` | `0..<n`, n ≥ 1 | i – (i ± o) mod n for each offset, each edge once | both arcs | n, n·#{o mod n folded to 1…n/2} (n/2 counts once) | NG-136 – NG-144 |
 | `generalizedPetersen(outerCycleLength:step:)` | outer cycle `0..<n`, inner `n..<2n`, 1 ≤ k < n/2 | i – i+1 mod n, spokes i – n+i, inner n+i – n+(i+k) mod n | both arcs | 2n, 3n | NG-145 – NG-152 |
-| `kneser(setSize:subsetSize:)` | the k-subsets of `0..<n` in lexicographic order | disjoint subsets | both arcs | C(n, k), C(n, k)·C(n−k, k)/2 | NG-153 – NG-160, NG-236 |
+| `kneser(setSize:subsetSize:)` | the k-subsets of `0..<n` in lexicographic order | disjoint subsets | both arcs | C(n, k), C(n, k)·C(n−k, k)/2 | NG-153 – NG-160, NG-236, NG-267 |
 | `windmill(cliqueCount:cliqueVertexCount:)` | hub 0, clique j on 1+j(k−1) ..< 1+(j+1)(k−1) | c copies of K_k sharing 0; k = 3 is the friendship graph | both arcs | 1+c(k−1), c·k(k−1)/2 | NG-161 – NG-167 |
 | `binomialTree(order:)` | `0..<2^k` | v & (v − 1) – v | parent → child | 2^k, 2^k − 1 | NG-168 – NG-175 |
 | `fullRaryTree(branchingFactor:vertexCount:)` | breadth-first, as `balancedTree`, the last level filled from the left | (c−1)/r – c | parent → child | n, max(n−1, 0) | NG-176 – NG-185 |

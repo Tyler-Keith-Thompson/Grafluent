@@ -1,0 +1,350 @@
+{
+  "initcount": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphPreconditionTests/ig003()"
+    ]
+  },
+  "check": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphPreconditionTests/readsOfNonVertices()"
+    ]
+  },
+  "rangenegative": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphPreconditionTests/ig015()"
+    ]
+  },
+  "rangehigh": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphPreconditionTests/badSuccessorWhereverRead()",
+      "ImplicitGraphPreconditionTests/ig014()"
+    ]
+  },
+  "rank": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphConformanceTests/connectivityAndShortestPathsAgree(seed:)",
+      "ImplicitGraphConformanceTests/rowTypes()",
+      "ImplicitGraphGenericTests/ig016()",
+      "ImplicitGraphGenericTests/ig017()",
+      "ImplicitGraphGenericTests/ig018()",
+      "ImplicitGraphGenericTests/ig019()",
+      "ImplicitGraphGenericTests/ig020()",
+      "ImplicitGraphGenericTests/ig021()",
+      "ImplicitGraphPreconditionTests/ig012()",
+      "ImplicitGraphPreconditionTests/ig013()",
+      "ImplicitGraphPropertyTests/readsAgainstRows()",
+      "ImplicitGraphPropertyTests/steppingAgainstModel()",
+      "ImplicitGraphReadTests/ig004()",
+      "ImplicitGraphReadTests/ig005()",
+      "ImplicitGraphReadTests/ig006()",
+      "ImplicitGraphReadTests/ig007()",
+      "ImplicitGraphReadTests/ig008()",
+      "ImplicitGraphReadTests/ig009()",
+      "ImplicitGraphReadTests/ig010()",
+      "ImplicitGraphReadTests/ig011()",
+      "ImplicitGraphReadTests/ig046()"
+    ]
+  },
+  "containsedgetarget": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphPropertyTests/readsAgainstRows()"
+    ]
+  },
+  "outdegree": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphConformanceTests/labeledGrid()",
+      "ImplicitGraphConstructionTests/ig002()",
+      "ImplicitGraphGenericTests/ig016()",
+      "ImplicitGraphGenericTests/ig017()",
+      "ImplicitGraphGenericTests/ig018()",
+      "ImplicitGraphGenericTests/ig019()",
+      "ImplicitGraphGenericTests/ig020()",
+      "ImplicitGraphGenericTests/ig021()",
+      "ImplicitGraphGenericTests/ig022()",
+      "ImplicitGraphPreconditionTests/ig012()",
+      "ImplicitGraphPreconditionTests/ig013()",
+      "ImplicitGraphPropertyTests/readsAgainstRows()",
+      "ImplicitGraphReadTests/ig004()",
+      "ImplicitGraphReadTests/ig005()",
+      "ImplicitGraphReadTests/ig006()",
+      "ImplicitGraphReadTests/ig007()",
+      "ImplicitGraphReadTests/ig008()",
+      "ImplicitGraphReadTests/ig009()",
+      "ImplicitGraphReadTests/ig010()",
+      "ImplicitGraphReadTests/ig011()",
+      "ImplicitGraphReadTests/ig046()"
+    ]
+  },
+  "sourceat": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphConstructionTests/ig002()",
+      "ImplicitGraphGenericTests/ig016()",
+      "ImplicitGraphGenericTests/ig017()",
+      "ImplicitGraphGenericTests/ig018()",
+      "ImplicitGraphGenericTests/ig019()",
+      "ImplicitGraphGenericTests/ig020()",
+      "ImplicitGraphGenericTests/ig021()",
+      "ImplicitGraphGenericTests/ig022()",
+      "ImplicitGraphPreconditionTests/ig012()",
+      "ImplicitGraphPreconditionTests/ig013()",
+      "ImplicitGraphPropertyTests/readsAgainstRows()",
+      "ImplicitGraphReadTests/ig004()",
+      "ImplicitGraphReadTests/ig005()",
+      "ImplicitGraphReadTests/ig006()",
+      "ImplicitGraphReadTests/ig007()",
+      "ImplicitGraphReadTests/ig008()",
+      "ImplicitGraphReadTests/ig009()",
+      "ImplicitGraphReadTests/ig010()",
+      "ImplicitGraphReadTests/ig011()",
+      "ImplicitGraphReadTests/ig046()"
+    ]
+  },
+  "targetindex": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReviewTests/indexEnds()"
+    ]
+  },
+  "indexeq": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphGenericTests/ig016()",
+      "ImplicitGraphGenericTests/ig017()",
+      "ImplicitGraphGenericTests/ig018()",
+      "ImplicitGraphPropertyTests/steppingAgainstModel()",
+      "ImplicitGraphReadTests/ig004()"
+    ]
+  },
+  "indexlt": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphPropertyTests/steppingAgainstModel()"
+    ]
+  },
+  "afterrank": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphGenericTests/ig016()",
+      "ImplicitGraphGenericTests/ig017()",
+      "ImplicitGraphGenericTests/ig018()",
+      "ImplicitGraphGenericTests/ig019()",
+      "ImplicitGraphGenericTests/ig020()",
+      "ImplicitGraphGenericTests/ig021()",
+      "ImplicitGraphPreconditionTests/ig012()",
+      "ImplicitGraphPreconditionTests/ig013()",
+      "ImplicitGraphPropertyTests/steppingAgainstModel()",
+      "ImplicitGraphReadTests/ig004()",
+      "ImplicitGraphReadTests/ig005()",
+      "ImplicitGraphReadTests/ig006()",
+      "ImplicitGraphReadTests/ig007()",
+      "ImplicitGraphReadTests/ig008()",
+      "ImplicitGraphReadTests/ig009()",
+      "ImplicitGraphReadTests/ig010()",
+      "ImplicitGraphReadTests/ig011()",
+      "ImplicitGraphReadTests/ig046()",
+      "ImplicitGraphReviewTests/indexEnds()"
+    ]
+  },
+  "afterend": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReviewTests/indexAfterEndTraps()"
+    ]
+  },
+  "subscriptcheck": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReviewTests/subscriptAtEndTraps()"
+    ]
+  },
+  "count": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphConformanceTests/labeledGrid()",
+      "ImplicitGraphConformanceTests/rowTypes()",
+      "ImplicitGraphConstructionTests/ig002()",
+      "ImplicitGraphGenericTests/ig016()",
+      "ImplicitGraphGenericTests/ig017()",
+      "ImplicitGraphGenericTests/ig018()",
+      "ImplicitGraphGenericTests/ig019()",
+      "ImplicitGraphGenericTests/ig020()",
+      "ImplicitGraphGenericTests/ig021()",
+      "ImplicitGraphGenericTests/ig022()",
+      "ImplicitGraphPreconditionTests/ig012()",
+      "ImplicitGraphPreconditionTests/ig013()",
+      "ImplicitGraphPropertyTests/readsAgainstRows()",
+      "ImplicitGraphReadTests/ig004()",
+      "ImplicitGraphReadTests/ig005()",
+      "ImplicitGraphReadTests/ig006()",
+      "ImplicitGraphReadTests/ig007()",
+      "ImplicitGraphReadTests/ig008()",
+      "ImplicitGraphReadTests/ig009()",
+      "ImplicitGraphReadTests/ig010()",
+      "ImplicitGraphReadTests/ig011()",
+      "ImplicitGraphReadTests/ig045()",
+      "ImplicitGraphReadTests/ig046()"
+    ]
+  },
+  "iteratorsource": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphConstructionTests/ig002()",
+      "ImplicitGraphGenericTests/ig016()",
+      "ImplicitGraphGenericTests/ig017()",
+      "ImplicitGraphGenericTests/ig018()",
+      "ImplicitGraphGenericTests/ig019()",
+      "ImplicitGraphGenericTests/ig020()",
+      "ImplicitGraphGenericTests/ig021()",
+      "ImplicitGraphGenericTests/ig022()",
+      "ImplicitGraphPreconditionTests/ig012()",
+      "ImplicitGraphPreconditionTests/ig013()",
+      "ImplicitGraphPropertyTests/readsAgainstRows()",
+      "ImplicitGraphReadTests/ig004()",
+      "ImplicitGraphReadTests/ig005()",
+      "ImplicitGraphReadTests/ig006()",
+      "ImplicitGraphReadTests/ig007()",
+      "ImplicitGraphReadTests/ig008()",
+      "ImplicitGraphReadTests/ig010()",
+      "ImplicitGraphReadTests/ig011()",
+      "ImplicitGraphReadTests/ig046()",
+      "ImplicitGraphReviewTests/mapIsOnePass()"
+    ]
+  },
+  "copyorder": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReadTests/ig007()"
+    ]
+  },
+  "copybyindex": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReadTests/ig007()"
+    ]
+  },
+  "mapbyindex": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReviewTests/mapIsOnePass()"
+    ]
+  },
+  "heapparent": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReviewTests/heapOrder()"
+    ]
+  },
+  "heapprecedes": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReviewTests/equalPrioritiesQueuedFartherFirst()"
+    ]
+  },
+  "heaptie": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReviewTests/equalPrioritiesPreferTheFartherState()"
+    ]
+  },
+  "heaptiereverse": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReviewTests/equalPrioritiesPreferTheFartherState()",
+      "ImplicitGraphReviewTests/equalPrioritiesQueuedFartherFirst()"
+    ]
+  },
+  "stale": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphClosureSearchTests/ig035()"
+    ]
+  },
+  "goalqueued": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphClosureSearchTests/ig031()",
+      "ImplicitGraphClosureSearchTests/ig035()",
+      "ImplicitGraphClosureSearchTests/ig036()",
+      "ImplicitGraphClosureSearchTests/ig037()",
+      "ImplicitGraphClosureSearchTests/ig038()",
+      "ImplicitGraphPreconditionTests/ig043()",
+      "ImplicitGraphPropertyTests/closureSearchesAgainstBox()",
+      "ImplicitGraphReviewTests/heapOrder()"
+    ]
+  },
+  "pathreverse": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphClosureSearchTests/ig024()",
+      "ImplicitGraphClosureSearchTests/ig025()",
+      "ImplicitGraphClosureSearchTests/ig026()",
+      "ImplicitGraphClosureSearchTests/ig027()",
+      "ImplicitGraphClosureSearchTests/ig030()",
+      "ImplicitGraphClosureSearchTests/ig031()",
+      "ImplicitGraphClosureSearchTests/ig032()",
+      "ImplicitGraphClosureSearchTests/ig034()",
+      "ImplicitGraphClosureSearchTests/ig035()",
+      "ImplicitGraphClosureSearchTests/ig036()",
+      "ImplicitGraphClosureSearchTests/ig037()",
+      "ImplicitGraphClosureSearchTests/ig038()",
+      "ImplicitGraphPreconditionTests/ig042()",
+      "ImplicitGraphPreconditionTests/ig043()",
+      "ImplicitGraphPropertyTests/closureSearchesAgainstBox()",
+      "ImplicitGraphReviewTests/cutoffIgnoresTheEstimate()",
+      "ImplicitGraphReviewTests/equalPrioritiesQueuedFartherFirst()",
+      "ImplicitGraphReviewTests/heapOrder()"
+    ]
+  },
+  "relaxparent": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphClosureSearchTests/ig031()",
+      "ImplicitGraphClosureSearchTests/ig035()",
+      "ImplicitGraphClosureSearchTests/ig036()",
+      "ImplicitGraphClosureSearchTests/ig037()",
+      "ImplicitGraphPropertyTests/closureSearchesAgainstBox()",
+      "ImplicitGraphReviewTests/heapOrder()"
+    ]
+  },
+  "noreopen": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphClosureSearchTests/ig035()"
+    ]
+  },
+  "noheuristic": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphClosureSearchTests/ig035()",
+      "ImplicitGraphPreconditionTests/ig042()",
+      "ImplicitGraphPreconditionTests/ig043()",
+      "ImplicitGraphReviewTests/equalPrioritiesPreferTheFartherState()",
+      "ImplicitGraphReviewTests/equalPrioritiesQueuedFartherFirst()"
+    ]
+  },
+  "weightnegative": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphPreconditionTests/ig039()",
+      "ImplicitGraphPreconditionTests/ig040()",
+      "ImplicitGraphPreconditionTests/ig041()"
+    ]
+  },
+  "weightnan": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphPreconditionTests/ig041()"
+    ]
+  },
+  "heuristicnanstart": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReviewTests/nanStartEstimateTraps()"
+    ]
+  },
+  "heuristicnan": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphPreconditionTests/ig042()",
+      "ImplicitGraphPreconditionTests/ig043()"
+    ]
+  },
+  "cutoffnan": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphPreconditionTests/ig044()"
+    ]
+  },
+  "cutoffskip": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphClosureSearchTests/ig032()",
+      "ImplicitGraphClosureSearchTests/ig033()",
+      "ImplicitGraphClosureSearchTests/ig034()",
+      "ImplicitGraphPreconditionTests/ig040()"
+    ]
+  },
+  "cutoffsum": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphReviewTests/cutoffIgnoresTheEstimate()"
+    ]
+  },
+  "generationstamp": {
+    "//Tests/ImplicitGraphsTests:ImplicitGraphsTests": [
+      "ImplicitGraphGenerationTests/generation()"
+    ]
+  }
+}

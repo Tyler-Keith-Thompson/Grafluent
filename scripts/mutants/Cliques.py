@@ -1,6 +1,6 @@
 # Planted bugs for Cliques; run with `just mutate Cliques`. See scripts/mutate.py.
 #
-# Known equivalent mutants:
+# Known equivalent mutants, left out of MUTANTS:
 #   laterrows, forward  ranks are unique, so >= and > pick the same vertices.
 #   bbmc_bound          `<` for `<=` in the colour bound prunes less: the same optimum, slower.
 #   pivotscore          the first pivot loop's ties by order met rather than by index: no graph
@@ -45,7 +45,6 @@ MUTANTS = [
     Mutant("coreswap", "SimpleRows.swift", "u != w", "false"),
 
     # Maximal cliques
-    Mutant("laterrows", "MaximalCliques.swift", "rank[rows.targets[k]] > rank[v]", "rank[rows.targets[k]] >= rank[v]"),
     Mutant("linkback", "MaximalCliques.swift", "                link(w, u)", "", mode="stmt"),
     Mutant("corefilter", "MaximumClique.swift", "core[later[k]] >= best", "core[later[k]] > best"),
     Mutant("singleton", "MaximalCliques.swift", "xVertices.isEmpty", "false"),
@@ -69,7 +68,6 @@ MUTANTS = [
     Mutant("restzero", "MaximumClique.swift", "(rest == 0 || sub.engine.search(floor: rest - 1, target: rest) >= rest)", "sub.engine.search(floor: rest - 1, target: rest) >= rest"),
 
     # BBMC (also Covering's and ColoringModule's)
-    Mutant("bbmc_bound", "MaximumCliqueSearch.swift", "depth + colors[i] <= bestSize", "depth + colors[i] < bestSize"),
     Mutant("bbmc_colorclass", "MaximumCliqueSearch.swift", "                    for j in k ..< words { color[j] &= ~rows[v * words + j] }", "", mode="stmt"),
     Mutant("bbmc_least", "MaximumCliqueSearch.swift", "c >= least", "c > least"),
     Mutant("bbmc_child", "MaximumCliqueSearch.swift", "sets[base + k] & rows[v * words + k]", "sets[base + k]"),
@@ -77,7 +75,6 @@ MUTANTS = [
     Mutant("bbmc_greedy", "MaximumCliqueSearch.swift", "            for k in 0 ..< words { uncolored[k] &= rows[i * words + k] }", "", mode="stmt"),
 
     # Triangles and clustering
-    Mutant("forward", "Clustering.swift", "rank[rows.targets[k]] > rank[v]", "rank[rows.targets[k]] >= rank[v]"),
     Mutant("clusteringzero", "Clustering.swift", "degree < 2", "degree < 1"),
     Mutant("transitivity", "Clustering.swift", "Double(corners) / Double(triples)", "Double(corners / 3) / Double(triples)", nth=0),
     Mutant("transitivityoneshot", "Clustering.swift", "Double(corners) / Double(triples)", "Double(corners / 3) / Double(triples)", nth=1),

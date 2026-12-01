@@ -1,6 +1,6 @@
 # Planted bugs for Walks; run with `just mutate Walks`. See scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   closingstep  Wraps the step after the last vertex for open walks too: an open walk never asks
 #                for it (it has one fewer edge than vertices), so nothing changes.
 
@@ -23,9 +23,6 @@ MUTANTS = [
     Mutant("pathrule", "WalkSupport.swift",
            "Self(closed: false, distinctEdges: true, distinctVertices: true)",
            "Self(closed: false, distinctEdges: false, distinctVertices: true)"),
-    Mutant("closingstep", "WalkSupport.swift",
-           "closed && i + 1 == count ? 0 : i + 1",
-           "i + 1 == count ? 0 : i + 1"),
 
     # Validation against a graph
     Mutant("directedcontains", "WalkSupport.swift",

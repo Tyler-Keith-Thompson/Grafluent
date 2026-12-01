@@ -1,0 +1,2576 @@
+{
+  "hz_splice": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/undirected()",
+      "EulerianCircuitRepresentationTests/to071()",
+      "EulerianCircuitRepresentationTests/to095()",
+      "EulerianCircuitRepresentationTests/to127()",
+      "EulerianCircuitRepresentationTests/to147()",
+      "EulerianCircuitTests/to071()",
+      "EulerianCircuitTests/to095()",
+      "EulerianCircuitTests/to127()",
+      "EulerianCircuitTests/to147()",
+      "EulerianTrailRepresentationTests/to072()",
+      "EulerianTrailRepresentationTests/to096()",
+      "EulerianTrailRepresentationTests/to128()",
+      "EulerianTrailRepresentationTests/to148()",
+      "EulerianTrailTests/to072()",
+      "EulerianTrailTests/to096()",
+      "EulerianTrailTests/to128()",
+      "EulerianTrailTests/to148()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "hzd_splice": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/directed()",
+      "EulerianCircuitRepresentationTests/to235()",
+      "EulerianCircuitRepresentationTests/to239()",
+      "EulerianCircuitTests/to235()",
+      "EulerianCircuitTests/to239()",
+      "EulerianTrailRepresentationTests/to236()",
+      "EulerianTrailRepresentationTests/to240()",
+      "EulerianTrailTests/to236()",
+      "EulerianTrailTests/to240()",
+      "ToursConformanceTests/directedView()",
+      "ToursPropertyTests/directedEulerian()"
+    ]
+  },
+  "hzd_last_slot": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/directed()",
+      "ChinesePostmanTourTests/directed()",
+      "ChinesePostmanTourTests/directedLoop()",
+      "ChinesePostmanTourTests/directedTwice()",
+      "ChinesePostmanTourTests/representations()",
+      "EulerianCircuitRepresentationTests/to175()",
+      "EulerianCircuitRepresentationTests/to183()",
+      "EulerianCircuitRepresentationTests/to191()",
+      "EulerianCircuitRepresentationTests/to207()",
+      "EulerianCircuitRepresentationTests/to211()",
+      "EulerianCircuitRepresentationTests/to219()",
+      "EulerianCircuitRepresentationTests/to223()",
+      "EulerianCircuitRepresentationTests/to235()",
+      "EulerianCircuitRepresentationTests/to239()",
+      "EulerianCircuitRepresentationTests/to247()",
+      "EulerianCircuitRepresentationTests/to251()",
+      "EulerianCircuitRepresentationTests/to269()",
+      "EulerianCircuitRepresentationTests/to270()",
+      "EulerianCircuitTests/to175()",
+      "EulerianCircuitTests/to183()",
+      "EulerianCircuitTests/to191()",
+      "EulerianCircuitTests/to207()",
+      "EulerianCircuitTests/to211()",
+      "EulerianCircuitTests/to219()",
+      "EulerianCircuitTests/to223()",
+      "EulerianCircuitTests/to235()",
+      "EulerianCircuitTests/to239()",
+      "EulerianCircuitTests/to247()",
+      "EulerianCircuitTests/to251()",
+      "EulerianCircuitTests/to269()",
+      "EulerianCircuitTests/to270()",
+      "EulerianTrailRepresentationTests/to176()",
+      "EulerianTrailRepresentationTests/to180()",
+      "EulerianTrailRepresentationTests/to184()",
+      "EulerianTrailRepresentationTests/to192()",
+      "EulerianTrailRepresentationTests/to196()",
+      "EulerianTrailRepresentationTests/to208()",
+      "EulerianTrailRepresentationTests/to212()",
+      "EulerianTrailRepresentationTests/to216()",
+      "EulerianTrailRepresentationTests/to220()",
+      "EulerianTrailRepresentationTests/to224()",
+      "EulerianTrailRepresentationTests/to228()",
+      "EulerianTrailRepresentationTests/to236()",
+      "EulerianTrailRepresentationTests/to240()",
+      "EulerianTrailRepresentationTests/to248()",
+      "EulerianTrailRepresentationTests/to252()",
+      "EulerianTrailRepresentationTests/to256()",
+      "EulerianTrailRepresentationTests/to260()",
+      "EulerianTrailRepresentationTests/to281()",
+      "EulerianTrailRepresentationTests/to283()",
+      "EulerianTrailTests/to176()",
+      "EulerianTrailTests/to180()",
+      "EulerianTrailTests/to184()",
+      "EulerianTrailTests/to192()",
+      "EulerianTrailTests/to196()",
+      "EulerianTrailTests/to208()",
+      "EulerianTrailTests/to212()",
+      "EulerianTrailTests/to216()",
+      "EulerianTrailTests/to220()",
+      "EulerianTrailTests/to224()",
+      "EulerianTrailTests/to228()",
+      "EulerianTrailTests/to236()",
+      "EulerianTrailTests/to240()",
+      "EulerianTrailTests/to248()",
+      "EulerianTrailTests/to252()",
+      "EulerianTrailTests/to256()",
+      "EulerianTrailTests/to260()",
+      "EulerianTrailTests/to281()",
+      "EulerianTrailTests/to283()",
+      "HasEulerianTrailTests/to174()",
+      "HasEulerianTrailTests/to178()",
+      "HasEulerianTrailTests/to182()",
+      "HasEulerianTrailTests/to190()",
+      "HasEulerianTrailTests/to194()",
+      "HasEulerianTrailTests/to206()",
+      "HasEulerianTrailTests/to210()",
+      "HasEulerianTrailTests/to214()",
+      "HasEulerianTrailTests/to218()",
+      "HasEulerianTrailTests/to222()",
+      "HasEulerianTrailTests/to226()",
+      "HasEulerianTrailTests/to234()",
+      "HasEulerianTrailTests/to238()",
+      "HasEulerianTrailTests/to246()",
+      "HasEulerianTrailTests/to250()",
+      "HasEulerianTrailTests/to254()",
+      "HasEulerianTrailTests/to258()",
+      "IsEulerianTests/to173()",
+      "IsEulerianTests/to177()",
+      "IsEulerianTests/to181()",
+      "IsEulerianTests/to189()",
+      "IsEulerianTests/to193()",
+      "IsEulerianTests/to205()",
+      "IsEulerianTests/to209()",
+      "IsEulerianTests/to213()",
+      "IsEulerianTests/to217()",
+      "IsEulerianTests/to221()",
+      "IsEulerianTests/to225()",
+      "IsEulerianTests/to233()",
+      "IsEulerianTests/to237()",
+      "IsEulerianTests/to245()",
+      "IsEulerianTests/to249()",
+      "IsEulerianTests/to253()",
+      "IsEulerianTests/to257()",
+      "ToursConformanceTests/directedView()",
+      "ToursConformanceTests/genericCode()",
+      "ToursPropertyTests/directedEulerian()",
+      "ToursRegressionTests/directedTrailReachedFromItsStart()"
+    ]
+  },
+  "collect_missed": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/directed()",
+      "ChinesePostmanTourTests/directedNoTour()",
+      "EulerianCircuitRepresentationTests/to027()",
+      "EulerianCircuitRepresentationTests/to067()",
+      "EulerianCircuitRepresentationTests/to203()",
+      "EulerianCircuitRepresentationTests/to265()",
+      "EulerianCircuitTests/to027()",
+      "EulerianCircuitTests/to067()",
+      "EulerianCircuitTests/to203()",
+      "EulerianCircuitTests/to265()",
+      "EulerianTrailRepresentationTests/to028()",
+      "EulerianTrailRepresentationTests/to068()",
+      "EulerianTrailRepresentationTests/to084()",
+      "EulerianTrailRepresentationTests/to204()",
+      "EulerianTrailRepresentationTests/to244()",
+      "EulerianTrailRepresentationTests/to276()",
+      "EulerianTrailTests/to028()",
+      "EulerianTrailTests/to068()",
+      "EulerianTrailTests/to084()",
+      "EulerianTrailTests/to204()",
+      "EulerianTrailTests/to244()",
+      "EulerianTrailTests/to276()",
+      "HasEulerianTrailTests/to026()",
+      "HasEulerianTrailTests/to066()",
+      "HasEulerianTrailTests/to082()",
+      "HasEulerianTrailTests/to202()",
+      "HasEulerianTrailTests/to242()",
+      "IsEulerianTests/to025()",
+      "IsEulerianTests/to065()",
+      "IsEulerianTests/to081()",
+      "IsEulerianTests/to201()",
+      "IsEulerianTests/to241()",
+      "ToursPropertyTests/directedEulerian()",
+      "ToursPropertyTests/undirectedEulerian()",
+      "ToursRegressionTests/hierholzerMissingEdges()"
+    ]
+  },
+  "start_circuit_on_trail": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianCircuitRepresentationTests/to031()",
+      "EulerianCircuitRepresentationTests/to039()",
+      "EulerianCircuitRepresentationTests/to043()",
+      "EulerianCircuitRepresentationTests/to047()",
+      "EulerianCircuitRepresentationTests/to079()",
+      "EulerianCircuitRepresentationTests/to103()",
+      "EulerianCircuitRepresentationTests/to107()",
+      "EulerianCircuitRepresentationTests/to111()",
+      "EulerianCircuitRepresentationTests/to115()",
+      "EulerianCircuitRepresentationTests/to159()",
+      "EulerianCircuitRepresentationTests/to163()",
+      "EulerianCircuitRepresentationTests/to179()",
+      "EulerianCircuitRepresentationTests/to195()",
+      "EulerianCircuitRepresentationTests/to215()",
+      "EulerianCircuitRepresentationTests/to227()",
+      "EulerianCircuitRepresentationTests/to255()",
+      "EulerianCircuitRepresentationTests/to259()",
+      "EulerianCircuitRepresentationTests/to271()",
+      "EulerianCircuitTests/to031()",
+      "EulerianCircuitTests/to039()",
+      "EulerianCircuitTests/to043()",
+      "EulerianCircuitTests/to047()",
+      "EulerianCircuitTests/to079()",
+      "EulerianCircuitTests/to103()",
+      "EulerianCircuitTests/to107()",
+      "EulerianCircuitTests/to111()",
+      "EulerianCircuitTests/to115()",
+      "EulerianCircuitTests/to159()",
+      "EulerianCircuitTests/to163()",
+      "EulerianCircuitTests/to179()",
+      "EulerianCircuitTests/to195()",
+      "EulerianCircuitTests/to215()",
+      "EulerianCircuitTests/to227()",
+      "EulerianCircuitTests/to255()",
+      "EulerianCircuitTests/to259()",
+      "EulerianCircuitTests/to271()",
+      "HasEulerianTrailTests/to030()",
+      "HasEulerianTrailTests/to038()",
+      "HasEulerianTrailTests/to042()",
+      "HasEulerianTrailTests/to046()",
+      "HasEulerianTrailTests/to078()",
+      "HasEulerianTrailTests/to102()",
+      "HasEulerianTrailTests/to106()",
+      "HasEulerianTrailTests/to110()",
+      "HasEulerianTrailTests/to114()",
+      "HasEulerianTrailTests/to158()",
+      "HasEulerianTrailTests/to162()",
+      "HasEulerianTrailTests/to178()",
+      "HasEulerianTrailTests/to194()",
+      "HasEulerianTrailTests/to214()",
+      "HasEulerianTrailTests/to226()",
+      "HasEulerianTrailTests/to254()",
+      "HasEulerianTrailTests/to258()",
+      "IsEulerianTests/to029()",
+      "IsEulerianTests/to037()",
+      "IsEulerianTests/to041()",
+      "IsEulerianTests/to045()",
+      "IsEulerianTests/to077()",
+      "IsEulerianTests/to101()",
+      "IsEulerianTests/to105()",
+      "IsEulerianTests/to109()",
+      "IsEulerianTests/to113()",
+      "IsEulerianTests/to157()",
+      "IsEulerianTests/to161()",
+      "IsEulerianTests/to177()",
+      "IsEulerianTests/to193()",
+      "IsEulerianTests/to213()",
+      "IsEulerianTests/to225()",
+      "IsEulerianTests/to253()",
+      "IsEulerianTests/to257()",
+      "ToursPropertyTests/directedEulerian()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "start_ignored": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianCircuitRepresentationTests/to262()",
+      "EulerianCircuitRepresentationTests/to263()",
+      "EulerianCircuitRepresentationTests/to264()",
+      "EulerianCircuitRepresentationTests/to265()",
+      "EulerianCircuitRepresentationTests/to269()",
+      "EulerianCircuitRepresentationTests/to270()",
+      "EulerianCircuitTests/to262()",
+      "EulerianCircuitTests/to263()",
+      "EulerianCircuitTests/to264()",
+      "EulerianCircuitTests/to265()",
+      "EulerianCircuitTests/to269()",
+      "EulerianCircuitTests/to270()",
+      "EulerianTrailRepresentationTests/to275()",
+      "EulerianTrailRepresentationTests/to276()",
+      "EulerianTrailRepresentationTests/to283()",
+      "EulerianTrailTests/to275()",
+      "EulerianTrailTests/to276()",
+      "EulerianTrailTests/to283()",
+      "ToursPropertyTests/directedEulerian()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "start_from_any": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianTrailRepresentationTests/to274()",
+      "EulerianTrailRepresentationTests/to284()",
+      "EulerianTrailTests/to274()",
+      "EulerianTrailTests/to284()",
+      "ToursPropertyTests/directedEulerian()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "start_odd_u": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianTrailRepresentationTests/to274()",
+      "EulerianTrailTests/to274()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "start_trail_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianTrailRepresentationTests/to284()",
+      "EulerianTrailTests/to284()",
+      "ToursPropertyTests/directedEulerian()"
+    ]
+  },
+  "empty_eulerian_u": {
+    "//Tests/ToursTests:ToursTests": [
+      "HasEulerianTrailTests/to002()",
+      "HasEulerianTrailTests/to006()",
+      "HasEulerianTrailTests/to010()",
+      "IsEulerianRepresentationTests/to001()",
+      "IsEulerianRepresentationTests/to005()",
+      "IsEulerianRepresentationTests/to009()",
+      "IsEulerianTests/to001()",
+      "IsEulerianTests/to005()",
+      "IsEulerianTests/to009()",
+      "ToursConformanceTests/edgelessGraphs()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "empty_eulerian_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "HasEulerianTrailTests/to166()",
+      "HasEulerianTrailTests/to170()",
+      "IsEulerianRepresentationTests/to165()",
+      "IsEulerianRepresentationTests/to169()",
+      "IsEulerianTests/to165()",
+      "IsEulerianTests/to169()",
+      "ToursConformanceTests/edgelessGraphs()",
+      "ToursPropertyTests/directedEulerian()"
+    ]
+  },
+  "edgeless_trail_u": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianTrailRepresentationTests/to008()",
+      "EulerianTrailRepresentationTests/to012()",
+      "EulerianTrailRepresentationTests/to277()",
+      "EulerianTrailTests/to008()",
+      "EulerianTrailTests/to012()",
+      "EulerianTrailTests/to277()",
+      "HasEulerianTrailTests/to006()",
+      "HasEulerianTrailTests/to010()",
+      "IsEulerianTests/to005()",
+      "IsEulerianTests/to009()",
+      "ToursConformanceTests/edgelessGraphs()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "edgeless_start_u": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianTrailRepresentationTests/to277()",
+      "EulerianTrailTests/to277()",
+      "ToursConformanceTests/edgelessGraphs()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "edgeless_start_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursConformanceTests/edgelessGraphs()",
+      "ToursPropertyTests/directedEulerian()"
+    ]
+  },
+  "deg_isolated_u": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianCircuitRepresentationTests/to023()",
+      "EulerianCircuitRepresentationTests/to063()",
+      "EulerianCircuitTests/to023()",
+      "EulerianCircuitTests/to063()",
+      "EulerianTrailRepresentationTests/to024()",
+      "EulerianTrailRepresentationTests/to064()",
+      "EulerianTrailTests/to024()",
+      "EulerianTrailTests/to064()",
+      "HasEulerianTrailRepresentationTests/to022()",
+      "HasEulerianTrailRepresentationTests/to058()",
+      "HasEulerianTrailRepresentationTests/to062()",
+      "HasEulerianTrailRepresentationTests/to150()",
+      "HasEulerianTrailTests/to022()",
+      "HasEulerianTrailTests/to058()",
+      "HasEulerianTrailTests/to062()",
+      "HasEulerianTrailTests/to150()",
+      "IsEulerianRepresentationTests/to021()",
+      "IsEulerianRepresentationTests/to057()",
+      "IsEulerianRepresentationTests/to061()",
+      "IsEulerianRepresentationTests/to149()",
+      "IsEulerianTests/to021()",
+      "IsEulerianTests/to057()",
+      "IsEulerianTests/to061()",
+      "IsEulerianTests/to149()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "deg_first_last_u": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanTourTests/eulerian()",
+      "EulerianCircuitRepresentationTests/to035()",
+      "EulerianCircuitRepresentationTests/to051()",
+      "EulerianCircuitRepresentationTests/to055()",
+      "EulerianCircuitRepresentationTests/to059()",
+      "EulerianCircuitRepresentationTests/to063()",
+      "EulerianCircuitRepresentationTests/to071()",
+      "EulerianCircuitRepresentationTests/to075()",
+      "EulerianCircuitRepresentationTests/to095()",
+      "EulerianCircuitRepresentationTests/to127()",
+      "EulerianCircuitRepresentationTests/to139()",
+      "EulerianCircuitRepresentationTests/to143()",
+      "EulerianCircuitRepresentationTests/to147()",
+      "EulerianCircuitRepresentationTests/to151()",
+      "EulerianCircuitRepresentationTests/to155()",
+      "EulerianCircuitTests/to035()",
+      "EulerianCircuitTests/to051()",
+      "EulerianCircuitTests/to055()",
+      "EulerianCircuitTests/to059()",
+      "EulerianCircuitTests/to063()",
+      "EulerianCircuitTests/to071()",
+      "EulerianCircuitTests/to075()",
+      "EulerianCircuitTests/to095()",
+      "EulerianCircuitTests/to127()",
+      "EulerianCircuitTests/to139()",
+      "EulerianCircuitTests/to143()",
+      "EulerianCircuitTests/to147()",
+      "EulerianCircuitTests/to151()",
+      "EulerianCircuitTests/to155()",
+      "EulerianTrailRepresentationTests/to036()",
+      "EulerianTrailRepresentationTests/to052()",
+      "EulerianTrailRepresentationTests/to056()",
+      "EulerianTrailRepresentationTests/to060()",
+      "EulerianTrailRepresentationTests/to064()",
+      "EulerianTrailRepresentationTests/to072()",
+      "EulerianTrailRepresentationTests/to076()",
+      "EulerianTrailRepresentationTests/to096()",
+      "EulerianTrailRepresentationTests/to128()",
+      "EulerianTrailRepresentationTests/to140()",
+      "EulerianTrailRepresentationTests/to144()",
+      "EulerianTrailRepresentationTests/to148()",
+      "EulerianTrailRepresentationTests/to152()",
+      "EulerianTrailRepresentationTests/to156()",
+      "EulerianTrailTests/to036()",
+      "EulerianTrailTests/to052()",
+      "EulerianTrailTests/to056()",
+      "EulerianTrailTests/to060()",
+      "EulerianTrailTests/to064()",
+      "EulerianTrailTests/to072()",
+      "EulerianTrailTests/to076()",
+      "EulerianTrailTests/to096()",
+      "EulerianTrailTests/to128()",
+      "EulerianTrailTests/to140()",
+      "EulerianTrailTests/to144()",
+      "EulerianTrailTests/to148()",
+      "EulerianTrailTests/to152()",
+      "EulerianTrailTests/to156()",
+      "ToursConformanceTests/genericCode()",
+      "ToursConformanceTests/walksValues()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "deg_trailstart_last_u": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianTrailRepresentationTests/to032()",
+      "EulerianTrailRepresentationTests/to040()",
+      "EulerianTrailRepresentationTests/to044()",
+      "EulerianTrailRepresentationTests/to048()",
+      "EulerianTrailRepresentationTests/to080()",
+      "EulerianTrailRepresentationTests/to104()",
+      "EulerianTrailRepresentationTests/to108()",
+      "EulerianTrailRepresentationTests/to112()",
+      "EulerianTrailRepresentationTests/to116()",
+      "EulerianTrailRepresentationTests/to160()",
+      "EulerianTrailRepresentationTests/to164()",
+      "EulerianTrailTests/to032()",
+      "EulerianTrailTests/to040()",
+      "EulerianTrailTests/to044()",
+      "EulerianTrailTests/to048()",
+      "EulerianTrailTests/to080()",
+      "EulerianTrailTests/to104()",
+      "EulerianTrailTests/to108()",
+      "EulerianTrailTests/to112()",
+      "EulerianTrailTests/to116()",
+      "EulerianTrailTests/to160()",
+      "EulerianTrailTests/to164()",
+      "ToursConformanceTests/vertexTypes()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "deg_any_odd_u": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianTrailRepresentationTests/to088()",
+      "EulerianTrailRepresentationTests/to092()",
+      "EulerianTrailRepresentationTests/to100()",
+      "EulerianTrailRepresentationTests/to120()",
+      "EulerianTrailRepresentationTests/to124()",
+      "EulerianTrailRepresentationTests/to132()",
+      "EulerianTrailRepresentationTests/to136()",
+      "EulerianTrailRepresentationTests/to278()",
+      "EulerianTrailTests/to088()",
+      "EulerianTrailTests/to092()",
+      "EulerianTrailTests/to100()",
+      "EulerianTrailTests/to120()",
+      "EulerianTrailTests/to124()",
+      "EulerianTrailTests/to132()",
+      "EulerianTrailTests/to136()",
+      "EulerianTrailTests/to278()",
+      "HasEulerianTrailRepresentationTests/to086()",
+      "HasEulerianTrailRepresentationTests/to090()",
+      "HasEulerianTrailRepresentationTests/to098()",
+      "HasEulerianTrailRepresentationTests/to118()",
+      "HasEulerianTrailRepresentationTests/to122()",
+      "HasEulerianTrailRepresentationTests/to130()",
+      "HasEulerianTrailRepresentationTests/to134()",
+      "HasEulerianTrailTests/to086()",
+      "HasEulerianTrailTests/to090()",
+      "HasEulerianTrailTests/to098()",
+      "HasEulerianTrailTests/to118()",
+      "HasEulerianTrailTests/to122()",
+      "HasEulerianTrailTests/to130()",
+      "HasEulerianTrailTests/to134()",
+      "IsEulerianTests/to085()",
+      "IsEulerianTests/to089()",
+      "IsEulerianTests/to097()",
+      "IsEulerianTests/to117()",
+      "IsEulerianTests/to121()",
+      "IsEulerianTests/to129()",
+      "IsEulerianTests/to133()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "deg_shape_guard_u": {
+    "//Tests/ToursTests:ToursTests": [
+      "HasEulerianTrailRepresentationTests/to086()",
+      "HasEulerianTrailRepresentationTests/to090()",
+      "HasEulerianTrailRepresentationTests/to098()",
+      "HasEulerianTrailRepresentationTests/to118()",
+      "HasEulerianTrailRepresentationTests/to122()",
+      "HasEulerianTrailRepresentationTests/to130()",
+      "HasEulerianTrailRepresentationTests/to134()",
+      "HasEulerianTrailTests/to086()",
+      "HasEulerianTrailTests/to090()",
+      "HasEulerianTrailTests/to098()",
+      "HasEulerianTrailTests/to118()",
+      "HasEulerianTrailTests/to122()",
+      "HasEulerianTrailTests/to130()",
+      "HasEulerianTrailTests/to134()",
+      "IsEulerianTests/to085()",
+      "IsEulerianTests/to089()",
+      "IsEulerianTests/to097()",
+      "IsEulerianTests/to117()",
+      "IsEulerianTests/to121()",
+      "IsEulerianTests/to129()",
+      "IsEulerianTests/to133()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "conn_off_u": {
+    "//Tests/ToursTests:ToursTests": [
+      "HasEulerianTrailRepresentationTests/to026()",
+      "HasEulerianTrailRepresentationTests/to066()",
+      "HasEulerianTrailRepresentationTests/to082()",
+      "HasEulerianTrailTests/to026()",
+      "HasEulerianTrailTests/to066()",
+      "HasEulerianTrailTests/to082()",
+      "IsEulerianRepresentationTests/to025()",
+      "IsEulerianRepresentationTests/to065()",
+      "IsEulerianTests/to025()",
+      "IsEulerianTests/to065()",
+      "IsEulerianTests/to081()",
+      "ToursPropertyTests/undirectedEulerian()",
+      "ToursRegressionTests/hierholzerMissingEdges()"
+    ]
+  },
+  "reach_generic": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/undirected()",
+      "ChinesePostmanPropertyTests/undirectedMatchingOracle()",
+      "ChinesePostmanTourTests/completeFour()",
+      "ChinesePostmanTourTests/eulerian()",
+      "ChinesePostmanTourTests/floatingPoint()",
+      "ChinesePostmanTourTests/noTour()",
+      "ChinesePostmanTourTests/path()",
+      "ChinesePostmanTourTests/pseudograph()",
+      "ChinesePostmanTourTests/representations()",
+      "ChinesePostmanTourTests/squareWithDiagonal()",
+      "ChinesePostmanTourTests/star()",
+      "ChinesePostmanTourTests/tiedPaths()",
+      "ChinesePostmanTourTests/zeroWeights()",
+      "HasEulerianTrailRepresentationTests/to030()",
+      "HasEulerianTrailRepresentationTests/to034()",
+      "HasEulerianTrailRepresentationTests/to038()",
+      "HasEulerianTrailRepresentationTests/to042()",
+      "HasEulerianTrailRepresentationTests/to046()",
+      "HasEulerianTrailRepresentationTests/to050()",
+      "HasEulerianTrailRepresentationTests/to054()",
+      "HasEulerianTrailRepresentationTests/to058()",
+      "HasEulerianTrailRepresentationTests/to062()",
+      "HasEulerianTrailRepresentationTests/to070()",
+      "HasEulerianTrailRepresentationTests/to074()",
+      "HasEulerianTrailRepresentationTests/to078()",
+      "HasEulerianTrailRepresentationTests/to094()",
+      "HasEulerianTrailRepresentationTests/to102()",
+      "HasEulerianTrailRepresentationTests/to106()",
+      "HasEulerianTrailRepresentationTests/to110()",
+      "HasEulerianTrailRepresentationTests/to114()",
+      "HasEulerianTrailRepresentationTests/to126()",
+      "HasEulerianTrailRepresentationTests/to138()",
+      "HasEulerianTrailRepresentationTests/to142()",
+      "HasEulerianTrailRepresentationTests/to146()",
+      "HasEulerianTrailRepresentationTests/to150()",
+      "HasEulerianTrailRepresentationTests/to154()",
+      "HasEulerianTrailRepresentationTests/to158()",
+      "HasEulerianTrailRepresentationTests/to162()",
+      "IsEulerianRepresentationTests/to033()",
+      "IsEulerianRepresentationTests/to049()",
+      "IsEulerianRepresentationTests/to053()",
+      "IsEulerianRepresentationTests/to057()",
+      "IsEulerianRepresentationTests/to061()",
+      "IsEulerianRepresentationTests/to069()",
+      "IsEulerianRepresentationTests/to073()",
+      "IsEulerianRepresentationTests/to093()",
+      "IsEulerianRepresentationTests/to125()",
+      "IsEulerianRepresentationTests/to137()",
+      "IsEulerianRepresentationTests/to141()",
+      "IsEulerianRepresentationTests/to145()",
+      "IsEulerianRepresentationTests/to149()",
+      "IsEulerianRepresentationTests/to153()",
+      "PostmanAndMetaheuristicPreconditionTests/matchingBound()",
+      "PostmanAndMetaheuristicPreconditionTests/matchingBoundEdge()",
+      "PostmanAndMetaheuristicPreconditionTests/matchingBoundJustPast()"
+    ]
+  },
+  "reach_stored": {
+    "//Tests/ToursTests:ToursTests": [
+      "HasEulerianTrailRepresentationTests/to030()",
+      "HasEulerianTrailRepresentationTests/to042()",
+      "HasEulerianTrailRepresentationTests/to046()",
+      "HasEulerianTrailRepresentationTests/to050()",
+      "HasEulerianTrailRepresentationTests/to054()",
+      "HasEulerianTrailRepresentationTests/to058()",
+      "HasEulerianTrailRepresentationTests/to062()",
+      "HasEulerianTrailRepresentationTests/to070()",
+      "HasEulerianTrailRepresentationTests/to094()",
+      "HasEulerianTrailRepresentationTests/to106()",
+      "HasEulerianTrailRepresentationTests/to110()",
+      "HasEulerianTrailRepresentationTests/to114()",
+      "HasEulerianTrailRepresentationTests/to126()",
+      "HasEulerianTrailRepresentationTests/to138()",
+      "HasEulerianTrailRepresentationTests/to142()",
+      "HasEulerianTrailTests/to030()",
+      "HasEulerianTrailTests/to034()",
+      "HasEulerianTrailTests/to038()",
+      "HasEulerianTrailTests/to042()",
+      "HasEulerianTrailTests/to046()",
+      "HasEulerianTrailTests/to050()",
+      "HasEulerianTrailTests/to054()",
+      "HasEulerianTrailTests/to058()",
+      "HasEulerianTrailTests/to062()",
+      "HasEulerianTrailTests/to070()",
+      "HasEulerianTrailTests/to074()",
+      "HasEulerianTrailTests/to078()",
+      "HasEulerianTrailTests/to094()",
+      "HasEulerianTrailTests/to102()",
+      "HasEulerianTrailTests/to106()",
+      "HasEulerianTrailTests/to110()",
+      "HasEulerianTrailTests/to114()",
+      "HasEulerianTrailTests/to126()",
+      "HasEulerianTrailTests/to138()",
+      "HasEulerianTrailTests/to142()",
+      "HasEulerianTrailTests/to146()",
+      "HasEulerianTrailTests/to150()",
+      "HasEulerianTrailTests/to154()",
+      "HasEulerianTrailTests/to158()",
+      "HasEulerianTrailTests/to162()",
+      "IsEulerianRepresentationTests/to049()",
+      "IsEulerianRepresentationTests/to053()",
+      "IsEulerianRepresentationTests/to057()",
+      "IsEulerianRepresentationTests/to061()",
+      "IsEulerianRepresentationTests/to069()",
+      "IsEulerianRepresentationTests/to093()",
+      "IsEulerianRepresentationTests/to125()",
+      "IsEulerianRepresentationTests/to137()",
+      "IsEulerianRepresentationTests/to141()",
+      "IsEulerianTests/to029()",
+      "IsEulerianTests/to033()",
+      "IsEulerianTests/to037()",
+      "IsEulerianTests/to041()",
+      "IsEulerianTests/to045()",
+      "IsEulerianTests/to049()",
+      "IsEulerianTests/to053()",
+      "IsEulerianTests/to057()",
+      "IsEulerianTests/to061()",
+      "IsEulerianTests/to069()",
+      "IsEulerianTests/to073()",
+      "IsEulerianTests/to077()",
+      "IsEulerianTests/to093()",
+      "IsEulerianTests/to101()",
+      "IsEulerianTests/to105()",
+      "IsEulerianTests/to109()",
+      "IsEulerianTests/to113()",
+      "IsEulerianTests/to125()",
+      "IsEulerianTests/to137()",
+      "IsEulerianTests/to141()",
+      "IsEulerianTests/to145()",
+      "IsEulerianTests/to149()",
+      "IsEulerianTests/to153()",
+      "IsEulerianTests/to157()",
+      "IsEulerianTests/to161()",
+      "ToursConformanceTests/directedView()",
+      "ToursConformanceTests/genericCode()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "reach_stored_row": {
+    "//Tests/ToursTests:ToursTests": [
+      "HasEulerianTrailRepresentationTests/to030()",
+      "HasEulerianTrailRepresentationTests/to042()",
+      "HasEulerianTrailRepresentationTests/to046()",
+      "HasEulerianTrailRepresentationTests/to050()",
+      "HasEulerianTrailRepresentationTests/to054()",
+      "HasEulerianTrailRepresentationTests/to058()",
+      "HasEulerianTrailRepresentationTests/to062()",
+      "HasEulerianTrailRepresentationTests/to070()",
+      "HasEulerianTrailRepresentationTests/to094()",
+      "HasEulerianTrailRepresentationTests/to106()",
+      "HasEulerianTrailRepresentationTests/to126()",
+      "HasEulerianTrailRepresentationTests/to138()",
+      "HasEulerianTrailRepresentationTests/to142()",
+      "HasEulerianTrailTests/to030()",
+      "HasEulerianTrailTests/to042()",
+      "HasEulerianTrailTests/to046()",
+      "HasEulerianTrailTests/to050()",
+      "HasEulerianTrailTests/to054()",
+      "HasEulerianTrailTests/to058()",
+      "HasEulerianTrailTests/to062()",
+      "HasEulerianTrailTests/to070()",
+      "HasEulerianTrailTests/to074()",
+      "HasEulerianTrailTests/to078()",
+      "HasEulerianTrailTests/to094()",
+      "HasEulerianTrailTests/to102()",
+      "HasEulerianTrailTests/to106()",
+      "HasEulerianTrailTests/to126()",
+      "HasEulerianTrailTests/to138()",
+      "HasEulerianTrailTests/to142()",
+      "IsEulerianRepresentationTests/to049()",
+      "IsEulerianRepresentationTests/to053()",
+      "IsEulerianRepresentationTests/to057()",
+      "IsEulerianRepresentationTests/to061()",
+      "IsEulerianRepresentationTests/to069()",
+      "IsEulerianRepresentationTests/to093()",
+      "IsEulerianRepresentationTests/to125()",
+      "IsEulerianRepresentationTests/to137()",
+      "IsEulerianRepresentationTests/to141()",
+      "IsEulerianTests/to029()",
+      "IsEulerianTests/to041()",
+      "IsEulerianTests/to045()",
+      "IsEulerianTests/to049()",
+      "IsEulerianTests/to053()",
+      "IsEulerianTests/to057()",
+      "IsEulerianTests/to061()",
+      "IsEulerianTests/to069()",
+      "IsEulerianTests/to073()",
+      "IsEulerianTests/to077()",
+      "IsEulerianTests/to093()",
+      "IsEulerianTests/to101()",
+      "IsEulerianTests/to105()",
+      "IsEulerianTests/to125()",
+      "IsEulerianTests/to137()",
+      "IsEulerianTests/to141()",
+      "ToursConformanceTests/directedView()",
+      "ToursConformanceTests/genericCode()",
+      "ToursPropertyTests/undirectedEulerian()"
+    ]
+  },
+  "deg_in_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianCircuitRepresentationTests/to175()",
+      "EulerianCircuitRepresentationTests/to183()",
+      "EulerianCircuitRepresentationTests/to191()",
+      "EulerianCircuitRepresentationTests/to207()",
+      "EulerianCircuitRepresentationTests/to211()",
+      "EulerianCircuitRepresentationTests/to219()",
+      "EulerianCircuitRepresentationTests/to223()",
+      "EulerianCircuitRepresentationTests/to235()",
+      "EulerianCircuitRepresentationTests/to239()",
+      "EulerianCircuitRepresentationTests/to247()",
+      "EulerianCircuitRepresentationTests/to251()",
+      "EulerianCircuitRepresentationTests/to269()",
+      "EulerianCircuitRepresentationTests/to270()",
+      "EulerianCircuitTests/to175()",
+      "EulerianCircuitTests/to183()",
+      "EulerianCircuitTests/to191()",
+      "EulerianCircuitTests/to207()",
+      "EulerianCircuitTests/to211()",
+      "EulerianCircuitTests/to219()",
+      "EulerianCircuitTests/to223()",
+      "EulerianCircuitTests/to235()",
+      "EulerianCircuitTests/to239()",
+      "EulerianCircuitTests/to247()",
+      "EulerianCircuitTests/to251()",
+      "EulerianCircuitTests/to269()",
+      "EulerianCircuitTests/to270()",
+      "EulerianTrailRepresentationTests/to176()",
+      "EulerianTrailRepresentationTests/to180()",
+      "EulerianTrailRepresentationTests/to184()",
+      "EulerianTrailRepresentationTests/to192()",
+      "EulerianTrailRepresentationTests/to196()",
+      "EulerianTrailRepresentationTests/to208()",
+      "EulerianTrailRepresentationTests/to212()",
+      "EulerianTrailRepresentationTests/to216()",
+      "EulerianTrailRepresentationTests/to220()",
+      "EulerianTrailRepresentationTests/to224()",
+      "EulerianTrailRepresentationTests/to228()",
+      "EulerianTrailRepresentationTests/to236()",
+      "EulerianTrailRepresentationTests/to240()",
+      "EulerianTrailRepresentationTests/to248()",
+      "EulerianTrailRepresentationTests/to252()",
+      "EulerianTrailRepresentationTests/to256()",
+      "EulerianTrailRepresentationTests/to260()",
+      "EulerianTrailRepresentationTests/to281()",
+      "EulerianTrailRepresentationTests/to283()",
+      "EulerianTrailTests/to176()",
+      "EulerianTrailTests/to180()",
+      "EulerianTrailTests/to184()",
+      "EulerianTrailTests/to192()",
+      "EulerianTrailTests/to196()",
+      "EulerianTrailTests/to208()",
+      "EulerianTrailTests/to212()",
+      "EulerianTrailTests/to216()",
+      "EulerianTrailTests/to220()",
+      "EulerianTrailTests/to224()",
+      "EulerianTrailTests/to228()",
+      "EulerianTrailTests/to236()",
+      "EulerianTrailTests/to240()",
+      "EulerianTrailTests/to248()",
+      "EulerianTrailTests/to252()",
+      "EulerianTrailTests/to256()",
+      "EulerianTrailTests/to260()",
+      "EulerianTrailTests/to281()",
+      "EulerianTrailTests/to283()",
+      "HasEulerianTrailRepresentationTests/to174()",
+      "HasEulerianTrailRepresentationTests/to178()",
+      "HasEulerianTrailRepresentationTests/to182()",
+      "HasEulerianTrailRepresentationTests/to190()",
+      "HasEulerianTrailRepresentationTests/to194()",
+      "HasEulerianTrailRepresentationTests/to206()",
+      "HasEulerianTrailRepresentationTests/to210()",
+      "HasEulerianTrailRepresentationTests/to214()",
+      "HasEulerianTrailRepresentationTests/to218()",
+      "HasEulerianTrailRepresentationTests/to222()",
+      "HasEulerianTrailRepresentationTests/to226()",
+      "HasEulerianTrailRepresentationTests/to234()",
+      "HasEulerianTrailRepresentationTests/to238()",
+      "HasEulerianTrailRepresentationTests/to246()",
+      "HasEulerianTrailRepresentationTests/to250()",
+      "HasEulerianTrailRepresentationTests/to254()",
+      "HasEulerianTrailRepresentationTests/to258()",
+      "HasEulerianTrailTests/to174()",
+      "HasEulerianTrailTests/to178()",
+      "HasEulerianTrailTests/to182()",
+      "HasEulerianTrailTests/to190()",
+      "HasEulerianTrailTests/to194()",
+      "HasEulerianTrailTests/to206()",
+      "HasEulerianTrailTests/to210()",
+      "HasEulerianTrailTests/to214()",
+      "HasEulerianTrailTests/to218()",
+      "HasEulerianTrailTests/to222()",
+      "HasEulerianTrailTests/to226()",
+      "HasEulerianTrailTests/to234()",
+      "HasEulerianTrailTests/to238()",
+      "HasEulerianTrailTests/to246()",
+      "HasEulerianTrailTests/to250()",
+      "HasEulerianTrailTests/to254()",
+      "HasEulerianTrailTests/to258()",
+      "IsEulerianRepresentationTests/to173()",
+      "IsEulerianRepresentationTests/to181()",
+      "IsEulerianRepresentationTests/to189()",
+      "IsEulerianRepresentationTests/to205()",
+      "IsEulerianRepresentationTests/to209()",
+      "IsEulerianRepresentationTests/to217()",
+      "IsEulerianRepresentationTests/to221()",
+      "IsEulerianRepresentationTests/to233()",
+      "IsEulerianRepresentationTests/to237()",
+      "IsEulerianRepresentationTests/to245()",
+      "IsEulerianRepresentationTests/to249()",
+      "IsEulerianTests/to173()",
+      "IsEulerianTests/to177()",
+      "IsEulerianTests/to181()",
+      "IsEulerianTests/to189()",
+      "IsEulerianTests/to193()",
+      "IsEulerianTests/to205()",
+      "IsEulerianTests/to209()",
+      "IsEulerianTests/to213()",
+      "IsEulerianTests/to217()",
+      "IsEulerianTests/to221()",
+      "IsEulerianTests/to225()",
+      "IsEulerianTests/to233()",
+      "IsEulerianTests/to237()",
+      "IsEulerianTests/to245()",
+      "IsEulerianTests/to249()",
+      "IsEulerianTests/to253()",
+      "IsEulerianTests/to257()",
+      "ToursConformanceTests/directedView()",
+      "ToursConformanceTests/genericCode()",
+      "ToursPropertyTests/directedEulerian()",
+      "ToursRegressionTests/directedTrailReachedFromItsStart()"
+    ]
+  },
+  "deg_inonly_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "HasEulerianTrailRepresentationTests/to178()",
+      "HasEulerianTrailRepresentationTests/to194()",
+      "HasEulerianTrailRepresentationTests/to242()",
+      "HasEulerianTrailTests/to178()",
+      "HasEulerianTrailTests/to194()",
+      "HasEulerianTrailTests/to242()",
+      "IsEulerianTests/to177()",
+      "IsEulerianTests/to193()",
+      "IsEulerianTests/to241()",
+      "ToursPropertyTests/directedEulerian()",
+      "ToursRegressionTests/directedTrailReachedFromItsStart()"
+    ]
+  },
+  "deg_first_last_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "EulerianCircuitRepresentationTests/to183()",
+      "EulerianCircuitRepresentationTests/to191()",
+      "EulerianCircuitRepresentationTests/to207()",
+      "EulerianCircuitRepresentationTests/to211()",
+      "EulerianCircuitRepresentationTests/to219()",
+      "EulerianCircuitRepresentationTests/to223()",
+      "EulerianCircuitRepresentationTests/to235()",
+      "EulerianCircuitRepresentationTests/to239()",
+      "EulerianCircuitRepresentationTests/to247()",
+      "EulerianCircuitRepresentationTests/to251()",
+      "EulerianCircuitTests/to183()",
+      "EulerianCircuitTests/to191()",
+      "EulerianCircuitTests/to207()",
+      "EulerianCircuitTests/to211()",
+      "EulerianCircuitTests/to219()",
+      "EulerianCircuitTests/to223()",
+      "EulerianCircuitTests/to235()",
+      "EulerianCircuitTests/to239()",
+      "EulerianCircuitTests/to247()",
+      "EulerianCircuitTests/to251()",
+      "EulerianTrailRepresentationTests/to184()",
+      "EulerianTrailRepresentationTests/to192()",
+      "EulerianTrailRepresentationTests/to208()",
+      "EulerianTrailRepresentationTests/to212()",
+      "EulerianTrailRepresentationTests/to220()",
+      "EulerianTrailRepresentationTests/to224()",
+      "EulerianTrailRepresentationTests/to236()",
+      "EulerianTrailRepresentationTests/to240()",
+      "EulerianTrailRepresentationTests/to248()",
+      "EulerianTrailRepresentationTests/to252()",
+      "EulerianTrailTests/to184()",
+      "EulerianTrailTests/to192()",
+      "EulerianTrailTests/to208()",
+      "EulerianTrailTests/to212()",
+      "EulerianTrailTests/to220()",
+      "EulerianTrailTests/to224()",
+      "EulerianTrailTests/to236()",
+      "EulerianTrailTests/to240()",
+      "EulerianTrailTests/to248()",
+      "EulerianTrailTests/to252()",
+      "ToursConformanceTests/directedView()",
+      "ToursConformanceTests/genericCode()",
+      "ToursPropertyTests/directedEulerian()"
+    ]
+  },
+  "deg_other_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursRegressionTests/directedTrailNeedsTheRestBalanced()"
+    ]
+  },
+  "conn_off_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "HasEulerianTrailRepresentationTests/to202()",
+      "HasEulerianTrailRepresentationTests/to242()",
+      "HasEulerianTrailTests/to202()",
+      "HasEulerianTrailTests/to242()",
+      "IsEulerianRepresentationTests/to201()",
+      "IsEulerianTests/to201()",
+      "IsEulerianTests/to241()",
+      "ToursPropertyTests/directedEulerian()",
+      "ToursRegressionTests/hierholzerMissingEdges()"
+    ]
+  },
+  "conn_from_first_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPropertyTests/directedEulerian()",
+      "ToursRegressionTests/directedTrailReachedFromItsStart()"
+    ]
+  },
+  "reach_directed": {
+    "//Tests/ToursTests:ToursTests": [
+      "HasEulerianTrailRepresentationTests/to178()",
+      "HasEulerianTrailRepresentationTests/to182()",
+      "HasEulerianTrailRepresentationTests/to190()",
+      "HasEulerianTrailRepresentationTests/to194()",
+      "HasEulerianTrailRepresentationTests/to206()",
+      "HasEulerianTrailRepresentationTests/to210()",
+      "HasEulerianTrailRepresentationTests/to214()",
+      "HasEulerianTrailRepresentationTests/to218()",
+      "HasEulerianTrailRepresentationTests/to222()",
+      "HasEulerianTrailRepresentationTests/to226()",
+      "HasEulerianTrailRepresentationTests/to234()",
+      "HasEulerianTrailRepresentationTests/to238()",
+      "HasEulerianTrailRepresentationTests/to246()",
+      "HasEulerianTrailRepresentationTests/to250()",
+      "HasEulerianTrailRepresentationTests/to254()",
+      "HasEulerianTrailRepresentationTests/to258()",
+      "HasEulerianTrailTests/to178()",
+      "HasEulerianTrailTests/to182()",
+      "HasEulerianTrailTests/to190()",
+      "HasEulerianTrailTests/to194()",
+      "HasEulerianTrailTests/to206()",
+      "HasEulerianTrailTests/to210()",
+      "HasEulerianTrailTests/to214()",
+      "HasEulerianTrailTests/to218()",
+      "HasEulerianTrailTests/to222()",
+      "HasEulerianTrailTests/to226()",
+      "HasEulerianTrailTests/to234()",
+      "HasEulerianTrailTests/to238()",
+      "HasEulerianTrailTests/to246()",
+      "HasEulerianTrailTests/to250()",
+      "HasEulerianTrailTests/to254()",
+      "HasEulerianTrailTests/to258()",
+      "IsEulerianRepresentationTests/to181()",
+      "IsEulerianRepresentationTests/to189()",
+      "IsEulerianRepresentationTests/to205()",
+      "IsEulerianRepresentationTests/to209()",
+      "IsEulerianRepresentationTests/to217()",
+      "IsEulerianRepresentationTests/to221()",
+      "IsEulerianRepresentationTests/to233()",
+      "IsEulerianRepresentationTests/to237()",
+      "IsEulerianRepresentationTests/to245()",
+      "IsEulerianRepresentationTests/to249()",
+      "IsEulerianTests/to177()",
+      "IsEulerianTests/to181()",
+      "IsEulerianTests/to189()",
+      "IsEulerianTests/to193()",
+      "IsEulerianTests/to205()",
+      "IsEulerianTests/to209()",
+      "IsEulerianTests/to213()",
+      "IsEulerianTests/to217()",
+      "IsEulerianTests/to221()",
+      "IsEulerianTests/to225()",
+      "IsEulerianTests/to233()",
+      "IsEulerianTests/to237()",
+      "IsEulerianTests/to245()",
+      "IsEulerianTests/to249()",
+      "IsEulerianTests/to253()",
+      "IsEulerianTests/to257()",
+      "ToursConformanceTests/directedView()",
+      "ToursConformanceTests/genericCode()",
+      "ToursPropertyTests/directedEulerian()",
+      "ToursRegressionTests/directedTrailReachedFromItsStart()"
+    ]
+  },
+  "hs_pruned_two": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianCycleRepresentationTests/to299()",
+      "HamiltonianCycleTests/to299()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()"
+    ]
+  },
+  "hp_target_one": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianPathRepresentationTests/to387()",
+      "HamiltonianPathRepresentationTests/to389()",
+      "HamiltonianPathRepresentationTests/to392()",
+      "HamiltonianPathTests/to387()",
+      "HamiltonianPathTests/to389()",
+      "HamiltonianPathTests/to392()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()"
+    ]
+  },
+  "hp_soft": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianPathRepresentationTests/to302()",
+      "HamiltonianPathRepresentationTests/to304()",
+      "HamiltonianPathRepresentationTests/to306()",
+      "HamiltonianPathRepresentationTests/to308()",
+      "HamiltonianPathRepresentationTests/to312()",
+      "HamiltonianPathRepresentationTests/to314()",
+      "HamiltonianPathRepresentationTests/to316()",
+      "HamiltonianPathRepresentationTests/to318()",
+      "HamiltonianPathRepresentationTests/to322()",
+      "HamiltonianPathRepresentationTests/to326()",
+      "HamiltonianPathRepresentationTests/to328()",
+      "HamiltonianPathRepresentationTests/to330()",
+      "HamiltonianPathRepresentationTests/to332()",
+      "HamiltonianPathRepresentationTests/to334()",
+      "HamiltonianPathRepresentationTests/to336()",
+      "HamiltonianPathRepresentationTests/to338()",
+      "HamiltonianPathRepresentationTests/to340()",
+      "HamiltonianPathRepresentationTests/to342()",
+      "HamiltonianPathRepresentationTests/to344()",
+      "HamiltonianPathRepresentationTests/to348()",
+      "HamiltonianPathRepresentationTests/to350()",
+      "HamiltonianPathRepresentationTests/to364()",
+      "HamiltonianPathRepresentationTests/to366()",
+      "HamiltonianPathRepresentationTests/to370()",
+      "HamiltonianPathRepresentationTests/to372()",
+      "HamiltonianPathRepresentationTests/to374()",
+      "HamiltonianPathRepresentationTests/to376()",
+      "HamiltonianPathRepresentationTests/to378()",
+      "HamiltonianPathRepresentationTests/to380()",
+      "HamiltonianPathRepresentationTests/to382()",
+      "HamiltonianPathRepresentationTests/to384()",
+      "HamiltonianPathRepresentationTests/to385()",
+      "HamiltonianPathRepresentationTests/to386()",
+      "HamiltonianPathRepresentationTests/to394()",
+      "HamiltonianPathTests/to302()",
+      "HamiltonianPathTests/to304()",
+      "HamiltonianPathTests/to306()",
+      "HamiltonianPathTests/to308()",
+      "HamiltonianPathTests/to312()",
+      "HamiltonianPathTests/to314()",
+      "HamiltonianPathTests/to316()",
+      "HamiltonianPathTests/to318()",
+      "HamiltonianPathTests/to322()",
+      "HamiltonianPathTests/to326()",
+      "HamiltonianPathTests/to328()",
+      "HamiltonianPathTests/to330()",
+      "HamiltonianPathTests/to332()",
+      "HamiltonianPathTests/to334()",
+      "HamiltonianPathTests/to336()",
+      "HamiltonianPathTests/to338()",
+      "HamiltonianPathTests/to340()",
+      "HamiltonianPathTests/to342()",
+      "HamiltonianPathTests/to344()",
+      "HamiltonianPathTests/to348()",
+      "HamiltonianPathTests/to350()",
+      "HamiltonianPathTests/to364()",
+      "HamiltonianPathTests/to366()",
+      "HamiltonianPathTests/to370()",
+      "HamiltonianPathTests/to372()",
+      "HamiltonianPathTests/to374()",
+      "HamiltonianPathTests/to376()",
+      "HamiltonianPathTests/to378()",
+      "HamiltonianPathTests/to380()",
+      "HamiltonianPathTests/to382()",
+      "HamiltonianPathTests/to384()",
+      "HamiltonianPathTests/to385()",
+      "HamiltonianPathTests/to386()",
+      "HamiltonianPathTests/to394()",
+      "ToursConformanceTests/genericCode()",
+      "ToursConformanceTests/vertexTypes()",
+      "ToursConformanceTests/walksValues()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()"
+    ]
+  },
+  "hp_dtarget": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianPathRepresentationTests/to396()",
+      "HamiltonianPathTests/to396()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()"
+    ]
+  },
+  "hp_path_startpred": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianPathRepresentationTests/to302()",
+      "HamiltonianPathRepresentationTests/to304()",
+      "HamiltonianPathRepresentationTests/to306()",
+      "HamiltonianPathRepresentationTests/to308()",
+      "HamiltonianPathRepresentationTests/to312()",
+      "HamiltonianPathRepresentationTests/to314()",
+      "HamiltonianPathRepresentationTests/to316()",
+      "HamiltonianPathRepresentationTests/to318()",
+      "HamiltonianPathRepresentationTests/to322()",
+      "HamiltonianPathRepresentationTests/to326()",
+      "HamiltonianPathRepresentationTests/to328()",
+      "HamiltonianPathRepresentationTests/to330()",
+      "HamiltonianPathRepresentationTests/to332()",
+      "HamiltonianPathRepresentationTests/to334()",
+      "HamiltonianPathRepresentationTests/to336()",
+      "HamiltonianPathRepresentationTests/to338()",
+      "HamiltonianPathRepresentationTests/to340()",
+      "HamiltonianPathRepresentationTests/to342()",
+      "HamiltonianPathRepresentationTests/to344()",
+      "HamiltonianPathRepresentationTests/to348()",
+      "HamiltonianPathRepresentationTests/to350()",
+      "HamiltonianPathRepresentationTests/to364()",
+      "HamiltonianPathRepresentationTests/to366()",
+      "HamiltonianPathRepresentationTests/to370()",
+      "HamiltonianPathRepresentationTests/to372()",
+      "HamiltonianPathRepresentationTests/to374()",
+      "HamiltonianPathRepresentationTests/to376()",
+      "HamiltonianPathRepresentationTests/to378()",
+      "HamiltonianPathRepresentationTests/to380()",
+      "HamiltonianPathRepresentationTests/to382()",
+      "HamiltonianPathRepresentationTests/to384()",
+      "HamiltonianPathRepresentationTests/to385()",
+      "HamiltonianPathRepresentationTests/to386()",
+      "HamiltonianPathRepresentationTests/to387()",
+      "HamiltonianPathRepresentationTests/to389()",
+      "HamiltonianPathRepresentationTests/to392()",
+      "HamiltonianPathRepresentationTests/to394()",
+      "HamiltonianPathRepresentationTests/to396()",
+      "HamiltonianPathTests/to302()",
+      "HamiltonianPathTests/to304()",
+      "HamiltonianPathTests/to306()",
+      "HamiltonianPathTests/to308()",
+      "HamiltonianPathTests/to312()",
+      "HamiltonianPathTests/to314()",
+      "HamiltonianPathTests/to316()",
+      "HamiltonianPathTests/to318()",
+      "HamiltonianPathTests/to322()",
+      "HamiltonianPathTests/to326()",
+      "HamiltonianPathTests/to328()",
+      "HamiltonianPathTests/to330()",
+      "HamiltonianPathTests/to332()",
+      "HamiltonianPathTests/to334()",
+      "HamiltonianPathTests/to336()",
+      "HamiltonianPathTests/to338()",
+      "HamiltonianPathTests/to340()",
+      "HamiltonianPathTests/to342()",
+      "HamiltonianPathTests/to344()",
+      "HamiltonianPathTests/to348()",
+      "HamiltonianPathTests/to350()",
+      "HamiltonianPathTests/to364()",
+      "HamiltonianPathTests/to366()",
+      "HamiltonianPathTests/to370()",
+      "HamiltonianPathTests/to372()",
+      "HamiltonianPathTests/to374()",
+      "HamiltonianPathTests/to376()",
+      "HamiltonianPathTests/to378()",
+      "HamiltonianPathTests/to380()",
+      "HamiltonianPathTests/to382()",
+      "HamiltonianPathTests/to384()",
+      "HamiltonianPathTests/to385()",
+      "HamiltonianPathTests/to386()",
+      "HamiltonianPathTests/to387()",
+      "HamiltonianPathTests/to389()",
+      "HamiltonianPathTests/to392()",
+      "HamiltonianPathTests/to394()",
+      "HamiltonianPathTests/to396()",
+      "ToursConformanceTests/genericCode()",
+      "ToursConformanceTests/vertexTypes()",
+      "ToursConformanceTests/walksValues()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()"
+    ]
+  },
+  "hp_startpred_back": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianCycleRepresentationTests/to339()",
+      "HamiltonianCycleRepresentationTests/to349()",
+      "HamiltonianCycleRepresentationTests/to351()",
+      "HamiltonianCycleRepresentationTests/to377()",
+      "HamiltonianCycleRepresentationTests/to381()",
+      "HamiltonianCycleTests/to339()",
+      "HamiltonianCycleTests/to349()",
+      "HamiltonianCycleTests/to351()",
+      "HamiltonianCycleTests/to377()",
+      "HamiltonianCycleTests/to381()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()",
+      "ToursPropertyTests/shortestTourIncomplete()"
+    ]
+  },
+  "hp_cycle_start": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianCycleRepresentationTests/to305()",
+      "HamiltonianCycleRepresentationTests/to309()",
+      "HamiltonianCycleRepresentationTests/to313()",
+      "HamiltonianCycleRepresentationTests/to315()",
+      "HamiltonianCycleRepresentationTests/to319()",
+      "HamiltonianCycleRepresentationTests/to329()",
+      "HamiltonianCycleRepresentationTests/to331()",
+      "HamiltonianCycleRepresentationTests/to333()",
+      "HamiltonianCycleRepresentationTests/to335()",
+      "HamiltonianCycleRepresentationTests/to339()",
+      "HamiltonianCycleRepresentationTests/to343()",
+      "HamiltonianCycleRepresentationTests/to349()",
+      "HamiltonianCycleRepresentationTests/to351()",
+      "HamiltonianCycleTests/to305()",
+      "HamiltonianCycleTests/to309()",
+      "HamiltonianCycleTests/to313()",
+      "HamiltonianCycleTests/to315()",
+      "HamiltonianCycleTests/to319()",
+      "HamiltonianCycleTests/to329()",
+      "HamiltonianCycleTests/to331()",
+      "HamiltonianCycleTests/to333()",
+      "HamiltonianCycleTests/to335()",
+      "HamiltonianCycleTests/to339()",
+      "HamiltonianCycleTests/to343()",
+      "HamiltonianCycleTests/to349()",
+      "HamiltonianCycleTests/to351()",
+      "ToursConformanceTests/vertexTypes()",
+      "ToursConformanceTests/walksValues()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()",
+      "ToursPropertyTests/shortestTourIncomplete()"
+    ]
+  },
+  "hp_free_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianCycleRepresentationTests/to371()",
+      "HamiltonianCycleRepresentationTests/to375()",
+      "HamiltonianCycleRepresentationTests/to377()",
+      "HamiltonianCycleRepresentationTests/to381()",
+      "HamiltonianCycleTests/to371()",
+      "HamiltonianCycleTests/to375()",
+      "HamiltonianCycleTests/to377()",
+      "HamiltonianCycleTests/to381()",
+      "HamiltonianPathRepresentationTests/to370()",
+      "HamiltonianPathRepresentationTests/to372()",
+      "HamiltonianPathRepresentationTests/to374()",
+      "HamiltonianPathRepresentationTests/to376()",
+      "HamiltonianPathRepresentationTests/to378()",
+      "HamiltonianPathRepresentationTests/to380()",
+      "HamiltonianPathRepresentationTests/to396()",
+      "HamiltonianPathTests/to370()",
+      "HamiltonianPathTests/to372()",
+      "HamiltonianPathTests/to374()",
+      "HamiltonianPathTests/to376()",
+      "HamiltonianPathTests/to378()",
+      "HamiltonianPathTests/to380()",
+      "HamiltonianPathTests/to396()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()"
+    ]
+  },
+  "hp_freeout_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianCycleRepresentationTests/to371()",
+      "HamiltonianCycleRepresentationTests/to375()",
+      "HamiltonianCycleRepresentationTests/to377()",
+      "HamiltonianCycleRepresentationTests/to381()",
+      "HamiltonianCycleTests/to371()",
+      "HamiltonianCycleTests/to375()",
+      "HamiltonianCycleTests/to377()",
+      "HamiltonianCycleTests/to381()",
+      "HamiltonianPathRepresentationTests/to370()",
+      "HamiltonianPathRepresentationTests/to374()",
+      "HamiltonianPathRepresentationTests/to376()",
+      "HamiltonianPathRepresentationTests/to378()",
+      "HamiltonianPathRepresentationTests/to380()",
+      "HamiltonianPathRepresentationTests/to396()",
+      "HamiltonianPathTests/to370()",
+      "HamiltonianPathTests/to374()",
+      "HamiltonianPathTests/to376()",
+      "HamiltonianPathTests/to378()",
+      "HamiltonianPathTests/to380()",
+      "HamiltonianPathTests/to396()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()"
+    ]
+  },
+  "hp_free_u": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianCycleRepresentationTests/to313()",
+      "HamiltonianCycleRepresentationTests/to315()",
+      "HamiltonianCycleRepresentationTests/to319()",
+      "HamiltonianCycleRepresentationTests/to329()",
+      "HamiltonianCycleRepresentationTests/to335()",
+      "HamiltonianCycleRepresentationTests/to339()",
+      "HamiltonianCycleRepresentationTests/to343()",
+      "HamiltonianCycleRepresentationTests/to349()",
+      "HamiltonianCycleRepresentationTests/to351()",
+      "HamiltonianCycleTests/to313()",
+      "HamiltonianCycleTests/to315()",
+      "HamiltonianCycleTests/to319()",
+      "HamiltonianCycleTests/to329()",
+      "HamiltonianCycleTests/to335()",
+      "HamiltonianCycleTests/to339()",
+      "HamiltonianCycleTests/to343()",
+      "HamiltonianCycleTests/to349()",
+      "HamiltonianCycleTests/to351()",
+      "HamiltonianPathRepresentationTests/to304()",
+      "HamiltonianPathRepresentationTests/to308()",
+      "HamiltonianPathRepresentationTests/to312()",
+      "HamiltonianPathRepresentationTests/to314()",
+      "HamiltonianPathRepresentationTests/to316()",
+      "HamiltonianPathRepresentationTests/to318()",
+      "HamiltonianPathRepresentationTests/to322()",
+      "HamiltonianPathRepresentationTests/to326()",
+      "HamiltonianPathRepresentationTests/to328()",
+      "HamiltonianPathRepresentationTests/to330()",
+      "HamiltonianPathRepresentationTests/to332()",
+      "HamiltonianPathRepresentationTests/to334()",
+      "HamiltonianPathRepresentationTests/to336()",
+      "HamiltonianPathRepresentationTests/to338()",
+      "HamiltonianPathRepresentationTests/to340()",
+      "HamiltonianPathRepresentationTests/to342()",
+      "HamiltonianPathRepresentationTests/to344()",
+      "HamiltonianPathRepresentationTests/to348()",
+      "HamiltonianPathRepresentationTests/to350()",
+      "HamiltonianPathRepresentationTests/to385()",
+      "HamiltonianPathRepresentationTests/to386()",
+      "HamiltonianPathRepresentationTests/to389()",
+      "HamiltonianPathRepresentationTests/to392()",
+      "HamiltonianPathTests/to304()",
+      "HamiltonianPathTests/to308()",
+      "HamiltonianPathTests/to312()",
+      "HamiltonianPathTests/to314()",
+      "HamiltonianPathTests/to316()",
+      "HamiltonianPathTests/to318()",
+      "HamiltonianPathTests/to322()",
+      "HamiltonianPathTests/to326()",
+      "HamiltonianPathTests/to328()",
+      "HamiltonianPathTests/to330()",
+      "HamiltonianPathTests/to332()",
+      "HamiltonianPathTests/to334()",
+      "HamiltonianPathTests/to336()",
+      "HamiltonianPathTests/to338()",
+      "HamiltonianPathTests/to340()",
+      "HamiltonianPathTests/to342()",
+      "HamiltonianPathTests/to344()",
+      "HamiltonianPathTests/to348()",
+      "HamiltonianPathTests/to350()",
+      "HamiltonianPathTests/to385()",
+      "HamiltonianPathTests/to386()",
+      "HamiltonianPathTests/to389()",
+      "HamiltonianPathTests/to392()",
+      "ToursConformanceTests/genericCode()",
+      "ToursConformanceTests/vertexTypes()",
+      "ToursConformanceTests/walksValues()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()",
+      "ToursPropertyTests/shortestTourIncomplete()"
+    ]
+  },
+  "hr_reach_found": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianCycleRepresentationTests/to305()",
+      "HamiltonianCycleRepresentationTests/to309()",
+      "HamiltonianCycleRepresentationTests/to313()",
+      "HamiltonianCycleRepresentationTests/to315()",
+      "HamiltonianCycleRepresentationTests/to319()",
+      "HamiltonianCycleRepresentationTests/to329()",
+      "HamiltonianCycleRepresentationTests/to331()",
+      "HamiltonianCycleRepresentationTests/to333()",
+      "HamiltonianCycleRepresentationTests/to335()",
+      "HamiltonianCycleRepresentationTests/to339()",
+      "HamiltonianCycleRepresentationTests/to343()",
+      "HamiltonianCycleRepresentationTests/to349()",
+      "HamiltonianCycleRepresentationTests/to351()",
+      "HamiltonianCycleRepresentationTests/to365()",
+      "HamiltonianCycleRepresentationTests/to371()",
+      "HamiltonianCycleRepresentationTests/to375()",
+      "HamiltonianCycleRepresentationTests/to377()",
+      "HamiltonianCycleRepresentationTests/to381()",
+      "HamiltonianCycleTests/to305()",
+      "HamiltonianCycleTests/to309()",
+      "HamiltonianCycleTests/to313()",
+      "HamiltonianCycleTests/to315()",
+      "HamiltonianCycleTests/to319()",
+      "HamiltonianCycleTests/to329()",
+      "HamiltonianCycleTests/to331()",
+      "HamiltonianCycleTests/to333()",
+      "HamiltonianCycleTests/to335()",
+      "HamiltonianCycleTests/to339()",
+      "HamiltonianCycleTests/to343()",
+      "HamiltonianCycleTests/to349()",
+      "HamiltonianCycleTests/to351()",
+      "HamiltonianCycleTests/to365()",
+      "HamiltonianCycleTests/to371()",
+      "HamiltonianCycleTests/to375()",
+      "HamiltonianCycleTests/to377()",
+      "HamiltonianCycleTests/to381()",
+      "HamiltonianPathRepresentationTests/to302()",
+      "HamiltonianPathRepresentationTests/to304()",
+      "HamiltonianPathRepresentationTests/to306()",
+      "HamiltonianPathRepresentationTests/to308()",
+      "HamiltonianPathRepresentationTests/to312()",
+      "HamiltonianPathRepresentationTests/to314()",
+      "HamiltonianPathRepresentationTests/to316()",
+      "HamiltonianPathRepresentationTests/to318()",
+      "HamiltonianPathRepresentationTests/to322()",
+      "HamiltonianPathRepresentationTests/to326()",
+      "HamiltonianPathRepresentationTests/to328()",
+      "HamiltonianPathRepresentationTests/to330()",
+      "HamiltonianPathRepresentationTests/to332()",
+      "HamiltonianPathRepresentationTests/to334()",
+      "HamiltonianPathRepresentationTests/to336()",
+      "HamiltonianPathRepresentationTests/to338()",
+      "HamiltonianPathRepresentationTests/to340()",
+      "HamiltonianPathRepresentationTests/to342()",
+      "HamiltonianPathRepresentationTests/to344()",
+      "HamiltonianPathRepresentationTests/to348()",
+      "HamiltonianPathRepresentationTests/to350()",
+      "HamiltonianPathRepresentationTests/to364()",
+      "HamiltonianPathRepresentationTests/to366()",
+      "HamiltonianPathRepresentationTests/to370()",
+      "HamiltonianPathRepresentationTests/to372()",
+      "HamiltonianPathRepresentationTests/to374()",
+      "HamiltonianPathRepresentationTests/to376()",
+      "HamiltonianPathRepresentationTests/to378()",
+      "HamiltonianPathRepresentationTests/to380()",
+      "HamiltonianPathRepresentationTests/to382()",
+      "HamiltonianPathRepresentationTests/to384()",
+      "HamiltonianPathRepresentationTests/to385()",
+      "HamiltonianPathRepresentationTests/to386()",
+      "HamiltonianPathRepresentationTests/to387()",
+      "HamiltonianPathRepresentationTests/to389()",
+      "HamiltonianPathRepresentationTests/to392()",
+      "HamiltonianPathRepresentationTests/to394()",
+      "HamiltonianPathRepresentationTests/to396()",
+      "HamiltonianPathTests/to302()",
+      "HamiltonianPathTests/to304()",
+      "HamiltonianPathTests/to306()",
+      "HamiltonianPathTests/to308()",
+      "HamiltonianPathTests/to312()",
+      "HamiltonianPathTests/to314()",
+      "HamiltonianPathTests/to316()",
+      "HamiltonianPathTests/to318()",
+      "HamiltonianPathTests/to322()",
+      "HamiltonianPathTests/to326()",
+      "HamiltonianPathTests/to328()",
+      "HamiltonianPathTests/to330()",
+      "HamiltonianPathTests/to332()",
+      "HamiltonianPathTests/to334()",
+      "HamiltonianPathTests/to336()",
+      "HamiltonianPathTests/to338()",
+      "HamiltonianPathTests/to340()",
+      "HamiltonianPathTests/to342()",
+      "HamiltonianPathTests/to344()",
+      "HamiltonianPathTests/to348()",
+      "HamiltonianPathTests/to350()",
+      "HamiltonianPathTests/to364()",
+      "HamiltonianPathTests/to366()",
+      "HamiltonianPathTests/to370()",
+      "HamiltonianPathTests/to372()",
+      "HamiltonianPathTests/to374()",
+      "HamiltonianPathTests/to376()",
+      "HamiltonianPathTests/to378()",
+      "HamiltonianPathTests/to380()",
+      "HamiltonianPathTests/to382()",
+      "HamiltonianPathTests/to384()",
+      "HamiltonianPathTests/to385()",
+      "HamiltonianPathTests/to386()",
+      "HamiltonianPathTests/to387()",
+      "HamiltonianPathTests/to389()",
+      "HamiltonianPathTests/to392()",
+      "HamiltonianPathTests/to394()",
+      "HamiltonianPathTests/to396()",
+      "ToursConformanceTests/genericCode()",
+      "ToursConformanceTests/vertexTypes()",
+      "ToursConformanceTests/walksValues()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()",
+      "ToursPropertyTests/shortestTourIncomplete()"
+    ]
+  },
+  "hs_one_loop": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianCycleRepresentationTests/to295()",
+      "HamiltonianCycleRepresentationTests/to357()",
+      "HamiltonianCycleTests/to295()",
+      "HamiltonianCycleTests/to357()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()"
+    ]
+  },
+  "hs_same_edge": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianCycleRepresentationTests/to297()",
+      "HamiltonianCycleRepresentationTests/to299()",
+      "HamiltonianCycleTests/to297()",
+      "HamiltonianCycleTests/to299()",
+      "ToursConformanceTests/directedView()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()"
+    ]
+  },
+  "hs_frame": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianCycleRepresentationTests/to339()",
+      "HamiltonianCycleRepresentationTests/to349()",
+      "HamiltonianCycleRepresentationTests/to351()",
+      "HamiltonianCycleRepresentationTests/to375()",
+      "HamiltonianCycleRepresentationTests/to377()",
+      "HamiltonianCycleRepresentationTests/to381()",
+      "HamiltonianCycleTests/to339()",
+      "HamiltonianCycleTests/to349()",
+      "HamiltonianCycleTests/to351()",
+      "HamiltonianCycleTests/to375()",
+      "HamiltonianCycleTests/to377()",
+      "HamiltonianCycleTests/to381()",
+      "HamiltonianPathRepresentationTests/to348()",
+      "HamiltonianPathRepresentationTests/to350()",
+      "HamiltonianPathRepresentationTests/to378()",
+      "HamiltonianPathRepresentationTests/to380()",
+      "HamiltonianPathRepresentationTests/to392()",
+      "HamiltonianPathTests/to348()",
+      "HamiltonianPathTests/to350()",
+      "HamiltonianPathTests/to378()",
+      "HamiltonianPathTests/to380()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()",
+      "ToursPropertyTests/shortestTourIncomplete()"
+    ]
+  },
+  "hs_backtrack": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianCycleRepresentationTests/to349()",
+      "HamiltonianCycleRepresentationTests/to351()",
+      "HamiltonianCycleRepresentationTests/to381()",
+      "HamiltonianCycleTests/to349()",
+      "HamiltonianCycleTests/to351()",
+      "HamiltonianCycleTests/to381()",
+      "HamiltonianPathRepresentationTests/to348()",
+      "HamiltonianPathRepresentationTests/to350()",
+      "HamiltonianPathRepresentationTests/to380()",
+      "HamiltonianPathTests/to348()",
+      "HamiltonianPathTests/to350()",
+      "HamiltonianPathTests/to380()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()",
+      "ToursPropertyTests/shortestTourIncomplete()"
+    ]
+  },
+  "hs_same_start_end": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianPathRepresentationTests/to391()",
+      "HamiltonianPathTests/to391()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()"
+    ]
+  },
+  "hs_first_start_only": {
+    "//Tests/ToursTests:ToursTests": [
+      "HamiltonianPathRepresentationTests/to316()",
+      "HamiltonianPathRepresentationTests/to362()",
+      "HamiltonianPathTests/to316()",
+      "HamiltonianPathTests/to362()",
+      "ToursConformanceTests/genericCode()",
+      "ToursPropertyTests/hamiltonianFirstInSearchOrder()"
+    ]
+  },
+  "tm_loops": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChristofidesTourTests/to435()",
+      "NearestNeighborTourTests/to413()",
+      "ShortestTourTests/to482()",
+      "ToursConformanceTests/weightAskedOnce()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "TwoOptTourTests/to456()"
+    ]
+  },
+  "tm_loops_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "ShortestTourTests/to519()"
+    ]
+  },
+  "tm_check": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/parameters()",
+      "ToursPreconditionTests/infinityEverywhere()",
+      "ToursPreconditionTests/nanEverywhere()",
+      "ToursPreconditionTests/to498()",
+      "ToursPreconditionTests/to503()",
+      "ToursPreconditionTests/to504()"
+    ]
+  },
+  "tm_check_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPreconditionTests/to529()",
+      "ToursPreconditionTests/to530()"
+    ]
+  },
+  "tm_check_infinite": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/infiniteEulerian()",
+      "ToursPreconditionTests/infinityEverywhere()",
+      "ToursPreconditionTests/to503()",
+      "ToursPreconditionTests/to504()",
+      "ToursPreconditionTests/to530()"
+    ]
+  },
+  "tm_first_copy": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChristofidesTourRepresentationTests/to434()",
+      "ChristofidesTourTests/to434()",
+      "NearestNeighborTourRepresentationTests/to412()",
+      "NearestNeighborTourTests/to412()",
+      "ShortestTourRepresentationTests/to481()",
+      "ShortestTourTests/to481()",
+      "ToursPropertyTests/heldKarpWrittenOut()",
+      "ToursPropertyTests/shortestTourIncomplete()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "TwoOptTourRepresentationTests/to455()",
+      "TwoOptTourTests/to455()"
+    ]
+  },
+  "tm_latest_tie": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChristofidesTourRepresentationTests/to434()",
+      "ChristofidesTourTests/to434()",
+      "NearestNeighborTourRepresentationTests/to412()",
+      "NearestNeighborTourTests/to412()",
+      "ShortestTourRepresentationTests/to481()",
+      "ShortestTourTests/to481()",
+      "ToursPropertyTests/heldKarpWrittenOut()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "TwoOptTourRepresentationTests/to455()",
+      "TwoOptTourTests/to455()"
+    ]
+  },
+  "tm_first_copy_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "ShortestTourRepresentationTests/to518()",
+      "ShortestTourTests/to518()",
+      "ToursPropertyTests/heldKarpWrittenOut()"
+    ]
+  },
+  "tm_latest_tie_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "ShortestTourRepresentationTests/to518()",
+      "ShortestTourTests/to518()",
+      "ToursPropertyTests/heldKarpWrittenOut()"
+    ]
+  },
+  "nn_last_tie": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/undirectedAgainstProcedure()",
+      "NearestNeighborTourRepresentationTests/to400()",
+      "NearestNeighborTourRepresentationTests/to401()",
+      "NearestNeighborTourRepresentationTests/to403()",
+      "NearestNeighborTourRepresentationTests/to405()",
+      "NearestNeighborTourRepresentationTests/to407()",
+      "NearestNeighborTourRepresentationTests/to408()",
+      "NearestNeighborTourRepresentationTests/to409()",
+      "NearestNeighborTourRepresentationTests/to419()",
+      "NearestNeighborTourTests/to400()",
+      "NearestNeighborTourTests/to401()",
+      "NearestNeighborTourTests/to403()",
+      "NearestNeighborTourTests/to405()",
+      "NearestNeighborTourTests/to407()",
+      "NearestNeighborTourTests/to408()",
+      "NearestNeighborTourTests/to409()",
+      "NearestNeighborTourTests/to419()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "TwoOptTourRepresentationTests/to443()",
+      "TwoOptTourRepresentationTests/to444()",
+      "TwoOptTourRepresentationTests/to446()",
+      "TwoOptTourRepresentationTests/to448()",
+      "TwoOptTourRepresentationTests/to452()",
+      "TwoOptTourRepresentationTests/to463()",
+      "TwoOptTourTests/to443()",
+      "TwoOptTourTests/to444()",
+      "TwoOptTourTests/to446()",
+      "TwoOptTourTests/to448()",
+      "TwoOptTourTests/to452()",
+      "TwoOptTourTests/to463()"
+    ]
+  },
+  "nn_swap_remove": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/undirectedAgainstProcedure()",
+      "NearestNeighborTourRepresentationTests/to403()",
+      "NearestNeighborTourTests/to403()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "TwoOptTourRepresentationTests/to446()",
+      "TwoOptTourTests/to446()"
+    ]
+  },
+  "nn_reverse_order": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/undirectedAgainstProcedure()",
+      "NearestNeighborTourRepresentationTests/to400()",
+      "NearestNeighborTourRepresentationTests/to401()",
+      "NearestNeighborTourRepresentationTests/to403()",
+      "NearestNeighborTourRepresentationTests/to405()",
+      "NearestNeighborTourRepresentationTests/to407()",
+      "NearestNeighborTourRepresentationTests/to408()",
+      "NearestNeighborTourRepresentationTests/to409()",
+      "NearestNeighborTourRepresentationTests/to419()",
+      "NearestNeighborTourTests/to400()",
+      "NearestNeighborTourTests/to401()",
+      "NearestNeighborTourTests/to403()",
+      "NearestNeighborTourTests/to405()",
+      "NearestNeighborTourTests/to407()",
+      "NearestNeighborTourTests/to408()",
+      "NearestNeighborTourTests/to409()",
+      "NearestNeighborTourTests/to419()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "TwoOptTourRepresentationTests/to443()",
+      "TwoOptTourRepresentationTests/to444()",
+      "TwoOptTourRepresentationTests/to446()",
+      "TwoOptTourRepresentationTests/to448()",
+      "TwoOptTourRepresentationTests/to452()",
+      "TwoOptTourRepresentationTests/to463()",
+      "TwoOptTourTests/to443()",
+      "TwoOptTourTests/to444()",
+      "TwoOptTourTests/to446()",
+      "TwoOptTourTests/to448()",
+      "TwoOptTourTests/to452()",
+      "TwoOptTourTests/to463()"
+    ]
+  },
+  "nn_start_ignored": {
+    "//Tests/ToursTests:ToursTests": [
+      "NearestNeighborTourRepresentationTests/to419()",
+      "NearestNeighborTourRepresentationTests/to420()",
+      "NearestNeighborTourRepresentationTests/to421()",
+      "NearestNeighborTourTests/to419()",
+      "NearestNeighborTourTests/to420()",
+      "NearestNeighborTourTests/to421()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()"
+    ]
+  },
+  "to_row_last_tie": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "ToursPropertyTests/twoOptLarge()",
+      "ToursRegressionTests/twoOptTiesAgainstTheProcedure()"
+    ]
+  },
+  "to_best_last_row": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "ToursPropertyTests/twoOptLarge()",
+      "ToursRegressionTests/twoOptTiesAgainstTheProcedure()",
+      "TwoOptTourRepresentationTests/to452()",
+      "TwoOptTourTests/to452()"
+    ]
+  },
+  "to_first_improving": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "ToursPropertyTests/twoOptLarge()",
+      "ToursRegressionTests/twoOptTiesAgainstTheProcedure()",
+      "TwoOptTourRepresentationTests/to451()",
+      "TwoOptTourRepresentationTests/to462()",
+      "TwoOptTourRepresentationTests/to467()",
+      "TwoOptTourTests/to451()",
+      "TwoOptTourTests/to462()",
+      "TwoOptTourTests/to467()"
+    ]
+  },
+  "to_stale_best": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "ToursPropertyTests/twoOptLarge()",
+      "ToursRegressionTests/twoOptTiesAgainstTheProcedure()"
+    ]
+  },
+  "to_stale_q": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "ToursPropertyTests/twoOptLarge()",
+      "ToursRegressionTests/twoOptTiesAgainstTheProcedure()"
+    ]
+  },
+  "to_first_column": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "ToursPropertyTests/twoOptLarge()",
+      "ToursRegressionTests/twoOptTiesAgainstTheProcedure()"
+    ]
+  },
+  "to_keep_never": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "ToursPropertyTests/twoOptLarge()",
+      "ToursRegressionTests/twoOptTiesAgainstTheProcedure()",
+      "TwoOptTourRepresentationTests/to452()",
+      "TwoOptTourTests/to452()"
+    ]
+  },
+  "to_keep_tie": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursRegressionTests/twoOptTiesAgainstTheProcedure()"
+    ]
+  },
+  "to_small_improving": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursRegressionTests/twoOptImprovingSmall()"
+    ]
+  },
+  "to_from_identity": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPropertyTests/toursOnCompleteMultigraphs()",
+      "TwoOptTourRepresentationTests/to445()",
+      "TwoOptTourRepresentationTests/to449()",
+      "TwoOptTourRepresentationTests/to450()",
+      "TwoOptTourRepresentationTests/to451()",
+      "TwoOptTourRepresentationTests/to454()",
+      "TwoOptTourRepresentationTests/to462()",
+      "TwoOptTourRepresentationTests/to463()",
+      "TwoOptTourTests/to445()",
+      "TwoOptTourTests/to449()",
+      "TwoOptTourTests/to450()",
+      "TwoOptTourTests/to451()",
+      "TwoOptTourTests/to454()",
+      "TwoOptTourTests/to462()",
+      "TwoOptTourTests/to463()"
+    ]
+  },
+  "hk_base": {
+    "//Tests/ToursTests:ToursTests": [
+      "ShortestTourRepresentationTests/to473()",
+      "ShortestTourRepresentationTests/to478()",
+      "ShortestTourRepresentationTests/to479()",
+      "ShortestTourRepresentationTests/to481()",
+      "ShortestTourRepresentationTests/to482()",
+      "ShortestTourRepresentationTests/to483()",
+      "ShortestTourRepresentationTests/to488()",
+      "ShortestTourRepresentationTests/to509()",
+      "ShortestTourTests/to473()",
+      "ShortestTourTests/to478()",
+      "ShortestTourTests/to479()",
+      "ShortestTourTests/to481()",
+      "ShortestTourTests/to482()",
+      "ShortestTourTests/to483()",
+      "ShortestTourTests/to488()",
+      "ShortestTourTests/to509()",
+      "ToursPropertyTests/heldKarpWrittenOut()",
+      "ToursPropertyTests/shortestTourIncomplete()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()"
+    ]
+  },
+  "hk_max": {
+    "//Tests/ToursTests:ToursTests": [
+      "ShortestTourRepresentationTests/to469()",
+      "ShortestTourRepresentationTests/to470()",
+      "ShortestTourRepresentationTests/to471()",
+      "ShortestTourRepresentationTests/to474()",
+      "ShortestTourRepresentationTests/to475()",
+      "ShortestTourRepresentationTests/to476()",
+      "ShortestTourRepresentationTests/to477()",
+      "ShortestTourRepresentationTests/to478()",
+      "ShortestTourRepresentationTests/to479()",
+      "ShortestTourRepresentationTests/to480()",
+      "ShortestTourRepresentationTests/to483()",
+      "ShortestTourRepresentationTests/to491()",
+      "ShortestTourRepresentationTests/to509()",
+      "ShortestTourRepresentationTests/to511()",
+      "ShortestTourRepresentationTests/to512()",
+      "ShortestTourRepresentationTests/to513()",
+      "ShortestTourRepresentationTests/to514()",
+      "ShortestTourRepresentationTests/to515()",
+      "ShortestTourRepresentationTests/to516()",
+      "ShortestTourRepresentationTests/to528()",
+      "ShortestTourTests/to469()",
+      "ShortestTourTests/to470()",
+      "ShortestTourTests/to471()",
+      "ShortestTourTests/to474()",
+      "ShortestTourTests/to475()",
+      "ShortestTourTests/to476()",
+      "ShortestTourTests/to477()",
+      "ShortestTourTests/to478()",
+      "ShortestTourTests/to479()",
+      "ShortestTourTests/to480()",
+      "ShortestTourTests/to483()",
+      "ShortestTourTests/to491()",
+      "ShortestTourTests/to509()",
+      "ShortestTourTests/to511()",
+      "ShortestTourTests/to512()",
+      "ShortestTourTests/to513()",
+      "ShortestTourTests/to514()",
+      "ShortestTourTests/to515()",
+      "ShortestTourTests/to516()",
+      "ShortestTourTests/to528()",
+      "ToursConformanceTests/genericCode()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/heldKarpWrittenOut()",
+      "ToursPropertyTests/shortestTourIncomplete()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()"
+    ]
+  },
+  "hk_found": {
+    "//Tests/ToursTests:ToursTests": [
+      "ShortestTourRepresentationTests/to488()",
+      "ShortestTourRepresentationTests/to518()",
+      "ShortestTourRepresentationTests/to519()",
+      "ShortestTourRepresentationTests/to521()",
+      "ShortestTourRepresentationTests/to523()",
+      "ShortestTourTests/to488()",
+      "ShortestTourTests/to518()",
+      "ShortestTourTests/to519()",
+      "ShortestTourTests/to521()",
+      "ShortestTourTests/to523()",
+      "ToursPropertyTests/heldKarpWrittenOut()",
+      "ToursPropertyTests/shortestTourIncomplete()"
+    ]
+  },
+  "hk_valid_store": {
+    "//Tests/ToursTests:ToursTests": [
+      "ShortestTourRepresentationTests/to488()",
+      "ShortestTourRepresentationTests/to518()",
+      "ShortestTourRepresentationTests/to519()",
+      "ShortestTourRepresentationTests/to521()",
+      "ShortestTourRepresentationTests/to523()",
+      "ShortestTourTests/to488()",
+      "ShortestTourTests/to518()",
+      "ShortestTourTests/to519()",
+      "ShortestTourTests/to521()",
+      "ShortestTourTests/to523()",
+      "ToursPropertyTests/heldKarpWrittenOut()",
+      "ToursPropertyTests/shortestTourIncomplete()"
+    ]
+  },
+  "hk_tie_highest": {
+    "//Tests/ToursTests:ToursTests": [
+      "ShortestTourRepresentationTests/to469()",
+      "ShortestTourRepresentationTests/to470()",
+      "ShortestTourRepresentationTests/to471()",
+      "ShortestTourRepresentationTests/to472()",
+      "ShortestTourRepresentationTests/to473()",
+      "ShortestTourRepresentationTests/to474()",
+      "ShortestTourRepresentationTests/to475()",
+      "ShortestTourRepresentationTests/to476()",
+      "ShortestTourRepresentationTests/to477()",
+      "ShortestTourRepresentationTests/to478()",
+      "ShortestTourRepresentationTests/to479()",
+      "ShortestTourRepresentationTests/to480()",
+      "ShortestTourRepresentationTests/to481()",
+      "ShortestTourRepresentationTests/to482()",
+      "ShortestTourRepresentationTests/to483()",
+      "ShortestTourRepresentationTests/to488()",
+      "ShortestTourRepresentationTests/to491()",
+      "ShortestTourRepresentationTests/to510()",
+      "ShortestTourRepresentationTests/to523()",
+      "ShortestTourTests/to469()",
+      "ShortestTourTests/to470()",
+      "ShortestTourTests/to471()",
+      "ShortestTourTests/to472()",
+      "ShortestTourTests/to473()",
+      "ShortestTourTests/to474()",
+      "ShortestTourTests/to475()",
+      "ShortestTourTests/to476()",
+      "ShortestTourTests/to477()",
+      "ShortestTourTests/to478()",
+      "ShortestTourTests/to479()",
+      "ShortestTourTests/to480()",
+      "ShortestTourTests/to481()",
+      "ShortestTourTests/to482()",
+      "ShortestTourTests/to483()",
+      "ShortestTourTests/to488()",
+      "ShortestTourTests/to491()",
+      "ShortestTourTests/to510()",
+      "ShortestTourTests/to523()",
+      "ToursConformanceTests/genericCode()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/heldKarpWrittenOut()",
+      "ToursPropertyTests/shortestTourIncomplete()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()"
+    ]
+  },
+  "hk_small_d": {
+    "//Tests/ToursTests:ToursTests": [
+      "ShortestTourRepresentationTests/to526()",
+      "ShortestTourTests/to526()"
+    ]
+  },
+  "ch_prim_rank": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChristofidesTourRepresentationTests/to422()",
+      "ChristofidesTourRepresentationTests/to423()",
+      "ChristofidesTourRepresentationTests/to425()",
+      "ChristofidesTourRepresentationTests/to427()",
+      "ChristofidesTourRepresentationTests/to429()",
+      "ChristofidesTourRepresentationTests/to431()",
+      "ChristofidesTourRepresentationTests/to433()",
+      "ChristofidesTourRepresentationTests/to441()",
+      "ChristofidesTourRepresentationTests/to442()",
+      "ChristofidesTourTests/to422()",
+      "ChristofidesTourTests/to423()",
+      "ChristofidesTourTests/to425()",
+      "ChristofidesTourTests/to427()",
+      "ChristofidesTourTests/to429()",
+      "ChristofidesTourTests/to431()",
+      "ChristofidesTourTests/to433()",
+      "ChristofidesTourTests/to441()",
+      "ChristofidesTourTests/to442()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/christofidesComposition()"
+    ]
+  },
+  "ch_prim_row": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChristofidesTourRepresentationTests/to423()",
+      "ChristofidesTourRepresentationTests/to424()",
+      "ChristofidesTourRepresentationTests/to427()",
+      "ChristofidesTourRepresentationTests/to428()",
+      "ChristofidesTourRepresentationTests/to429()",
+      "ChristofidesTourRepresentationTests/to430()",
+      "ChristofidesTourRepresentationTests/to431()",
+      "ChristofidesTourRepresentationTests/to432()",
+      "ChristofidesTourRepresentationTests/to441()",
+      "ChristofidesTourRepresentationTests/to442()",
+      "ChristofidesTourTests/to423()",
+      "ChristofidesTourTests/to424()",
+      "ChristofidesTourTests/to427()",
+      "ChristofidesTourTests/to428()",
+      "ChristofidesTourTests/to429()",
+      "ChristofidesTourTests/to430()",
+      "ChristofidesTourTests/to431()",
+      "ChristofidesTourTests/to432()",
+      "ChristofidesTourTests/to441()",
+      "ChristofidesTourTests/to442()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/christofidesBound()",
+      "ToursPropertyTests/christofidesComposition()"
+    ]
+  },
+  "ch_prim_weight": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChristofidesTourRepresentationTests/to423()",
+      "ChristofidesTourRepresentationTests/to424()",
+      "ChristofidesTourRepresentationTests/to427()",
+      "ChristofidesTourRepresentationTests/to428()",
+      "ChristofidesTourRepresentationTests/to429()",
+      "ChristofidesTourRepresentationTests/to430()",
+      "ChristofidesTourRepresentationTests/to431()",
+      "ChristofidesTourRepresentationTests/to432()",
+      "ChristofidesTourRepresentationTests/to441()",
+      "ChristofidesTourRepresentationTests/to442()",
+      "ChristofidesTourTests/to423()",
+      "ChristofidesTourTests/to424()",
+      "ChristofidesTourTests/to427()",
+      "ChristofidesTourTests/to428()",
+      "ChristofidesTourTests/to429()",
+      "ChristofidesTourTests/to430()",
+      "ChristofidesTourTests/to431()",
+      "ChristofidesTourTests/to432()",
+      "ChristofidesTourTests/to441()",
+      "ChristofidesTourTests/to442()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/christofidesBound()",
+      "ToursPropertyTests/christofidesComposition()"
+    ]
+  },
+  "ch_tree_sort": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChristofidesTourRepresentationTests/to427()",
+      "ChristofidesTourRepresentationTests/to429()",
+      "ChristofidesTourRepresentationTests/to431()",
+      "ChristofidesTourRepresentationTests/to433()",
+      "ChristofidesTourRepresentationTests/to441()",
+      "ChristofidesTourRepresentationTests/to442()",
+      "ChristofidesTourTests/to427()",
+      "ChristofidesTourTests/to429()",
+      "ChristofidesTourTests/to431()",
+      "ChristofidesTourTests/to433()",
+      "ChristofidesTourTests/to441()",
+      "ChristofidesTourTests/to442()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/christofidesComposition()"
+    ]
+  },
+  "ch_pair_weight": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChristofidesTourRepresentationTests/to427()",
+      "ChristofidesTourRepresentationTests/to429()",
+      "ChristofidesTourRepresentationTests/to430()",
+      "ChristofidesTourRepresentationTests/to431()",
+      "ChristofidesTourRepresentationTests/to432()",
+      "ChristofidesTourRepresentationTests/to441()",
+      "ChristofidesTourTests/to427()",
+      "ChristofidesTourTests/to429()",
+      "ChristofidesTourTests/to430()",
+      "ChristofidesTourTests/to431()",
+      "ChristofidesTourTests/to432()",
+      "ChristofidesTourTests/to441()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/christofidesComposition()"
+    ]
+  },
+  "ch_half": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChristofidesTourRepresentationTests/to427()",
+      "ChristofidesTourRepresentationTests/to429()",
+      "ChristofidesTourRepresentationTests/to430()",
+      "ChristofidesTourRepresentationTests/to431()",
+      "ChristofidesTourRepresentationTests/to432()",
+      "ChristofidesTourRepresentationTests/to441()",
+      "ChristofidesTourRepresentationTests/to442()",
+      "ChristofidesTourTests/to427()",
+      "ChristofidesTourTests/to429()",
+      "ChristofidesTourTests/to430()",
+      "ChristofidesTourTests/to431()",
+      "ChristofidesTourTests/to432()",
+      "ChristofidesTourTests/to441()",
+      "ChristofidesTourTests/to442()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/christofidesComposition()"
+    ]
+  },
+  "ch_hierholzer_start": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChristofidesTourRepresentationTests/to422()",
+      "ChristofidesTourRepresentationTests/to423()",
+      "ChristofidesTourRepresentationTests/to424()",
+      "ChristofidesTourRepresentationTests/to425()",
+      "ChristofidesTourRepresentationTests/to426()",
+      "ChristofidesTourRepresentationTests/to427()",
+      "ChristofidesTourRepresentationTests/to428()",
+      "ChristofidesTourRepresentationTests/to429()",
+      "ChristofidesTourRepresentationTests/to430()",
+      "ChristofidesTourRepresentationTests/to431()",
+      "ChristofidesTourRepresentationTests/to432()",
+      "ChristofidesTourRepresentationTests/to433()",
+      "ChristofidesTourRepresentationTests/to434()",
+      "ChristofidesTourRepresentationTests/to435()",
+      "ChristofidesTourRepresentationTests/to436()",
+      "ChristofidesTourRepresentationTests/to441()",
+      "ChristofidesTourRepresentationTests/to442()",
+      "ChristofidesTourTests/to422()",
+      "ChristofidesTourTests/to423()",
+      "ChristofidesTourTests/to424()",
+      "ChristofidesTourTests/to425()",
+      "ChristofidesTourTests/to426()",
+      "ChristofidesTourTests/to427()",
+      "ChristofidesTourTests/to428()",
+      "ChristofidesTourTests/to429()",
+      "ChristofidesTourTests/to430()",
+      "ChristofidesTourTests/to431()",
+      "ChristofidesTourTests/to432()",
+      "ChristofidesTourTests/to433()",
+      "ChristofidesTourTests/to434()",
+      "ChristofidesTourTests/to435()",
+      "ChristofidesTourTests/to436()",
+      "ChristofidesTourTests/to441()",
+      "ChristofidesTourTests/to442()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/christofidesBound()",
+      "ToursPropertyTests/christofidesComposition()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()"
+    ]
+  },
+  "ch_shortcut": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChristofidesTourRepresentationTests/to425()",
+      "ChristofidesTourRepresentationTests/to426()",
+      "ChristofidesTourRepresentationTests/to427()",
+      "ChristofidesTourRepresentationTests/to429()",
+      "ChristofidesTourRepresentationTests/to430()",
+      "ChristofidesTourRepresentationTests/to431()",
+      "ChristofidesTourRepresentationTests/to432()",
+      "ChristofidesTourRepresentationTests/to441()",
+      "ChristofidesTourRepresentationTests/to442()",
+      "ChristofidesTourTests/to425()",
+      "ChristofidesTourTests/to426()",
+      "ChristofidesTourTests/to427()",
+      "ChristofidesTourTests/to429()",
+      "ChristofidesTourTests/to430()",
+      "ChristofidesTourTests/to431()",
+      "ChristofidesTourTests/to432()",
+      "ChristofidesTourTests/to441()",
+      "ChristofidesTourTests/to442()",
+      "ToursConformanceTests/weightTypes()",
+      "ToursPropertyTests/christofidesComposition()",
+      "ToursPropertyTests/toursOnCompleteMultigraphs()"
+    ]
+  },
+  "ch_bound": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPreconditionTests/christofidesBounds()",
+      "ToursRegressionTests/christofidesInt8Bound()"
+    ]
+  },
+  "ch_int_limit": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPreconditionTests/christofidesBounds()",
+      "ToursRegressionTests/christofidesInt8Bound()"
+    ]
+  },
+  "ch_int_limit_double": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursRegressionTests/christofidesInt8Bound()"
+    ]
+  },
+  "ch_vertex_limit": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPreconditionTests/christofidesBounds()"
+    ]
+  },
+  "ch_int_negative": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPreconditionTests/christofidesBounds()",
+      "ToursRegressionTests/christofidesInt8Bound()"
+    ]
+  },
+  "ch_float_bound": {
+    "//Tests/ToursTests:ToursTests": [
+      "ToursPreconditionTests/christofidesBounds()"
+    ]
+  },
+  "cp_dijkstra_rank": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/undirectedMatchingOracle()"
+    ]
+  },
+  "cp_dijkstra_relax": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanTourTests/tiedPaths()"
+    ]
+  },
+  "cp_dijkstra_parent": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/undirected()",
+      "ChinesePostmanPropertyTests/undirectedMatchingOracle()",
+      "ChinesePostmanTourTests/pseudograph()",
+      "ChinesePostmanTourTests/representations()",
+      "ChinesePostmanTourTests/squareWithDiagonal()",
+      "ChinesePostmanTourTests/tiedPaths()"
+    ]
+  },
+  "cp_dijkstra_weight": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/undirected()",
+      "ChinesePostmanPropertyTests/undirectedMatchingOracle()"
+    ]
+  },
+  "cp_wanted": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/undirected()",
+      "ChinesePostmanPropertyTests/undirectedMatchingOracle()",
+      "PostmanAndMetaheuristicPreconditionTests/matchingBound()",
+      "PostmanAndMetaheuristicPreconditionTests/matchingBoundJustPast()"
+    ]
+  },
+  "cp_pair_distance": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/undirected()",
+      "ChinesePostmanPropertyTests/undirectedMatchingOracle()",
+      "PostmanAndMetaheuristicPreconditionTests/matchingBound()",
+      "PostmanAndMetaheuristicPreconditionTests/matchingBoundJustPast()"
+    ]
+  },
+  "cp_matching_max": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/undirectedMatchingOracle()"
+    ]
+  },
+  "cp_toggle": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/undirected()"
+    ]
+  },
+  "cp_total": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/undirected()",
+      "ChinesePostmanPropertyTests/undirectedMatchingOracle()",
+      "ChinesePostmanTourTests/completeFour()",
+      "ChinesePostmanTourTests/floatingPoint()",
+      "ChinesePostmanTourTests/noTour()",
+      "ChinesePostmanTourTests/path()",
+      "ChinesePostmanTourTests/pseudograph()",
+      "ChinesePostmanTourTests/representations()",
+      "ChinesePostmanTourTests/squareWithDiagonal()",
+      "ChinesePostmanTourTests/star()",
+      "ChinesePostmanTourTests/tiedPaths()",
+      "PostmanAndMetaheuristicPreconditionTests/matchingBoundEdge()"
+    ]
+  },
+  "cp_negative": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/negativeWeight()"
+    ]
+  },
+  "cp_check": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/infiniteEulerian()"
+    ]
+  },
+  "cp_check_call": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/matchingBound()",
+      "PostmanAndMetaheuristicPreconditionTests/matchingBoundJustPast()"
+    ]
+  },
+  "cp_int_bound": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/matchingBoundJustPast()"
+    ]
+  },
+  "cp_int_quotient": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/matchingBoundJustPast()"
+    ]
+  },
+  "cp_float_bound": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/matchingBound()"
+    ]
+  },
+  "cpd_supply_sign": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/directed()",
+      "ChinesePostmanTourTests/directed()",
+      "ChinesePostmanTourTests/directedNoTour()",
+      "ChinesePostmanTourTests/directedTwice()",
+      "ChinesePostmanTourTests/representations()",
+      "PostmanAndMetaheuristicPreconditionTests/directedWeightPastInt()"
+    ]
+  },
+  "cpd_imbalance": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/directed()",
+      "ChinesePostmanTourTests/directedTwice()"
+    ]
+  },
+  "cpd_flow_skip": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/directed()",
+      "ChinesePostmanTourTests/directed()",
+      "ChinesePostmanTourTests/directedTwice()",
+      "ChinesePostmanTourTests/representations()"
+    ]
+  },
+  "cpd_rows_copies": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/directed()",
+      "ChinesePostmanTourTests/directed()",
+      "ChinesePostmanTourTests/directedTwice()",
+      "ChinesePostmanTourTests/representations()"
+    ]
+  },
+  "cpd_length_copies": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/directed()",
+      "ChinesePostmanTourTests/directed()",
+      "ChinesePostmanTourTests/directedTwice()",
+      "ChinesePostmanTourTests/representations()"
+    ]
+  },
+  "cpd_negative": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/negativeWeight()"
+    ]
+  },
+  "cpd_cost": {
+    "//Tests/ToursTests:ToursTests": [
+      "ChinesePostmanPropertyTests/directed()"
+    ]
+  },
+  "mh_swap_added": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()"
+    ]
+  },
+  "mh_swap_adjacent_added": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()"
+    ]
+  },
+  "mh_relocate_added": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()"
+    ]
+  },
+  "mh_draw_skip": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()",
+      "MetaheuristicTourTests/thresholdRounds()",
+      "MetaheuristicTourTests/undirectedAgainstProcedure()"
+    ]
+  },
+  "mh_take_equal": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()",
+      "MetaheuristicTourTests/undirectedAgainstProcedure()"
+    ]
+  },
+  "mh_exp_sign": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()",
+      "MetaheuristicTourTests/undirectedAgainstProcedure()"
+    ]
+  },
+  "mh_probability": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()",
+      "MetaheuristicTourTests/undirectedAgainstProcedure()"
+    ]
+  },
+  "mh_threshold": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()",
+      "MetaheuristicTourTests/thresholdRounds()"
+    ]
+  },
+  "mh_cost_update": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()",
+      "MetaheuristicTourTests/directedRepresentations()",
+      "MetaheuristicTourTests/square()",
+      "MetaheuristicTourTests/thresholdRounds()",
+      "MetaheuristicTourTests/undirectedAgainstProcedure()"
+    ]
+  },
+  "mh_best_copy": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()",
+      "MetaheuristicTourTests/directedRepresentations()",
+      "MetaheuristicTourTests/square()",
+      "MetaheuristicTourTests/thresholdRounds()",
+      "MetaheuristicTourTests/undirectedAgainstProcedure()"
+    ]
+  },
+  "mh_count_reset": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()",
+      "MetaheuristicTourTests/thresholdRounds()"
+    ]
+  },
+  "mh_rounds": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()",
+      "MetaheuristicTourTests/thresholdRounds()"
+    ]
+  },
+  "mh_cooling": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()",
+      "MetaheuristicTourTests/undirectedAgainstProcedure()"
+    ]
+  },
+  "mh_threshold_decay": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/thresholdRounds()"
+    ]
+  },
+  "mh_cold": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/determinism()"
+    ]
+  },
+  "mh_accepted": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/directedAgainstProcedure()",
+      "MetaheuristicTourTests/thresholdRounds()"
+    ]
+  },
+  "mh_directed_complete": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/incomplete()"
+    ]
+  },
+  "mh_start": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/square()",
+      "MetaheuristicTourTests/thresholdRounds()"
+    ]
+  },
+  "mh_check_temperature": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/parameters()"
+    ]
+  },
+  "mh_check_alpha": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/parameters()"
+    ]
+  },
+  "mh_check_alpha_high": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/parameters()"
+    ]
+  },
+  "mh_check_threshold": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/parameters()"
+    ]
+  },
+  "mh_default_level": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/undirectedAgainstProcedure()"
+    ]
+  },
+  "mh_default_inner": {
+    "//Tests/ToursTests:ToursTests": [
+      "MetaheuristicTourTests/undirectedAgainstProcedure()"
+    ]
+  },
+  "mh_check_rounds": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/parameters()"
+    ]
+  },
+  "mh_check_ta_alpha": {
+    "//Tests/ToursTests:ToursTests": [
+      "PostmanAndMetaheuristicPreconditionTests/parameters()"
+    ]
+  }
+}

@@ -1,0 +1,3364 @@
+{
+  "dinitcount": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/dr010()"
+    ]
+  },
+  "dpositionsset": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/positionsCountTraps()"
+    ]
+  },
+  "dpositionsmodify": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/positionsCountTraps()"
+    ]
+  },
+  "dboxhigh": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "DrawingTests/dr014()",
+      "GraphDrawingConformanceTests/drawingLaws()"
+    ]
+  },
+  "dboxlow": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "DrawingTests/dr014()",
+      "GraphDrawingConformanceTests/drawingLaws()"
+    ]
+  },
+  "drescalemean": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr211()",
+      "ColumnAndShellLayoutTests/dr212()",
+      "ColumnAndShellLayoutTests/dr222()",
+      "ColumnAndShellLayoutTests/dr224()",
+      "DrawingTests/dr015()",
+      "DrawingTests/dr016()",
+      "DrawingTests/dr017()",
+      "DrawingTests/dr018()",
+      "DrawingTests/dr019()",
+      "DrawingTests/dr020()",
+      "DrawingTests/dr021()",
+      "GraphDrawingPropertyTests/rescaledProperties()",
+      "ShellSpiralBipartiteRandomLayoutTests/spiral()"
+    ]
+  },
+  "drescaleaxis": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr222()",
+      "ColumnAndShellLayoutTests/dr224()",
+      "DrawingTests/dr018()",
+      "GraphDrawingPropertyTests/rescaledProperties()",
+      "ShellSpiralBipartiteRandomLayoutTests/spiral()"
+    ]
+  },
+  "drescalecenter": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "DrawingTests/dr017()",
+      "GraphDrawingPropertyTests/rescaledProperties()"
+    ]
+  },
+  "drescalecoincident": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "DrawingTests/dr019()",
+      "DrawingTests/dr020()",
+      "GraphDrawingPropertyTests/rescaledProperties()"
+    ]
+  },
+  "deqvertices": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/equalityAndDescription()"
+    ]
+  },
+  "deqpositions": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr174()",
+      "GraphDrawingConformanceTests/drawingLaws()",
+      "GraphDrawingReviewTests/weights(seed:)"
+    ]
+  },
+  "ddescription": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/equalityAndDescription()"
+    ]
+  },
+  "ccenter": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/circularNonFiniteCentre()",
+      "GraphDrawingPreconditionTests/dr032()"
+    ]
+  },
+  "cone": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "CircularLayoutTests/dr023()",
+      "GraphDrawingPlantedBugTests/singleVertex()",
+      "StressMajorizationLayoutTests/dr190()"
+    ]
+  },
+  "cstep": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "CircularLayoutTests/dr024()",
+      "CircularLayoutTests/dr025()",
+      "CircularLayoutTests/dr026()",
+      "CircularLayoutTests/dr027()",
+      "CircularLayoutTests/dr028()",
+      "CircularLayoutTests/dr029()",
+      "CircularLayoutTests/dr030()",
+      "GraphDrawingPropertyTests/circularProperties()",
+      "StressMajorizationLayoutTests/dr191()"
+    ]
+  },
+  "cangle": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "CircularLayoutTests/dr024()",
+      "CircularLayoutTests/dr025()",
+      "CircularLayoutTests/dr026()",
+      "CircularLayoutTests/dr027()",
+      "CircularLayoutTests/dr028()",
+      "CircularLayoutTests/dr029()",
+      "CircularLayoutTests/dr030()",
+      "GraphDrawingPropertyTests/circularProperties()",
+      "StressMajorizationLayoutTests/dr191()"
+    ]
+  },
+  "ccentre": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "CircularLayoutTests/dr028()",
+      "CircularLayoutTests/dr029()",
+      "GraphDrawingPreconditionTests/circularNonFiniteCentre()",
+      "GraphDrawingPropertyTests/circularProperties()"
+    ]
+  },
+  "cswap": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "CircularLayoutTests/dr024()",
+      "CircularLayoutTests/dr025()",
+      "CircularLayoutTests/dr026()",
+      "CircularLayoutTests/dr027()",
+      "CircularLayoutTests/dr028()",
+      "CircularLayoutTests/dr029()",
+      "CircularLayoutTests/dr030()",
+      "GraphDrawingPropertyTests/circularProperties()",
+      "StressMajorizationLayoutTests/dr191()"
+    ]
+  },
+  "eendindexed": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2LayoutTests/dr213()",
+      "ForceAtlas2LayoutTests/dr214()",
+      "ForceAtlas2StepTests/firstStep()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()",
+      "ForceAtlas2StepTests/small()",
+      "FruchtermanReingoldLayoutTests/dr177()",
+      "FruchtermanReingoldLayoutTests/dr178()",
+      "FruchtermanReingoldLayoutTests/dr179()",
+      "FruchtermanReingoldLayoutTests/dr180()",
+      "FruchtermanReingoldLayoutTests/dr181()",
+      "FruchtermanReingoldLayoutTests/dr182()",
+      "FruchtermanReingoldLayoutTests/dr183()",
+      "FruchtermanReingoldLayoutTests/dr184()",
+      "FruchtermanReingoldLayoutTests/dr185()",
+      "FruchtermanReingoldLayoutTests/dr186()",
+      "FruchtermanReingoldLayoutTests/dr187()",
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "GraphDrawingPlantedBugTests/frThreshold()",
+      "GraphDrawingPlantedBugTests/selfLoopsIgnored()",
+      "GraphDrawingPlantedBugTests/stressStopsAtZeroDecrease()",
+      "GraphDrawingPlantedBugTests/weightedTargets()",
+      "GraphDrawingReviewTests/weights(seed:)",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralAndScalingLayoutTests/spectralLimitAndRepresentations()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralAndScalingLayoutTests/spectralSmall()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr208()",
+      "SpectralLayoutTests/dr209()",
+      "SpectralLayoutTests/dr210()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()",
+      "StressMajorizationLayoutTests/dr191()",
+      "StressMajorizationLayoutTests/dr192()",
+      "StressMajorizationLayoutTests/dr193()",
+      "StressMajorizationLayoutTests/dr194()",
+      "StressMajorizationLayoutTests/dr195()",
+      "StressMajorizationLayoutTests/dr196()",
+      "StressMajorizationLayoutTests/dr197()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr201()",
+      "StressMajorizationLayoutTests/dr204()"
+    ]
+  },
+  "eendunindexed": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/selfLoopsIgnored()"
+    ]
+  },
+  "evalueindexed": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "GraphDrawingPlantedBugTests/frParameterTraps()",
+      "GraphDrawingPlantedBugTests/selfLoopsIgnored()",
+      "GraphDrawingPlantedBugTests/weightedTargets()",
+      "GraphDrawingPreconditionTests/dr205()",
+      "GraphDrawingPreconditionTests/dr237()",
+      "GraphDrawingPreconditionTests/stressPreconditions()",
+      "GraphDrawingReviewTests/weights(seed:)",
+      "LayoutPreconditionTests/eigen()",
+      "LayoutPreconditionTests/forceAtlas2()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr236()",
+      "StressMajorizationLayoutTests/dr204()"
+    ]
+  },
+  "evalueunindexed": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/selfLoopsIgnored()"
+    ]
+  },
+  "estartfast": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/fruchtermanReingoldStepper()"
+    ]
+  },
+  "estartfinite": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/nonFiniteInitial()",
+      "LayoutPreconditionTests/forceAtlas2()"
+    ]
+  },
+  "fetemp": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/startTemperature()"
+    ]
+  },
+  "fetempzero": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/startTemperature()",
+      "GraphDrawingPlantedBugTests/twoCoincidentVertices(theta:)",
+      "GraphDrawingReviewTests/coincidentStart(theta:)"
+    ]
+  },
+  "fecool": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr175()"
+    ]
+  },
+  "fecooling": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr175()",
+      "FruchtermanReingoldLayoutTests/dr177()",
+      "FruchtermanReingoldLayoutTests/dr178()",
+      "FruchtermanReingoldLayoutTests/dr179()",
+      "FruchtermanReingoldLayoutTests/dr181()",
+      "FruchtermanReingoldLayoutTests/dr182()",
+      "FruchtermanReingoldLayoutTests/dr185()",
+      "FruchtermanReingoldLayoutTests/dr186()"
+    ]
+  },
+  "ferepulsion": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr178()",
+      "FruchtermanReingoldLayoutTests/dr179()",
+      "FruchtermanReingoldLayoutTests/dr180()",
+      "FruchtermanReingoldLayoutTests/dr183()",
+      "FruchtermanReingoldLayoutTests/dr185()",
+      "GraphDrawingPlantedBugTests/barnesHutOpenedCells()"
+    ]
+  },
+  "ferepulsionfloor": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/barnesHutOpenedCells()"
+    ]
+  },
+  "fecoincident": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/twoCoincidentVertices(theta:)",
+      "GraphDrawingReviewTests/coincidentStart(theta:)"
+    ]
+  },
+  "fecoincidentself": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr177()",
+      "FruchtermanReingoldLayoutTests/dr178()",
+      "FruchtermanReingoldLayoutTests/dr179()",
+      "FruchtermanReingoldLayoutTests/dr180()",
+      "FruchtermanReingoldLayoutTests/dr181()",
+      "FruchtermanReingoldLayoutTests/dr182()",
+      "FruchtermanReingoldLayoutTests/dr183()",
+      "FruchtermanReingoldLayoutTests/dr184()",
+      "FruchtermanReingoldLayoutTests/dr185()",
+      "GraphDrawingPlantedBugTests/barnesHutOpenedCells()",
+      "GraphDrawingPlantedBugTests/frThreshold()",
+      "GraphDrawingPlantedBugTests/twoCoincidentVertices(theta:)"
+    ]
+  },
+  "feattract": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr178()",
+      "FruchtermanReingoldLayoutTests/dr179()",
+      "FruchtermanReingoldLayoutTests/dr183()",
+      "FruchtermanReingoldLayoutTests/dr186()"
+    ]
+  },
+  "feattracta": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr177()",
+      "FruchtermanReingoldLayoutTests/dr178()",
+      "FruchtermanReingoldLayoutTests/dr179()",
+      "FruchtermanReingoldLayoutTests/dr180()",
+      "FruchtermanReingoldLayoutTests/dr181()",
+      "FruchtermanReingoldLayoutTests/dr182()",
+      "FruchtermanReingoldLayoutTests/dr183()",
+      "FruchtermanReingoldLayoutTests/dr184()",
+      "FruchtermanReingoldLayoutTests/dr185()",
+      "FruchtermanReingoldLayoutTests/dr186()",
+      "FruchtermanReingoldLayoutTests/dr187()",
+      "GraphDrawingPlantedBugTests/frThreshold()"
+    ]
+  },
+  "feattractb": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr177()",
+      "FruchtermanReingoldLayoutTests/dr178()",
+      "FruchtermanReingoldLayoutTests/dr179()",
+      "FruchtermanReingoldLayoutTests/dr180()",
+      "FruchtermanReingoldLayoutTests/dr181()",
+      "FruchtermanReingoldLayoutTests/dr182()",
+      "FruchtermanReingoldLayoutTests/dr183()",
+      "FruchtermanReingoldLayoutTests/dr184()",
+      "FruchtermanReingoldLayoutTests/dr185()",
+      "FruchtermanReingoldLayoutTests/dr186()",
+      "FruchtermanReingoldLayoutTests/dr187()",
+      "GraphDrawingPlantedBugTests/frThreshold()"
+    ]
+  },
+  "femovecap": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr172()",
+      "FruchtermanReingoldLayoutTests/dr175()",
+      "FruchtermanReingoldLayoutTests/dr177()",
+      "FruchtermanReingoldLayoutTests/dr178()",
+      "FruchtermanReingoldLayoutTests/dr179()",
+      "FruchtermanReingoldLayoutTests/dr180()",
+      "FruchtermanReingoldLayoutTests/dr181()",
+      "FruchtermanReingoldLayoutTests/dr182()",
+      "FruchtermanReingoldLayoutTests/dr183()",
+      "FruchtermanReingoldLayoutTests/dr186()",
+      "FruchtermanReingoldLayoutTests/dr187()",
+      "FruchtermanReingoldLayoutTests/dr188()",
+      "GraphDrawingCheckedTests/systemGeneratorLayout()",
+      "GraphDrawingConformanceTests/relabeledVertices()",
+      "GraphDrawingConformanceTests/undirectedRepresentations(seed:)",
+      "GraphDrawingPlantedBugTests/barnesHutThetaZero()",
+      "GraphDrawingPlantedBugTests/selfLoopsIgnored()",
+      "GraphDrawingPropertyTests/stepByStep()",
+      "GraphDrawingReviewTests/coincidentStart(theta:)",
+      "GraphDrawingReviewTests/weights(seed:)"
+    ]
+  },
+  "femoved": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr174()",
+      "FruchtermanReingoldLayoutTests/dr177()",
+      "FruchtermanReingoldLayoutTests/dr178()",
+      "FruchtermanReingoldLayoutTests/dr179()",
+      "FruchtermanReingoldLayoutTests/dr180()",
+      "FruchtermanReingoldLayoutTests/dr181()",
+      "FruchtermanReingoldLayoutTests/dr182()",
+      "FruchtermanReingoldLayoutTests/dr183()",
+      "FruchtermanReingoldLayoutTests/dr184()",
+      "FruchtermanReingoldLayoutTests/dr185()",
+      "FruchtermanReingoldLayoutTests/dr186()",
+      "FruchtermanReingoldLayoutTests/dr187()"
+    ]
+  },
+  "fereturn": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr177()"
+    ]
+  },
+  "qtpad": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHutOwnCell()",
+      "GraphDrawingPlantedBugTests/barnesHutOpenedCells()"
+    ]
+  },
+  "qtquadrant": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHut()",
+      "ForceAtlas2StepTests/barnesHutMasses()",
+      "FruchtermanReingoldLayoutTests/dr186()"
+    ]
+  },
+  "qtchildcorner": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHut()",
+      "ForceAtlas2StepTests/barnesHutMasses()",
+      "FruchtermanReingoldLayoutTests/dr186()"
+    ]
+  },
+  "qtmass": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr186()",
+      "FruchtermanReingoldLayoutTests/dr187()",
+      "GraphDrawingPlantedBugTests/barnesHutFarCell()",
+      "GraphDrawingPlantedBugTests/barnesHutFarCellScaled()"
+    ]
+  },
+  "qtcentre": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHutMasses()",
+      "GraphDrawingPlantedBugTests/barnesHutFarCell()",
+      "GraphDrawingPlantedBugTests/barnesHutFarCellScaled()"
+    ]
+  },
+  "qtinside": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/barnesHutOpenedCells()"
+    ]
+  },
+  "qttheta": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/barnesHutFarCellScaled()"
+    ]
+  },
+  "qtcoincident": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/twoCoincidentVertices(theta:)",
+      "GraphDrawingReviewTests/coincidentStart(theta:)"
+    ]
+  },
+  "qtchildren": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr186()",
+      "FruchtermanReingoldLayoutTests/dr187()",
+      "GraphDrawingPlantedBugTests/barnesHutFarCell()",
+      "GraphDrawingPlantedBugTests/barnesHutFarCellScaled()",
+      "GraphDrawingPlantedBugTests/barnesHutOpenedCells()",
+      "GraphDrawingPlantedBugTests/twoCoincidentVertices(theta:)",
+      "GraphDrawingReviewTests/coincidentStart(theta:)"
+    ]
+  },
+  "qtsplitcount": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/barnesHutFarCell()",
+      "GraphDrawingPlantedBugTests/barnesHutFarCellScaled()"
+    ]
+  },
+  "qtoffsetsign": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/twoCoincidentVertices(theta:)"
+    ]
+  },
+  "frstartx": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "FruchtermanReingoldLayoutTests/dr166()",
+      "FruchtermanReingoldLayoutTests/dr168()",
+      "FruchtermanReingoldLayoutTests/dr171()",
+      "FruchtermanReingoldLayoutTests/dr179()",
+      "FruchtermanReingoldLayoutTests/dr186()"
+    ]
+  },
+  "frk": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/startTemperature()"
+    ]
+  },
+  "frtheta": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/barnesHutThetaZero()"
+    ]
+  },
+  "frsingle": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/singleVertex()"
+    ]
+  },
+  "frfinished": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/frThreshold()",
+      "GraphDrawingPlantedBugTests/singleVertex()"
+    ]
+  },
+  "frthreshold": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/frThreshold()"
+    ]
+  },
+  "frweight": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/frParameterTraps()"
+    ]
+  },
+  "friterations": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/dr176()",
+      "GraphDrawingPreconditionTests/fruchtermanReingoldStepper()"
+    ]
+  },
+  "froptimal": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/frParameterTraps()"
+    ]
+  },
+  "frthresholdcheck": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/frParameterTraps()"
+    ]
+  },
+  "frthetacheck": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/dr189()",
+      "GraphDrawingPreconditionTests/fruchtermanReingoldStepper()"
+    ]
+  },
+  "smtolerance": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/dr206()",
+      "GraphDrawingPreconditionTests/stressPreconditions()"
+    ]
+  },
+  "smmaxiterations": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/iterationTraps()"
+    ]
+  },
+  "smstart": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "StressMajorizationLayoutTests/dr204()"
+    ]
+  },
+  "smsingle": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/singleVertex()"
+    ]
+  },
+  "smstop": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/stressStopsAtZeroDecrease()"
+    ]
+  },
+  "smprevious": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/stressStopsAtZeroDecrease()",
+      "StressMajorizationLayoutTests/dr200()"
+    ]
+  },
+  "smlengthcheck": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/dr205()",
+      "GraphDrawingPreconditionTests/stressPreconditions()"
+    ]
+  },
+  "smmean": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/weightedTargets()",
+      "GraphDrawingPreconditionTests/stressPreconditions()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr201()",
+      "StressMajorizationLayoutTests/dr203()",
+      "StressMajorizationLayoutTests/dr204()"
+    ]
+  },
+  "smapart": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/weightedTargets()",
+      "StressMajorizationLayoutTests/dr201()"
+    ]
+  },
+  "smuniform": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "GraphDrawingPlantedBugTests/weightedTargets()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralLayoutTests/dr234()"
+    ]
+  },
+  "smbfs": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "GraphDrawingPlantedBugTests/stressStopsAtZeroDecrease()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralLayoutTests/dr235()",
+      "StressMajorizationLayoutTests/dr191()",
+      "StressMajorizationLayoutTests/dr192()",
+      "StressMajorizationLayoutTests/dr193()",
+      "StressMajorizationLayoutTests/dr194()",
+      "StressMajorizationLayoutTests/dr195()",
+      "StressMajorizationLayoutTests/dr196()",
+      "StressMajorizationLayoutTests/dr197()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr201()"
+    ]
+  },
+  "smunit": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "StressMajorizationLayoutTests/dr204()"
+    ]
+  },
+  "smrelax": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "GraphDrawingPlantedBugTests/weightedTargets()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralLayoutTests/dr234()"
+    ]
+  },
+  "smpush": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/weightedTargets()",
+      "SpectralAndScalingLayoutTests/scalingComponents()"
+    ]
+  },
+  "smpopleft": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/weightedTargets()"
+    ]
+  },
+  "smpopright": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/weightedTargets()"
+    ]
+  },
+  "smadjreverse": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "GraphDrawingPlantedBugTests/weightedTargets()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()",
+      "StressMajorizationLayoutTests/dr193()",
+      "StressMajorizationLayoutTests/dr195()",
+      "StressMajorizationLayoutTests/dr196()",
+      "StressMajorizationLayoutTests/dr197()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr201()"
+    ]
+  },
+  "smweightsum": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingConformanceTests/relabeledVertices()",
+      "GraphDrawingConformanceTests/undirectedRepresentations(seed:)",
+      "GraphDrawingPlantedBugTests/selfLoopsIgnored()",
+      "GraphDrawingPlantedBugTests/stressStopsAtZeroDecrease()",
+      "GraphDrawingPropertyTests/stepByStep()",
+      "StressMajorizationLayoutTests/dr191()",
+      "StressMajorizationLayoutTests/dr192()",
+      "StressMajorizationLayoutTests/dr193()",
+      "StressMajorizationLayoutTests/dr194()",
+      "StressMajorizationLayoutTests/dr195()",
+      "StressMajorizationLayoutTests/dr196()",
+      "StressMajorizationLayoutTests/dr197()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr201()",
+      "StressMajorizationLayoutTests/dr202()",
+      "StressMajorizationLayoutTests/dr203()",
+      "StressMajorizationLayoutTests/dr204()"
+    ]
+  },
+  "smnx": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/stressStopsAtZeroDecrease()",
+      "StressMajorizationLayoutTests/dr191()",
+      "StressMajorizationLayoutTests/dr193()",
+      "StressMajorizationLayoutTests/dr194()",
+      "StressMajorizationLayoutTests/dr195()",
+      "StressMajorizationLayoutTests/dr196()",
+      "StressMajorizationLayoutTests/dr197()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr201()",
+      "StressMajorizationLayoutTests/dr202()"
+    ]
+  },
+  "smny": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "StressMajorizationLayoutTests/dr193()",
+      "StressMajorizationLayoutTests/dr195()",
+      "StressMajorizationLayoutTests/dr196()",
+      "StressMajorizationLayoutTests/dr197()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr202()"
+    ]
+  },
+  "smtail": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/stressStopsAtZeroDecrease()",
+      "StressMajorizationLayoutTests/dr191()",
+      "StressMajorizationLayoutTests/dr193()",
+      "StressMajorizationLayoutTests/dr194()",
+      "StressMajorizationLayoutTests/dr195()",
+      "StressMajorizationLayoutTests/dr197()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr201()"
+    ]
+  },
+  "smtailsimd": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "StressMajorizationLayoutTests/dr193()",
+      "StressMajorizationLayoutTests/dr195()",
+      "StressMajorizationLayoutTests/dr196()",
+      "StressMajorizationLayoutTests/dr197()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr201()",
+      "StressMajorizationLayoutTests/dr202()"
+    ]
+  },
+  "smsimdq": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "StressMajorizationLayoutTests/dr193()",
+      "StressMajorizationLayoutTests/dr195()",
+      "StressMajorizationLayoutTests/dr196()",
+      "StressMajorizationLayoutTests/dr197()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr201()",
+      "StressMajorizationLayoutTests/dr202()"
+    ]
+  },
+  "smrestq": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/stressStopsAtZeroDecrease()",
+      "StressMajorizationLayoutTests/dr191()",
+      "StressMajorizationLayoutTests/dr192()",
+      "StressMajorizationLayoutTests/dr193()",
+      "StressMajorizationLayoutTests/dr194()",
+      "StressMajorizationLayoutTests/dr195()",
+      "StressMajorizationLayoutTests/dr196()",
+      "StressMajorizationLayoutTests/dr197()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr201()",
+      "StressMajorizationLayoutTests/dr202()"
+    ]
+  },
+  "smbefore": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "StressMajorizationLayoutTests/dr192()",
+      "StressMajorizationLayoutTests/dr194()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()"
+    ]
+  },
+  "smstress": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/stressStopsAtZeroDecrease()",
+      "GraphDrawingPlantedBugTests/weightedTargets()",
+      "StressMajorizationLayoutTests/dr191()",
+      "StressMajorizationLayoutTests/dr192()",
+      "StressMajorizationLayoutTests/dr193()",
+      "StressMajorizationLayoutTests/dr194()",
+      "StressMajorizationLayoutTests/dr195()",
+      "StressMajorizationLayoutTests/dr196()",
+      "StressMajorizationLayoutTests/dr197()",
+      "StressMajorizationLayoutTests/dr198()",
+      "StressMajorizationLayoutTests/dr199()",
+      "StressMajorizationLayoutTests/dr200()",
+      "StressMajorizationLayoutTests/dr201()",
+      "StressMajorizationLayoutTests/dr202()"
+    ]
+  },
+  "smwriteback": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "StressMajorizationLayoutTests/dr191()"
+    ]
+  },
+  "rtleaf": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr036()",
+      "ReingoldTilfordLayoutTests/dr037()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr041()",
+      "ReingoldTilfordLayoutTests/dr042()",
+      "ReingoldTilfordLayoutTests/dr043()",
+      "ReingoldTilfordLayoutTests/dr044()",
+      "ReingoldTilfordLayoutTests/dr045()",
+      "ReingoldTilfordLayoutTests/dr046()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr048()",
+      "ReingoldTilfordLayoutTests/dr049()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr054()",
+      "ReingoldTilfordLayoutTests/dr055()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr062()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtinternal": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr042()",
+      "ReingoldTilfordLayoutTests/dr044()",
+      "ReingoldTilfordLayoutTests/dr045()",
+      "ReingoldTilfordLayoutTests/dr046()",
+      "ReingoldTilfordLayoutTests/dr050()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr054()",
+      "ReingoldTilfordLayoutTests/dr055()",
+      "ReingoldTilfordLayoutTests/dr062()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtmid": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr036()",
+      "ReingoldTilfordLayoutTests/dr037()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr041()",
+      "ReingoldTilfordLayoutTests/dr042()",
+      "ReingoldTilfordLayoutTests/dr043()",
+      "ReingoldTilfordLayoutTests/dr044()",
+      "ReingoldTilfordLayoutTests/dr045()",
+      "ReingoldTilfordLayoutTests/dr046()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr048()",
+      "ReingoldTilfordLayoutTests/dr049()",
+      "ReingoldTilfordLayoutTests/dr050()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr054()",
+      "ReingoldTilfordLayoutTests/dr055()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr060()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtmod": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "BinaryTreeDrawingTests/tidyDrawing()",
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr042()",
+      "ReingoldTilfordLayoutTests/dr044()",
+      "ReingoldTilfordLayoutTests/dr045()",
+      "ReingoldTilfordLayoutTests/dr046()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr050()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr054()",
+      "ReingoldTilfordLayoutTests/dr055()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr057()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr062()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtexecshift": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr057()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtexecchange": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr057()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtexecmod": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()"
+    ]
+  },
+  "rtgap": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr057()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtancestor": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr056()"
+    ]
+  },
+  "rtspread": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr057()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtchangev": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr057()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtchangea": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr056()"
+    ]
+  },
+  "rtshiftv": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtsip": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr061()"
+    ]
+  },
+  "rtsim": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr057()",
+      "ReingoldTilfordLayoutTests/dr061()"
+    ]
+  },
+  "rtsom": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingReviewTests/leftContourThreadedTwice()"
+    ]
+  },
+  "rtancestorset": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr056()"
+    ]
+  },
+  "rtthreadright": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr056()"
+    ]
+  },
+  "rtthreadleft": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()"
+    ]
+  },
+  "rtdefault": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()"
+    ]
+  },
+  "rtdefaultstore": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()"
+    ]
+  },
+  "rtnextleft": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr057()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtleftsibling": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr036()",
+      "ReingoldTilfordLayoutTests/dr037()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr043()",
+      "ReingoldTilfordLayoutTests/dr044()",
+      "ReingoldTilfordLayoutTests/dr045()",
+      "ReingoldTilfordLayoutTests/dr046()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr049()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr054()",
+      "ReingoldTilfordLayoutTests/dr055()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr059()",
+      "ReingoldTilfordLayoutTests/dr060()",
+      "ReingoldTilfordLayoutTests/dr062()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtnumber": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "BinaryTreeDrawingTests/tidyDrawing()",
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr036()",
+      "ReingoldTilfordLayoutTests/dr037()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr041()",
+      "ReingoldTilfordLayoutTests/dr042()",
+      "ReingoldTilfordLayoutTests/dr043()",
+      "ReingoldTilfordLayoutTests/dr044()",
+      "ReingoldTilfordLayoutTests/dr045()",
+      "ReingoldTilfordLayoutTests/dr046()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr048()",
+      "ReingoldTilfordLayoutTests/dr049()",
+      "ReingoldTilfordLayoutTests/dr050()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr054()",
+      "ReingoldTilfordLayoutTests/dr055()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr057()",
+      "ReingoldTilfordLayoutTests/dr059()",
+      "ReingoldTilfordLayoutTests/dr060()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr062()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtsecondwalk": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "BinaryTreeDrawingTests/tidyDrawing()",
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr042()",
+      "ReingoldTilfordLayoutTests/dr044()",
+      "ReingoldTilfordLayoutTests/dr045()",
+      "ReingoldTilfordLayoutTests/dr046()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr050()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr054()",
+      "ReingoldTilfordLayoutTests/dr055()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr057()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr062()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtroot": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "BinaryTreeDrawingTests/tidyDrawing()",
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr036()",
+      "ReingoldTilfordLayoutTests/dr037()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr041()",
+      "ReingoldTilfordLayoutTests/dr042()",
+      "ReingoldTilfordLayoutTests/dr043()",
+      "ReingoldTilfordLayoutTests/dr044()",
+      "ReingoldTilfordLayoutTests/dr045()",
+      "ReingoldTilfordLayoutTests/dr046()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr048()",
+      "ReingoldTilfordLayoutTests/dr049()",
+      "ReingoldTilfordLayoutTests/dr050()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr054()",
+      "ReingoldTilfordLayoutTests/dr055()",
+      "ReingoldTilfordLayoutTests/dr056()"
+    ]
+  },
+  "rtdepth": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "BinaryTreeDrawingTests/tidyDrawing()",
+      "GraphDrawingPropertyTests/treeLayoutInvariants()",
+      "GraphDrawingReviewTests/leftContourThreadedTwice()",
+      "GraphDrawingReviewTests/walkerSpacingByThirds()",
+      "ReingoldTilfordLayoutTests/dr033()",
+      "ReingoldTilfordLayoutTests/dr034()",
+      "ReingoldTilfordLayoutTests/dr035()",
+      "ReingoldTilfordLayoutTests/dr036()",
+      "ReingoldTilfordLayoutTests/dr037()",
+      "ReingoldTilfordLayoutTests/dr038()",
+      "ReingoldTilfordLayoutTests/dr039()",
+      "ReingoldTilfordLayoutTests/dr040()",
+      "ReingoldTilfordLayoutTests/dr041()",
+      "ReingoldTilfordLayoutTests/dr042()",
+      "ReingoldTilfordLayoutTests/dr043()",
+      "ReingoldTilfordLayoutTests/dr044()",
+      "ReingoldTilfordLayoutTests/dr045()",
+      "ReingoldTilfordLayoutTests/dr046()",
+      "ReingoldTilfordLayoutTests/dr047()",
+      "ReingoldTilfordLayoutTests/dr048()",
+      "ReingoldTilfordLayoutTests/dr049()",
+      "ReingoldTilfordLayoutTests/dr050()",
+      "ReingoldTilfordLayoutTests/dr051()",
+      "ReingoldTilfordLayoutTests/dr052()",
+      "ReingoldTilfordLayoutTests/dr053()",
+      "ReingoldTilfordLayoutTests/dr054()",
+      "ReingoldTilfordLayoutTests/dr055()",
+      "ReingoldTilfordLayoutTests/dr056()",
+      "ReingoldTilfordLayoutTests/dr058()",
+      "ReingoldTilfordLayoutTests/dr059()",
+      "ReingoldTilfordLayoutTests/dr060()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr062()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtpolarspan": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ReingoldTilfordLayoutTests/dr059()",
+      "ReingoldTilfordLayoutTests/dr060()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr062()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtpolardivide": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ReingoldTilfordLayoutTests/dr059()",
+      "ReingoldTilfordLayoutTests/dr060()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr062()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtpolarlow": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ReingoldTilfordLayoutTests/dr059()",
+      "ReingoldTilfordLayoutTests/dr060()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr062()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "rtpolarswap": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ReingoldTilfordLayoutTests/dr059()",
+      "ReingoldTilfordLayoutTests/dr060()",
+      "ReingoldTilfordLayoutTests/dr061()",
+      "ReingoldTilfordLayoutTests/dr062()",
+      "ReingoldTilfordLayoutTests/dr063()"
+    ]
+  },
+  "sglayercheck": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/dr161()",
+      "GraphDrawingPreconditionTests/layeredLookups()"
+    ]
+  },
+  "sgiterations": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/iterationTraps()"
+    ]
+  },
+  "egivenrank": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/callerLayersReversedBends()",
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPreconditionTests/dr161()",
+      "GraphDrawingPreconditionTests/dr164()",
+      "GraphDrawingPreconditionTests/dr165()",
+      "GraphDrawingPreconditionTests/layeredLookups()",
+      "GraphDrawingPropertyTests/callerLayers()",
+      "GraphDrawingReviewTests/hugeCallerLayers()",
+      "SugiyamaLayoutTests/dr158()",
+      "SugiyamaLayoutTests/dr159()",
+      "SugiyamaLayoutTests/dr160()"
+    ]
+  },
+  "egivendistinct": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/callerLayers()"
+    ]
+  },
+  "egivenreversed": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/callerLayersReversedBends()",
+      "GraphDrawingPropertyTests/callerLayers()",
+      "SugiyamaLayoutTests/dr160()"
+    ]
+  },
+  "egivenflag": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/callerLayersReversedBends()"
+    ]
+  },
+  "egivencount": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/callerLayers()",
+      "GraphDrawingReviewTests/hugeCallerLayers()"
+    ]
+  },
+  "egiveny": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/callerLayers()",
+      "GraphDrawingReviewTests/hugeCallerLayers()"
+    ]
+  },
+  "echainlast": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "GraphDrawingReviewTests/hugeCallerLayers()",
+      "SugiyamaLayoutTests/dr082()",
+      "SugiyamaLayoutTests/dr083()",
+      "SugiyamaLayoutTests/dr084()",
+      "SugiyamaLayoutTests/dr085()",
+      "SugiyamaLayoutTests/dr086()",
+      "SugiyamaLayoutTests/dr087()",
+      "SugiyamaLayoutTests/dr088()",
+      "SugiyamaLayoutTests/dr089()",
+      "SugiyamaLayoutTests/dr093()",
+      "SugiyamaLayoutTests/dr094()",
+      "SugiyamaLayoutTests/dr095()",
+      "SugiyamaLayoutTests/dr096()",
+      "SugiyamaLayoutTests/dr097()",
+      "SugiyamaLayoutTests/dr098()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()",
+      "SugiyamaLayoutTests/dr102()",
+      "SugiyamaLayoutTests/dr103()",
+      "SugiyamaLayoutTests/dr104()",
+      "SugiyamaLayoutTests/dr105()",
+      "SugiyamaLayoutTests/dr106()",
+      "SugiyamaLayoutTests/dr107()",
+      "SugiyamaLayoutTests/dr118()",
+      "SugiyamaLayoutTests/dr119()",
+      "SugiyamaLayoutTests/dr120()",
+      "SugiyamaLayoutTests/dr121()",
+      "SugiyamaLayoutTests/dr122()",
+      "SugiyamaLayoutTests/dr123()",
+      "SugiyamaLayoutTests/dr124()",
+      "SugiyamaLayoutTests/dr125()",
+      "SugiyamaLayoutTests/dr126()",
+      "SugiyamaLayoutTests/dr127()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr145()",
+      "SugiyamaLayoutTests/dr146()",
+      "SugiyamaLayoutTests/dr147()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr158()",
+      "SugiyamaLayoutTests/dr159()",
+      "SugiyamaLayoutTests/dr162()"
+    ]
+  },
+  "einitposition": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "SugiyamaLayoutTests/dr093()",
+      "SugiyamaLayoutTests/dr094()",
+      "SugiyamaLayoutTests/dr095()",
+      "SugiyamaLayoutTests/dr096()",
+      "SugiyamaLayoutTests/dr097()",
+      "SugiyamaLayoutTests/dr098()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()",
+      "SugiyamaLayoutTests/dr105()",
+      "SugiyamaLayoutTests/dr106()",
+      "SugiyamaLayoutTests/dr107()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr162()"
+    ]
+  },
+  "ebendreversed": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/callerLayersReversedBends()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "SugiyamaLayoutTests/dr123()",
+      "SugiyamaLayoutTests/dr124()",
+      "SugiyamaLayoutTests/dr125()",
+      "SugiyamaLayoutTests/dr126()",
+      "SugiyamaLayoutTests/dr127()"
+    ]
+  },
+  "edownsweep": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "SugiyamaLayoutTests/dr093()",
+      "SugiyamaLayoutTests/dr094()",
+      "SugiyamaLayoutTests/dr095()",
+      "SugiyamaLayoutTests/dr105()",
+      "SugiyamaLayoutTests/dr106()",
+      "SugiyamaLayoutTests/dr107()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "eupsweep": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "ebest": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()"
+    ]
+  },
+  "ebestorder": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "SugiyamaLayoutTests/dr093()",
+      "SugiyamaLayoutTests/dr094()",
+      "SugiyamaLayoutTests/dr095()",
+      "SugiyamaLayoutTests/dr105()",
+      "SugiyamaLayoutTests/dr106()",
+      "SugiyamaLayoutTests/dr107()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "ekeyown": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()"
+    ]
+  },
+  "ekeymean": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "echangedflag": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()"
+    ]
+  },
+  "ecrossend": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "SugiyamaLayoutTests/dr079()",
+      "SugiyamaLayoutTests/dr080()",
+      "SugiyamaLayoutTests/dr081()",
+      "SugiyamaLayoutTests/dr082()",
+      "SugiyamaLayoutTests/dr083()",
+      "SugiyamaLayoutTests/dr084()",
+      "SugiyamaLayoutTests/dr085()",
+      "SugiyamaLayoutTests/dr086()",
+      "SugiyamaLayoutTests/dr087()",
+      "SugiyamaLayoutTests/dr088()",
+      "SugiyamaLayoutTests/dr089()",
+      "SugiyamaLayoutTests/dr090()",
+      "SugiyamaLayoutTests/dr091()",
+      "SugiyamaLayoutTests/dr092()",
+      "SugiyamaLayoutTests/dr096()",
+      "SugiyamaLayoutTests/dr097()",
+      "SugiyamaLayoutTests/dr098()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()",
+      "SugiyamaLayoutTests/dr118()",
+      "SugiyamaLayoutTests/dr119()",
+      "SugiyamaLayoutTests/dr120()",
+      "SugiyamaLayoutTests/dr121()",
+      "SugiyamaLayoutTests/dr122()",
+      "SugiyamaLayoutTests/dr123()",
+      "SugiyamaLayoutTests/dr124()",
+      "SugiyamaLayoutTests/dr125()",
+      "SugiyamaLayoutTests/dr126()",
+      "SugiyamaLayoutTests/dr127()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "ecrossseen": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "SugiyamaLayoutTests/dr079()",
+      "SugiyamaLayoutTests/dr080()",
+      "SugiyamaLayoutTests/dr081()",
+      "SugiyamaLayoutTests/dr082()",
+      "SugiyamaLayoutTests/dr083()",
+      "SugiyamaLayoutTests/dr084()",
+      "SugiyamaLayoutTests/dr085()",
+      "SugiyamaLayoutTests/dr086()",
+      "SugiyamaLayoutTests/dr087()",
+      "SugiyamaLayoutTests/dr088()",
+      "SugiyamaLayoutTests/dr089()",
+      "SugiyamaLayoutTests/dr090()",
+      "SugiyamaLayoutTests/dr091()",
+      "SugiyamaLayoutTests/dr092()",
+      "SugiyamaLayoutTests/dr093()",
+      "SugiyamaLayoutTests/dr094()",
+      "SugiyamaLayoutTests/dr095()",
+      "SugiyamaLayoutTests/dr096()",
+      "SugiyamaLayoutTests/dr097()",
+      "SugiyamaLayoutTests/dr098()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()",
+      "SugiyamaLayoutTests/dr102()",
+      "SugiyamaLayoutTests/dr103()",
+      "SugiyamaLayoutTests/dr104()",
+      "SugiyamaLayoutTests/dr105()",
+      "SugiyamaLayoutTests/dr106()",
+      "SugiyamaLayoutTests/dr107()",
+      "SugiyamaLayoutTests/dr118()",
+      "SugiyamaLayoutTests/dr119()",
+      "SugiyamaLayoutTests/dr120()",
+      "SugiyamaLayoutTests/dr121()",
+      "SugiyamaLayoutTests/dr122()",
+      "SugiyamaLayoutTests/dr123()",
+      "SugiyamaLayoutTests/dr124()",
+      "SugiyamaLayoutTests/dr125()",
+      "SugiyamaLayoutTests/dr126()",
+      "SugiyamaLayoutTests/dr127()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr145()",
+      "SugiyamaLayoutTests/dr146()",
+      "SugiyamaLayoutTests/dr147()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr162()"
+    ]
+  },
+  "ecrosslayers": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "SugiyamaLayoutTests/dr093()",
+      "SugiyamaLayoutTests/dr094()",
+      "SugiyamaLayoutTests/dr095()",
+      "SugiyamaLayoutTests/dr096()",
+      "SugiyamaLayoutTests/dr097()",
+      "SugiyamaLayoutTests/dr098()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr162()"
+    ]
+  },
+  "ecrossclear": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "SugiyamaLayoutTests/dr076()",
+      "SugiyamaLayoutTests/dr077()",
+      "SugiyamaLayoutTests/dr078()",
+      "SugiyamaLayoutTests/dr079()",
+      "SugiyamaLayoutTests/dr080()",
+      "SugiyamaLayoutTests/dr081()",
+      "SugiyamaLayoutTests/dr082()",
+      "SugiyamaLayoutTests/dr083()",
+      "SugiyamaLayoutTests/dr084()",
+      "SugiyamaLayoutTests/dr085()",
+      "SugiyamaLayoutTests/dr086()",
+      "SugiyamaLayoutTests/dr087()",
+      "SugiyamaLayoutTests/dr088()",
+      "SugiyamaLayoutTests/dr089()",
+      "SugiyamaLayoutTests/dr093()",
+      "SugiyamaLayoutTests/dr094()",
+      "SugiyamaLayoutTests/dr095()",
+      "SugiyamaLayoutTests/dr096()",
+      "SugiyamaLayoutTests/dr097()",
+      "SugiyamaLayoutTests/dr098()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()",
+      "SugiyamaLayoutTests/dr105()",
+      "SugiyamaLayoutTests/dr106()",
+      "SugiyamaLayoutTests/dr107()",
+      "SugiyamaLayoutTests/dr118()",
+      "SugiyamaLayoutTests/dr119()",
+      "SugiyamaLayoutTests/dr120()",
+      "SugiyamaLayoutTests/dr121()",
+      "SugiyamaLayoutTests/dr122()",
+      "SugiyamaLayoutTests/dr123()",
+      "SugiyamaLayoutTests/dr124()",
+      "SugiyamaLayoutTests/dr125()",
+      "SugiyamaLayoutTests/dr126()",
+      "SugiyamaLayoutTests/dr127()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr142()",
+      "SugiyamaLayoutTests/dr143()",
+      "SugiyamaLayoutTests/dr144()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr158()",
+      "SugiyamaLayoutTests/dr159()"
+    ]
+  },
+  "bkmiddleab": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "bkmiddlecd": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()"
+    ]
+  },
+  "bkaverage": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "bkshift": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()"
+    ]
+  },
+  "bkleast": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr162()"
+    ]
+  },
+  "bkconflictright": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()"
+    ]
+  },
+  "bkconflictleft": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()"
+    ]
+  },
+  "bkk0": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()"
+    ]
+  },
+  "bkinnerupper": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()"
+    ]
+  },
+  "bkinnerlower": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "bklastnode": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()"
+    ]
+  },
+  "bkalignguard": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "bkmedians": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "bkmarked": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()"
+    ]
+  },
+  "bkr": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "GraphDrawingReviewTests/hugeCallerLayers()",
+      "SugiyamaLayoutTests/dr079()",
+      "SugiyamaLayoutTests/dr080()",
+      "SugiyamaLayoutTests/dr081()",
+      "SugiyamaLayoutTests/dr082()",
+      "SugiyamaLayoutTests/dr083()",
+      "SugiyamaLayoutTests/dr084()",
+      "SugiyamaLayoutTests/dr085()",
+      "SugiyamaLayoutTests/dr086()",
+      "SugiyamaLayoutTests/dr087()",
+      "SugiyamaLayoutTests/dr088()",
+      "SugiyamaLayoutTests/dr089()",
+      "SugiyamaLayoutTests/dr090()",
+      "SugiyamaLayoutTests/dr091()",
+      "SugiyamaLayoutTests/dr092()",
+      "SugiyamaLayoutTests/dr096()",
+      "SugiyamaLayoutTests/dr097()",
+      "SugiyamaLayoutTests/dr098()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()",
+      "SugiyamaLayoutTests/dr102()",
+      "SugiyamaLayoutTests/dr103()",
+      "SugiyamaLayoutTests/dr104()",
+      "SugiyamaLayoutTests/dr118()",
+      "SugiyamaLayoutTests/dr119()",
+      "SugiyamaLayoutTests/dr120()",
+      "SugiyamaLayoutTests/dr121()",
+      "SugiyamaLayoutTests/dr122()",
+      "SugiyamaLayoutTests/dr123()",
+      "SugiyamaLayoutTests/dr124()",
+      "SugiyamaLayoutTests/dr125()",
+      "SugiyamaLayoutTests/dr126()",
+      "SugiyamaLayoutTests/dr127()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr145()",
+      "SugiyamaLayoutTests/dr146()",
+      "SugiyamaLayoutTests/dr147()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr158()",
+      "SugiyamaLayoutTests/dr159()",
+      "SugiyamaLayoutTests/dr160()"
+    ]
+  },
+  "bkkey": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()"
+    ]
+  },
+  "bkroot": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "GraphDrawingReviewTests/hugeCallerLayers()",
+      "SugiyamaLayoutTests/dr102()",
+      "SugiyamaLayoutTests/dr103()",
+      "SugiyamaLayoutTests/dr104()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr145()",
+      "SugiyamaLayoutTests/dr146()",
+      "SugiyamaLayoutTests/dr147()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr158()",
+      "SugiyamaLayoutTests/dr159()"
+    ]
+  },
+  "bkalign": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "bkrupdate": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "GraphDrawingReviewTests/hugeCallerLayers()",
+      "SugiyamaLayoutTests/dr079()",
+      "SugiyamaLayoutTests/dr080()",
+      "SugiyamaLayoutTests/dr081()",
+      "SugiyamaLayoutTests/dr082()",
+      "SugiyamaLayoutTests/dr083()",
+      "SugiyamaLayoutTests/dr084()",
+      "SugiyamaLayoutTests/dr085()",
+      "SugiyamaLayoutTests/dr086()",
+      "SugiyamaLayoutTests/dr087()",
+      "SugiyamaLayoutTests/dr088()",
+      "SugiyamaLayoutTests/dr089()",
+      "SugiyamaLayoutTests/dr090()",
+      "SugiyamaLayoutTests/dr091()",
+      "SugiyamaLayoutTests/dr092()",
+      "SugiyamaLayoutTests/dr096()",
+      "SugiyamaLayoutTests/dr097()",
+      "SugiyamaLayoutTests/dr098()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()",
+      "SugiyamaLayoutTests/dr102()",
+      "SugiyamaLayoutTests/dr103()",
+      "SugiyamaLayoutTests/dr104()",
+      "SugiyamaLayoutTests/dr118()",
+      "SugiyamaLayoutTests/dr119()",
+      "SugiyamaLayoutTests/dr120()",
+      "SugiyamaLayoutTests/dr121()",
+      "SugiyamaLayoutTests/dr122()",
+      "SugiyamaLayoutTests/dr123()",
+      "SugiyamaLayoutTests/dr124()",
+      "SugiyamaLayoutTests/dr125()",
+      "SugiyamaLayoutTests/dr126()",
+      "SugiyamaLayoutTests/dr127()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr145()",
+      "SugiyamaLayoutTests/dr146()",
+      "SugiyamaLayoutTests/dr147()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr158()",
+      "SugiyamaLayoutTests/dr159()",
+      "SugiyamaLayoutTests/dr160()",
+      "SugiyamaLayoutTests/dr162()"
+    ]
+  },
+  "bkcompact": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "GraphDrawingReviewTests/hugeCallerLayers()",
+      "SugiyamaLayoutTests/dr070()",
+      "SugiyamaLayoutTests/dr071()",
+      "SugiyamaLayoutTests/dr072()",
+      "SugiyamaLayoutTests/dr079()",
+      "SugiyamaLayoutTests/dr080()",
+      "SugiyamaLayoutTests/dr081()",
+      "SugiyamaLayoutTests/dr082()",
+      "SugiyamaLayoutTests/dr083()",
+      "SugiyamaLayoutTests/dr084()",
+      "SugiyamaLayoutTests/dr085()",
+      "SugiyamaLayoutTests/dr086()",
+      "SugiyamaLayoutTests/dr087()",
+      "SugiyamaLayoutTests/dr088()",
+      "SugiyamaLayoutTests/dr089()",
+      "SugiyamaLayoutTests/dr090()",
+      "SugiyamaLayoutTests/dr091()",
+      "SugiyamaLayoutTests/dr092()",
+      "SugiyamaLayoutTests/dr093()",
+      "SugiyamaLayoutTests/dr094()",
+      "SugiyamaLayoutTests/dr095()",
+      "SugiyamaLayoutTests/dr096()",
+      "SugiyamaLayoutTests/dr097()",
+      "SugiyamaLayoutTests/dr098()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()",
+      "SugiyamaLayoutTests/dr102()",
+      "SugiyamaLayoutTests/dr103()",
+      "SugiyamaLayoutTests/dr104()",
+      "SugiyamaLayoutTests/dr105()",
+      "SugiyamaLayoutTests/dr106()",
+      "SugiyamaLayoutTests/dr107()",
+      "SugiyamaLayoutTests/dr118()",
+      "SugiyamaLayoutTests/dr119()",
+      "SugiyamaLayoutTests/dr120()",
+      "SugiyamaLayoutTests/dr121()",
+      "SugiyamaLayoutTests/dr122()",
+      "SugiyamaLayoutTests/dr123()",
+      "SugiyamaLayoutTests/dr124()",
+      "SugiyamaLayoutTests/dr125()",
+      "SugiyamaLayoutTests/dr126()",
+      "SugiyamaLayoutTests/dr127()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr145()",
+      "SugiyamaLayoutTests/dr146()",
+      "SugiyamaLayoutTests/dr147()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr158()",
+      "SugiyamaLayoutTests/dr159()",
+      "SugiyamaLayoutTests/dr160()",
+      "SugiyamaLayoutTests/dr162()"
+    ]
+  },
+  "bkright": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "GraphDrawingReviewTests/hugeCallerLayers()",
+      "SugiyamaLayoutTests/dr070()",
+      "SugiyamaLayoutTests/dr071()",
+      "SugiyamaLayoutTests/dr072()",
+      "SugiyamaLayoutTests/dr079()",
+      "SugiyamaLayoutTests/dr080()",
+      "SugiyamaLayoutTests/dr081()",
+      "SugiyamaLayoutTests/dr082()",
+      "SugiyamaLayoutTests/dr083()",
+      "SugiyamaLayoutTests/dr084()",
+      "SugiyamaLayoutTests/dr085()",
+      "SugiyamaLayoutTests/dr086()",
+      "SugiyamaLayoutTests/dr087()",
+      "SugiyamaLayoutTests/dr088()",
+      "SugiyamaLayoutTests/dr089()",
+      "SugiyamaLayoutTests/dr090()",
+      "SugiyamaLayoutTests/dr091()",
+      "SugiyamaLayoutTests/dr092()",
+      "SugiyamaLayoutTests/dr093()",
+      "SugiyamaLayoutTests/dr094()",
+      "SugiyamaLayoutTests/dr095()",
+      "SugiyamaLayoutTests/dr096()",
+      "SugiyamaLayoutTests/dr097()",
+      "SugiyamaLayoutTests/dr098()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()",
+      "SugiyamaLayoutTests/dr102()",
+      "SugiyamaLayoutTests/dr103()",
+      "SugiyamaLayoutTests/dr104()",
+      "SugiyamaLayoutTests/dr105()",
+      "SugiyamaLayoutTests/dr106()",
+      "SugiyamaLayoutTests/dr107()",
+      "SugiyamaLayoutTests/dr118()",
+      "SugiyamaLayoutTests/dr119()",
+      "SugiyamaLayoutTests/dr120()",
+      "SugiyamaLayoutTests/dr121()",
+      "SugiyamaLayoutTests/dr122()",
+      "SugiyamaLayoutTests/dr123()",
+      "SugiyamaLayoutTests/dr124()",
+      "SugiyamaLayoutTests/dr125()",
+      "SugiyamaLayoutTests/dr126()",
+      "SugiyamaLayoutTests/dr127()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr145()",
+      "SugiyamaLayoutTests/dr146()",
+      "SugiyamaLayoutTests/dr147()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr158()",
+      "SugiyamaLayoutTests/dr159()",
+      "SugiyamaLayoutTests/dr160()",
+      "SugiyamaLayoutTests/dr162()"
+    ]
+  },
+  "bkmirror": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingPropertyTests/sugiyamaInvariants()",
+      "SugiyamaLayoutTests/dr102()",
+      "SugiyamaLayoutTests/dr103()",
+      "SugiyamaLayoutTests/dr104()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr145()",
+      "SugiyamaLayoutTests/dr146()",
+      "SugiyamaLayoutTests/dr147()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr162()"
+    ]
+  },
+  "bkneighborend": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "GraphDrawingReviewTests/hugeCallerLayers()",
+      "SugiyamaLayoutTests/dr079()",
+      "SugiyamaLayoutTests/dr080()",
+      "SugiyamaLayoutTests/dr081()",
+      "SugiyamaLayoutTests/dr086()",
+      "SugiyamaLayoutTests/dr087()",
+      "SugiyamaLayoutTests/dr088()",
+      "SugiyamaLayoutTests/dr089()",
+      "SugiyamaLayoutTests/dr090()",
+      "SugiyamaLayoutTests/dr091()",
+      "SugiyamaLayoutTests/dr092()",
+      "SugiyamaLayoutTests/dr102()",
+      "SugiyamaLayoutTests/dr103()",
+      "SugiyamaLayoutTests/dr104()",
+      "SugiyamaLayoutTests/dr118()",
+      "SugiyamaLayoutTests/dr119()",
+      "SugiyamaLayoutTests/dr120()",
+      "SugiyamaLayoutTests/dr121()",
+      "SugiyamaLayoutTests/dr122()",
+      "SugiyamaLayoutTests/dr123()",
+      "SugiyamaLayoutTests/dr124()",
+      "SugiyamaLayoutTests/dr125()",
+      "SugiyamaLayoutTests/dr126()",
+      "SugiyamaLayoutTests/dr127()",
+      "SugiyamaLayoutTests/dr128()",
+      "SugiyamaLayoutTests/dr129()",
+      "SugiyamaLayoutTests/dr130()",
+      "SugiyamaLayoutTests/dr131()",
+      "SugiyamaLayoutTests/dr132()",
+      "SugiyamaLayoutTests/dr133()",
+      "SugiyamaLayoutTests/dr134()",
+      "SugiyamaLayoutTests/dr135()",
+      "SugiyamaLayoutTests/dr136()",
+      "SugiyamaLayoutTests/dr137()",
+      "SugiyamaLayoutTests/dr138()",
+      "SugiyamaLayoutTests/dr139()",
+      "SugiyamaLayoutTests/dr140()",
+      "SugiyamaLayoutTests/dr141()",
+      "SugiyamaLayoutTests/dr145()",
+      "SugiyamaLayoutTests/dr146()",
+      "SugiyamaLayoutTests/dr147()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()",
+      "SugiyamaLayoutTests/dr158()",
+      "SugiyamaLayoutTests/dr159()",
+      "SugiyamaLayoutTests/dr160()"
+    ]
+  },
+  "bksortedup": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPlantedBugTests/pinnedLayeredDrawing()",
+      "SugiyamaLayoutTests/dr148()",
+      "SugiyamaLayoutTests/dr149()",
+      "SugiyamaLayoutTests/dr150()",
+      "SugiyamaLayoutTests/dr151()",
+      "SugiyamaLayoutTests/dr153()",
+      "SugiyamaLayoutTests/dr154()",
+      "SugiyamaLayoutTests/dr155()",
+      "SugiyamaLayoutTests/dr156()",
+      "SugiyamaLayoutTests/dr157()"
+    ]
+  },
+  "nsflowfirst": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "SugiyamaLayeringLinearProgramTests/spansMatchTheLinearProgram()"
+    ]
+  },
+  "nsflowentering": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "SugiyamaLayeringLinearProgramTests/spansMatchTheLinearProgram()"
+    ]
+  },
+  "nstreeflowsign": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingReviewTests/networkSimplexPivots()",
+      "SugiyamaLayeringLinearProgramTests/spansMatchTheLinearProgram()"
+    ]
+  },
+  "nstreeflow": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingReviewTests/bestOrderRetained()",
+      "GraphDrawingReviewTests/networkSimplexPivots()",
+      "SugiyamaLayeringLinearProgramTests/spansMatchTheLinearProgram()",
+      "SugiyamaLayoutTests/dr099()",
+      "SugiyamaLayoutTests/dr100()",
+      "SugiyamaLayoutTests/dr101()"
+    ]
+  },
+  "nsnetup": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingReviewTests/networkSimplexPivots()",
+      "SugiyamaLayeringLinearProgramTests/spansMatchTheLinearProgram()"
+    ]
+  },
+  "layerchecked": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingCheckedTests/layer()"
+    ]
+  },
+  "layercheckedvalue": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingCheckedTests/layer()"
+    ]
+  },
+  "bendscheckedmatch": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingCheckedTests/bends()"
+    ]
+  },
+  "bendscheckedsearch": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingCheckedTests/bends()"
+    ]
+  },
+  "bendscheckedvalue": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingCheckedTests/bends()"
+    ]
+  },
+  "qtmasssum": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHutMasses()"
+    ]
+  },
+  "qtmasstotal": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHutMasses()"
+    ]
+  },
+  "qtmassleaf": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHut()",
+      "ForceAtlas2StepTests/barnesHutMasses()",
+      "ForceAtlas2StepTests/barnesHutOwnCell()"
+    ]
+  },
+  "qtmasscell": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHutMasses()"
+    ]
+  },
+  "qtmassinside": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHutOwnCell()"
+    ]
+  },
+  "qtmasscoincident": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHut()"
+    ]
+  },
+  "shcenter": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/shellParameters()"
+    ]
+  },
+  "shrotation": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/shellParameters()"
+    ]
+  },
+  "shdefaultfirst": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr215()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellDefault()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellOne()"
+    ]
+  },
+  "shdefaultstep": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr215()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellDefault()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellOne()"
+    ]
+  },
+  "shdefaultangle": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr215()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellDefault()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellOne()"
+    ]
+  },
+  "shdefaultone": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr218()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellSmall()"
+    ]
+  },
+  "shbump": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ShellSpiralBipartiteRandomLayoutTests/shellOne()"
+    ]
+  },
+  "shturn": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr216()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellCentre()"
+    ]
+  },
+  "shfirstsingle": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr216()",
+      "GraphDrawingLayoutPropertyTests/shells()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellCentre()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellRepresentations()"
+    ]
+  },
+  "shrepeat": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/shellPartition()"
+    ]
+  },
+  "shcount": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/dr220()",
+      "LayoutPreconditionTests/shellPartition()"
+    ]
+  },
+  "shbumpstep": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr216()",
+      "ColumnAndShellLayoutTests/dr217()",
+      "GraphDrawingLayoutPropertyTests/shells()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellCentre()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellParameters()"
+    ]
+  },
+  "shturnstep": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr216()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellCentre()"
+    ]
+  },
+  "shangle": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr216()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellCentre()",
+      "ShellSpiralBipartiteRandomLayoutTests/shellOne()"
+    ]
+  },
+  "shshellone": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ShellSpiralBipartiteRandomLayoutTests/shellSmall()"
+    ]
+  },
+  "spres": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/dr225()",
+      "LayoutPreconditionTests/spiral()"
+    ]
+  },
+  "spone": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ShellSpiralBipartiteRandomLayoutTests/spiralSmall()"
+    ]
+  },
+  "spstart": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr223()",
+      "ColumnAndShellLayoutTests/dr224()",
+      "ShellSpiralBipartiteRandomLayoutTests/spiralEquidistant()"
+    ]
+  },
+  "sprho": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr223()",
+      "ColumnAndShellLayoutTests/dr224()",
+      "ShellSpiralBipartiteRandomLayoutTests/spiralEquidistant()"
+    ]
+  },
+  "spstep": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr223()",
+      "ColumnAndShellLayoutTests/dr224()",
+      "ShellSpiralBipartiteRandomLayoutTests/spiralEquidistant()"
+    ]
+  },
+  "spangle": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr221()",
+      "ColumnAndShellLayoutTests/dr222()",
+      "ShellSpiralBipartiteRandomLayoutTests/spiral()"
+    ]
+  },
+  "spswap": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr221()",
+      "ColumnAndShellLayoutTests/dr222()",
+      "LayoutPreconditionTests/spiral()",
+      "ShellSpiralBipartiteRandomLayoutTests/spiral()"
+    ]
+  },
+  "bpaspect": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/bipartite()"
+    ]
+  },
+  "bprepeat": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/dr229()",
+      "LayoutPreconditionTests/bipartite()"
+    ]
+  },
+  "bpstep": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr226()",
+      "ColumnAndShellLayoutTests/dr227()",
+      "ShellSpiralBipartiteRandomLayoutTests/bipartite()",
+      "ShellSpiralBipartiteRandomLayoutTests/bipartiteEdges()"
+    ]
+  },
+  "bpoffset": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr226()",
+      "ColumnAndShellLayoutTests/dr228()",
+      "ShellSpiralBipartiteRandomLayoutTests/bipartite()",
+      "ShellSpiralBipartiteRandomLayoutTests/bipartiteEdges()",
+      "ShellSpiralBipartiteRandomLayoutTests/bipartiteNamed()"
+    ]
+  },
+  "bplast": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ShellSpiralBipartiteRandomLayoutTests/bipartiteEdges()"
+    ]
+  },
+  "bpright": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr226()",
+      "ColumnAndShellLayoutTests/dr227()",
+      "ColumnAndShellLayoutTests/dr228()",
+      "ShellSpiralBipartiteRandomLayoutTests/bipartite()",
+      "ShellSpiralBipartiteRandomLayoutTests/bipartiteEdges()",
+      "ShellSpiralBipartiteRandomLayoutTests/bipartiteNamed()"
+    ]
+  },
+  "mpshift": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr230()",
+      "ColumnAndShellLayoutTests/dr231()",
+      "MultipartiteLayoutTests/bfsOrder()",
+      "MultipartiteLayoutTests/layers()"
+    ]
+  },
+  "mplift": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr230()",
+      "ColumnAndShellLayoutTests/dr231()",
+      "MultipartiteLayoutTests/bfsOrder()",
+      "MultipartiteLayoutTests/layers()"
+    ]
+  },
+  "mpcolumn": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr211()",
+      "ColumnAndShellLayoutTests/dr212()",
+      "ColumnAndShellLayoutTests/dr230()",
+      "ColumnAndShellLayoutTests/dr231()",
+      "MultipartiteLayoutTests/bfsOrder()",
+      "MultipartiteLayoutTests/layers()"
+    ]
+  },
+  "mprank": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "MultipartiteLayoutTests/layers()"
+    ]
+  },
+  "mpcount": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr212()",
+      "ColumnAndShellLayoutTests/dr230()",
+      "MultipartiteLayoutTests/layers()"
+    ]
+  },
+  "mpsame": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr211()",
+      "ColumnAndShellLayoutTests/dr212()",
+      "ColumnAndShellLayoutTests/dr230()",
+      "ColumnAndShellLayoutTests/dr231()",
+      "MultipartiteLayoutTests/bfsOrder()",
+      "MultipartiteLayoutTests/layers()"
+    ]
+  },
+  "bfsqueue": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr231()",
+      "MultipartiteLayoutTests/bfsOrder()"
+    ]
+  },
+  "rdbits": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr233()",
+      "ForceAtlas2StepTests/determinism()",
+      "ShellSpiralBipartiteRandomLayoutTests/random()"
+    ]
+  },
+  "rdorder": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ColumnAndShellLayoutTests/dr233()",
+      "ForceAtlas2StepTests/determinism()",
+      "ShellSpiralBipartiteRandomLayoutTests/random()"
+    ]
+  },
+  "spweight": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/eigen()"
+    ]
+  },
+  "spscale": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "SpectralAndScalingLayoutTests/spectralProperties()"
+    ]
+  },
+  "spdiag": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralAndScalingLayoutTests/spectralSmall()",
+      "SpectralAndScalingLayoutTests/spectralWeights()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr208()",
+      "SpectralLayoutTests/dr209()",
+      "SpectralLayoutTests/dr210()"
+    ]
+  },
+  "spoff": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/spectralLimitAndRepresentations()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralAndScalingLayoutTests/spectralSmall()",
+      "SpectralAndScalingLayoutTests/spectralWeights()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr208()",
+      "SpectralLayoutTests/dr209()",
+      "SpectralLayoutTests/dr210()"
+    ]
+  },
+  "spcolumns": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr208()",
+      "SpectralLayoutTests/dr209()"
+    ]
+  },
+  "spsign": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralAndScalingLayoutTests/spectralSmall()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr208()"
+    ]
+  },
+  "spx": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralAndScalingLayoutTests/spectralSmall()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr208()",
+      "SpectralLayoutTests/dr209()",
+      "SpectralLayoutTests/dr210()"
+    ]
+  },
+  "mdlength": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingPreconditionTests/dr237()",
+      "LayoutPreconditionTests/eigen()"
+    ]
+  },
+  "mdmean": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "mdapart": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "mdsquare": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "mdhalf": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "mdcentre": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "mdunscale": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "mdaxis": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "mdsign": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "SpectralLayoutTests/dr234()"
+    ]
+  },
+  "egsortswap": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr210()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "egsort": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralAndScalingLayoutTests/spectralSmall()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr208()",
+      "SpectralLayoutTests/dr209()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "egscale": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralWeights()",
+      "SpectralLayoutTests/dr208()",
+      "SpectralLayoutTests/dr209()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "eghh": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralAndScalingLayoutTests/spectralSmall()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr208()",
+      "SpectralLayoutTests/dr209()",
+      "SpectralLayoutTests/dr210()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "egshift": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr208()",
+      "SpectralLayoutTests/dr209()",
+      "SpectralLayoutTests/dr210()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "eglimit": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/spectralLimitAndRepresentations()"
+    ]
+  },
+  "egsign": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralAndScalingLayoutTests/spectralSmall()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr208()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "egsignthreshold": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralSign()"
+    ]
+  },
+  "eglimitcheck": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/eigen()"
+    ]
+  },
+  "egaccumulate": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/scalingPath()",
+      "GraphDrawingLayoutPropertyTests/spectral()",
+      "SpectralAndScalingLayoutTests/scalingComponents()",
+      "SpectralAndScalingLayoutTests/scalingPath()",
+      "SpectralAndScalingLayoutTests/scalingTriangle()",
+      "SpectralAndScalingLayoutTests/spectralProperties()",
+      "SpectralAndScalingLayoutTests/spectralSign()",
+      "SpectralAndScalingLayoutTests/spectralSmall()",
+      "SpectralLayoutTests/dr207()",
+      "SpectralLayoutTests/dr208()",
+      "SpectralLayoutTests/dr209()",
+      "SpectralLayoutTests/dr210()",
+      "SpectralLayoutTests/dr234()",
+      "SpectralLayoutTests/dr235()",
+      "SpectralLayoutTests/dr236()"
+    ]
+  },
+  "faiterations": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/forceAtlas2()"
+    ]
+  },
+  "fascaling": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/forceAtlas2()"
+    ]
+  },
+  "fagravity": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/forceAtlas2()"
+    ]
+  },
+  "fajittercheck": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/forceAtlas2()"
+    ]
+  },
+  "fathetacheck": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/forceAtlas2()"
+    ]
+  },
+  "faweight": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "LayoutPreconditionTests/forceAtlas2()"
+    ]
+  },
+  "fathetazero": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHut()"
+    ]
+  },
+  "fafinished": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHutMasses()",
+      "ForceAtlas2StepTests/determinism()",
+      "ForceAtlas2StepTests/firstStep()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()",
+      "ForceAtlas2StepTests/small()"
+    ]
+  },
+  "fastartbits": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/determinism()"
+    ]
+  },
+  "famass": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2LayoutTests/dr213()",
+      "ForceAtlas2StepTests/firstStep()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()",
+      "ForceAtlas2StepTests/small()"
+    ]
+  },
+  "facompensation": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()"
+    ]
+  },
+  "fabhmass": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHut()",
+      "ForceAtlas2StepTests/barnesHutMasses()",
+      "ForceAtlas2StepTests/barnesHutOwnCell()"
+    ]
+  },
+  "farepcoincident": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHut()"
+    ]
+  },
+  "farepfloor": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHut()"
+    ]
+  },
+  "farepmass": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHut()",
+      "ForceAtlas2StepTests/barnesHutMasses()",
+      "ForceAtlas2StepTests/barnesHutOwnCell()",
+      "ForceAtlas2StepTests/firstStep()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()"
+    ]
+  },
+  "fastrong": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()"
+    ]
+  },
+  "faweak": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2LayoutTests/dr213()",
+      "ForceAtlas2LayoutTests/dr214()",
+      "ForceAtlas2StepTests/barnesHutMasses()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()"
+    ]
+  },
+  "falinlog": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()"
+    ]
+  },
+  "fahubs": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()"
+    ]
+  },
+  "faattract": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2LayoutTests/dr213()",
+      "ForceAtlas2LayoutTests/dr214()",
+      "ForceAtlas2StepTests/firstStep()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()",
+      "ForceAtlas2StepTests/small()"
+    ]
+  },
+  "faswing": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/firstStep()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()"
+    ]
+  },
+  "fatraction": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/firstStep()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()",
+      "ForceAtlas2StepTests/small()"
+    ]
+  },
+  "fajitteropt": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/firstStep()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()"
+    ]
+  },
+  "fajittermin": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2LayoutTests/dr213()",
+      "ForceAtlas2StepTests/firstStep()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()",
+      "ForceAtlas2StepTests/small()"
+    ]
+  },
+  "faratio": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/firstStep()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()",
+      "ForceAtlas2StepTests/small()"
+    ]
+  },
+  "fahalf": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/reference()"
+    ]
+  },
+  "fajitterfloor": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/reference()"
+    ]
+  },
+  "fatarget": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()"
+    ]
+  },
+  "faeffdown": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()"
+    ]
+  },
+  "faeffup": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/reference()"
+    ]
+  },
+  "farise": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2LayoutTests/dr213()",
+      "ForceAtlas2LayoutTests/dr214()",
+      "ForceAtlas2StepTests/reference()",
+      "GraphDrawingLayoutPropertyTests/forceAtlas2Stepper()"
+    ]
+  },
+  "famove": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2StepTests/barnesHutMasses()",
+      "ForceAtlas2StepTests/firstStep()",
+      "ForceAtlas2StepTests/firstStepModes()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()",
+      "ForceAtlas2StepTests/small()"
+    ]
+  },
+  "faprevious": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "ForceAtlas2LayoutTests/dr213()",
+      "ForceAtlas2LayoutTests/dr214()",
+      "ForceAtlas2StepTests/reference()",
+      "ForceAtlas2StepTests/secondStep()"
+    ]
+  },
+  "plsmall": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "PlanarLayoutInvariantTests/small()"
+    ]
+  },
+  "plouter": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "PlanarLayoutInvariantTests/outerFace()"
+    ]
+  },
+  "plshiftp": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/planar()",
+      "PlanarLayoutInvariantTests/drawings()",
+      "PlanarLayoutTests/dr238()",
+      "PlanarLayoutTests/dr239()",
+      "PlanarLayoutTests/dr243()"
+    ]
+  },
+  "plshiftq": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/planar()",
+      "PlanarLayoutInvariantTests/drawings()",
+      "PlanarLayoutTests/dr238()",
+      "PlanarLayoutTests/dr239()",
+      "PlanarLayoutTests/dr243()"
+    ]
+  },
+  "pldx": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/planar()",
+      "PlanarLayoutInvariantTests/drawings()",
+      "PlanarLayoutTests/dr239()"
+    ]
+  },
+  "ply": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/planar()",
+      "PlanarLayoutInvariantTests/drawings()",
+      "PlanarLayoutTests/dr239()"
+    ]
+  },
+  "pldxq": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/planar()",
+      "PlanarLayoutInvariantTests/drawings()",
+      "PlanarLayoutInvariantTests/representations()",
+      "PlanarLayoutTests/dr239()",
+      "PlanarLayoutTests/dr243()"
+    ]
+  },
+  "pldxp": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/planar()",
+      "PlanarLayoutInvariantTests/drawings()",
+      "PlanarLayoutTests/dr238()",
+      "PlanarLayoutTests/dr239()"
+    ]
+  },
+  "plcut": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/planar()",
+      "PlanarLayoutInvariantTests/drawings()",
+      "PlanarLayoutTests/dr239()"
+    ]
+  },
+  "plx": {
+    "//Tests/GraphDrawingTests:GraphDrawingTests": [
+      "GraphDrawingLayoutPropertyTests/planar()",
+      "PlanarLayoutInvariantTests/drawings()",
+      "PlanarLayoutInvariantTests/outerFace()",
+      "PlanarLayoutTests/dr238()",
+      "PlanarLayoutTests/dr239()"
+    ]
+  }
+}

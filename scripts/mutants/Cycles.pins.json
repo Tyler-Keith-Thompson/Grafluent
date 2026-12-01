@@ -1,0 +1,1415 @@
+{
+  "sameedge": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleConformanceTests/codableAndRotation()",
+      "CycleConformanceTests/genericCode()",
+      "CycleConformanceTests/laziness()",
+      "CycleConformanceTests/noHashing()",
+      "CycleConformanceTests/notACollection()",
+      "CycleConformanceTests/sendable()",
+      "CycleConformanceTests/valueSemantics()",
+      "CycleLengthBoundTests/boundedCount461()",
+      "CycleLengthBoundTests/boundedCount462()",
+      "CycleLengthBoundTests/boundedCount463()",
+      "CycleLengthBoundTests/boundedCount464()",
+      "CycleLengthBoundTests/boundedCount465()",
+      "CycleLengthBoundTests/boundedCount467()",
+      "CycleLengthBoundTests/boundedCount492()",
+      "CycleLengthBoundTests/boundedCount493()",
+      "CycleLengthBoundTests/boundedCount494()",
+      "CycleLengthBoundTests/boundedCount496()",
+      "CycleLengthBoundTests/boundedSimpleCycles487()",
+      "CycleLengthBoundTests/boundedSimpleCycles491()",
+      "CycleLengthBoundTests/boundedSimpleCycles498()",
+      "CycleMultigraphTests/simpleCycles402()",
+      "CycleMultigraphTests/simpleCycles403()",
+      "CycleMultigraphTests/simpleCycles404()",
+      "CycleMultigraphTests/simpleCycles405()",
+      "CycleMultigraphTests/simpleCycles406()",
+      "CycleMultigraphTests/simpleCycles407()",
+      "CycleMultigraphTests/simpleCycles411()",
+      "CycleMultigraphTests/simpleCycles412()",
+      "CycleMultigraphTests/simpleCycles420()",
+      "CycleMultigraphTests/simpleCycles421()",
+      "CycleMultigraphTests/simpleCycles422()",
+      "CycleMultigraphTests/simpleCycles423()",
+      "CyclePropertyTests/boundIsAFilter()",
+      "CyclePropertyTests/collapsedToVertexSequences()",
+      "CyclePropertyTests/directedViewCount()",
+      "CyclePropertyTests/everyOrderedSubset()",
+      "CyclePropertyTests/fundamentalBasis()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CyclePropertyTests/relabelling()",
+      "CyclePropertyTests/undirectedAgainstBacktracking()",
+      "CycleRepresentationTests/adjacencyListUndirected()",
+      "CycleRepresentationTests/adjacencyMatrixUndirected()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/simpleCycles704()",
+      "CycleRepresentationTests/simpleCycles705()",
+      "CycleRepresentationTests/stringAndColliderVertices()",
+      "CycleRepresentationTests/undirectedAdjacencyListAfterRemovals()",
+      "CycleRepresentationTests/undirectedAdjacencyListBoundedCount492()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles319()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles325()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles330()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles341()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles343()",
+      "CycleRepresentationTests/undirectedViewOfDigraph()",
+      "CycleRepresentationTests/undirectedViewOfParallelArcs()",
+      "CycleRepresentationTests/undirectedViewWithLoop()",
+      "CycleReviewTests/copiedIterator()",
+      "MinimumCycleBasisTests/greedyOracle()",
+      "UndirectedSimpleCycleTests/count304()",
+      "UndirectedSimpleCycleTests/count308()",
+      "UndirectedSimpleCycleTests/count309()",
+      "UndirectedSimpleCycleTests/count310()",
+      "UndirectedSimpleCycleTests/count311()",
+      "UndirectedSimpleCycleTests/count312()",
+      "UndirectedSimpleCycleTests/count313()",
+      "UndirectedSimpleCycleTests/count315()",
+      "UndirectedSimpleCycleTests/count316()",
+      "UndirectedSimpleCycleTests/count318()",
+      "UndirectedSimpleCycleTests/count322()",
+      "UndirectedSimpleCycleTests/count323()",
+      "UndirectedSimpleCycleTests/count324()",
+      "UndirectedSimpleCycleTests/count334()",
+      "UndirectedSimpleCycleTests/count335()",
+      "UndirectedSimpleCycleTests/count336()",
+      "UndirectedSimpleCycleTests/count337()",
+      "UndirectedSimpleCycleTests/count338()",
+      "UndirectedSimpleCycleTests/simpleCycles300()",
+      "UndirectedSimpleCycleTests/simpleCycles301()",
+      "UndirectedSimpleCycleTests/simpleCycles302()",
+      "UndirectedSimpleCycleTests/simpleCycles303()",
+      "UndirectedSimpleCycleTests/simpleCycles319()",
+      "UndirectedSimpleCycleTests/simpleCycles320()",
+      "UndirectedSimpleCycleTests/simpleCycles321()",
+      "UndirectedSimpleCycleTests/simpleCycles325()",
+      "UndirectedSimpleCycleTests/simpleCycles326()",
+      "UndirectedSimpleCycleTests/simpleCycles327()",
+      "UndirectedSimpleCycleTests/simpleCycles328()",
+      "UndirectedSimpleCycleTests/simpleCycles329()",
+      "UndirectedSimpleCycleTests/simpleCycles330()",
+      "UndirectedSimpleCycleTests/simpleCycles331()",
+      "UndirectedSimpleCycleTests/simpleCycles332()",
+      "UndirectedSimpleCycleTests/simpleCycles333()",
+      "UndirectedSimpleCycleTests/simpleCycles339()",
+      "UndirectedSimpleCycleTests/simpleCycles340()",
+      "UndirectedSimpleCycleTests/simpleCycles341()",
+      "UndirectedSimpleCycleTests/simpleCycles342()",
+      "UndirectedSimpleCycleTests/simpleCycles343()"
+    ]
+  },
+  "orientation": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleConformanceTests/codableAndRotation()",
+      "CycleConformanceTests/genericCode()",
+      "CycleConformanceTests/laziness()",
+      "CycleConformanceTests/noHashing()",
+      "CycleConformanceTests/notACollection()",
+      "CycleConformanceTests/sendable()",
+      "CycleConformanceTests/valueSemantics()",
+      "CycleLengthBoundTests/boundedCount462()",
+      "CycleLengthBoundTests/boundedCount463()",
+      "CycleLengthBoundTests/boundedCount464()",
+      "CycleLengthBoundTests/boundedCount465()",
+      "CycleLengthBoundTests/boundedCount467()",
+      "CycleLengthBoundTests/boundedCount492()",
+      "CycleLengthBoundTests/boundedCount493()",
+      "CycleLengthBoundTests/boundedCount494()",
+      "CycleLengthBoundTests/boundedCount496()",
+      "CycleLengthBoundTests/boundedSimpleCycles487()",
+      "CycleLengthBoundTests/boundedSimpleCycles491()",
+      "CycleLengthBoundTests/boundedSimpleCycles498()",
+      "CycleMultigraphTests/simpleCycles402()",
+      "CycleMultigraphTests/simpleCycles403()",
+      "CycleMultigraphTests/simpleCycles404()",
+      "CycleMultigraphTests/simpleCycles405()",
+      "CycleMultigraphTests/simpleCycles406()",
+      "CycleMultigraphTests/simpleCycles407()",
+      "CycleMultigraphTests/simpleCycles411()",
+      "CycleMultigraphTests/simpleCycles412()",
+      "CycleMultigraphTests/simpleCycles420()",
+      "CycleMultigraphTests/simpleCycles421()",
+      "CycleMultigraphTests/simpleCycles422()",
+      "CycleMultigraphTests/simpleCycles423()",
+      "CyclePropertyTests/directedViewCount()",
+      "CyclePropertyTests/everyOrderedSubset()",
+      "CyclePropertyTests/relabelling()",
+      "CyclePropertyTests/undirectedAgainstBacktracking()",
+      "CycleRepresentationTests/adjacencyListUndirected()",
+      "CycleRepresentationTests/adjacencyMatrixUndirected()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/simpleCycles704()",
+      "CycleRepresentationTests/simpleCycles705()",
+      "CycleRepresentationTests/stringAndColliderVertices()",
+      "CycleRepresentationTests/undirectedAdjacencyListAfterRemovals()",
+      "CycleRepresentationTests/undirectedAdjacencyListBoundedCount492()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles319()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles325()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles330()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles341()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles343()",
+      "CycleRepresentationTests/undirectedViewOfDigraph()",
+      "CycleRepresentationTests/undirectedViewOfParallelArcs()",
+      "CycleRepresentationTests/undirectedViewWithLoop()",
+      "CycleReviewTests/copiedIterator()",
+      "UndirectedSimpleCycleTests/count304()",
+      "UndirectedSimpleCycleTests/count308()",
+      "UndirectedSimpleCycleTests/count309()",
+      "UndirectedSimpleCycleTests/count310()",
+      "UndirectedSimpleCycleTests/count311()",
+      "UndirectedSimpleCycleTests/count312()",
+      "UndirectedSimpleCycleTests/count313()",
+      "UndirectedSimpleCycleTests/count315()",
+      "UndirectedSimpleCycleTests/count316()",
+      "UndirectedSimpleCycleTests/count318()",
+      "UndirectedSimpleCycleTests/count322()",
+      "UndirectedSimpleCycleTests/count323()",
+      "UndirectedSimpleCycleTests/count324()",
+      "UndirectedSimpleCycleTests/count334()",
+      "UndirectedSimpleCycleTests/count335()",
+      "UndirectedSimpleCycleTests/count336()",
+      "UndirectedSimpleCycleTests/count337()",
+      "UndirectedSimpleCycleTests/count338()",
+      "UndirectedSimpleCycleTests/simpleCycles300()",
+      "UndirectedSimpleCycleTests/simpleCycles301()",
+      "UndirectedSimpleCycleTests/simpleCycles302()",
+      "UndirectedSimpleCycleTests/simpleCycles303()",
+      "UndirectedSimpleCycleTests/simpleCycles319()",
+      "UndirectedSimpleCycleTests/simpleCycles320()",
+      "UndirectedSimpleCycleTests/simpleCycles321()",
+      "UndirectedSimpleCycleTests/simpleCycles325()",
+      "UndirectedSimpleCycleTests/simpleCycles326()",
+      "UndirectedSimpleCycleTests/simpleCycles327()",
+      "UndirectedSimpleCycleTests/simpleCycles328()",
+      "UndirectedSimpleCycleTests/simpleCycles329()",
+      "UndirectedSimpleCycleTests/simpleCycles330()",
+      "UndirectedSimpleCycleTests/simpleCycles331()",
+      "UndirectedSimpleCycleTests/simpleCycles332()",
+      "UndirectedSimpleCycleTests/simpleCycles333()",
+      "UndirectedSimpleCycleTests/simpleCycles339()",
+      "UndirectedSimpleCycleTests/simpleCycles340()",
+      "UndirectedSimpleCycleTests/simpleCycles341()",
+      "UndirectedSimpleCycleTests/simpleCycles342()",
+      "UndirectedSimpleCycleTests/simpleCycles343()"
+    ]
+  },
+  "loopdup": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleConformanceTests/genericCode()",
+      "CycleLengthBoundTests/boundedCount460()",
+      "CycleLengthBoundTests/boundedCount461()",
+      "CycleLengthBoundTests/boundedCount462()",
+      "CycleLengthBoundTests/boundedCount463()",
+      "CycleLengthBoundTests/boundedSimpleCycles498()",
+      "CycleMultigraphTests/simpleCycles400()",
+      "CycleMultigraphTests/simpleCycles401()",
+      "CycleMultigraphTests/simpleCycles404()",
+      "CycleMultigraphTests/simpleCycles406()",
+      "CycleMultigraphTests/simpleCycles418()",
+      "CycleMultigraphTests/simpleCycles419()",
+      "CycleMultigraphTests/simpleCycles420()",
+      "CycleMultigraphTests/simpleCycles421()",
+      "CyclePreconditionTests/zeroBound()",
+      "CyclePropertyTests/directedViewCount()",
+      "CyclePropertyTests/everyOrderedSubset()",
+      "CyclePropertyTests/undirectedAgainstBacktracking()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/undirectedAdjacencyListAfterRemovals()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles325()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles418()",
+      "CycleRepresentationTests/undirectedViewWithLoop()",
+      "UndirectedSimpleCycleTests/simpleCycles325()",
+      "UndirectedSimpleCycleTests/simpleCycles326()",
+      "UndirectedSimpleCycleTests/simpleCycles327()"
+    ]
+  },
+  "foundclosure": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleLengthBoundTests/boundedSimpleCycles491()",
+      "CycleMultigraphTests/simpleCycles422()",
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/boundIsAFilter()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CyclePropertyTests/shuffledRows()",
+      "CyclePropertyTests/undirectedAgainstBacktracking()",
+      "CycleRepresentationTests/simpleCycles704()",
+      "CycleRepresentationTests/simpleCycles705()",
+      "CycleRepresentationTests/undirectedAdjacencyListAfterRemovals()",
+      "CycleRepresentationTests/undirectedViewWithLoop()",
+      "UndirectedSimpleCycleTests/simpleCycles331()"
+    ]
+  },
+  "lowerskip": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/directedAgainstFilter()",
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleConformanceTests/genericCode()",
+      "CycleConformanceTests/sendable()",
+      "CycleLengthBoundTests/boundedCount456()",
+      "CycleLengthBoundTests/boundedCount458()",
+      "CycleLengthBoundTests/boundedCount462()",
+      "CycleLengthBoundTests/boundedCount463()",
+      "CycleLengthBoundTests/boundedCount464()",
+      "CycleLengthBoundTests/boundedCount465()",
+      "CycleLengthBoundTests/boundedCount466()",
+      "CycleLengthBoundTests/boundedCount467()",
+      "CycleLengthBoundTests/boundedCount471()",
+      "CycleLengthBoundTests/boundedCount472()",
+      "CycleLengthBoundTests/boundedCount473()",
+      "CycleLengthBoundTests/boundedCount475()",
+      "CycleLengthBoundTests/boundedCount476()",
+      "CycleLengthBoundTests/boundedCount477()",
+      "CycleLengthBoundTests/boundedCount480()",
+      "CycleLengthBoundTests/boundedCount482()",
+      "CycleLengthBoundTests/boundedCount483()",
+      "CycleLengthBoundTests/boundedCount484()",
+      "CycleLengthBoundTests/boundedCount485()",
+      "CycleLengthBoundTests/boundedCount492()",
+      "CycleLengthBoundTests/boundedCount493()",
+      "CycleLengthBoundTests/boundedCount494()",
+      "CycleLengthBoundTests/boundedCount495()",
+      "CycleLengthBoundTests/boundedSimpleCycles453()",
+      "CycleLengthBoundTests/boundedSimpleCycles457()",
+      "CycleLengthBoundTests/boundedSimpleCycles469()",
+      "CycleLengthBoundTests/boundedSimpleCycles487()",
+      "CycleLengthBoundTests/boundedSimpleCycles490()",
+      "CycleLengthBoundTests/boundedSimpleCycles498()",
+      "CycleLengthBoundTests/directedViewCount486()",
+      "CyclePropertyTests/boundIsAFilter()",
+      "CycleRepresentationTests/adjacencyListBoundedSimpleCycles457()",
+      "CycleRepresentationTests/adjacencyMatrix457()",
+      "CycleRepresentationTests/compressedSparseRow457()",
+      "CycleRepresentationTests/undirectedAdjacencyListBoundedCount492()",
+      "CycleReviewTests/copiedIterator()"
+    ]
+  },
+  "relaxoff": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleLengthBoundTests/boundedCount465()",
+      "CycleLengthBoundTests/boundedCount477()",
+      "CycleLengthBoundTests/boundedCount483()",
+      "CycleLengthBoundTests/boundedCount484()",
+      "CycleLengthBoundTests/boundedCount485()",
+      "CycleLengthBoundTests/boundedCount493()",
+      "CycleLengthBoundTests/directedViewCount486()",
+      "CyclePropertyTests/boundIsAFilter()",
+      "CycleReviewTests/copiedIterator()"
+    ]
+  },
+  "relaxbound": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleLengthBoundTests/boundedCount465()",
+      "CycleLengthBoundTests/boundedCount477()",
+      "CycleLengthBoundTests/boundedCount483()",
+      "CycleLengthBoundTests/boundedCount484()",
+      "CycleLengthBoundTests/boundedCount485()",
+      "CycleLengthBoundTests/boundedCount493()",
+      "CycleLengthBoundTests/directedViewCount486()",
+      "CyclePropertyTests/boundIsAFilter()",
+      "CycleReviewTests/copiedIterator()"
+    ]
+  },
+  "blenmin": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleLengthBoundTests/boundedCount484()",
+      "CycleLengthBoundTests/boundedCount485()",
+      "CyclePropertyTests/boundIsAFilter()"
+    ]
+  },
+  "boundedswitch": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/directedAgainstFilter()",
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleConformanceTests/genericCode()",
+      "CycleConformanceTests/sendable()",
+      "CycleLengthBoundTests/boundedCount455()",
+      "CycleLengthBoundTests/boundedCount456()",
+      "CycleLengthBoundTests/boundedCount458()",
+      "CycleLengthBoundTests/boundedCount460()",
+      "CycleLengthBoundTests/boundedCount461()",
+      "CycleLengthBoundTests/boundedCount462()",
+      "CycleLengthBoundTests/boundedCount464()",
+      "CycleLengthBoundTests/boundedCount465()",
+      "CycleLengthBoundTests/boundedCount468()",
+      "CycleLengthBoundTests/boundedCount471()",
+      "CycleLengthBoundTests/boundedCount472()",
+      "CycleLengthBoundTests/boundedCount473()",
+      "CycleLengthBoundTests/boundedCount474()",
+      "CycleLengthBoundTests/boundedCount475()",
+      "CycleLengthBoundTests/boundedCount476()",
+      "CycleLengthBoundTests/boundedCount477()",
+      "CycleLengthBoundTests/boundedCount479()",
+      "CycleLengthBoundTests/boundedCount480()",
+      "CycleLengthBoundTests/boundedCount482()",
+      "CycleLengthBoundTests/boundedCount483()",
+      "CycleLengthBoundTests/boundedCount484()",
+      "CycleLengthBoundTests/boundedCount485()",
+      "CycleLengthBoundTests/boundedCount492()",
+      "CycleLengthBoundTests/boundedCount493()",
+      "CycleLengthBoundTests/boundedCount494()",
+      "CycleLengthBoundTests/boundedCount495()",
+      "CycleLengthBoundTests/boundedSimpleCycles452()",
+      "CycleLengthBoundTests/boundedSimpleCycles453()",
+      "CycleLengthBoundTests/boundedSimpleCycles457()",
+      "CycleLengthBoundTests/boundedSimpleCycles469()",
+      "CycleLengthBoundTests/boundedSimpleCycles487()",
+      "CycleLengthBoundTests/boundedSimpleCycles488()",
+      "CycleLengthBoundTests/boundedSimpleCycles489()",
+      "CycleLengthBoundTests/boundedSimpleCycles497()",
+      "CycleLengthBoundTests/boundedSimpleCycles498()",
+      "CycleLengthBoundTests/directedViewCount486()",
+      "CyclePreconditionTests/zeroBound()",
+      "CyclePropertyTests/boundIsAFilter()",
+      "CycleRepresentationTests/adjacencyListBoundedSimpleCycles457()",
+      "CycleRepresentationTests/adjacencyMatrix457()",
+      "CycleRepresentationTests/compressedSparseRow457()",
+      "CycleRepresentationTests/undirectedAdjacencyListBoundedCount492()",
+      "CycleReviewTests/copiedIterator()"
+    ]
+  },
+  "lazystate": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/directedAgainstFilter()",
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleConformanceTests/genericCode()",
+      "CycleConformanceTests/noHashing()",
+      "CycleConformanceTests/sendable()",
+      "CycleLengthBoundTests/boundedCount456()",
+      "CycleLengthBoundTests/boundedCount458()",
+      "CycleLengthBoundTests/boundedCount462()",
+      "CycleLengthBoundTests/boundedCount463()",
+      "CycleLengthBoundTests/boundedCount464()",
+      "CycleLengthBoundTests/boundedCount465()",
+      "CycleLengthBoundTests/boundedCount466()",
+      "CycleLengthBoundTests/boundedCount467()",
+      "CycleLengthBoundTests/boundedCount471()",
+      "CycleLengthBoundTests/boundedCount472()",
+      "CycleLengthBoundTests/boundedCount473()",
+      "CycleLengthBoundTests/boundedCount475()",
+      "CycleLengthBoundTests/boundedCount476()",
+      "CycleLengthBoundTests/boundedCount477()",
+      "CycleLengthBoundTests/boundedCount480()",
+      "CycleLengthBoundTests/boundedCount482()",
+      "CycleLengthBoundTests/boundedCount483()",
+      "CycleLengthBoundTests/boundedCount484()",
+      "CycleLengthBoundTests/boundedCount485()",
+      "CycleLengthBoundTests/boundedCount492()",
+      "CycleLengthBoundTests/boundedCount493()",
+      "CycleLengthBoundTests/boundedCount494()",
+      "CycleLengthBoundTests/boundedCount495()",
+      "CycleLengthBoundTests/boundedSimpleCycles453()",
+      "CycleLengthBoundTests/boundedSimpleCycles457()",
+      "CycleLengthBoundTests/boundedSimpleCycles469()",
+      "CycleLengthBoundTests/boundedSimpleCycles487()",
+      "CycleLengthBoundTests/boundedSimpleCycles490()",
+      "CycleLengthBoundTests/boundedSimpleCycles498()",
+      "CycleLengthBoundTests/directedViewCount486()",
+      "CycleMultigraphTests/directedViewCount417()",
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/boundIsAFilter()",
+      "CyclePropertyTests/collapsedToVertexSequences()",
+      "CyclePropertyTests/converse()",
+      "CyclePropertyTests/directedAcyclicityAgrees()",
+      "CyclePropertyTests/directedAgainstBacktracking()",
+      "CyclePropertyTests/directedViewCount()",
+      "CyclePropertyTests/everyOrderedSubset()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CyclePropertyTests/relabelling()",
+      "CyclePropertyTests/shuffledRows()",
+      "CyclePropertyTests/undirectedAgainstBacktracking()",
+      "CycleRepresentationTests/adjacencyListAfterRemovals()",
+      "CycleRepresentationTests/adjacencyListBoundedSimpleCycles457()",
+      "CycleRepresentationTests/adjacencyListSimpleCycles215()",
+      "CycleRepresentationTests/adjacencyListSimpleCycles247()",
+      "CycleRepresentationTests/adjacencyMatrix241()",
+      "CycleRepresentationTests/adjacencyMatrix457()",
+      "CycleRepresentationTests/compressedSparseRow241()",
+      "CycleRepresentationTests/compressedSparseRow457()",
+      "CycleRepresentationTests/directedViewOfGraph()",
+      "CycleRepresentationTests/stringAndColliderVertices()",
+      "CycleRepresentationTests/undirectedAdjacencyListAfterRemovals()",
+      "CycleRepresentationTests/undirectedAdjacencyListBoundedCount492()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles319()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles343()",
+      "CycleReviewTests/copiedIterator()",
+      "DirectedSimpleCycleTests/count216()",
+      "DirectedSimpleCycleTests/count217()",
+      "DirectedSimpleCycleTests/count243()",
+      "DirectedSimpleCycleTests/count244()",
+      "DirectedSimpleCycleTests/simpleCycles206()",
+      "DirectedSimpleCycleTests/simpleCycles215()",
+      "DirectedSimpleCycleTests/simpleCycles246()",
+      "DirectedSimpleCycleTests/simpleCycles247()",
+      "DirectedSimpleCycleTests/simpleCycles251()",
+      "MinimumCycleBasisTests/greedyOracle()",
+      "MinimumMeanCycleTests/againstEnumeration()",
+      "UndirectedSimpleCycleTests/count304()",
+      "UndirectedSimpleCycleTests/count322()",
+      "UndirectedSimpleCycleTests/count323()",
+      "UndirectedSimpleCycleTests/count324()",
+      "UndirectedSimpleCycleTests/count334()",
+      "UndirectedSimpleCycleTests/count335()",
+      "UndirectedSimpleCycleTests/count336()",
+      "UndirectedSimpleCycleTests/count337()",
+      "UndirectedSimpleCycleTests/simpleCycles303()",
+      "UndirectedSimpleCycleTests/simpleCycles319()",
+      "UndirectedSimpleCycleTests/simpleCycles320()",
+      "UndirectedSimpleCycleTests/simpleCycles321()",
+      "UndirectedSimpleCycleTests/simpleCycles343()"
+    ]
+  },
+  "blocksize": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleConformanceTests/codableAndRotation()",
+      "CycleLengthBoundTests/boundedSimpleCycles487()",
+      "CycleMultigraphTests/simpleCycles402()",
+      "CycleMultigraphTests/simpleCycles404()",
+      "CycleMultigraphTests/simpleCycles407()",
+      "CycleMultigraphTests/simpleCycles411()",
+      "CycleMultigraphTests/simpleCycles412()",
+      "CycleMultigraphTests/simpleCycles420()",
+      "CycleMultigraphTests/simpleCycles421()",
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/boundIsAFilter()",
+      "CyclePropertyTests/collapsedToVertexSequences()",
+      "CyclePropertyTests/directedViewCount()",
+      "CyclePropertyTests/everyOrderedSubset()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CyclePropertyTests/relabelling()",
+      "CyclePropertyTests/undirectedAgainstBacktracking()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "MinimumCycleBasisTests/greedyOracle()",
+      "UndirectedSimpleCycleTests/simpleCycles327()",
+      "UndirectedSimpleCycleTests/simpleCycles328()",
+      "UndirectedSimpleCycleTests/simpleCycles329()"
+    ]
+  },
+  "startorder": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleMultigraphTests/simpleCycles404()",
+      "CyclePropertyTests/boundIsAFilter()",
+      "CyclePropertyTests/undirectedAgainstBacktracking()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles325()",
+      "UndirectedSimpleCycleTests/simpleCycles325()",
+      "UndirectedSimpleCycleTests/simpleCycles326()",
+      "UndirectedSimpleCycleTests/simpleCycles327()",
+      "UndirectedSimpleCycleTests/simpleCycles333()"
+    ]
+  },
+  "looppieces": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleConformanceTests/genericCode()",
+      "CycleLengthBoundTests/boundedCount460()",
+      "CycleLengthBoundTests/boundedCount461()",
+      "CycleLengthBoundTests/boundedCount462()",
+      "CycleLengthBoundTests/boundedCount463()",
+      "CycleLengthBoundTests/boundedSimpleCycles498()",
+      "CycleMultigraphTests/simpleCycles400()",
+      "CycleMultigraphTests/simpleCycles401()",
+      "CycleMultigraphTests/simpleCycles404()",
+      "CycleMultigraphTests/simpleCycles406()",
+      "CycleMultigraphTests/simpleCycles418()",
+      "CycleMultigraphTests/simpleCycles419()",
+      "CycleMultigraphTests/simpleCycles420()",
+      "CycleMultigraphTests/simpleCycles421()",
+      "CyclePreconditionTests/zeroBound()",
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/collapsedToVertexSequences()",
+      "CyclePropertyTests/directedViewCount()",
+      "CyclePropertyTests/everyOrderedSubset()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CyclePropertyTests/undirectedAgainstBacktracking()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/undirectedAdjacencyListAfterRemovals()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles325()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles418()",
+      "CycleRepresentationTests/undirectedViewWithLoop()",
+      "MinimumCycleBasisTests/greedyOracle()",
+      "UndirectedSimpleCycleTests/simpleCycles325()",
+      "UndirectedSimpleCycleTests/simpleCycles326()",
+      "UndirectedSimpleCycleTests/simpleCycles327()"
+    ]
+  },
+  "tarjanback": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/directedAgainstFilter()",
+      "CycleConformanceTests/codableAndRotation()",
+      "CycleConformanceTests/genericCode()",
+      "CycleConformanceTests/notACollection()",
+      "CycleConformanceTests/sendable()",
+      "CycleConformanceTests/valueSemantics()",
+      "CycleLengthBoundTests/boundedCount456()",
+      "CycleLengthBoundTests/boundedCount458()",
+      "CycleLengthBoundTests/boundedCount459()",
+      "CycleLengthBoundTests/boundedCount466()",
+      "CycleLengthBoundTests/boundedCount470()",
+      "CycleLengthBoundTests/boundedCount471()",
+      "CycleLengthBoundTests/boundedCount472()",
+      "CycleLengthBoundTests/boundedCount473()",
+      "CycleLengthBoundTests/boundedCount475()",
+      "CycleLengthBoundTests/boundedCount476()",
+      "CycleLengthBoundTests/boundedCount477()",
+      "CycleLengthBoundTests/boundedCount478()",
+      "CycleLengthBoundTests/boundedCount480()",
+      "CycleLengthBoundTests/boundedCount481()",
+      "CycleLengthBoundTests/boundedCount482()",
+      "CycleLengthBoundTests/boundedCount483()",
+      "CycleLengthBoundTests/boundedCount484()",
+      "CycleLengthBoundTests/boundedCount485()",
+      "CycleLengthBoundTests/boundedCount495()",
+      "CycleLengthBoundTests/boundedSimpleCycles453()",
+      "CycleLengthBoundTests/boundedSimpleCycles457()",
+      "CycleLengthBoundTests/boundedSimpleCycles469()",
+      "CycleLengthBoundTests/boundedSimpleCycles490()",
+      "CycleLengthBoundTests/directedViewCount486()",
+      "CycleMultigraphTests/directedViewCount413()",
+      "CycleMultigraphTests/directedViewCount415()",
+      "CycleMultigraphTests/directedViewCount416()",
+      "CycleMultigraphTests/directedViewCount417()",
+      "CycleMultigraphTests/simpleCycles408()",
+      "CycleMultigraphTests/simpleCycles410()",
+      "CyclePropertyTests/collapsedToVertexSequences()",
+      "CyclePropertyTests/directedAcyclicityAgrees()",
+      "CyclePropertyTests/directedAgainstBacktracking()",
+      "CyclePropertyTests/directedViewCount()",
+      "CyclePropertyTests/everyOrderedSubset()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CycleRepresentationTests/adjacencyListAfterRemovals()",
+      "CycleRepresentationTests/adjacencyListBoundedSimpleCycles457()",
+      "CycleRepresentationTests/adjacencyListSimpleCycles200()",
+      "CycleRepresentationTests/adjacencyListSimpleCycles210()",
+      "CycleRepresentationTests/adjacencyListSimpleCycles215()",
+      "CycleRepresentationTests/adjacencyListSimpleCycles241()",
+      "CycleRepresentationTests/adjacencyListSimpleCycles247()",
+      "CycleRepresentationTests/adjacencyListSimpleCycles250()",
+      "CycleRepresentationTests/adjacencyMatrix200()",
+      "CycleRepresentationTests/adjacencyMatrix240()",
+      "CycleRepresentationTests/adjacencyMatrix241()",
+      "CycleRepresentationTests/adjacencyMatrix457()",
+      "CycleRepresentationTests/compressedSparseRow200()",
+      "CycleRepresentationTests/compressedSparseRow240()",
+      "CycleRepresentationTests/compressedSparseRow241()",
+      "CycleRepresentationTests/compressedSparseRow457()",
+      "CycleRepresentationTests/digraphWithoutIndices()",
+      "CycleRepresentationTests/directedViewOfGraph()",
+      "CycleRepresentationTests/simpleCycles706()",
+      "CycleRepresentationTests/undirectedViewOfDigraph()",
+      "CycleReviewTests/copiedIterator()",
+      "CycleReviewTests/directedFindCycleIsSimple()",
+      "DirectedSimpleCycleTests/count216()",
+      "DirectedSimpleCycleTests/count217()",
+      "DirectedSimpleCycleTests/count219()",
+      "DirectedSimpleCycleTests/count220()",
+      "DirectedSimpleCycleTests/count221()",
+      "DirectedSimpleCycleTests/count222()",
+      "DirectedSimpleCycleTests/count223()",
+      "DirectedSimpleCycleTests/count224()",
+      "DirectedSimpleCycleTests/count225()",
+      "DirectedSimpleCycleTests/count227()",
+      "DirectedSimpleCycleTests/count228()",
+      "DirectedSimpleCycleTests/count229()",
+      "DirectedSimpleCycleTests/count230()",
+      "DirectedSimpleCycleTests/count231()",
+      "DirectedSimpleCycleTests/count232()",
+      "DirectedSimpleCycleTests/count233()",
+      "DirectedSimpleCycleTests/count243()",
+      "DirectedSimpleCycleTests/count244()",
+      "DirectedSimpleCycleTests/simpleCycles200()",
+      "DirectedSimpleCycleTests/simpleCycles203()",
+      "DirectedSimpleCycleTests/simpleCycles204()",
+      "DirectedSimpleCycleTests/simpleCycles205()",
+      "DirectedSimpleCycleTests/simpleCycles206()",
+      "DirectedSimpleCycleTests/simpleCycles207()",
+      "DirectedSimpleCycleTests/simpleCycles208()",
+      "DirectedSimpleCycleTests/simpleCycles209()",
+      "DirectedSimpleCycleTests/simpleCycles210()",
+      "DirectedSimpleCycleTests/simpleCycles211()",
+      "DirectedSimpleCycleTests/simpleCycles212()",
+      "DirectedSimpleCycleTests/simpleCycles213()",
+      "DirectedSimpleCycleTests/simpleCycles215()",
+      "DirectedSimpleCycleTests/simpleCycles234()",
+      "DirectedSimpleCycleTests/simpleCycles236()",
+      "DirectedSimpleCycleTests/simpleCycles238()",
+      "DirectedSimpleCycleTests/simpleCycles239()",
+      "DirectedSimpleCycleTests/simpleCycles240()",
+      "DirectedSimpleCycleTests/simpleCycles241()",
+      "DirectedSimpleCycleTests/simpleCycles242()",
+      "DirectedSimpleCycleTests/simpleCycles246()",
+      "DirectedSimpleCycleTests/simpleCycles247()",
+      "DirectedSimpleCycleTests/simpleCycles248()",
+      "DirectedSimpleCycleTests/simpleCycles249()",
+      "DirectedSimpleCycleTests/simpleCycles250()",
+      "DirectedSimpleCycleTests/simpleCycles251()",
+      "DirectedSimpleCycleTests/simpleCycles252()",
+      "MinimumMeanCycleTests/againstEnumeration()"
+    ]
+  },
+  "blockback": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/undirectedAgainstFilter()",
+      "CycleConformanceTests/codableAndRotation()",
+      "CycleConformanceTests/genericCode()",
+      "CycleConformanceTests/laziness()",
+      "CycleConformanceTests/noHashing()",
+      "CycleConformanceTests/notACollection()",
+      "CycleConformanceTests/sendable()",
+      "CycleConformanceTests/valueSemantics()",
+      "CycleLengthBoundTests/boundedCount462()",
+      "CycleLengthBoundTests/boundedCount463()",
+      "CycleLengthBoundTests/boundedCount464()",
+      "CycleLengthBoundTests/boundedCount465()",
+      "CycleLengthBoundTests/boundedCount467()",
+      "CycleLengthBoundTests/boundedCount492()",
+      "CycleLengthBoundTests/boundedCount493()",
+      "CycleLengthBoundTests/boundedCount494()",
+      "CycleLengthBoundTests/boundedCount496()",
+      "CycleLengthBoundTests/boundedSimpleCycles487()",
+      "CycleLengthBoundTests/boundedSimpleCycles491()",
+      "CycleLengthBoundTests/boundedSimpleCycles498()",
+      "CycleMultigraphTests/simpleCycles402()",
+      "CycleMultigraphTests/simpleCycles403()",
+      "CycleMultigraphTests/simpleCycles404()",
+      "CycleMultigraphTests/simpleCycles405()",
+      "CycleMultigraphTests/simpleCycles406()",
+      "CycleMultigraphTests/simpleCycles407()",
+      "CycleMultigraphTests/simpleCycles411()",
+      "CycleMultigraphTests/simpleCycles412()",
+      "CycleMultigraphTests/simpleCycles420()",
+      "CycleMultigraphTests/simpleCycles421()",
+      "CycleMultigraphTests/simpleCycles422()",
+      "CycleMultigraphTests/simpleCycles423()",
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/collapsedToVertexSequences()",
+      "CyclePropertyTests/directedViewCount()",
+      "CyclePropertyTests/everyOrderedSubset()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CyclePropertyTests/undirectedAgainstBacktracking()",
+      "CycleRepresentationTests/adjacencyListUndirected()",
+      "CycleRepresentationTests/adjacencyMatrixUndirected()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/simpleCycles704()",
+      "CycleRepresentationTests/simpleCycles705()",
+      "CycleRepresentationTests/stringAndColliderVertices()",
+      "CycleRepresentationTests/undirectedAdjacencyListAfterRemovals()",
+      "CycleRepresentationTests/undirectedAdjacencyListBoundedCount492()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles319()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles325()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles330()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles341()",
+      "CycleRepresentationTests/undirectedAdjacencyListSimpleCycles343()",
+      "CycleRepresentationTests/undirectedViewOfDigraph()",
+      "CycleRepresentationTests/undirectedViewOfParallelArcs()",
+      "CycleRepresentationTests/undirectedViewWithLoop()",
+      "CycleReviewTests/copiedIterator()",
+      "MinimumCycleBasisTests/greedyOracle()",
+      "UndirectedSimpleCycleTests/count304()",
+      "UndirectedSimpleCycleTests/count308()",
+      "UndirectedSimpleCycleTests/count309()",
+      "UndirectedSimpleCycleTests/count310()",
+      "UndirectedSimpleCycleTests/count311()",
+      "UndirectedSimpleCycleTests/count312()",
+      "UndirectedSimpleCycleTests/count313()",
+      "UndirectedSimpleCycleTests/count315()",
+      "UndirectedSimpleCycleTests/count316()",
+      "UndirectedSimpleCycleTests/count318()",
+      "UndirectedSimpleCycleTests/count322()",
+      "UndirectedSimpleCycleTests/count323()",
+      "UndirectedSimpleCycleTests/count324()",
+      "UndirectedSimpleCycleTests/count334()",
+      "UndirectedSimpleCycleTests/count335()",
+      "UndirectedSimpleCycleTests/count336()",
+      "UndirectedSimpleCycleTests/count337()",
+      "UndirectedSimpleCycleTests/count338()",
+      "UndirectedSimpleCycleTests/simpleCycles300()",
+      "UndirectedSimpleCycleTests/simpleCycles301()",
+      "UndirectedSimpleCycleTests/simpleCycles302()",
+      "UndirectedSimpleCycleTests/simpleCycles303()",
+      "UndirectedSimpleCycleTests/simpleCycles319()",
+      "UndirectedSimpleCycleTests/simpleCycles320()",
+      "UndirectedSimpleCycleTests/simpleCycles321()",
+      "UndirectedSimpleCycleTests/simpleCycles325()",
+      "UndirectedSimpleCycleTests/simpleCycles326()",
+      "UndirectedSimpleCycleTests/simpleCycles327()",
+      "UndirectedSimpleCycleTests/simpleCycles328()",
+      "UndirectedSimpleCycleTests/simpleCycles329()",
+      "UndirectedSimpleCycleTests/simpleCycles330()",
+      "UndirectedSimpleCycleTests/simpleCycles331()",
+      "UndirectedSimpleCycleTests/simpleCycles332()",
+      "UndirectedSimpleCycleTests/simpleCycles333()",
+      "UndirectedSimpleCycleTests/simpleCycles339()",
+      "UndirectedSimpleCycleTests/simpleCycles340()",
+      "UndirectedSimpleCycleTests/simpleCycles341()",
+      "UndirectedSimpleCycleTests/simpleCycles342()",
+      "UndirectedSimpleCycleTests/simpleCycles343()"
+    ]
+  },
+  "rotation": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleBasisTests/cycleBasis104()",
+      "CycleBasisTests/cycleBasis105()",
+      "CycleBasisTests/cycleBasis106()",
+      "CycleBasisTests/cycleBasis107()",
+      "CycleBasisTests/cycleBasis108()",
+      "CycleBasisTests/cycleBasis109()",
+      "CycleBasisTests/cycleBasis110()",
+      "CycleBasisTests/cycleBasis111()",
+      "CycleBasisTests/cycleBasis112()",
+      "CycleBasisTests/cycleBasis113()",
+      "CycleBasisTests/cycleBasis115()",
+      "CycleBasisTests/cycleBasis117()",
+      "CycleBasisTests/cycleBasis118()",
+      "CycleBasisTests/cycleBasis119()",
+      "CycleBasisTests/cycleBasis120()",
+      "CycleBasisTests/cycleBasis121()",
+      "CycleBasisTests/cycleBasis122()",
+      "CycleBasisTests/cycleBasis123()",
+      "CycleConformanceTests/acyclicOnViews()",
+      "CycleConformanceTests/genericCode()",
+      "CycleConformanceTests/noHashing()",
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/findCycleFromRoots()",
+      "CyclePropertyTests/fundamentalBasis()",
+      "CycleRepresentationTests/adjacencyListUndirected()",
+      "CycleRepresentationTests/adjacencyMatrixUndirected()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/stringAndColliderVertices()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis113()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis121()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis122()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis123()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle022()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle027()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle032()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycleFromRoots014()",
+      "CycleRepresentationTests/undirectedViewOfDigraph()",
+      "CycleRepresentationTests/undirectedViewOfParallelArcs()",
+      "CycleRepresentationTests/undirectedViewWithLoop()",
+      "MinimumCycleBasisTests/completeFour()",
+      "MinimumCycleBasisTests/degenerate()",
+      "MinimumCycleBasisTests/greedyOracle()",
+      "MinimumCycleBasisTests/gridAndTheta()",
+      "MinimumCycleBasisTests/representations()",
+      "MinimumCycleBasisTests/triangleAndSquare()",
+      "MinimumCycleBasisTests/weighted()",
+      "UndirectedCycleDetectionTests/findCycle008()",
+      "UndirectedCycleDetectionTests/findCycle010()",
+      "UndirectedCycleDetectionTests/findCycle015()",
+      "UndirectedCycleDetectionTests/findCycle018()",
+      "UndirectedCycleDetectionTests/findCycle020()",
+      "UndirectedCycleDetectionTests/findCycle022()",
+      "UndirectedCycleDetectionTests/findCycle024()",
+      "UndirectedCycleDetectionTests/findCycle025()",
+      "UndirectedCycleDetectionTests/findCycle026()",
+      "UndirectedCycleDetectionTests/findCycle027()",
+      "UndirectedCycleDetectionTests/findCycle031()",
+      "UndirectedCycleDetectionTests/findCycle032()",
+      "UndirectedCycleDetectionTests/findCycle033()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots013()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots014()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots017()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots038()"
+    ]
+  },
+  "reflection": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleBasisTests/cycleBasis104()",
+      "CycleBasisTests/cycleBasis105()",
+      "CycleBasisTests/cycleBasis106()",
+      "CycleBasisTests/cycleBasis107()",
+      "CycleBasisTests/cycleBasis108()",
+      "CycleBasisTests/cycleBasis109()",
+      "CycleBasisTests/cycleBasis110()",
+      "CycleBasisTests/cycleBasis111()",
+      "CycleBasisTests/cycleBasis112()",
+      "CycleBasisTests/cycleBasis113()",
+      "CycleBasisTests/cycleBasis115()",
+      "CycleBasisTests/cycleBasis117()",
+      "CycleBasisTests/cycleBasis118()",
+      "CycleBasisTests/cycleBasis119()",
+      "CycleBasisTests/cycleBasis120()",
+      "CycleBasisTests/cycleBasis121()",
+      "CycleBasisTests/cycleBasis122()",
+      "CycleBasisTests/cycleBasis123()",
+      "CycleConformanceTests/acyclicOnViews()",
+      "CycleConformanceTests/genericCode()",
+      "CycleConformanceTests/noHashing()",
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/findCycleFromRoots()",
+      "CyclePropertyTests/fundamentalBasis()",
+      "CycleRepresentationTests/adjacencyListUndirected()",
+      "CycleRepresentationTests/adjacencyMatrixUndirected()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/stringAndColliderVertices()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis113()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis121()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis122()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis123()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle022()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle027()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle032()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycleFromRoots014()",
+      "CycleRepresentationTests/undirectedViewOfDigraph()",
+      "CycleRepresentationTests/undirectedViewOfParallelArcs()",
+      "CycleRepresentationTests/undirectedViewWithLoop()",
+      "MinimumCycleBasisTests/completeFour()",
+      "MinimumCycleBasisTests/degenerate()",
+      "MinimumCycleBasisTests/gridAndTheta()",
+      "MinimumCycleBasisTests/representations()",
+      "MinimumCycleBasisTests/triangleAndSquare()",
+      "MinimumCycleBasisTests/weighted()",
+      "UndirectedCycleDetectionTests/findCycle008()",
+      "UndirectedCycleDetectionTests/findCycle010()",
+      "UndirectedCycleDetectionTests/findCycle015()",
+      "UndirectedCycleDetectionTests/findCycle018()",
+      "UndirectedCycleDetectionTests/findCycle020()",
+      "UndirectedCycleDetectionTests/findCycle022()",
+      "UndirectedCycleDetectionTests/findCycle024()",
+      "UndirectedCycleDetectionTests/findCycle025()",
+      "UndirectedCycleDetectionTests/findCycle026()",
+      "UndirectedCycleDetectionTests/findCycle027()",
+      "UndirectedCycleDetectionTests/findCycle031()",
+      "UndirectedCycleDetectionTests/findCycle032()",
+      "UndirectedCycleDetectionTests/findCycle033()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots013()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots014()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots017()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots038()"
+    ]
+  },
+  "emptyforest": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "UndirectedCycleDetectionTests/isAcyclic001()"
+    ]
+  },
+  "joinedonce": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleConformanceTests/acyclicOnViews()",
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CycleReviewTests/isAcyclicNoHashing()",
+      "UndirectedCycleDetectionTests/isAcyclic005()",
+      "UndirectedCycleDetectionTests/isAcyclic011()",
+      "UndirectedCycleDetectionTests/isAcyclic028()",
+      "UndirectedCycleDetectionTests/isAcyclic029()"
+    ]
+  },
+  "findparent": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleConformanceTests/codableAndRotation()",
+      "CycleConformanceTests/genericCode()",
+      "CycleConformanceTests/noHashing()",
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/findCycleFromRoots()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/stringAndColliderVertices()",
+      "CycleRepresentationTests/undirectedAdjacencyListAfterRemovals()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle022()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle027()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle032()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycleFromRoots014()",
+      "CycleReviewTests/lenientIndexRootTraps()",
+      "UndirectedCycleDetectionTests/findCycle008()",
+      "UndirectedCycleDetectionTests/findCycle010()",
+      "UndirectedCycleDetectionTests/findCycle015()",
+      "UndirectedCycleDetectionTests/findCycle018()",
+      "UndirectedCycleDetectionTests/findCycle020()",
+      "UndirectedCycleDetectionTests/findCycle021()",
+      "UndirectedCycleDetectionTests/findCycle022()",
+      "UndirectedCycleDetectionTests/findCycle024()",
+      "UndirectedCycleDetectionTests/findCycle025()",
+      "UndirectedCycleDetectionTests/findCycle026()",
+      "UndirectedCycleDetectionTests/findCycle027()",
+      "UndirectedCycleDetectionTests/findCycle031()",
+      "UndirectedCycleDetectionTests/findCycle032()",
+      "UndirectedCycleDetectionTests/findCycle033()",
+      "UndirectedCycleDetectionTests/findCycle035()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots012()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots013()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots014()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots016()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots017()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots034()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots038()"
+    ]
+  },
+  "findroots": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CyclePropertyTests/findCycleFromRoots()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots017()"
+    ]
+  },
+  "treeedge": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleBasisTests/basisCount114()",
+      "CycleBasisTests/cycleBasis103()",
+      "CycleBasisTests/cycleBasis104()",
+      "CycleBasisTests/cycleBasis105()",
+      "CycleBasisTests/cycleBasis106()",
+      "CycleBasisTests/cycleBasis107()",
+      "CycleBasisTests/cycleBasis108()",
+      "CycleBasisTests/cycleBasis109()",
+      "CycleBasisTests/cycleBasis110()",
+      "CycleBasisTests/cycleBasis111()",
+      "CycleBasisTests/cycleBasis112()",
+      "CycleBasisTests/cycleBasis113()",
+      "CycleBasisTests/cycleBasis115()",
+      "CycleBasisTests/cycleBasis116()",
+      "CycleBasisTests/cycleBasis117()",
+      "CycleBasisTests/cycleBasis118()",
+      "CycleBasisTests/cycleBasis119()",
+      "CycleBasisTests/cycleBasis120()",
+      "CycleBasisTests/cycleBasis121()",
+      "CycleBasisTests/cycleBasis122()",
+      "CycleBasisTests/cycleBasis123()",
+      "CycleConformanceTests/codableAndRotation()",
+      "CycleConformanceTests/genericCode()",
+      "CycleConformanceTests/noHashing()",
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/fundamentalBasis()",
+      "CycleRepresentationTests/adjacencyListUndirected()",
+      "CycleRepresentationTests/adjacencyMatrixUndirected()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/stringAndColliderVertices()",
+      "CycleRepresentationTests/undirectedAdjacencyListAfterRemovals()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis113()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis121()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis122()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis123()",
+      "CycleRepresentationTests/undirectedViewOfDigraph()",
+      "CycleRepresentationTests/undirectedViewOfParallelArcs()",
+      "CycleRepresentationTests/undirectedViewWithLoop()",
+      "MinimumCycleBasisTests/completeFour()"
+    ]
+  },
+  "lcaorder": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleBasisTests/cycleBasis106()",
+      "CycleBasisTests/cycleBasis107()",
+      "CycleBasisTests/cycleBasis109()",
+      "CycleBasisTests/cycleBasis110()",
+      "CycleBasisTests/cycleBasis111()",
+      "CycleBasisTests/cycleBasis112()",
+      "CycleBasisTests/cycleBasis115()",
+      "CycleBasisTests/cycleBasis117()",
+      "CycleBasisTests/cycleBasis118()",
+      "CycleBasisTests/cycleBasis122()",
+      "CyclePropertyTests/fundamentalBasis()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/stringAndColliderVertices()",
+      "CycleRepresentationTests/undirectedAdjacencyListAfterRemovals()",
+      "CycleRepresentationTests/undirectedAdjacencyListCycleBasis122()"
+    ]
+  },
+  "mcbrelax": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumCycleBasisTests/greedyOracle()",
+      "MinimumCycleBasisTests/weighted()"
+    ]
+  },
+  "mcbodd": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumCycleBasisTests/supportUpdates()"
+    ]
+  },
+  "mcbupdate": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumCycleBasisTests/greedyOracle()",
+      "MinimumCycleBasisTests/representations()",
+      "MinimumCycleBasisTests/supportUpdates()",
+      "MinimumCycleBasisTests/triangleAndSquare()",
+      "MinimumCycleBasisTests/weighted()"
+    ]
+  },
+  "mcbunmark": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumCycleBasisTests/completeFour()",
+      "MinimumCycleBasisTests/greedyOracle()",
+      "MinimumCycleBasisTests/gridAndTheta()",
+      "MinimumCycleBasisTests/representations()",
+      "MinimumCycleBasisTests/supportUpdates()",
+      "MinimumCycleBasisTests/triangleAndSquare()",
+      "MinimumCycleBasisTests/weighted()",
+      "MinimumCycleBasisTests/wheel()"
+    ]
+  },
+  "mcbsort": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumCycleBasisTests/greedyOracle()",
+      "MinimumCycleBasisTests/weighted()"
+    ]
+  },
+  "mcbsortlength": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumCycleBasisTests/weighted()"
+    ]
+  },
+  "mcbweightcheck": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumCycleBasisPreconditionTests/zero()"
+    ]
+  },
+  "mcbwalk": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumCycleBasisTests/completeFour()",
+      "MinimumCycleBasisTests/degenerate()",
+      "MinimumCycleBasisTests/greedyOracle()",
+      "MinimumCycleBasisTests/gridAndTheta()",
+      "MinimumCycleBasisTests/representations()",
+      "MinimumCycleBasisTests/supportUpdates()",
+      "MinimumCycleBasisTests/triangleAndSquare()",
+      "MinimumCycleBasisTests/weighted()"
+    ]
+  },
+  "girthstop": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CyclePropertyTests/relabelling()",
+      "CycleReviewTests/girthAfterLongerCycle()",
+      "CycleReviewTests/girthOddAfterEven()",
+      "GirthTests/girth507()"
+    ]
+  },
+  "girthcore": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "GirthTests/girth524()",
+      "GirthTests/girth526()"
+    ]
+  },
+  "girthcorestart": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CycleRepresentationTests/directedViewOfGraph()",
+      "CycleReviewTests/girthAfterLongerCycle()",
+      "CycleReviewTests/girthOddAfterEven()",
+      "GirthTests/girth507()",
+      "GirthTests/girth514()",
+      "GirthTests/girth515()",
+      "GirthTests/girth522()",
+      "GirthTests/girth527()",
+      "GirthTests/girth530()"
+    ]
+  },
+  "rowends": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleReviewTests/missingEdgeTraps()"
+    ]
+  },
+  "positionwalk": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleConformanceTests/acyclicOnViews()",
+      "CycleConformanceTests/codableAndRotation()",
+      "CyclePropertyTests/acyclicityAgrees()",
+      "CyclePropertyTests/findCycleFromRoots()",
+      "CycleRepresentationTests/adjacencyListUndirected()",
+      "CycleRepresentationTests/adjacencyMatrixUndirected()",
+      "CycleRepresentationTests/conformersWithoutIndices()",
+      "CycleRepresentationTests/stringAndColliderVertices()",
+      "CycleRepresentationTests/undirectedAdjacencyListAfterRemovals()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle022()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle027()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycle032()",
+      "CycleRepresentationTests/undirectedAdjacencyListFindCycleFromRoots014()",
+      "CycleRepresentationTests/undirectedViewOfDigraph()",
+      "CycleRepresentationTests/undirectedViewOfParallelArcs()",
+      "CycleRepresentationTests/undirectedViewWithLoop()",
+      "UndirectedCycleDetectionTests/findCycle008()",
+      "UndirectedCycleDetectionTests/findCycle010()",
+      "UndirectedCycleDetectionTests/findCycle015()",
+      "UndirectedCycleDetectionTests/findCycle018()",
+      "UndirectedCycleDetectionTests/findCycle020()",
+      "UndirectedCycleDetectionTests/findCycle021()",
+      "UndirectedCycleDetectionTests/findCycle022()",
+      "UndirectedCycleDetectionTests/findCycle024()",
+      "UndirectedCycleDetectionTests/findCycle025()",
+      "UndirectedCycleDetectionTests/findCycle026()",
+      "UndirectedCycleDetectionTests/findCycle027()",
+      "UndirectedCycleDetectionTests/findCycle031()",
+      "UndirectedCycleDetectionTests/findCycle032()",
+      "UndirectedCycleDetectionTests/findCycle033()",
+      "UndirectedCycleDetectionTests/findCycle035()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots013()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots014()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots017()",
+      "UndirectedCycleDetectionTests/findCycleFromRoots038()"
+    ]
+  },
+  "findedgerange": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleReviewTests/shiftedEdgeIndexTraps()"
+    ]
+  },
+  "girthparent": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleConformanceTests/noHashing()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CycleRepresentationTests/adjacencyListUndirected()",
+      "CycleRepresentationTests/adjacencyMatrixUndirected()",
+      "CycleRepresentationTests/directedViewOfGraph()",
+      "CycleRepresentationTests/stringAndColliderVertices()",
+      "CycleRepresentationTests/undirectedAdjacencyListGirth502()",
+      "CycleRepresentationTests/undirectedAdjacencyListGirth503()",
+      "CycleReviewTests/girthAfterLongerCycle()",
+      "CycleReviewTests/girthOddAfterEven()",
+      "GirthTests/girth500()",
+      "GirthTests/girth501()",
+      "GirthTests/girth502()",
+      "GirthTests/girth503()",
+      "GirthTests/girth504()",
+      "GirthTests/girth507()",
+      "GirthTests/girth508()",
+      "GirthTests/girth513()",
+      "GirthTests/girth514()",
+      "GirthTests/girth515()",
+      "GirthTests/girth516()",
+      "GirthTests/girth522()",
+      "GirthTests/girth527()",
+      "GirthTests/girth532()"
+    ]
+  },
+  "girthdirected": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CycleConformanceTests/noHashing()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CycleRepresentationTests/adjacencyListGirth511()",
+      "CycleRepresentationTests/adjacencyListGirth517()",
+      "CycleRepresentationTests/adjacencyListGirth534()",
+      "CycleRepresentationTests/adjacencyMatrix511()",
+      "CycleRepresentationTests/adjacencyMatrix534()",
+      "CycleRepresentationTests/compressedSparseRow511()",
+      "CycleRepresentationTests/compressedSparseRow534()",
+      "CycleRepresentationTests/digraphWithoutIndices()",
+      "CycleRepresentationTests/directedViewOfGraph()",
+      "CycleRepresentationTests/undirectedViewOfDigraph()",
+      "CycleReviewTests/directedGirthAfterLongerCycle()",
+      "GirthTests/girth511()",
+      "GirthTests/girth512()",
+      "GirthTests/girth517()",
+      "GirthTests/girth521()",
+      "GirthTests/girth525()",
+      "GirthTests/girth534()"
+    ]
+  },
+  "negativebound": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CyclePreconditionTests/negativeBound()"
+    ]
+  },
+  "negativeboundundirected": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CyclePreconditionTests/negativeBound()"
+    ]
+  },
+  "girthsccsize": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "CyclePropertyTests/directedAcyclicityAgrees()",
+      "CyclePropertyTests/girthIsTheShortestCycle()",
+      "CycleRepresentationTests/adjacencyListGirth517()",
+      "CycleRepresentationTests/digraphWithoutIndices()",
+      "CycleReviewTests/directedGirthAfterLongerCycle()",
+      "GirthTests/girth512()",
+      "GirthTests/girth517()"
+    ]
+  },
+  "cc_joined": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/chordsAndGrids()",
+      "ChordlessCycleTests/directedAgainstFilter()",
+      "ChordlessCycleTests/undirectedAgainstFilter()"
+    ]
+  },
+  "cc_oneloop": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/directedAgainstFilter()",
+      "ChordlessCycleTests/loopsAndParallelEdges()",
+      "ChordlessCycleTests/undirectedAgainstFilter()"
+    ]
+  },
+  "cc_loopends": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/lengthBound()",
+      "ChordlessCycleTests/loopsAndParallelEdges()",
+      "ChordlessCycleTests/undirectedAgainstFilter()"
+    ]
+  },
+  "cc_rootloops": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/directedAgainstFilter()",
+      "ChordlessCycleTests/loopsAndParallelEdges()",
+      "ChordlessCycleTests/undirectedAgainstFilter()"
+    ]
+  },
+  "cc_pathloops": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/directedAgainstFilter()",
+      "ChordlessCycleTests/lengthBound()",
+      "ChordlessCycleTests/undirectedAgainstFilter()"
+    ]
+  },
+  "cc_orientation": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/chordsAndGrids()",
+      "ChordlessCycleTests/completeGraph()",
+      "ChordlessCycleTests/lengthBound()",
+      "ChordlessCycleTests/undirectedAgainstFilter()"
+    ]
+  },
+  "cc_digonorientation": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/loopsAndParallelEdges()",
+      "ChordlessCycleTests/undirectedAgainstFilter()"
+    ]
+  },
+  "cc_digon": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/loopsAndParallelEdges()",
+      "ChordlessCycleTests/undirectedAgainstFilter()"
+    ]
+  },
+  "cc_rootchord": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/directed()",
+      "ChordlessCycleTests/directedAgainstFilter()"
+    ]
+  },
+  "cc_inrow": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "ChordlessCycleTests/directedAgainstFilter()"
+    ]
+  },
+  "mm_compare": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumMeanCycleTests/againstEnumeration()",
+      "MinimumMeanCycleTests/longRing()"
+    ]
+  },
+  "mm_least": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumMeanCycleTests/againstEnumeration()",
+      "MinimumMeanCycleTests/handComputed()"
+    ]
+  },
+  "mm_fulllevel": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumMeanCycleTests/againstEnumeration()"
+    ]
+  },
+  "mm_rotate": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumMeanCycleTests/againstEnumeration()",
+      "MinimumMeanCycleTests/longRing()",
+      "MinimumMeanCycleTests/loopsAndCopies()"
+    ]
+  },
+  "mm_relax": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumMeanCycleTests/againstEnumeration()",
+      "MinimumMeanCycleTests/edgeCases()",
+      "MinimumMeanCycleTests/longRing()",
+      "MinimumMeanCycleTests/loopsAndCopies()"
+    ]
+  },
+  "fs_cost": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/loopsAndParallels()",
+      "MinimumFeedbackSetTests/randomDirected()",
+      "MinimumFeedbackSetTests/sharedArc()",
+      "MinimumFeedbackSetTests/trivial()"
+    ]
+  },
+  "fs_loopskip": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/randomDirected()"
+    ]
+  },
+  "fs_weights": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/randomDirected()",
+      "MinimumFeedbackSetTests/sharedArc()"
+    ]
+  },
+  "fs_backward": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/loopsAndParallels()",
+      "MinimumFeedbackSetTests/randomDirected()",
+      "MinimumFeedbackSetTests/trivial()"
+    ]
+  },
+  "fs_order": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/loopsAndParallels()",
+      "MinimumFeedbackSetTests/randomDirected()",
+      "MinimumFeedbackSetTests/sharedArc()",
+      "MinimumFeedbackSetTests/trivial()"
+    ]
+  },
+  "fs_source": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/loopsAndParallels()",
+      "MinimumFeedbackSetTests/randomDirected()",
+      "MinimumFeedbackSetTests/trivial()"
+    ]
+  },
+  "fs_acyclicrest": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/loopsAndParallels()",
+      "MinimumFeedbackSetTests/randomDirected()"
+    ]
+  },
+  "fs_leaf": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/randomUndirected()",
+      "MinimumFeedbackSetTests/tieOrder()",
+      "MinimumFeedbackSetTests/undirected()"
+    ]
+  },
+  "fs_doubled": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/randomUndirected()",
+      "MinimumFeedbackSetTests/tieOrder()",
+      "MinimumFeedbackSetTests/undirected()"
+    ]
+  },
+  "fs_looped": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/randomUndirected()",
+      "MinimumFeedbackSetTests/undirected()"
+    ]
+  },
+  "fs_smaller": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/tieOrder()"
+    ]
+  },
+  "fs_tie": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/loopsAndParallels()",
+      "MinimumFeedbackSetTests/sharedArc()",
+      "MinimumFeedbackSetTests/tieOrder()",
+      "MinimumFeedbackSetTests/undirected()"
+    ]
+  },
+  "fs_nonnegative": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/traps()"
+    ]
+  },
+  "fs_undirectedloop": {
+    "//Tests/CyclesTests:CyclesTests": [
+      "MinimumFeedbackSetTests/randomUndirected()",
+      "MinimumFeedbackSetTests/undirected()"
+    ]
+  }
+}

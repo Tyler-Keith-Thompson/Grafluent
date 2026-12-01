@@ -1,0 +1,84 @@
+{
+  "bidipositions": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "BidirectionalCompressedSparseRowTests/bruteForce()",
+      "BidirectionalCompressedSparseRowTests/handComputed()",
+      "BidirectionalCompressedSparseRowTests/maps()"
+    ]
+  },
+  "bidiindegree": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "BidirectionalCompressedSparseRowTests/bruteForce()",
+      "BidirectionalCompressedSparseRowTests/handComputed()"
+    ]
+  },
+  "bididegree": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "BidirectionalCompressedSparseRowTests/bruteForce()",
+      "BidirectionalCompressedSparseRowTests/degenerate()",
+      "BidirectionalCompressedSparseRowTests/handComputed()"
+    ]
+  },
+  "bidiforeach": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "BidirectionalCompressedSparseRowTests/handComputed()"
+    ]
+  },
+  "biditransposed": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "BidirectionalCompressedSparseRowTests/bruteForce()",
+      "BidirectionalCompressedSparseRowTests/initializers()"
+    ]
+  },
+  "bidiequal": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "BidirectionalCompressedSparseRowTests/conformances()"
+    ]
+  },
+  "bidimapwrite": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "BidirectionalCompressedSparseRowTests/maps()"
+    ]
+  },
+  "sourceend": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "CompressedSparseRowCheckedTests/endpointsAgree()"
+    ]
+  },
+  "targetend": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "CompressedSparseRowCheckedTests/endpointsAgree()"
+    ]
+  },
+  "mapstamp": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "CompressedSparseRowMapTests/generations()",
+      "CompressedSparseRowMapTests/sourceGeneration()"
+    ]
+  },
+  "mapemptybuild": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "CompressedSparseRowMapTests/generations()"
+    ]
+  },
+  "mapemptytranspose": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "CompressedSparseRowMapTests/generations()"
+    ]
+  },
+  "mapsamesource": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "CompressedSparseRowMapTests/sourceGeneration()"
+    ]
+  },
+  "mapgraphsource": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "CompressedSparseRowMapTests/sourceGeneration()"
+    ]
+  },
+  "mapiscurrent": {
+    "//Tests/CompressedSparseRowTests:CompressedSparseRowTests": [
+      "CompressedSparseRowMapTests/sourceGeneration()"
+    ]
+  }
+}

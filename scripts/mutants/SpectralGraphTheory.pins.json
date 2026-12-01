@@ -1,0 +1,1367 @@
+{
+  "negativeflag": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/negativeWeights()"
+    ]
+  },
+  "loopflag": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "SpectralAccuracyTests/extremeSpectra()",
+      "SpectralAccuracyTests/loopsOnTheShiftedPath()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()",
+      "SpectralPropertyTests/eigenResidual()",
+      "SpectralPropertyTests/laplacianIsPositiveSemidefinite()"
+    ]
+  },
+  "loopflagunweighted": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "AlgebraicConnectivityTests/sgt098()",
+      "AlgebraicConnectivityTests/sgt104()",
+      "FiedlerVectorTests/sgt116()",
+      "SpectralAccuracyTests/extremeSpectra()",
+      "SpectralConformanceTests/toleranceParameter()",
+      "SpectralNoConvergenceTests/denseWithoutIterations()",
+      "SpectralPropertyTests/eigenResidual()",
+      "SpectralPropertyTests/laplacianIsPositiveSemidefinite()",
+      "SpectrumTests/sgt075()",
+      "SpectrumTests/sgt076()"
+    ]
+  },
+  "mergezero": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/negativeWeights()"
+    ]
+  },
+  "mergeoverflow": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/overflowingSums()"
+    ]
+  },
+  "symmetric": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/modularity()",
+      "EigenpairsPropertyTests/stationary()",
+      "EigenpairsTrapTests/randomWalks()",
+      "IncidenceModularityTests/directedModularity()",
+      "RandomWalkCatalogTests/sgt276()",
+      "RandomWalkCatalogTests/sgt279()",
+      "RandomWalkCatalogTests/sgt280()",
+      "RandomWalkCatalogTests/sgt281()",
+      "RandomWalkCatalogTests/sgt282()",
+      "RandomWalkCatalogTests/sgt283()",
+      "RandomWalkCatalogTests/sgt296()",
+      "RandomWalkCatalogTests/sgt297()",
+      "RandomWalkTests/closedClasses()",
+      "RandomWalkTests/dangling()",
+      "RandomWalkTests/representations()",
+      "RandomWalkTests/weightsAndLoops()",
+      "SpectralAccuracyTests/overflowingSums()",
+      "SpectralConformanceTests/directedRepresentations(seed:)",
+      "SpectralMatrixTests/sgt040()",
+      "SpectralMatrixTests/sgt041()",
+      "SpectralMatrixTests/sgt042()",
+      "SpectralMatrixTests/sgt043()",
+      "SpectralMatrixTests/sgt044()",
+      "SpectralMatrixTests/sgt045()",
+      "SpectralMatrixTests/sgt046()"
+    ]
+  },
+  "normalizedentry": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairCatalogTests/sgt241()",
+      "EigenpairCatalogTests/sgt242()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "SpectralMatrixTests/sgt005()",
+      "SpectralMatrixTests/sgt010()",
+      "SpectralMatrixTests/sgt015()",
+      "SpectralMatrixTests/sgt018()",
+      "SpectralMatrixTests/sgt027()",
+      "SpectralPropertyTests/eigenResidual()",
+      "SpectralPropertyTests/matricesFromTheDefinitions()"
+    ]
+  },
+  "signlessloop": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairCatalogTests/sgt244()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsPropertyTests/incidence()",
+      "IncidenceModularityTests/gramIdentities()",
+      "SpectralMatrixTests/sgt020()",
+      "SpectralPropertyTests/matricesFromTheDefinitions()"
+    ]
+  },
+  "randomwalk": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralMatrixTests/sgt006()",
+      "SpectralMatrixTests/sgt019()",
+      "SpectralMatrixTests/sgt028()",
+      "SpectralPropertyTests/matricesFromTheDefinitions()"
+    ]
+  },
+  "densenormalized": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "AlgebraicConnectivityTests/sgt104()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "SpectralAccuracyTests/loopsOnTheShiftedPath()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()",
+      "SpectralPropertyTests/eigenResidual()",
+      "SpectralPropertyTests/laplacianIsPositiveSemidefinite()",
+      "SpectrumTests/sgt076()"
+    ]
+  },
+  "shifteddiagonal": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "SpectralAccuracyTests/loopsOnTheShiftedPath()"
+    ]
+  },
+  "nullnormalized": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "CanonicalSignTests/zeroFirstEntrySparse(normalized:)",
+      "SpectralAccuracyTests/barbells()",
+      "SpectralAccuracyTests/loopsOnTheShiftedPath()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()",
+      "SpectralConformanceTests/determinism()",
+      "SpectralConformanceTests/weightReading()"
+    ]
+  },
+  "relative": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTests/cycleDoubleEigenvalue()",
+      "SpectralConformanceTests/toleranceParameter()"
+    ]
+  },
+  "sign": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/negativeWeights()"
+    ]
+  },
+  "budgetstep": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/workLimits()",
+      "SpectralNoConvergenceTests/algebraicConnectivityShiftInvert()",
+      "SpectralNoConvergenceTests/algebraicConnectivityShifted()",
+      "SpectralNoConvergenceTests/relativeResiduals()",
+      "SpectralNoConvergenceTests/spectralOrderingComponents()",
+      "SpectralNoConvergenceTests/spectralRadius()"
+    ]
+  },
+  "lanczosresidual": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralNoConvergenceTests/relativeResiduals()"
+    ]
+  },
+  "checklimit": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTrapTests/eigenpairs()",
+      "SpectralNoConvergenceTests/maxIterationsPrecondition()"
+    ]
+  },
+  "icpivot": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/barbells()",
+      "SpectralAccuracyTests/fiedlerResidualUnderSpread()",
+      "SpectralAccuracyTests/heavyEdgePaths()",
+      "SpectralAccuracyTests/resistanceUnderSpread()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()"
+    ]
+  },
+  "primorder": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/fiedlerResidualUnderSpread()",
+      "SpectralAccuracyTests/resistanceUnderSpread()"
+    ]
+  },
+  "cgstep": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "CanonicalSignTests/zeroFirstEntrySparse(normalized:)",
+      "EigenpairsPropertyTests/hittingTimes()",
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/extremeWeights()",
+      "EigenpairsTests/pathShiftInvert()",
+      "RandomWalkCatalogTests/sgt264()",
+      "RandomWalkCatalogTests/sgt270()",
+      "RandomWalkCatalogTests/sgt271()",
+      "RandomWalkTests/closedForms()",
+      "RandomWalkTests/commuteIsTwoHittingTimes()",
+      "RandomWalkTests/extremeWeights()",
+      "ResistanceTests/sgt178()",
+      "ResistanceTests/sgt179()",
+      "SpectralAccuracyTests/barbells()",
+      "SpectralAccuracyTests/fiedlerResidualUnderSpread()",
+      "SpectralAccuracyTests/heavyEdgePaths()",
+      "SpectralAccuracyTests/resistanceUnderSpread()",
+      "SpectralAccuracyTests/scaleInvariance()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()",
+      "SpectralAccuracyTests/workLimits()",
+      "SpectralConformanceTests/toleranceParameter()",
+      "SpectralNoConvergenceTests/algebraicConnectivityShiftInvert()",
+      "SpectralNoConvergenceTests/maxIterationsPrecondition()",
+      "SpectralPropertyTests/resistanceIsAMetric()",
+      "SpectralPropertyTests/seriesAndParallel()"
+    ]
+  },
+  "noswitch": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/heavyEdgePaths()",
+      "SpectralAccuracyTests/resistanceUnderSpread()"
+    ]
+  },
+  "groundrow": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/fiedlerResidualUnderSpread()",
+      "SpectralNoConvergenceTests/algebraicConnectivityShifted()"
+    ]
+  },
+  "product": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/hittingTimes()",
+      "EigenpairsTests/extremeWeights()",
+      "RandomWalkCatalogTests/sgt264()",
+      "RandomWalkTests/commuteIsTwoHittingTimes()",
+      "RandomWalkTests/extremeWeights()",
+      "RandomWalkTests/loops()",
+      "SpectralAccuracyTests/fiedlerResidualUnderSpread()",
+      "SpectralAccuracyTests/heavyEdgePaths()",
+      "SpectralAccuracyTests/resistanceUnderSpread()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()",
+      "SpectralNoConvergenceTests/relativeResiduals()",
+      "SpectralPropertyTests/resistanceIsAMetric()"
+    ]
+  },
+  "breakdown": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "CanonicalSignTests/zeroFirstEntrySparse(normalized:)",
+      "EigenpairsPropertyTests/hittingTimes()",
+      "EigenpairsTests/extremeWeights()",
+      "EigenpairsTests/iterationLimits()",
+      "EigenpairsTests/pathShiftInvert()",
+      "RandomWalkCatalogTests/sgt256()",
+      "RandomWalkCatalogTests/sgt257()",
+      "RandomWalkCatalogTests/sgt260()",
+      "RandomWalkCatalogTests/sgt261()",
+      "RandomWalkCatalogTests/sgt262()",
+      "RandomWalkCatalogTests/sgt263()",
+      "RandomWalkCatalogTests/sgt264()",
+      "RandomWalkCatalogTests/sgt265()",
+      "RandomWalkCatalogTests/sgt266()",
+      "RandomWalkCatalogTests/sgt268()",
+      "RandomWalkCatalogTests/sgt269()",
+      "RandomWalkCatalogTests/sgt270()",
+      "RandomWalkCatalogTests/sgt271()",
+      "RandomWalkTests/closedForms()",
+      "RandomWalkTests/components()",
+      "RandomWalkTests/hittingLimits()",
+      "RandomWalkTests/loops()",
+      "RandomWalkTests/pathOfThree()",
+      "ResistanceTests/sgt169()",
+      "ResistanceTests/sgt170()",
+      "ResistanceTests/sgt171()",
+      "ResistanceTests/sgt175()",
+      "ResistanceTests/sgt176()",
+      "ResistanceTests/sgt177()",
+      "ResistanceTests/sgt178()",
+      "ResistanceTests/sgt179()",
+      "ResistanceTests/sgt180()",
+      "ResistanceTests/sgt181()",
+      "SpectralAccuracyTests/barbells()",
+      "SpectralAccuracyTests/fiedlerResidualUnderSpread()",
+      "SpectralAccuracyTests/heavyEdgePaths()",
+      "SpectralAccuracyTests/resistanceUnderSpread()",
+      "SpectralAccuracyTests/scaleInvariance()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()",
+      "SpectralAccuracyTests/workLimits()",
+      "SpectralNoConvergenceTests/algebraicConnectivityShiftInvert()",
+      "SpectralNoConvergenceTests/algebraicConnectivityShifted()",
+      "SpectralNoConvergenceTests/relativeResiduals()",
+      "SpectralNoConvergenceTests/resistanceDistance()",
+      "SpectralNoConvergenceTests/spectralOrderingComponents()",
+      "SpectralPreconditionTests/negativeWeightOutsideTheComponent()",
+      "SpectralPreconditionTests/nonFiniteWeightsEverywhere()",
+      "SpectralPreconditionTests/resistanceFromNonVertex()",
+      "SpectralPreconditionTests/sgt183()",
+      "SpectralPreconditionTests/sgt184()",
+      "SpectralPropertyTests/resistanceIsAMetric()",
+      "SpectralPropertyTests/seriesAndParallel()"
+    ]
+  },
+  "gthfill": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt211()",
+      "ExactSpanningTreeCountTests/sgt216()",
+      "ExactSpanningTreeFormulaTests/cayley()",
+      "ExactSpanningTreeFormulaTests/completeBipartite()",
+      "ExactSpanningTreeFormulaTests/ladders()",
+      "KemenyConstantTests/sgt197()",
+      "KemenyConstantTests/sgt204()",
+      "ResistanceTests/sgt187()",
+      "ResistanceTests/sgt190()",
+      "ResistanceTests/sgt193()",
+      "SpanningTreeCountTests/sgt154()",
+      "SpanningTreeCountTests/sgt162()",
+      "SpanningTreeCountTests/sgt166()",
+      "SpectralAccuracyTests/exactLargeCounts()",
+      "SpectralPropertyTests/resistanceIsAMetric()"
+    ]
+  },
+  "energy": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "KemenyConstantTests/sgt196()",
+      "KemenyConstantTests/sgt197()",
+      "KemenyConstantTests/sgt198()",
+      "KemenyConstantTests/sgt199()",
+      "KemenyConstantTests/sgt200()",
+      "KemenyConstantTests/sgt201()",
+      "KemenyConstantTests/sgt202()",
+      "KemenyConstantTests/sgt204()",
+      "ResistanceTests/sgt187()",
+      "ResistanceTests/sgt188()",
+      "ResistanceTests/sgt189()",
+      "ResistanceTests/sgt190()",
+      "ResistanceTests/sgt191()",
+      "ResistanceTests/sgt193()",
+      "SpectralAccuracyTests/electricalUnderSpread()",
+      "SpectralAccuracyTests/normalizedOverflow()",
+      "SpectralPropertyTests/resistanceIsAMetric()"
+    ]
+  },
+  "inversediagonal": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "KemenyConstantTests/sgt197()",
+      "KemenyConstantTests/sgt198()",
+      "KemenyConstantTests/sgt199()",
+      "KemenyConstantTests/sgt201()",
+      "KemenyConstantTests/sgt202()",
+      "KemenyConstantTests/sgt204()",
+      "ResistanceTests/sgt187()",
+      "ResistanceTests/sgt188()",
+      "ResistanceTests/sgt189()",
+      "ResistanceTests/sgt190()",
+      "ResistanceTests/sgt191()",
+      "ResistanceTests/sgt193()",
+      "SpectralAccuracyTests/electricalUnderSpread()",
+      "SpectralPropertyTests/resistanceIsAMetric()"
+    ]
+  },
+  "carry": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt208()",
+      "ExactSpanningTreeCountTests/sgt209()",
+      "ExactSpanningTreeCountTests/sgt210()",
+      "ExactSpanningTreeCountTests/sgt211()",
+      "ExactSpanningTreeCountTests/sgt213()",
+      "ExactSpanningTreeCountTests/sgt216()",
+      "ExactSpanningTreeCountTests/sgt217()",
+      "ExactSpanningTreeCountTests/sgt218()",
+      "ExactSpanningTreeCountTests/sgt219()",
+      "ExactSpanningTreeCountTests/sgt220()",
+      "ExactSpanningTreeCountTests/sgt222()",
+      "ExactSpanningTreeCountTests/sgt223()",
+      "ExactSpanningTreeCountTests/sgt224()",
+      "ExactSpanningTreeCountTests/sgt226()",
+      "ExactSpanningTreeCountTests/sgt227()",
+      "ExactSpanningTreeCountTests/sgt229()",
+      "ExactSpanningTreeFormulaTests/cayley()",
+      "ExactSpanningTreeFormulaTests/completeBipartite()",
+      "ExactSpanningTreeFormulaTests/cycles()",
+      "ExactSpanningTreeFormulaTests/ladders()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()",
+      "ExactSpanningTreeFormulaTests/wheels()",
+      "ExactSpanningTreeFormulaTests/wideWeights()",
+      "SpanningTreeCountTests/sgt151()",
+      "SpanningTreeCountTests/sgt152()",
+      "SpanningTreeCountTests/sgt153()",
+      "SpanningTreeCountTests/sgt155()",
+      "SpanningTreeCountTests/sgt156()",
+      "SpanningTreeCountTests/sgt157()",
+      "SpanningTreeCountTests/sgt158()",
+      "SpanningTreeCountTests/sgt159()",
+      "SpanningTreeCountTests/sgt160()",
+      "SpanningTreeCountTests/sgt161()",
+      "SpanningTreeCountTests/sgt162()",
+      "SpanningTreeCountTests/sgt163()",
+      "SpanningTreeCountTests/sgt164()",
+      "SpanningTreeCountTests/sgt165()",
+      "SpanningTreeCountTests/sgt168()",
+      "SpectralAccuracyTests/countsUnderSpread()",
+      "SpectralAccuracyTests/exactCounts()",
+      "SpectralAccuracyTests/exactLargeCounts()",
+      "SpectralAccuracyTests/scaleInvariance()",
+      "SpectralPreconditionTests/negativeWeightsEverywhere()",
+      "SpectralPreconditionTests/sgt230()",
+      "SpectralPropertyTests/matrixTreeTheorem()"
+    ]
+  },
+  "crt": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt210()",
+      "ExactSpanningTreeCountTests/sgt211()",
+      "ExactSpanningTreeCountTests/sgt213()",
+      "ExactSpanningTreeCountTests/sgt216()",
+      "ExactSpanningTreeCountTests/sgt224()",
+      "ExactSpanningTreeCountTests/sgt226()",
+      "ExactSpanningTreeCountTests/sgt229()",
+      "ExactSpanningTreeFormulaTests/cayley()",
+      "ExactSpanningTreeFormulaTests/completeBipartite()",
+      "ExactSpanningTreeFormulaTests/cycles()",
+      "ExactSpanningTreeFormulaTests/ladders()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()",
+      "ExactSpanningTreeFormulaTests/wheels()",
+      "ExactSpanningTreeFormulaTests/wideWeights()",
+      "SpanningTreeCountTests/sgt162()",
+      "SpectralAccuracyTests/exactLargeCounts()"
+    ]
+  },
+  "pivotproduct": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt209()",
+      "ExactSpanningTreeCountTests/sgt210()",
+      "ExactSpanningTreeCountTests/sgt211()",
+      "ExactSpanningTreeCountTests/sgt213()",
+      "ExactSpanningTreeCountTests/sgt214()",
+      "ExactSpanningTreeCountTests/sgt215()",
+      "ExactSpanningTreeCountTests/sgt216()",
+      "ExactSpanningTreeCountTests/sgt217()",
+      "ExactSpanningTreeCountTests/sgt218()",
+      "ExactSpanningTreeCountTests/sgt219()",
+      "ExactSpanningTreeCountTests/sgt220()",
+      "ExactSpanningTreeCountTests/sgt222()",
+      "ExactSpanningTreeCountTests/sgt223()",
+      "ExactSpanningTreeCountTests/sgt224()",
+      "ExactSpanningTreeCountTests/sgt225()",
+      "ExactSpanningTreeCountTests/sgt226()",
+      "ExactSpanningTreeCountTests/sgt227()",
+      "ExactSpanningTreeCountTests/sgt229()",
+      "ExactSpanningTreeFormulaTests/cayley()",
+      "ExactSpanningTreeFormulaTests/completeBipartite()",
+      "ExactSpanningTreeFormulaTests/cycles()",
+      "ExactSpanningTreeFormulaTests/ladders()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()",
+      "ExactSpanningTreeFormulaTests/wheels()",
+      "ExactSpanningTreeFormulaTests/wideWeights()",
+      "SpanningTreeCountTests/sgt152()",
+      "SpanningTreeCountTests/sgt153()",
+      "SpanningTreeCountTests/sgt155()",
+      "SpanningTreeCountTests/sgt157()",
+      "SpanningTreeCountTests/sgt158()",
+      "SpanningTreeCountTests/sgt159()",
+      "SpanningTreeCountTests/sgt160()",
+      "SpanningTreeCountTests/sgt161()",
+      "SpanningTreeCountTests/sgt162()",
+      "SpanningTreeCountTests/sgt163()",
+      "SpanningTreeCountTests/sgt164()",
+      "SpanningTreeCountTests/sgt165()",
+      "SpanningTreeCountTests/sgt168()",
+      "SpectralAccuracyTests/countsUnderSpread()",
+      "SpectralAccuracyTests/exactCounts()",
+      "SpectralAccuracyTests/exactLargeCounts()",
+      "SpectralPreconditionTests/negativeWeightsEverywhere()",
+      "SpectralPropertyTests/matrixTreeTheorem()"
+    ]
+  },
+  "elimination": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt209()",
+      "ExactSpanningTreeCountTests/sgt210()",
+      "ExactSpanningTreeCountTests/sgt211()",
+      "ExactSpanningTreeCountTests/sgt213()",
+      "ExactSpanningTreeCountTests/sgt216()",
+      "ExactSpanningTreeCountTests/sgt217()",
+      "ExactSpanningTreeCountTests/sgt219()",
+      "ExactSpanningTreeCountTests/sgt220()",
+      "ExactSpanningTreeCountTests/sgt224()",
+      "ExactSpanningTreeCountTests/sgt229()",
+      "ExactSpanningTreeFormulaTests/cayley()",
+      "ExactSpanningTreeFormulaTests/completeBipartite()",
+      "ExactSpanningTreeFormulaTests/cycles()",
+      "ExactSpanningTreeFormulaTests/ladders()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()",
+      "ExactSpanningTreeFormulaTests/wheels()",
+      "ExactSpanningTreeFormulaTests/wideWeights()",
+      "SpanningTreeCountTests/sgt152()",
+      "SpanningTreeCountTests/sgt153()",
+      "SpanningTreeCountTests/sgt155()",
+      "SpanningTreeCountTests/sgt156()",
+      "SpanningTreeCountTests/sgt157()",
+      "SpanningTreeCountTests/sgt158()",
+      "SpanningTreeCountTests/sgt159()",
+      "SpanningTreeCountTests/sgt160()",
+      "SpanningTreeCountTests/sgt161()",
+      "SpanningTreeCountTests/sgt162()",
+      "SpanningTreeCountTests/sgt164()",
+      "SpanningTreeCountTests/sgt165()",
+      "SpanningTreeCountTests/sgt168()",
+      "SpectralAccuracyTests/exactCounts()",
+      "SpectralAccuracyTests/exactLargeCounts()",
+      "SpectralPropertyTests/matrixTreeTheorem()"
+    ]
+  },
+  "crt3": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt211()",
+      "ExactSpanningTreeCountTests/sgt213()",
+      "ExactSpanningTreeCountTests/sgt224()",
+      "ExactSpanningTreeCountTests/sgt226()",
+      "ExactSpanningTreeCountTests/sgt227()",
+      "ExactSpanningTreeCountTests/sgt229()",
+      "ExactSpanningTreeFormulaTests/cayley()",
+      "ExactSpanningTreeFormulaTests/completeBipartite()",
+      "ExactSpanningTreeFormulaTests/cycles()",
+      "ExactSpanningTreeFormulaTests/ladders()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()",
+      "ExactSpanningTreeFormulaTests/wheels()",
+      "ExactSpanningTreeFormulaTests/wideWeights()"
+    ]
+  },
+  "garner": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt210()",
+      "ExactSpanningTreeCountTests/sgt211()",
+      "ExactSpanningTreeCountTests/sgt213()",
+      "ExactSpanningTreeCountTests/sgt216()",
+      "ExactSpanningTreeCountTests/sgt224()",
+      "ExactSpanningTreeCountTests/sgt226()",
+      "ExactSpanningTreeCountTests/sgt229()",
+      "ExactSpanningTreeFormulaTests/cayley()",
+      "ExactSpanningTreeFormulaTests/completeBipartite()",
+      "ExactSpanningTreeFormulaTests/cycles()",
+      "ExactSpanningTreeFormulaTests/ladders()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()",
+      "ExactSpanningTreeFormulaTests/wheels()",
+      "ExactSpanningTreeFormulaTests/wideWeights()"
+    ]
+  },
+  "garner3": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt211()",
+      "ExactSpanningTreeCountTests/sgt213()",
+      "ExactSpanningTreeCountTests/sgt214()",
+      "ExactSpanningTreeCountTests/sgt215()",
+      "ExactSpanningTreeCountTests/sgt224()",
+      "ExactSpanningTreeCountTests/sgt225()",
+      "ExactSpanningTreeCountTests/sgt226()",
+      "ExactSpanningTreeCountTests/sgt227()",
+      "ExactSpanningTreeCountTests/sgt229()",
+      "ExactSpanningTreeFormulaTests/cayley()",
+      "ExactSpanningTreeFormulaTests/completeBipartite()",
+      "ExactSpanningTreeFormulaTests/cycles()",
+      "ExactSpanningTreeFormulaTests/ladders()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()",
+      "ExactSpanningTreeFormulaTests/wheels()",
+      "ExactSpanningTreeFormulaTests/wideWeights()"
+    ]
+  },
+  "fermat": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt210()",
+      "ExactSpanningTreeCountTests/sgt211()",
+      "ExactSpanningTreeCountTests/sgt213()",
+      "ExactSpanningTreeCountTests/sgt216()",
+      "ExactSpanningTreeCountTests/sgt224()",
+      "ExactSpanningTreeCountTests/sgt226()",
+      "ExactSpanningTreeCountTests/sgt227()",
+      "ExactSpanningTreeCountTests/sgt229()",
+      "ExactSpanningTreeFormulaTests/cayley()",
+      "ExactSpanningTreeFormulaTests/completeBipartite()",
+      "ExactSpanningTreeFormulaTests/cycles()",
+      "ExactSpanningTreeFormulaTests/ladders()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()",
+      "ExactSpanningTreeFormulaTests/wheels()",
+      "ExactSpanningTreeFormulaTests/wideWeights()",
+      "SpanningTreeCountTests/sgt162()",
+      "SpectralAccuracyTests/exactLargeCounts()"
+    ]
+  },
+  "twoprimesonly": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt211()",
+      "ExactSpanningTreeCountTests/sgt213()",
+      "ExactSpanningTreeCountTests/sgt214()",
+      "ExactSpanningTreeCountTests/sgt215()",
+      "ExactSpanningTreeCountTests/sgt224()",
+      "ExactSpanningTreeCountTests/sgt225()",
+      "ExactSpanningTreeCountTests/sgt226()",
+      "ExactSpanningTreeCountTests/sgt227()",
+      "ExactSpanningTreeCountTests/sgt229()",
+      "ExactSpanningTreeFormulaTests/cayley()",
+      "ExactSpanningTreeFormulaTests/completeBipartite()",
+      "ExactSpanningTreeFormulaTests/cycles()",
+      "ExactSpanningTreeFormulaTests/ladders()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()",
+      "ExactSpanningTreeFormulaTests/wheels()",
+      "ExactSpanningTreeFormulaTests/wideWeights()"
+    ]
+  },
+  "sizegate": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt228()"
+    ]
+  },
+  "primesweighted": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt226()",
+      "ExactSpanningTreeCountTests/sgt227()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()"
+    ]
+  },
+  "primesunweighted": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt211()",
+      "ExactSpanningTreeFormulaTests/cayley()",
+      "ExactSpanningTreeFormulaTests/completeBipartite()",
+      "ExactSpanningTreeFormulaTests/cycles()",
+      "ExactSpanningTreeFormulaTests/wheels()"
+    ]
+  },
+  "residueindex": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt226()",
+      "ExactSpanningTreeCountTests/sgt227()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()",
+      "ExactSpanningTreeFormulaTests/wideWeights()"
+    ]
+  },
+  "estimateweights": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeCountTests/sgt224()",
+      "ExactSpanningTreeCountTests/sgt225()",
+      "ExactSpanningTreeCountTests/sgt226()",
+      "ExactSpanningTreeCountTests/sgt227()",
+      "ExactSpanningTreeCountTests/sgt228()",
+      "ExactSpanningTreeCountTests/sgt229()",
+      "ExactSpanningTreeFormulaTests/weightedPaths()",
+      "ExactSpanningTreeFormulaTests/wideWeights()"
+    ]
+  },
+  "residuewide": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ExactSpanningTreeFormulaTests/wideWeights()"
+    ]
+  },
+  "exactgate": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/exactCounts()",
+      "SpectralAccuracyTests/exactLargeCounts()"
+    ]
+  },
+  "integral": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpanningTreeCountTests/sgt166()",
+      "SpectralAccuracyTests/scaleInvariance()"
+    ]
+  },
+  "rayleigh": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "AlgebraicConnectivityTests/sgt085()",
+      "AlgebraicConnectivityTests/sgt086()",
+      "AlgebraicConnectivityTests/sgt087()",
+      "AlgebraicConnectivityTests/sgt088()",
+      "AlgebraicConnectivityTests/sgt089()",
+      "AlgebraicConnectivityTests/sgt090()",
+      "AlgebraicConnectivityTests/sgt091()",
+      "AlgebraicConnectivityTests/sgt092()",
+      "AlgebraicConnectivityTests/sgt093()",
+      "AlgebraicConnectivityTests/sgt094()",
+      "AlgebraicConnectivityTests/sgt097()",
+      "AlgebraicConnectivityTests/sgt098()",
+      "AlgebraicConnectivityTests/sgt099()",
+      "AlgebraicConnectivityTests/sgt101()",
+      "AlgebraicConnectivityTests/sgt102()",
+      "AlgebraicConnectivityTests/sgt103()",
+      "AlgebraicConnectivityTests/sgt104()",
+      "AlgebraicConnectivityTests/sgt105()",
+      "CanonicalSignTests/smallFirstEntry()",
+      "EigenpairCatalogTests/sgt231()",
+      "EigenpairCatalogTests/sgt238()",
+      "EigenpairCatalogTests/sgt239()",
+      "EigenpairCatalogTests/sgt241()",
+      "EigenpairCatalogTests/sgt243()",
+      "EigenpairCatalogTests/sgt246()",
+      "EigenpairCatalogTests/sgt247()",
+      "EigenpairCatalogTests/sgt249()",
+      "EigenpairCatalogTests/sgt252()",
+      "EigenpairCatalogTests/sgt253()",
+      "EigenpairCatalogTests/sgt254()",
+      "EigenpairCatalogTests/sgt255()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "EigenpairsTests/completeGraph()",
+      "EigenpairsTests/completeLocking()",
+      "EigenpairsTests/cycleDoubleEigenvalue()",
+      "EigenpairsTests/disconnected()",
+      "EigenpairsTests/isolatedVertices()",
+      "EigenpairsTests/parallelEdges()",
+      "EigenpairsTests/pathOfThree()",
+      "EigenpairsTests/pathShiftInvert()",
+      "EigenpairsTests/selfLoops()",
+      "FiedlerVectorTests/sgt108()",
+      "FiedlerVectorTests/sgt109()",
+      "FiedlerVectorTests/sgt110()",
+      "FiedlerVectorTests/sgt111()",
+      "FiedlerVectorTests/sgt112()",
+      "FiedlerVectorTests/sgt113()",
+      "FiedlerVectorTests/sgt114()",
+      "FiedlerVectorTests/sgt115()",
+      "FiedlerVectorTests/sgt116()",
+      "FiedlerVectorTests/sgt117()",
+      "FiedlerVectorTests/sgt118()",
+      "FiedlerVectorTests/sgt119()",
+      "FiedlerVectorTests/sgt120()",
+      "FiedlerVectorTests/sgt121()",
+      "FiedlerVectorTests/sgt122()",
+      "SpectralAccuracyTests/barbells()",
+      "SpectralAccuracyTests/fiedlerResidualUnderSpread()",
+      "SpectralAccuracyTests/heavyEdgePaths()",
+      "SpectralAccuracyTests/loopsOnTheShiftedPath()",
+      "SpectralAccuracyTests/normalizedOverflow()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()",
+      "SpectralAccuracyTests/workLimits()",
+      "SpectralConformanceTests/toleranceParameter()",
+      "SpectralEmbeddingTests/embeddingOfPath()",
+      "SpectralNoConvergenceTests/algebraicConnectivityShiftInvert()",
+      "SpectralNoConvergenceTests/algebraicConnectivityShifted()",
+      "SpectralNoConvergenceTests/spectralOrderingComponents()",
+      "SpectralPreconditionTests/fewerThanTwoVertices()",
+      "SpectralPreconditionTests/sgt106()",
+      "SpectralPreconditionTests/sgt107()",
+      "SpectralPropertyTests/eigenResidual()"
+    ]
+  },
+  "canonicalsign": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "CanonicalSignTests/smallFirstEntry()",
+      "CanonicalSignTests/zeroFirstEntryDense()",
+      "CanonicalSignTests/zeroFirstEntrySparse(normalized:)",
+      "EigenpairCatalogTests/sgt231()",
+      "EigenpairCatalogTests/sgt232()",
+      "EigenpairCatalogTests/sgt235()",
+      "EigenpairCatalogTests/sgt236()",
+      "EigenpairCatalogTests/sgt237()",
+      "EigenpairCatalogTests/sgt238()",
+      "EigenpairCatalogTests/sgt239()",
+      "EigenpairCatalogTests/sgt240()",
+      "EigenpairCatalogTests/sgt241()",
+      "EigenpairCatalogTests/sgt242()",
+      "EigenpairCatalogTests/sgt243()",
+      "EigenpairCatalogTests/sgt244()",
+      "EigenpairCatalogTests/sgt245()",
+      "EigenpairCatalogTests/sgt246()",
+      "EigenpairCatalogTests/sgt247()",
+      "EigenpairCatalogTests/sgt248()",
+      "EigenpairCatalogTests/sgt249()",
+      "EigenpairCatalogTests/sgt250()",
+      "EigenpairCatalogTests/sgt251()",
+      "EigenpairCatalogTests/sgt252()",
+      "EigenpairCatalogTests/sgt253()",
+      "EigenpairCatalogTests/sgt254()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsPropertyTests/nullVectorsPerComponent()",
+      "EigenpairsTests/completeGraph()",
+      "EigenpairsTests/disconnected()",
+      "EigenpairsTests/isolatedVertices()",
+      "EigenpairsTests/pathOfThree()",
+      "EigenpairsTests/pathShiftInvert()",
+      "EigenpairsTests/star()",
+      "FiedlerVectorCheckedTests/indexed()",
+      "FiedlerVectorTests/sgt108()",
+      "FiedlerVectorTests/sgt109()",
+      "FiedlerVectorTests/sgt110()",
+      "FiedlerVectorTests/sgt111()",
+      "FiedlerVectorTests/sgt112()",
+      "FiedlerVectorTests/sgt113()",
+      "FiedlerVectorTests/sgt114()",
+      "FiedlerVectorTests/sgt115()",
+      "FiedlerVectorTests/sgt116()",
+      "FiedlerVectorTests/sgt117()",
+      "FiedlerVectorTests/sgt118()",
+      "SpectralAccuracyTests/heavyEdgePaths()",
+      "SpectralEmbeddingTests/embeddingOfPath()",
+      "SpectralOrderingTests/sgt127()",
+      "SpectralOrderingTests/sgt128()",
+      "SpectralOrderingTests/sgt129()",
+      "SpectralOrderingTests/sgt130()",
+      "SpectralOrderingTests/sgt131()",
+      "SpectralOrderingTests/sgt132()",
+      "SpectralPreconditionTests/fiedlerVectorLookups()",
+      "SpectralPropertyTests/fiedlerOrthogonalAndSigned()"
+    ]
+  },
+  "signthreshold": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "CanonicalSignTests/smallFirstEntry()"
+    ]
+  },
+  "project": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/barbells()",
+      "SpectralAccuracyTests/fiedlerResidualUnderSpread()",
+      "SpectralAccuracyTests/heavyEdgePaths()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()",
+      "SpectralAccuracyTests/workLimits()",
+      "SpectralNoConvergenceTests/algebraicConnectivityShiftInvert()"
+    ]
+  },
+  "ratio": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/heavyEdgePaths()",
+      "SpectralAccuracyTests/workLimits()"
+    ]
+  },
+  "finalstep": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/fiedlerResidualUnderSpread()"
+    ]
+  },
+  "sinormalized": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "CanonicalSignTests/zeroFirstEntrySparse(normalized:)",
+      "SpectralAccuracyTests/barbells()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()"
+    ]
+  },
+  "kemeny": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "KemenyConstantTests/sgt196()",
+      "KemenyConstantTests/sgt197()",
+      "KemenyConstantTests/sgt198()",
+      "KemenyConstantTests/sgt199()",
+      "KemenyConstantTests/sgt200()",
+      "KemenyConstantTests/sgt201()",
+      "KemenyConstantTests/sgt202()",
+      "KemenyConstantTests/sgt204()",
+      "SpectralAccuracyTests/electricalUnderSpread()",
+      "SpectralAccuracyTests/normalizedOverflow()"
+    ]
+  },
+  "kirchhoff": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "ResistanceTests/sgt187()",
+      "ResistanceTests/sgt188()",
+      "ResistanceTests/sgt189()",
+      "ResistanceTests/sgt190()",
+      "ResistanceTests/sgt191()",
+      "ResistanceTests/sgt193()",
+      "SpectralAccuracyTests/electricalUnderSpread()",
+      "SpectralPreconditionTests/negativeWeightsEverywhere()",
+      "SpectralPropertyTests/resistanceIsAMetric()"
+    ]
+  },
+  "component": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "RandomWalkCatalogTests/sgt267()",
+      "RandomWalkTests/components()",
+      "ResistanceTests/sgt173()",
+      "ResistanceTests/sgt182()",
+      "SpectralNoConvergenceTests/resistanceDistance()",
+      "SpectralPropertyTests/resistanceIsAMetric()"
+    ]
+  },
+  "radiusnegated": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralAccuracyTests/negativeWeights()"
+    ]
+  },
+  "shiftedlimit": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralNoConvergenceTests/algebraicConnectivityShifted()"
+    ]
+  },
+  "invertlimit": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralNoConvergenceTests/algebraicConnectivityShiftInvert()",
+      "SpectralNoConvergenceTests/algebraicConnectivityShifted()",
+      "SpectralNoConvergenceTests/relativeResiduals()",
+      "SpectralNoConvergenceTests/spectralOrderingComponents()"
+    ]
+  },
+  "radiuslimit": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralNoConvergenceTests/relativeResiduals()",
+      "SpectralNoConvergenceTests/spectralRadius()"
+    ]
+  },
+  "solvelimit": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "RandomWalkTests/hittingLimits()",
+      "SpectralNoConvergenceTests/resistanceDistance()"
+    ]
+  },
+  "denselimit": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralNoConvergenceTests/denseSpectra()",
+      "SpectralNoConvergenceTests/relativeResiduals()"
+    ]
+  },
+  "ordering": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "CanonicalSignTests/zeroFirstEntrySparse(normalized:)",
+      "SpectralOrderingTests/sgt132()",
+      "SpectralPropertyTests/fiedlerOrthogonalAndSigned()"
+    ]
+  },
+  "sterfshift": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTests/pathShiftInvert()",
+      "SpectralConformanceTests/undirectedRepresentations(seed:)",
+      "SpectralNoConvergenceTests/denseSpectra()",
+      "SpectralRadiusTests/sgt136()",
+      "SpectrumTests/sgt057()",
+      "SpectrumTests/sgt058()"
+    ]
+  },
+  "sterfqr": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "EigenpairsTests/gridAdjacency()",
+      "FiedlerVectorTests/sgt119()",
+      "SpectralAccuracyTests/barbells()",
+      "SpectralAccuracyTests/extremeSpectra()",
+      "SpectralAccuracyTests/loopsOnTheShiftedPath()",
+      "SpectralAccuracyTests/negativeWeights()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()",
+      "SpectralAccuracyTests/workLimits()",
+      "SpectralConformanceTests/toleranceParameter()",
+      "SpectralNoConvergenceTests/spectralRadius()",
+      "SpectralPropertyTests/eigenResidual()",
+      "SpectralPropertyTests/laplacianIsPositiveSemidefinite()",
+      "SpectralRadiusTests/sgt137()",
+      "SpectralRadiusTests/sgt139()",
+      "SpectralRadiusTests/sgt141()",
+      "SpectralRadiusTests/sgt144()",
+      "SpectrumTests/sgt060()",
+      "SpectrumTests/sgt065()",
+      "SpectrumTests/sgt069()",
+      "SpectrumTests/sgt070()",
+      "SpectrumTests/sgt078()",
+      "SpectrumTests/sgt079()",
+      "SpectrumTests/sgt080()",
+      "SpectrumTests/sgt082()"
+    ]
+  },
+  "sterf2x2": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "SpectralAccuracyTests/extremeSpectra()",
+      "SpectralPreconditionTests/nonFiniteWeightsEverywhere()",
+      "SpectralPropertyTests/eigenResidual()",
+      "SpectralPropertyTests/laplacianIsPositiveSemidefinite()",
+      "SpectralRadiusTests/sgt136()",
+      "SpectralRadiusTests/sgt142()",
+      "SpectrumTests/sgt050()",
+      "SpectrumTests/sgt051()",
+      "SpectrumTests/sgt052()",
+      "SpectrumTests/sgt053()",
+      "SpectrumTests/sgt054()",
+      "SpectrumTests/sgt055()",
+      "SpectrumTests/sgt057()",
+      "SpectrumTests/sgt058()",
+      "SpectrumTests/sgt059()",
+      "SpectrumTests/sgt061()",
+      "SpectrumTests/sgt062()",
+      "SpectrumTests/sgt063()",
+      "SpectrumTests/sgt064()",
+      "SpectrumTests/sgt065()",
+      "SpectrumTests/sgt066()",
+      "SpectrumTests/sgt067()",
+      "SpectrumTests/sgt071()",
+      "SpectrumTests/sgt072()",
+      "SpectrumTests/sgt073()",
+      "SpectrumTests/sgt075()",
+      "SpectrumTests/sgt076()",
+      "SpectrumTests/sgt077()",
+      "SpectrumTests/sgt081()"
+    ]
+  },
+  "dlae2": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "SpectralPropertyTests/laplacianIsPositiveSemidefinite()",
+      "SpectrumTests/sgt057()"
+    ]
+  },
+  "deflate": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "SpectralAccuracyTests/loopsOnTheShiftedPath()",
+      "SpectralAccuracyTests/weightedAlgebraicConnectivity()",
+      "SpectralPropertyTests/laplacianIsPositiveSemidefinite()",
+      "SpectrumTests/sgt059()",
+      "SpectrumTests/sgt065()",
+      "SpectrumTests/sgt077()",
+      "SpectrumTests/sgt081()",
+      "SpectrumTests/sgt083()"
+    ]
+  },
+  "sterflimitql": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralNoConvergenceTests/denseSpectra()"
+    ]
+  },
+  "sterflimitqr": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralNoConvergenceTests/denseSpectra()"
+    ]
+  },
+  "sterfresidual": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "SpectralNoConvergenceTests/relativeResiduals()"
+    ]
+  },
+  "fiedlercheckedvalue": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "FiedlerVectorCheckedTests/indexed()",
+      "FiedlerVectorCheckedTests/unindexed()"
+    ]
+  },
+  "epdeflate": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "EigenpairsTests/completeLocking()",
+      "EigenpairsTests/cycleDoubleEigenvalue()",
+      "EigenpairsTests/extremeWeights()",
+      "EigenpairsTests/gridAdjacency()",
+      "EigenpairsTests/pathShiftInvert()"
+    ]
+  },
+  "epresidual": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "EigenpairsTests/cycleDoubleEigenvalue()",
+      "EigenpairsTests/gridAdjacency()",
+      "EigenpairsTests/iterationLimits()",
+      "EigenpairsTests/pathShiftInvert()"
+    ]
+  },
+  "epverify": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTests/cycleDoubleEigenvalue()",
+      "EigenpairsTests/gridAdjacency()"
+    ]
+  },
+  "epceiling": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTests/cycleDoubleEigenvalue()",
+      "EigenpairsTests/gridAdjacency()"
+    ]
+  },
+  "epinsert": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTests/cycleDoubleEigenvalue()",
+      "EigenpairsTests/gridAdjacency()"
+    ]
+  },
+  "eporder": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTests/cycleDoubleEigenvalue()",
+      "EigenpairsTests/gridAdjacency()"
+    ]
+  },
+  "epnormalize": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTests/extremeWeights()",
+      "EigenpairsTests/pathShiftInvert()"
+    ]
+  },
+  "epnormaldiagonal": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()"
+    ]
+  },
+  "eppicked": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairCatalogTests/sgt232()",
+      "EigenpairCatalogTests/sgt235()",
+      "EigenpairCatalogTests/sgt237()",
+      "EigenpairCatalogTests/sgt242()",
+      "EigenpairCatalogTests/sgt248()",
+      "EigenpairCatalogTests/sgt250()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsTests/completeGraph()",
+      "EigenpairsTests/extremeWeights()",
+      "EigenpairsTests/pathOfThree()",
+      "EigenpairsTests/selfLoops()",
+      "EigenpairsTests/star()"
+    ]
+  },
+  "epreverse": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "EigenpairsTests/completeLocking()",
+      "EigenpairsTests/gridAdjacency()"
+    ]
+  },
+  "eprescale": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTests/extremeWeights()"
+    ]
+  },
+  "episolated": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairCatalogTests/sgt240()",
+      "EigenpairCatalogTests/sgt251()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsTests/isolatedVertices()"
+    ]
+  },
+  "epwanted": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairCatalogTests/sgt231()",
+      "EigenpairCatalogTests/sgt241()",
+      "EigenpairCatalogTests/sgt246()",
+      "EigenpairCatalogTests/sgt253()",
+      "EigenpairCatalogTests/sgt254()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "EigenpairsTests/completeLocking()",
+      "EigenpairsTests/cycleDoubleEigenvalue()",
+      "EigenpairsTests/parallelEdges()",
+      "EigenpairsTests/pathOfThree()",
+      "EigenpairsTests/pathShiftInvert()"
+    ]
+  },
+  "epmerge": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairCatalogTests/sgt231()",
+      "EigenpairCatalogTests/sgt238()",
+      "EigenpairCatalogTests/sgt239()",
+      "EigenpairCatalogTests/sgt241()",
+      "EigenpairCatalogTests/sgt243()",
+      "EigenpairCatalogTests/sgt246()",
+      "EigenpairCatalogTests/sgt247()",
+      "EigenpairCatalogTests/sgt249()",
+      "EigenpairCatalogTests/sgt252()",
+      "EigenpairCatalogTests/sgt253()",
+      "EigenpairCatalogTests/sgt254()",
+      "EigenpairCatalogTests/sgt255()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsPropertyTests/lanczosAgainstDense()",
+      "EigenpairsTests/againstDense()",
+      "EigenpairsTests/completeGraph()",
+      "EigenpairsTests/completeLocking()",
+      "EigenpairsTests/cycleDoubleEigenvalue()",
+      "EigenpairsTests/disconnected()",
+      "EigenpairsTests/isolatedVertices()",
+      "EigenpairsTests/parallelEdges()",
+      "EigenpairsTests/pathOfThree()",
+      "EigenpairsTests/pathShiftInvert()",
+      "EigenpairsTests/selfLoops()",
+      "SpectralEmbeddingTests/embeddingOfPath()"
+    ]
+  },
+  "epinverse": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTests/pathShiftInvert()"
+    ]
+  },
+  "epsign": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairCatalogTests/sgt237()",
+      "EigenpairCatalogTests/sgt245()",
+      "EigenpairCatalogTests/sgt248()",
+      "EigenpairCatalogTests/sgt250()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsTests/extremeWeights()",
+      "EigenpairsTests/star()"
+    ]
+  },
+  "epsigncomponents": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairCatalogTests/sgt231()",
+      "EigenpairCatalogTests/sgt239()",
+      "EigenpairCatalogTests/sgt241()",
+      "EigenpairCatalogTests/sgt243()",
+      "EigenpairCatalogTests/sgt246()",
+      "EigenpairCatalogTests/sgt247()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsTests/pathOfThree()",
+      "EigenpairsTests/pathShiftInvert()"
+    ]
+  },
+  "embedscale": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairCatalogTests/sgt253()",
+      "EigenpairCatalogTests/sgt254()"
+    ]
+  },
+  "embeddrop": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairCatalogTests/sgt252()",
+      "EigenpairCatalogTests/sgt253()",
+      "EigenpairCatalogTests/sgt254()",
+      "SpectralEmbeddingTests/embeddingOfBarbell()",
+      "SpectralEmbeddingTests/embeddingOfPath()"
+    ]
+  },
+  "stlazy": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "RandomWalkCatalogTests/sgt278()",
+      "RandomWalkCatalogTests/sgt281()",
+      "RandomWalkCatalogTests/sgt283()",
+      "RandomWalkTests/closedClasses()",
+      "RandomWalkTests/periodic()"
+    ]
+  },
+  "stdangling": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTrapTests/randomWalks()",
+      "RandomWalkCatalogTests/sgt273()",
+      "RandomWalkCatalogTests/sgt276()",
+      "RandomWalkCatalogTests/sgt277()",
+      "RandomWalkTests/dangling()",
+      "RandomWalkTests/representations()"
+    ]
+  },
+  "stprobability": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "RandomWalkCatalogTests/sgt275()",
+      "RandomWalkCatalogTests/sgt278()",
+      "RandomWalkCatalogTests/sgt279()",
+      "RandomWalkCatalogTests/sgt280()",
+      "RandomWalkCatalogTests/sgt284()",
+      "RandomWalkTests/limits()",
+      "RandomWalkTests/periodic()",
+      "RandomWalkTests/representations()",
+      "RandomWalkTests/reversibleChains()",
+      "RandomWalkTests/weightsAndLoops()"
+    ]
+  },
+  "ststop": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsTrapTests/randomWalks()",
+      "RandomWalkCatalogTests/sgt273()",
+      "RandomWalkCatalogTests/sgt274()",
+      "RandomWalkCatalogTests/sgt275()",
+      "RandomWalkCatalogTests/sgt276()",
+      "RandomWalkCatalogTests/sgt277()",
+      "RandomWalkCatalogTests/sgt278()",
+      "RandomWalkCatalogTests/sgt279()",
+      "RandomWalkCatalogTests/sgt280()",
+      "RandomWalkCatalogTests/sgt281()",
+      "RandomWalkCatalogTests/sgt282()",
+      "RandomWalkCatalogTests/sgt283()",
+      "RandomWalkCatalogTests/sgt284()",
+      "RandomWalkTests/closedClasses()",
+      "RandomWalkTests/dangling()",
+      "RandomWalkTests/limits()",
+      "RandomWalkTests/periodic()",
+      "RandomWalkTests/representations()",
+      "RandomWalkTests/reversibleChains()",
+      "RandomWalkTests/weightsAndLoops()"
+    ]
+  },
+  "hitdegrees": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/hittingTimes()",
+      "RandomWalkCatalogTests/sgt263()",
+      "RandomWalkTests/commuteIsTwoHittingTimes()",
+      "RandomWalkTests/loops()"
+    ]
+  },
+  "commutevolume": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/hittingTimes()",
+      "RandomWalkCatalogTests/sgt268()",
+      "RandomWalkTests/components()"
+    ]
+  },
+  "binarysearch": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/hittingTimes()",
+      "RandomWalkCatalogTests/sgt256()",
+      "RandomWalkCatalogTests/sgt257()",
+      "RandomWalkCatalogTests/sgt260()",
+      "RandomWalkCatalogTests/sgt261()",
+      "RandomWalkCatalogTests/sgt262()",
+      "RandomWalkCatalogTests/sgt263()",
+      "RandomWalkCatalogTests/sgt264()",
+      "RandomWalkCatalogTests/sgt265()",
+      "RandomWalkTests/closedForms()",
+      "RandomWalkTests/commuteIsTwoHittingTimes()",
+      "RandomWalkTests/components()",
+      "RandomWalkTests/extremeWeights()",
+      "RandomWalkTests/hittingLimits()",
+      "RandomWalkTests/loops()",
+      "RandomWalkTests/pathOfThree()"
+    ]
+  },
+  "incloop": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/incidence()",
+      "IncidenceModularityTests/directed()",
+      "IncidenceModularityTests/gramIdentities()",
+      "IncidenceModularityTests/loopsAndParallelEdges()",
+      "RandomWalkCatalogTests/sgt287()",
+      "RandomWalkCatalogTests/sgt290()"
+    ]
+  },
+  "incsign": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/incidence()",
+      "IncidenceModularityTests/directed()",
+      "IncidenceModularityTests/gramIdentities()",
+      "IncidenceModularityTests/loopsAndParallelEdges()",
+      "IncidenceModularityTests/pathOfThree()",
+      "RandomWalkCatalogTests/sgt286()",
+      "RandomWalkCatalogTests/sgt288()",
+      "RandomWalkCatalogTests/sgt289()"
+    ]
+  },
+  "incorientedloop": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/incidence()",
+      "IncidenceModularityTests/gramIdentities()",
+      "IncidenceModularityTests/loopsAndParallelEdges()",
+      "RandomWalkCatalogTests/sgt288()",
+      "RandomWalkCatalogTests/sgt289()"
+    ]
+  },
+  "modscale": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/modularity()",
+      "EigenpairsTrapTests/matrices()",
+      "IncidenceModularityTests/directedModularity()",
+      "IncidenceModularityTests/modularityOfPath()",
+      "IncidenceModularityTests/modularityProperties()",
+      "RandomWalkCatalogTests/sgt292()",
+      "RandomWalkCatalogTests/sgt293()",
+      "RandomWalkCatalogTests/sgt294()",
+      "RandomWalkCatalogTests/sgt296()",
+      "RandomWalkCatalogTests/sgt297()"
+    ]
+  },
+  "modincoming": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairsPropertyTests/modularity()",
+      "IncidenceModularityTests/directedModularity()",
+      "RandomWalkCatalogTests/sgt296()",
+      "RandomWalkCatalogTests/sgt297()"
+    ]
+  },
+  "signlessdense": {
+    "//Tests/SpectralGraphTheoryTests:SpectralGraphTheoryTests": [
+      "EigenpairCatalogTests/sgt244()",
+      "EigenpairCatalogTests/sgt245()",
+      "EigenpairsPropertyTests/eigenpairsAgainstSpectra()",
+      "EigenpairsTests/selfLoops()"
+    ]
+  }
+}

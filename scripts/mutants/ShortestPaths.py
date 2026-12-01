@@ -1,6 +1,6 @@
 # Planted bugs for ShortestPaths; run with `just mutate ShortestPaths`. See scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   nohook     Turns off the compressed-sparse-row rows fast path; the general index-space path
 #              gives the same results, only slower (the benchmarks cover it).
 #   rounds     Lets Bellman–Ford run a few rounds past n. Without a negative cycle it stops
@@ -53,9 +53,6 @@ MUTANTS = [
     Mutant("rowpos", "IndexSpace.swift",
            "unsafeBitCast(position, to: Index.self)",
            "unsafeBitCast(Swift.max(position - 1, 0), to: Index.self)"),
-    Mutant("nohook", "IndexSpace.swift",
-           "Edges.Index.self == Int.self",
-           "Edges.Index.self == String.self", nth=0),
 
     # Undirected
     Mutant("orient", "Undirected.swift",
@@ -72,9 +69,6 @@ MUTANTS = [
     Mutant("rounds", "BellmanFord.swift",
            "round < n",
            "round < n + 5"),
-    Mutant("walkbreak", "BellmanFord.swift",
-           "            if walk[v] >= 0 { break }",
-           "", mode="stmt"),
     Mutant("rotate", "BellmanFord.swift",
            "cycle.indices.min { cycle[$0] < cycle[$1] }!",
            "cycle.startIndex"),

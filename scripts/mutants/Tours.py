@@ -1,6 +1,6 @@
 # Planted bugs for Tours; run with `just mutate Tours`. See scripts/mutate.py.
 #
-# Known equivalent mutants:
+# Known equivalent mutants, left out of MUTANTS:
 #   hz_cursor            the undirected cursor left on the edge just taken: the next scan meets it
 #                        first, skips it by its used bit, and takes the same next edge.
 #   hr_parallel, hr_loops, hs_init_out, hp_dsoft, hs_init_count, hp_back_count
@@ -62,7 +62,6 @@ MUTANTS = [
     # Hierholzer, undirected: the used bit, the cursor, the splice into the output
     Mutant("hz_used", "Eulerian.swift", "!used[f]", "true"),
     Mutant("hz_mark", "Eulerian.swift", "            used[e] = true", "", mode="stmt"),
-    Mutant("hz_cursor", "Eulerian.swift", "            cursor[v] = k &+ 1", "            cursor[v] = k", mode="stmt", nth=0),
     Mutant("hz_skip_first", "Eulerian.swift", "cursor[v]", "cursor[v] == 0 && rows.count(v) > 1 ? 1 : cursor[v]", nth=0),
     Mutant("hz_splice", "Eulerian.swift", "            if top > 0 { edges[out &- 1] = edges[top &- 1] }", "", mode="stmt", nth=0),
     # Hierholzer, directed
@@ -107,38 +106,25 @@ MUTANTS = [
     Mutant("reach_directed", "Eulerian.swift", "                reached &+= 1", "", mode="stmt", nth=2),
     # The simple graph a tour reads
     # Hamiltonian rows and the search's setup
-    Mutant("hr_parallel", "Hamiltonian.swift", "                if w == v || stamp[w] == v { continue }", "                if w == v { continue }", mode="stmt"),
-    Mutant("hr_loops", "Hamiltonian.swift", "                if w == v || stamp[w] == v { continue }", "                if stamp[w] == v { continue }", mode="stmt"),
     Mutant("hs_pruned_two", "Hamiltonian.swift", "n >= 3", "n >= 2"),
-    Mutant("hs_init_count", "Hamiltonian.swift", "            count(u, 1)", "", mode="stmt", nth=0),
-    Mutant("hs_init_out", "Hamiltonian.swift", "                    for k in rows.nextOffsets[u] ..< rows.nextOffsets[u + 1] where rows.next[k] == start { out -= 1 }", "", mode="stmt"),
     # Pruning: the counts
     Mutant("hp_target_one", "Hamiltonian.swift", "isTarget ? 1 : 2", "2"),
     Mutant("hp_soft", "Hamiltonian.swift", "soft <= 1", "soft <= 0"),
     Mutant("hp_dtarget", "Hamiltonian.swift", "target >= 0 && !isTarget", "target >= 0"),
-    Mutant("hp_dsoft", "Hamiltonian.swift", "freeOut[u] < 1 && !cycle && target < 0", "false"),
     Mutant("hp_path_startpred", "Hamiltonian.swift", "!cycle || unvisited == 0 || startPredecessors > 0", "unvisited == 0 || startPredecessors > 0"),
     Mutant("hp_startpred_back", "Hamiltonian.swift", "            if cycle && isStartPredecessor[y] { startPredecessors += 1 }", "", mode="stmt"),
     Mutant("hp_cycle_start", "Hamiltonian.swift", "!(cycle && p == start)", "true"),
     Mutant("hp_free_d", "Hamiltonian.swift", "                free[u] -= sign", "                free[u] -= 2 * sign", mode="stmt", nth=0),
     Mutant("hp_freeout_d", "Hamiltonian.swift", "                freeOut[u] -= sign", "                freeOut[u] -= 2 * sign", mode="stmt"),
     Mutant("hp_free_u", "Hamiltonian.swift", "                free[u] -= sign", "                free[u] -= 2 * sign", mode="stmt", nth=1),
-    Mutant("hp_back_count", "Hamiltonian.swift", "            count(y, 1)", "", mode="stmt"),
     # Pruning: reachability
     Mutant("hr_reach_found", "Hamiltonian.swift", "                if reached == unvisited { return true }", "", mode="stmt"),
-    Mutant("sb_get_check", "Hamiltonian.swift", "            precondition(UInt(bitPattern: i) < UInt(bitPattern: count), \"Index out of range\")", "", mode="stmt", nth=0),
-    Mutant("sb_set_check", "Hamiltonian.swift", "            precondition(UInt(bitPattern: i) < UInt(bitPattern: count), \"Index out of range\")", "", mode="stmt", nth=1),
-    Mutant("hr_reach_none", "Hamiltonian.swift", "        guard unvisited > 0 else { return true }", "", mode="stmt"),
     Mutant("hr_reach_off", "Hamiltonian.swift", "isViable && (others == 0 || reachesAll(from: x))", "isViable"),
-    Mutant("hr_skip_never", "Hamiltonian.swift", "others == 0 || reachesAll(from: x)", "reachesAll(from: x)"),
-    Mutant("hr_skip_one", "Hamiltonian.swift", "others == 0 || reachesAll(from: x)", "others <= 1 || reachesAll(from: x)", nth=0),
     Mutant("hr_others_d", "Hamiltonian.swift", "                others += 1", "", mode="stmt", nth=0),
     Mutant("hr_others_u", "Hamiltonian.swift", "                others += 1", "", mode="stmt", nth=1),
     # The search order and the closing edge
     Mutant("hs_one_loop", "Hamiltonian.swift", "            for k in rows.rowOffsets[s] ..< rows.rowOffsets[s + 1] where rows.rowTargets[k] == s { return ([s], [rows.rowEdges[k]]) }", "", mode="stmt"),
     Mutant("hs_same_edge", "Hamiltonian.swift", "                        if depth == 1 && e == pathEdges[0] { continue }", "", mode="stmt"),
-    Mutant("hs_target_early", "Hamiltonian.swift", "visited[x] || (x == target && depth + 1 != n - 1) || tried[x] == frame[depth]", "visited[x] || tried[x] == frame[depth]"),
-    Mutant("hs_parallel_retry", "Hamiltonian.swift", "visited[x] || (x == target && depth + 1 != n - 1) || tried[x] == frame[depth]", "visited[x] || (x == target && depth + 1 != n - 1)", nth=0),
     Mutant("hs_frame", "Hamiltonian.swift", "                        frame[depth] = frames", "", mode="stmt"),
     Mutant("hs_cursor", "Hamiltonian.swift", "                        cursor[depth] = k", "", mode="stmt"),
     Mutant("hs_backtrack", "Hamiltonian.swift", "            if depth > 0 { move(from: path[depth - 1], to: v, -1) }", "", mode="stmt"),
@@ -167,7 +153,6 @@ MUTANTS = [
     Mutant("nn_small", "NearestNeighbor.swift", "n >= 3", "n >= 2"),
     # 2-opt: the row scan and the choice of move
     Mutant("to_row_last_tie", "TwoOpt.swift", "gain > best", "gain >= best"),
-    Mutant("to_row_nonpositive", "TwoOpt.swift", "added < current", "added <= current"),
     Mutant("to_best_last_row", "TwoOpt.swift", "                for i in 0 ..< n - 2 where rowColumn[i] >= 0 && (p < 0 || rowGain[i] > rowGain[p]) { p = i }", "                for i in 0 ..< n - 2 where rowColumn[i] >= 0 && (p < 0 || rowGain[i] >= rowGain[p]) { p = i }", mode="stmt"),
     Mutant("to_first_improving", "TwoOpt.swift", "                for i in 0 ..< n - 2 where rowColumn[i] >= 0 && (p < 0 || rowGain[i] > rowGain[p]) { p = i }", "                for i in 0 ..< n - 2 where rowColumn[i] >= 0 && p < 0 { p = i }", mode="stmt"),
     Mutant("to_reverse", "TwoOpt.swift", "                    t.swapAt(lo, hi)", "", mode="stmt"),
@@ -175,7 +160,6 @@ MUTANTS = [
     Mutant("to_along_first", "TwoOpt.swift", "                for k in p ... q { along[k] = d[t[k] * n + t[k + 1]] }", "                for k in p + 1 ... q { along[k] = d[t[k] * n + t[k + 1]] }", mode="stmt"),
     Mutant("to_along_last", "TwoOpt.swift", "                for k in p ... q { along[k] = d[t[k] * n + t[k + 1]] }", "                for k in p ..< q { along[k] = d[t[k] * n + t[k + 1]] }", mode="stmt"),
     Mutant("to_rows_q", "TwoOpt.swift", "Swift.min(q + 1, n - 2)", "Swift.min(q, n - 2)"),
-    Mutant("to_rows_all", "TwoOpt.swift", "Swift.min(q + 1, n - 2)", "n - 2", nth=0),
     Mutant("to_stale_best", "TwoOpt.swift", "i >= p || (rowColumn[i] >= p && rowColumn[i] <= q)", "i >= p"),
     Mutant("to_stale_q", "TwoOpt.swift", "rowColumn[i] <= q", "rowColumn[i] < q"),
     Mutant("to_first_column", "TwoOpt.swift", "Swift.max(p, i + 2)", "Swift.max(p + 1, i + 2)"),
@@ -185,15 +169,12 @@ MUTANTS = [
     Mutant("to_small", "TwoOpt.swift", "n >= 3", "n >= 2", nth=0),
     Mutant("to_small_improving", "TwoOpt.swift", "n >= 3", "n >= 2", nth=1),
     Mutant("to_from_identity", "TwoOpt.swift", "_twoOpt(matrix, _nearestNeighborOrder(matrix, from: 0))", "_twoOpt(matrix, Array(0 ..< n))"),
-    Mutant("to_count", "TwoOpt.swift", "        precondition(tour.vertices.count == n, \"The tour does not list every vertex once\")", "", mode="stmt"),
     # Held–Karp
-    Mutant("hk_complete_path_off", "HeldKarp.swift", "    for u in 0 ..< n where complete {\n        for v in 0 ..< n where u != v && matrix.edges[u * n + v] < 0 {\n            complete = false\n            break\n        }\n    }", "    complete = false", mode="stmt"),
     Mutant("hk_complete_always", "HeldKarp.swift", "    for u in 0 ..< n where complete {\n        for v in 0 ..< n where u != v && matrix.edges[u * n + v] < 0 {\n            complete = false\n            break\n        }\n    }", "", mode="stmt"),
     Mutant("hk_complete_symmetric", "HeldKarp.swift", "    for u in 0 ..< n where complete {\n        for v in 0 ..< n where u != v && matrix.edges[u * n + v] < 0 {\n            complete = false\n            break\n        }\n    }", "    for u in 0 ..< n where complete {\n        for v in u + 1 ..< n where matrix.edges[u * n + v] < 0 {\n            complete = false\n            break\n        }\n    }", mode="stmt"),
     Mutant("hk_transpose_weights", "HeldKarp.swift", "                transposedWeights[u * n + v] = matrix.weights[v * n + u]", "", mode="stmt"),
     Mutant("hk_transpose_edges", "HeldKarp.swift", "                transposedEdges[u * n + v] = matrix.edges[v * n + u]", "", mode="stmt"),
     Mutant("hk_directed_untransposed", "HeldKarp.swift", "_heldKarpOrder(matrix, directed: true)", "_heldKarpOrder(matrix, directed: false)"),
-    Mutant("hk_undirected_transposed", "HeldKarp.swift", "_heldKarpOrder(matrix, directed: false)", "_heldKarpOrder(matrix, directed: true)", nth=0),
     Mutant("hk_base", "HeldKarp.swift", "d[(b + 1) * n]", "d[(b + 1) * n] + d[(b + 1) * n]"),
     Mutant("hk_max", "HeldKarp.swift", "candidate < least ? candidate : least", "candidate > least ? candidate : least"),
     Mutant("hk_store", "HeldKarp.swift", "                            for j in 0 ..< count { cost[set * k + members[j]] = best[j] }", "", mode="stmt"),
@@ -209,8 +190,6 @@ MUTANTS = [
     Mutant("hk_remaining", "HeldKarp.swift", "            remaining = cost[cell]", "", mode="stmt", nth=1),
     Mutant("hk_small", "HeldKarp.swift", "n >= 3", "n >= 2", nth=0),
     Mutant("hk_small_d", "HeldKarp.swift", "n >= 3", "n >= 2", nth=1),
-    Mutant("hk_lost", "HeldKarp.swift", "    precondition(order.count == n, \"Held–Karp's reconstruction lost the tour\")", "", mode="stmt"),
-    Mutant("hk_size_strict", "HeldKarp.swift", "Swift.max(MemoryLayout<W>.stride, 1) + 1", "Swift.max(MemoryLayout<W>.stride, 1) + 4"),
     # Christofides: Prim on the dense matrix
     Mutant("ch_prim_rank", "Christofides.swift", "numbers[$0]", "0"),
     Mutant("ch_prim_row", "Christofides.swift", "(v, row + v)", "(v, v)"),
@@ -227,7 +206,6 @@ MUTANTS = [
     Mutant("ch_shortcut", "Christofides.swift", "        visited[v] = true", "", mode="stmt"),
     Mutant("ch_small", "Christofides.swift", "n >= 3", "n >= 2"),
     # Christofides: the bounds
-    Mutant("ch_check", "Christofides.swift", "            _checkTourWeight(w)", "", mode="stmt"),
     Mutant("ch_bound", "Christofides.swift", "            precondition(bound(w), message)", "", mode="stmt"),
     Mutant("ch_int_limit", "Christofides.swift", "            limit = (quotient - 1) / 2", "            limit = maximum", mode="stmt"),
     Mutant("ch_int_limit_double", "Christofides.swift", "            limit = (quotient - 1) / 2", "            limit = quotient - 1", mode="stmt", nth=0),

@@ -1,0 +1,84 @@
+{
+  "swapmoved": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedRowPoolTests/swapRemoveReports()"
+    ]
+  },
+  "swapwrite": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedCompressedSparseRowLayoutTests/selfLoopsAndStar()",
+      "PackedCompressedSparseRowModelTests/randomOperations()",
+      "PackedCompressedSparseRowModelTests/stringVertices()",
+      "PackedRowPoolTests/swapRemoveReports()"
+    ]
+  },
+  "movelastcount": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedCompressedSparseRowLayoutTests/vertexRemovalMovesLastRow()",
+      "PackedCompressedSparseRowModelTests/randomOperations()",
+      "PackedCompressedSparseRowModelTests/stringVertices()"
+    ]
+  },
+  "windowcount": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedRowPoolTests/trailingCellsReused()"
+    ]
+  },
+  "windowto": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedRowPoolTests/trailingCellsReused()"
+    ]
+  },
+  "layoutextra": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedCompressedSparseRowAlgorithmTests/agreesWithAdjacencyList()",
+      "PackedCompressedSparseRowLayoutTests/packedThenSpread()",
+      "PackedCompressedSparseRowModelTests/randomOperations()",
+      "PackedCompressedSparseRowModelTests/stringVertices()",
+      "PackedRowPoolTests/proportionalSpare()",
+      "PackedRowPoolTests/trailingCellsReused()"
+    ]
+  },
+  "shrinknever": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedCompressedSparseRowLayoutTests/growAndShrink()"
+    ]
+  },
+  "growsize": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedCompressedSparseRowLayoutTests/packedThenSpread()",
+      "PackedRowPoolTests/trailingCellsReused()"
+    ]
+  },
+  "insertexisting": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedCompressedSparseRowAlgorithmTests/agreesWithAdjacencyList()",
+      "PackedCompressedSparseRowAlgorithmTests/lentRows()",
+      "PackedCompressedSparseRowLayoutTests/growAndShrink()",
+      "PackedCompressedSparseRowLayoutTests/oneRowGrows()",
+      "PackedCompressedSparseRowLayoutTests/selfLoopsAndStar()",
+      "PackedCompressedSparseRowModelTests/randomOperations()",
+      "PackedCompressedSparseRowModelTests/stringVertices()"
+    ]
+  },
+  "mapsremove": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedCompressedSparseRowModelTests/randomOperations()"
+    ]
+  },
+  "equalcount": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedCompressedSparseRowConstructionTests/bulkForms()"
+    ]
+  },
+  "hashedges": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedCompressedSparseRowConstructionTests/equalityAndHash()"
+    ]
+  },
+  "generationinsert": {
+    "//Tests/PackedCompressedSparseRowTests:PackedCompressedSparseRowTests": [
+      "PackedCompressedSparseRowConstructionTests/descriptionsAndGeneration()"
+    ]
+  }
+}

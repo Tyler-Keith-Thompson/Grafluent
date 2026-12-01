@@ -1,0 +1,1923 @@
+{
+  "compactrank": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphStressTests/churn(seed:)"
+    ]
+  },
+  "growrank": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnStableDirectedGraph()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphRemovalTests/dag063()",
+      "DirectedAcyclicGraphStressTests/churn(seed:)"
+    ]
+  },
+  "holesbeforestep": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnStableDirectedGraph()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag112()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphRemovalTests/dag059()",
+      "DirectedAcyclicGraphRemovalTests/dag060()",
+      "DirectedAcyclicGraphStressTests/churn(seed:)",
+      "DirectedAcyclicGraphStressTests/hiddenOrder(seed:)",
+      "DirectedAcyclicGraphStressTests/longChainOnStableDirectedGraph()"
+    ]
+  },
+  "blockreuse": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphStressTests/keysAcrossPages()"
+    ]
+  },
+  "blockunlink": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphStressTests/keysAcrossPages()"
+    ]
+  },
+  "insertexisting": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphInsertionTests/dag012()",
+      "DirectedAcyclicGraphMapPropertyTests/adjacencyList()",
+      "DirectedAcyclicGraphMapPropertyTests/directedPseudograph()",
+      "DirectedAcyclicGraphMapPropertyTests/stableDirectedGraph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnStableDirectedGraph()"
+    ]
+  },
+  "prependlast": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphInsertionTests/dag017()",
+      "DirectedAcyclicGraphInsertionTests/dag019()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnStableDirectedGraph()",
+      "DirectedAcyclicGraphRemovalTests/dag063()",
+      "DirectedAcyclicGraphStressTests/churn(seed:)"
+    ]
+  },
+  "selfloopcase": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnStableDirectedGraph()",
+      "DirectedAcyclicGraphRejectionTests/dag033()",
+      "DirectedAcyclicGraphRejectionTests/dag034()"
+    ]
+  },
+  "checkedselfloopcase": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnStableDirectedGraph()",
+      "DirectedAcyclicGraphRejectionTests/dag047()",
+      "DirectedAcyclicGraphReviewTests/checkedInsertCauses()"
+    ]
+  },
+  "checkedmissingsource": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphMapPropertyTests/adjacencyList()",
+      "DirectedAcyclicGraphMapPropertyTests/directedPseudograph()",
+      "DirectedAcyclicGraphMapPropertyTests/stableDirectedGraph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnStableDirectedGraph()",
+      "DirectedAcyclicGraphRejectionTests/dag045()"
+    ]
+  },
+  "checkedmissingcase": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnStableDirectedGraph()",
+      "DirectedAcyclicGraphRejectionTests/dag045()",
+      "DirectedAcyclicGraphRejectionTests/dag047()",
+      "DirectedAcyclicGraphReviewTests/checkedInsertCauses()"
+    ]
+  },
+  "cyclecase": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag132()",
+      "DirectedAcyclicGraphConformanceTests/codableRoundTrips()",
+      "DirectedAcyclicGraphInsertionTests/dag032()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnStableDirectedGraph()",
+      "DirectedAcyclicGraphRejectionTests/dag035()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag039()",
+      "DirectedAcyclicGraphRejectionTests/dag040()",
+      "DirectedAcyclicGraphRejectionTests/dag041()",
+      "DirectedAcyclicGraphRejectionTests/dag042()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRejectionTests/dag046()",
+      "DirectedAcyclicGraphReviewTests/checkedInsertCauses()",
+      "DirectedAcyclicGraphStressTests/longChainOnAdjacencyList()",
+      "DirectedAcyclicGraphStressTests/longChainOnDirectedPseudograph()",
+      "DirectedAcyclicGraphStressTests/longChainOnStableDirectedGraph()",
+      "DirectedAcyclicGraphStressTests/reverseChain()"
+    ]
+  },
+  "hasPathsame": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConformanceTests/algorithmsOverAdjacencyList(seed:)",
+      "DirectedAcyclicGraphConformanceTests/algorithmsOverDirectedPseudograph(seed:)",
+      "DirectedAcyclicGraphConformanceTests/algorithmsOverStableDirectedGraph(seed:)",
+      "DirectedAcyclicGraphPreconditionTests/hasPathOfNonVertices()",
+      "DirectedAcyclicGraphQueryTests/dag075()"
+    ]
+  },
+  "hasPathgoal": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConformanceTests/algorithmsOverAdjacencyList(seed:)",
+      "DirectedAcyclicGraphConformanceTests/algorithmsOverDirectedPseudograph(seed:)",
+      "DirectedAcyclicGraphConformanceTests/algorithmsOverStableDirectedGraph(seed:)",
+      "DirectedAcyclicGraphQueryTests/dag077()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphStressTests/hiddenOrder(seed:)",
+      "DirectedAcyclicGraphStressTests/longChainOnAdjacencyList()"
+    ]
+  },
+  "hasPathbit": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphStressTests/hiddenOrder(seed:)",
+      "DirectedAcyclicGraphStressTests/longChainOnAdjacencyList()"
+    ]
+  },
+  "reachdirect": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConformanceTests/copyOnWrite()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag098()"
+    ]
+  },
+  "reachunion": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConformanceTests/copyOnWrite()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag098()"
+    ]
+  },
+  "reachskipword": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConformanceTests/copyOnWrite()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag098()"
+    ]
+  },
+  "closureplaces": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag098()"
+    ]
+  },
+  "closurehave": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConformanceTests/copyOnWrite()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag082()",
+      "DirectedAcyclicGraphQueryTests/dag083()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag098()"
+    ]
+  },
+  "closureclear": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag098()"
+    ]
+  },
+  "closurenext": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag086()"
+    ]
+  },
+  "reductionfar": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag098()"
+    ]
+  },
+  "reductionfarclear": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag090()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag098()"
+    ]
+  },
+  "reductionskip": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag098()"
+    ]
+  },
+  "reductionfirstcopy": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag088()"
+    ]
+  },
+  "reductionorder": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag098()"
+    ]
+  },
+  "longestfirstedge": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag097()"
+    ]
+  },
+  "longestrestart": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag101()"
+    ]
+  },
+  "longestnegative": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag100()"
+    ]
+  },
+  "longestfirstend": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag093()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()"
+    ]
+  },
+  "layeringrestart": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphLayeringTests/againstNaiveReference()",
+      "DirectedAcyclicGraphLayeringTests/durations()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()"
+    ]
+  },
+  "layeringplaces": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphLayeringTests/afterRemovals()",
+      "DirectedAcyclicGraphQueryTests/dag117()"
+    ]
+  },
+  "layeringunit": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphLayeringTests/acrossBases()",
+      "DirectedAcyclicGraphLayeringTests/afterRemovals()",
+      "DirectedAcyclicGraphLayeringTests/againstNaiveReference()",
+      "DirectedAcyclicGraphLayeringTests/buildSchedule()",
+      "DirectedAcyclicGraphLayeringTests/durations()",
+      "DirectedAcyclicGraphPreconditionTests/layeringTraps()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag112()"
+    ]
+  },
+  "layeringbound": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphPreconditionTests/layeringTraps()"
+    ]
+  },
+  "layeringfilter": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphLayeringTests/buildSchedule()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag112()"
+    ]
+  },
+  "layeringorder": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphLayeringTests/acrossBases()",
+      "DirectedAcyclicGraphLayeringTests/afterRemovals()",
+      "DirectedAcyclicGraphLayeringTests/againstNaiveReference()",
+      "DirectedAcyclicGraphLayeringTests/buildSchedule()",
+      "DirectedAcyclicGraphLayeringTests/emptyAndEdgeless()",
+      "DirectedAcyclicGraphQueryTests/dag108()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag112()"
+    ]
+  },
+  "distancesmaximum": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphLayeringTests/againstNaiveReference()",
+      "DirectedAcyclicGraphLayeringTests/durations()"
+    ]
+  },
+  "kahndecrement": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/diamond()",
+      "DSeparationTests/minimalRestrictions()",
+      "DSeparationTests/moralGraph()",
+      "DSeparationTests/otherBases()",
+      "DSeparationTests/threeShapes()",
+      "DirectedAcyclicGraphConformanceTests/codableRoundTrips()",
+      "DirectedAcyclicGraphConformanceTests/equalityIgnoresTheOrder()",
+      "DirectedAcyclicGraphConformanceTests/initFromAnyGraph()",
+      "DirectedAcyclicGraphConformanceTests/traversalNeverFindsACycle()",
+      "DirectedAcyclicGraphConstructionTests/dag003()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphLayeringTests/acrossBases()",
+      "DirectedAcyclicGraphLayeringTests/afterRemovals()",
+      "DirectedAcyclicGraphLayeringTests/buildSchedule()",
+      "DirectedAcyclicGraphPreconditionTests/dag053()",
+      "DirectedAcyclicGraphPropertyTests/bulkBuildsAgainstKahn()",
+      "DirectedAcyclicGraphPropertyTests/codableRoundTrips()",
+      "DirectedAcyclicGraphQueryTests/dag082()",
+      "DirectedAcyclicGraphQueryTests/dag083()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag090()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag097()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag099()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag105()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag113()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag117()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag123()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag039()",
+      "DirectedAcyclicGraphRejectionTests/dag040()",
+      "DirectedAcyclicGraphRejectionTests/dag041()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRemovalTests/dag050()",
+      "DirectedAcyclicGraphRemovalTests/dag051()",
+      "DirectedAcyclicGraphRemovalTests/dag055()"
+    ]
+  },
+  "kahnlifo": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/checked()",
+      "DSeparationTests/diamond()",
+      "DSeparationTests/minimalRestrictions()",
+      "DSeparationTests/otherBases()",
+      "DSeparationTests/threeShapes()",
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphConformanceTests/codableRoundTrips()",
+      "DirectedAcyclicGraphConformanceTests/copyOnWrite()",
+      "DirectedAcyclicGraphConformanceTests/initFromAnyGraph()",
+      "DirectedAcyclicGraphConformanceTests/sendableAndBuilder()",
+      "DirectedAcyclicGraphConstructionTests/dag003()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphConstructionTests/dag007()",
+      "DirectedAcyclicGraphConstructionTests/dag008()",
+      "DirectedAcyclicGraphConstructionTests/dag011()",
+      "DirectedAcyclicGraphInsertionTests/dag021()",
+      "DirectedAcyclicGraphInsertionTests/dag030()",
+      "DirectedAcyclicGraphLayeringTests/acrossBases()",
+      "DirectedAcyclicGraphLayeringTests/afterRemovals()",
+      "DirectedAcyclicGraphLayeringTests/buildSchedule()",
+      "DirectedAcyclicGraphPreconditionTests/removeEdgeAtOutOfRange()",
+      "DirectedAcyclicGraphPropertyTests/bulkBuildsAgainstKahn()",
+      "DirectedAcyclicGraphPropertyTests/codableRoundTrips()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag090()",
+      "DirectedAcyclicGraphQueryTests/dag094()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag100()",
+      "DirectedAcyclicGraphQueryTests/dag101()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag105()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag112()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag117()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag041()",
+      "DirectedAcyclicGraphRejectionTests/dag042()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRemovalTests/dag049()",
+      "DirectedAcyclicGraphRemovalTests/dag054()",
+      "DirectedAcyclicGraphRemovalTests/dag057()",
+      "DirectedAcyclicGraphRemovalTests/dag065()",
+      "DirectedAcyclicGraphReviewTests/mapsThroughTheWrapper()",
+      "DirectedAcyclicGraphReviewTests/removalHashes()"
+    ]
+  },
+  "convertsame": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConformanceTests/initFromAnyGraph()"
+    ]
+  },
+  "convertbase": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConformanceTests/initFromAnyGraph()"
+    ]
+  },
+  "encodeoffsets": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag132()",
+      "DirectedAcyclicGraphConformanceTests/codableRoundTrips()",
+      "DirectedAcyclicGraphPropertyTests/codableRoundTrips()"
+    ]
+  },
+  "decodecycle": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag125()"
+    ]
+  },
+  "decodecount": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag133()"
+    ]
+  },
+  "decoderepeat": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag126()"
+    ]
+  },
+  "decodeplaced": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag124()",
+      "DirectedAcyclicGraphCodableTests/dag126()",
+      "DirectedAcyclicGraphCodableTests/dag127()",
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphCodableTests/dag129()",
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag131()",
+      "DirectedAcyclicGraphCodableTests/dag132()",
+      "DirectedAcyclicGraphCodableTests/dag133()",
+      "DirectedAcyclicGraphCodableTests/dag134()",
+      "DirectedAcyclicGraphCodableTests/dag135()",
+      "DirectedAcyclicGraphConformanceTests/codableRoundTrips()",
+      "DirectedAcyclicGraphPropertyTests/codableRoundTrips()"
+    ]
+  },
+  "decodebackward": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag127()",
+      "DirectedAcyclicGraphCodableTests/dag129()"
+    ]
+  },
+  "equality": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConformanceTests/equalityIgnoresTheOrder()",
+      "DirectedAcyclicGraphQueryTests/dag080()"
+    ]
+  },
+  "hashing": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConformanceTests/equalityIgnoresTheOrder()"
+    ]
+  },
+  "positionchecked": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag124()",
+      "DirectedAcyclicGraphCodableTests/dag126()",
+      "DirectedAcyclicGraphCodableTests/dag127()",
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphCodableTests/dag129()",
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag131()",
+      "DirectedAcyclicGraphCodableTests/dag133()",
+      "DirectedAcyclicGraphCodableTests/dag134()",
+      "DirectedAcyclicGraphCodableTests/dag135()",
+      "DirectedAcyclicGraphConstructionTests/dag002()",
+      "DirectedAcyclicGraphConstructionTests/dag003()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag005()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphConstructionTests/dag007()",
+      "DirectedAcyclicGraphConstructionTests/dag008()",
+      "DirectedAcyclicGraphConstructionTests/dag011()",
+      "DirectedAcyclicGraphInsertionTests/dag012()",
+      "DirectedAcyclicGraphInsertionTests/dag013()",
+      "DirectedAcyclicGraphInsertionTests/dag014()",
+      "DirectedAcyclicGraphInsertionTests/dag015()",
+      "DirectedAcyclicGraphInsertionTests/dag016()",
+      "DirectedAcyclicGraphInsertionTests/dag017()",
+      "DirectedAcyclicGraphInsertionTests/dag018()",
+      "DirectedAcyclicGraphInsertionTests/dag019()",
+      "DirectedAcyclicGraphInsertionTests/dag020()",
+      "DirectedAcyclicGraphInsertionTests/dag021()",
+      "DirectedAcyclicGraphInsertionTests/dag022()",
+      "DirectedAcyclicGraphInsertionTests/dag023()",
+      "DirectedAcyclicGraphInsertionTests/dag024()",
+      "DirectedAcyclicGraphInsertionTests/dag025()",
+      "DirectedAcyclicGraphInsertionTests/dag026()",
+      "DirectedAcyclicGraphInsertionTests/dag027()",
+      "DirectedAcyclicGraphInsertionTests/dag028()",
+      "DirectedAcyclicGraphInsertionTests/dag029()",
+      "DirectedAcyclicGraphInsertionTests/dag030()",
+      "DirectedAcyclicGraphInsertionTests/dag031()",
+      "DirectedAcyclicGraphInsertionTests/dag032()",
+      "DirectedAcyclicGraphLayeringTests/buildSchedule()",
+      "DirectedAcyclicGraphLayeringTests/durations()",
+      "DirectedAcyclicGraphPreconditionTests/dag052()",
+      "DirectedAcyclicGraphPreconditionTests/dag053()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnStableDirectedGraph()",
+      "DirectedAcyclicGraphQueryTests/dag070()",
+      "DirectedAcyclicGraphQueryTests/dag072()",
+      "DirectedAcyclicGraphQueryTests/dag073()",
+      "DirectedAcyclicGraphQueryTests/dag076()",
+      "DirectedAcyclicGraphQueryTests/dag077()",
+      "DirectedAcyclicGraphQueryTests/dag079()",
+      "DirectedAcyclicGraphQueryTests/dag080()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag082()",
+      "DirectedAcyclicGraphQueryTests/dag083()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag090()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag093()",
+      "DirectedAcyclicGraphQueryTests/dag094()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag097()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag099()",
+      "DirectedAcyclicGraphQueryTests/dag100()",
+      "DirectedAcyclicGraphQueryTests/dag101()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag105()",
+      "DirectedAcyclicGraphQueryTests/dag108()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag112()",
+      "DirectedAcyclicGraphQueryTests/dag113()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag117()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()",
+      "DirectedAcyclicGraphRejectionTests/dag035()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag039()",
+      "DirectedAcyclicGraphRejectionTests/dag040()",
+      "DirectedAcyclicGraphRejectionTests/dag041()",
+      "DirectedAcyclicGraphRejectionTests/dag042()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRejectionTests/dag044()",
+      "DirectedAcyclicGraphRejectionTests/dag046()",
+      "DirectedAcyclicGraphRejectionTests/dag048()",
+      "DirectedAcyclicGraphRemovalTests/dag049()",
+      "DirectedAcyclicGraphRemovalTests/dag050()",
+      "DirectedAcyclicGraphRemovalTests/dag051()",
+      "DirectedAcyclicGraphRemovalTests/dag054()",
+      "DirectedAcyclicGraphRemovalTests/dag055()",
+      "DirectedAcyclicGraphRemovalTests/dag056()",
+      "DirectedAcyclicGraphRemovalTests/dag057()",
+      "DirectedAcyclicGraphRemovalTests/dag059()",
+      "DirectedAcyclicGraphRemovalTests/dag060()",
+      "DirectedAcyclicGraphRemovalTests/dag061()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphRemovalTests/dag063()",
+      "DirectedAcyclicGraphRemovalTests/dag064()",
+      "DirectedAcyclicGraphRemovalTests/dag065()",
+      "DirectedAcyclicGraphRemovalTests/dag066()",
+      "DirectedAcyclicGraphRemovalTests/dag067()",
+      "DirectedAcyclicGraphRemovalTests/dag068()",
+      "DirectedAcyclicGraphRemovalTests/dag069()"
+    ]
+  },
+  "orderfirstindex": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag124()",
+      "DirectedAcyclicGraphCodableTests/dag126()",
+      "DirectedAcyclicGraphCodableTests/dag127()",
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphCodableTests/dag129()",
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag131()",
+      "DirectedAcyclicGraphCodableTests/dag133()",
+      "DirectedAcyclicGraphCodableTests/dag134()",
+      "DirectedAcyclicGraphCodableTests/dag135()",
+      "DirectedAcyclicGraphConformanceTests/orderCollection()",
+      "DirectedAcyclicGraphConstructionTests/dag002()",
+      "DirectedAcyclicGraphConstructionTests/dag003()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag005()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphConstructionTests/dag007()",
+      "DirectedAcyclicGraphConstructionTests/dag008()",
+      "DirectedAcyclicGraphConstructionTests/dag011()",
+      "DirectedAcyclicGraphInsertionTests/dag012()",
+      "DirectedAcyclicGraphInsertionTests/dag013()",
+      "DirectedAcyclicGraphInsertionTests/dag014()",
+      "DirectedAcyclicGraphInsertionTests/dag015()",
+      "DirectedAcyclicGraphInsertionTests/dag016()",
+      "DirectedAcyclicGraphInsertionTests/dag017()",
+      "DirectedAcyclicGraphInsertionTests/dag018()",
+      "DirectedAcyclicGraphInsertionTests/dag019()",
+      "DirectedAcyclicGraphInsertionTests/dag020()",
+      "DirectedAcyclicGraphInsertionTests/dag021()",
+      "DirectedAcyclicGraphInsertionTests/dag022()",
+      "DirectedAcyclicGraphInsertionTests/dag023()",
+      "DirectedAcyclicGraphInsertionTests/dag024()",
+      "DirectedAcyclicGraphInsertionTests/dag025()",
+      "DirectedAcyclicGraphInsertionTests/dag026()",
+      "DirectedAcyclicGraphInsertionTests/dag027()",
+      "DirectedAcyclicGraphInsertionTests/dag028()",
+      "DirectedAcyclicGraphInsertionTests/dag029()",
+      "DirectedAcyclicGraphInsertionTests/dag030()",
+      "DirectedAcyclicGraphInsertionTests/dag031()",
+      "DirectedAcyclicGraphInsertionTests/dag032()",
+      "DirectedAcyclicGraphPreconditionTests/dag052()",
+      "DirectedAcyclicGraphPreconditionTests/dag053()",
+      "DirectedAcyclicGraphQueryTests/dag070()",
+      "DirectedAcyclicGraphQueryTests/dag072()",
+      "DirectedAcyclicGraphQueryTests/dag073()",
+      "DirectedAcyclicGraphQueryTests/dag076()",
+      "DirectedAcyclicGraphQueryTests/dag077()",
+      "DirectedAcyclicGraphQueryTests/dag079()",
+      "DirectedAcyclicGraphQueryTests/dag080()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag082()",
+      "DirectedAcyclicGraphQueryTests/dag083()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag090()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag093()",
+      "DirectedAcyclicGraphQueryTests/dag094()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag097()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag099()",
+      "DirectedAcyclicGraphQueryTests/dag100()",
+      "DirectedAcyclicGraphQueryTests/dag101()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag105()",
+      "DirectedAcyclicGraphQueryTests/dag108()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag112()",
+      "DirectedAcyclicGraphQueryTests/dag113()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag117()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()",
+      "DirectedAcyclicGraphRejectionTests/dag035()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag039()",
+      "DirectedAcyclicGraphRejectionTests/dag040()",
+      "DirectedAcyclicGraphRejectionTests/dag041()",
+      "DirectedAcyclicGraphRejectionTests/dag042()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRejectionTests/dag044()",
+      "DirectedAcyclicGraphRejectionTests/dag046()",
+      "DirectedAcyclicGraphRejectionTests/dag048()",
+      "DirectedAcyclicGraphRemovalTests/dag049()",
+      "DirectedAcyclicGraphRemovalTests/dag050()",
+      "DirectedAcyclicGraphRemovalTests/dag051()",
+      "DirectedAcyclicGraphRemovalTests/dag054()",
+      "DirectedAcyclicGraphRemovalTests/dag055()",
+      "DirectedAcyclicGraphRemovalTests/dag056()",
+      "DirectedAcyclicGraphRemovalTests/dag057()",
+      "DirectedAcyclicGraphRemovalTests/dag059()",
+      "DirectedAcyclicGraphRemovalTests/dag060()",
+      "DirectedAcyclicGraphRemovalTests/dag061()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphRemovalTests/dag063()",
+      "DirectedAcyclicGraphRemovalTests/dag064()",
+      "DirectedAcyclicGraphRemovalTests/dag065()",
+      "DirectedAcyclicGraphRemovalTests/dag066()",
+      "DirectedAcyclicGraphRemovalTests/dag067()",
+      "DirectedAcyclicGraphRemovalTests/dag068()",
+      "DirectedAcyclicGraphRemovalTests/dag069()",
+      "DirectedAcyclicGraphStressTests/churn(seed:)"
+    ]
+  },
+  "ordercontains": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConformanceTests/orderCollection()"
+    ]
+  },
+  "checkedsuccessors": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag124()",
+      "DirectedAcyclicGraphCodableTests/dag126()",
+      "DirectedAcyclicGraphCodableTests/dag127()",
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphCodableTests/dag129()",
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag131()",
+      "DirectedAcyclicGraphCodableTests/dag132()",
+      "DirectedAcyclicGraphCodableTests/dag133()",
+      "DirectedAcyclicGraphCodableTests/dag134()",
+      "DirectedAcyclicGraphCodableTests/dag135()",
+      "DirectedAcyclicGraphConstructionTests/dag002()",
+      "DirectedAcyclicGraphConstructionTests/dag003()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag005()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphConstructionTests/dag007()",
+      "DirectedAcyclicGraphConstructionTests/dag008()",
+      "DirectedAcyclicGraphConstructionTests/dag011()",
+      "DirectedAcyclicGraphInsertionTests/dag012()",
+      "DirectedAcyclicGraphInsertionTests/dag013()",
+      "DirectedAcyclicGraphInsertionTests/dag014()",
+      "DirectedAcyclicGraphInsertionTests/dag015()",
+      "DirectedAcyclicGraphInsertionTests/dag016()",
+      "DirectedAcyclicGraphInsertionTests/dag017()",
+      "DirectedAcyclicGraphInsertionTests/dag018()",
+      "DirectedAcyclicGraphInsertionTests/dag019()",
+      "DirectedAcyclicGraphInsertionTests/dag020()",
+      "DirectedAcyclicGraphInsertionTests/dag021()",
+      "DirectedAcyclicGraphInsertionTests/dag022()",
+      "DirectedAcyclicGraphInsertionTests/dag023()",
+      "DirectedAcyclicGraphInsertionTests/dag024()",
+      "DirectedAcyclicGraphInsertionTests/dag025()",
+      "DirectedAcyclicGraphInsertionTests/dag026()",
+      "DirectedAcyclicGraphInsertionTests/dag027()",
+      "DirectedAcyclicGraphInsertionTests/dag028()",
+      "DirectedAcyclicGraphInsertionTests/dag029()",
+      "DirectedAcyclicGraphInsertionTests/dag030()",
+      "DirectedAcyclicGraphInsertionTests/dag031()",
+      "DirectedAcyclicGraphInsertionTests/dag032()",
+      "DirectedAcyclicGraphPreconditionTests/dag052()",
+      "DirectedAcyclicGraphPreconditionTests/dag053()",
+      "DirectedAcyclicGraphPreconditionTests/dag071()",
+      "DirectedAcyclicGraphPreconditionTests/dag074()",
+      "DirectedAcyclicGraphPreconditionTests/dag078()",
+      "DirectedAcyclicGraphQueryTests/dag070()",
+      "DirectedAcyclicGraphQueryTests/dag072()",
+      "DirectedAcyclicGraphQueryTests/dag073()",
+      "DirectedAcyclicGraphQueryTests/dag075()",
+      "DirectedAcyclicGraphQueryTests/dag076()",
+      "DirectedAcyclicGraphQueryTests/dag077()",
+      "DirectedAcyclicGraphQueryTests/dag079()",
+      "DirectedAcyclicGraphQueryTests/dag080()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag082()",
+      "DirectedAcyclicGraphQueryTests/dag083()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag090()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag093()",
+      "DirectedAcyclicGraphQueryTests/dag094()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag097()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag099()",
+      "DirectedAcyclicGraphQueryTests/dag100()",
+      "DirectedAcyclicGraphQueryTests/dag101()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag105()",
+      "DirectedAcyclicGraphQueryTests/dag108()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag112()",
+      "DirectedAcyclicGraphQueryTests/dag113()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag117()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()",
+      "DirectedAcyclicGraphRejectionTests/dag033()",
+      "DirectedAcyclicGraphRejectionTests/dag034()",
+      "DirectedAcyclicGraphRejectionTests/dag035()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag039()",
+      "DirectedAcyclicGraphRejectionTests/dag040()",
+      "DirectedAcyclicGraphRejectionTests/dag041()",
+      "DirectedAcyclicGraphRejectionTests/dag042()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRejectionTests/dag044()",
+      "DirectedAcyclicGraphRejectionTests/dag045()",
+      "DirectedAcyclicGraphRejectionTests/dag046()",
+      "DirectedAcyclicGraphRejectionTests/dag047()",
+      "DirectedAcyclicGraphRejectionTests/dag048()",
+      "DirectedAcyclicGraphRemovalTests/dag049()",
+      "DirectedAcyclicGraphRemovalTests/dag050()",
+      "DirectedAcyclicGraphRemovalTests/dag051()",
+      "DirectedAcyclicGraphRemovalTests/dag054()",
+      "DirectedAcyclicGraphRemovalTests/dag055()",
+      "DirectedAcyclicGraphRemovalTests/dag056()",
+      "DirectedAcyclicGraphRemovalTests/dag057()",
+      "DirectedAcyclicGraphRemovalTests/dag058()",
+      "DirectedAcyclicGraphRemovalTests/dag059()",
+      "DirectedAcyclicGraphRemovalTests/dag060()",
+      "DirectedAcyclicGraphRemovalTests/dag061()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphRemovalTests/dag063()",
+      "DirectedAcyclicGraphRemovalTests/dag064()",
+      "DirectedAcyclicGraphRemovalTests/dag065()",
+      "DirectedAcyclicGraphRemovalTests/dag066()",
+      "DirectedAcyclicGraphRemovalTests/dag067()",
+      "DirectedAcyclicGraphRemovalTests/dag068()",
+      "DirectedAcyclicGraphRemovalTests/dag069()"
+    ]
+  },
+  "checkedoutedges": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag124()",
+      "DirectedAcyclicGraphCodableTests/dag126()",
+      "DirectedAcyclicGraphCodableTests/dag127()",
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphCodableTests/dag129()",
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag131()",
+      "DirectedAcyclicGraphCodableTests/dag132()",
+      "DirectedAcyclicGraphCodableTests/dag133()",
+      "DirectedAcyclicGraphCodableTests/dag134()",
+      "DirectedAcyclicGraphCodableTests/dag135()",
+      "DirectedAcyclicGraphConstructionTests/dag002()",
+      "DirectedAcyclicGraphConstructionTests/dag003()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag005()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphConstructionTests/dag007()",
+      "DirectedAcyclicGraphConstructionTests/dag008()",
+      "DirectedAcyclicGraphConstructionTests/dag011()",
+      "DirectedAcyclicGraphInsertionTests/dag012()",
+      "DirectedAcyclicGraphInsertionTests/dag013()",
+      "DirectedAcyclicGraphInsertionTests/dag014()",
+      "DirectedAcyclicGraphInsertionTests/dag015()",
+      "DirectedAcyclicGraphInsertionTests/dag016()",
+      "DirectedAcyclicGraphInsertionTests/dag017()",
+      "DirectedAcyclicGraphInsertionTests/dag018()",
+      "DirectedAcyclicGraphInsertionTests/dag019()",
+      "DirectedAcyclicGraphInsertionTests/dag020()",
+      "DirectedAcyclicGraphInsertionTests/dag021()",
+      "DirectedAcyclicGraphInsertionTests/dag022()",
+      "DirectedAcyclicGraphInsertionTests/dag023()",
+      "DirectedAcyclicGraphInsertionTests/dag024()",
+      "DirectedAcyclicGraphInsertionTests/dag025()",
+      "DirectedAcyclicGraphInsertionTests/dag026()",
+      "DirectedAcyclicGraphInsertionTests/dag027()",
+      "DirectedAcyclicGraphInsertionTests/dag028()",
+      "DirectedAcyclicGraphInsertionTests/dag029()",
+      "DirectedAcyclicGraphInsertionTests/dag030()",
+      "DirectedAcyclicGraphInsertionTests/dag031()",
+      "DirectedAcyclicGraphInsertionTests/dag032()",
+      "DirectedAcyclicGraphPreconditionTests/dag052()",
+      "DirectedAcyclicGraphPreconditionTests/dag053()",
+      "DirectedAcyclicGraphPreconditionTests/dag071()",
+      "DirectedAcyclicGraphPreconditionTests/dag074()",
+      "DirectedAcyclicGraphPreconditionTests/dag078()",
+      "DirectedAcyclicGraphQueryTests/dag070()",
+      "DirectedAcyclicGraphQueryTests/dag072()",
+      "DirectedAcyclicGraphQueryTests/dag073()",
+      "DirectedAcyclicGraphQueryTests/dag075()",
+      "DirectedAcyclicGraphQueryTests/dag076()",
+      "DirectedAcyclicGraphQueryTests/dag077()",
+      "DirectedAcyclicGraphQueryTests/dag079()",
+      "DirectedAcyclicGraphQueryTests/dag080()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag082()",
+      "DirectedAcyclicGraphQueryTests/dag083()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag090()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag093()",
+      "DirectedAcyclicGraphQueryTests/dag094()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag097()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag099()",
+      "DirectedAcyclicGraphQueryTests/dag100()",
+      "DirectedAcyclicGraphQueryTests/dag101()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag105()",
+      "DirectedAcyclicGraphQueryTests/dag108()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag112()",
+      "DirectedAcyclicGraphQueryTests/dag113()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag117()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()",
+      "DirectedAcyclicGraphRejectionTests/dag033()",
+      "DirectedAcyclicGraphRejectionTests/dag034()",
+      "DirectedAcyclicGraphRejectionTests/dag035()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag039()",
+      "DirectedAcyclicGraphRejectionTests/dag040()",
+      "DirectedAcyclicGraphRejectionTests/dag041()",
+      "DirectedAcyclicGraphRejectionTests/dag042()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRejectionTests/dag044()",
+      "DirectedAcyclicGraphRejectionTests/dag045()",
+      "DirectedAcyclicGraphRejectionTests/dag046()",
+      "DirectedAcyclicGraphRejectionTests/dag047()",
+      "DirectedAcyclicGraphRejectionTests/dag048()",
+      "DirectedAcyclicGraphRemovalTests/dag049()",
+      "DirectedAcyclicGraphRemovalTests/dag050()",
+      "DirectedAcyclicGraphRemovalTests/dag051()",
+      "DirectedAcyclicGraphRemovalTests/dag054()",
+      "DirectedAcyclicGraphRemovalTests/dag055()",
+      "DirectedAcyclicGraphRemovalTests/dag056()",
+      "DirectedAcyclicGraphRemovalTests/dag057()",
+      "DirectedAcyclicGraphRemovalTests/dag058()",
+      "DirectedAcyclicGraphRemovalTests/dag059()",
+      "DirectedAcyclicGraphRemovalTests/dag060()",
+      "DirectedAcyclicGraphRemovalTests/dag061()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphRemovalTests/dag063()",
+      "DirectedAcyclicGraphRemovalTests/dag064()",
+      "DirectedAcyclicGraphRemovalTests/dag065()",
+      "DirectedAcyclicGraphRemovalTests/dag066()",
+      "DirectedAcyclicGraphRemovalTests/dag067()",
+      "DirectedAcyclicGraphRemovalTests/dag068()",
+      "DirectedAcyclicGraphRemovalTests/dag069()"
+    ]
+  },
+  "checkedindegree": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag124()",
+      "DirectedAcyclicGraphCodableTests/dag127()",
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphCodableTests/dag129()",
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag134()",
+      "DirectedAcyclicGraphCodableTests/dag135()",
+      "DirectedAcyclicGraphConstructionTests/dag003()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphConstructionTests/dag007()",
+      "DirectedAcyclicGraphConstructionTests/dag008()",
+      "DirectedAcyclicGraphConstructionTests/dag011()",
+      "DirectedAcyclicGraphInsertionTests/dag012()",
+      "DirectedAcyclicGraphInsertionTests/dag013()",
+      "DirectedAcyclicGraphInsertionTests/dag014()",
+      "DirectedAcyclicGraphInsertionTests/dag015()",
+      "DirectedAcyclicGraphInsertionTests/dag016()",
+      "DirectedAcyclicGraphInsertionTests/dag017()",
+      "DirectedAcyclicGraphInsertionTests/dag018()",
+      "DirectedAcyclicGraphInsertionTests/dag019()",
+      "DirectedAcyclicGraphInsertionTests/dag020()",
+      "DirectedAcyclicGraphInsertionTests/dag021()",
+      "DirectedAcyclicGraphInsertionTests/dag022()",
+      "DirectedAcyclicGraphInsertionTests/dag023()",
+      "DirectedAcyclicGraphInsertionTests/dag024()",
+      "DirectedAcyclicGraphInsertionTests/dag025()",
+      "DirectedAcyclicGraphInsertionTests/dag026()",
+      "DirectedAcyclicGraphInsertionTests/dag027()",
+      "DirectedAcyclicGraphInsertionTests/dag028()",
+      "DirectedAcyclicGraphInsertionTests/dag029()",
+      "DirectedAcyclicGraphInsertionTests/dag030()",
+      "DirectedAcyclicGraphInsertionTests/dag031()",
+      "DirectedAcyclicGraphInsertionTests/dag032()",
+      "DirectedAcyclicGraphPreconditionTests/dag052()",
+      "DirectedAcyclicGraphPreconditionTests/dag053()",
+      "DirectedAcyclicGraphQueryTests/dag070()",
+      "DirectedAcyclicGraphQueryTests/dag072()",
+      "DirectedAcyclicGraphQueryTests/dag073()",
+      "DirectedAcyclicGraphQueryTests/dag076()",
+      "DirectedAcyclicGraphQueryTests/dag077()",
+      "DirectedAcyclicGraphQueryTests/dag080()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag082()",
+      "DirectedAcyclicGraphQueryTests/dag083()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag090()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag094()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag097()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag099()",
+      "DirectedAcyclicGraphQueryTests/dag100()",
+      "DirectedAcyclicGraphQueryTests/dag101()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag105()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag112()",
+      "DirectedAcyclicGraphQueryTests/dag113()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag117()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()",
+      "DirectedAcyclicGraphRejectionTests/dag035()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag039()",
+      "DirectedAcyclicGraphRejectionTests/dag040()",
+      "DirectedAcyclicGraphRejectionTests/dag041()",
+      "DirectedAcyclicGraphRejectionTests/dag042()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRejectionTests/dag044()",
+      "DirectedAcyclicGraphRejectionTests/dag046()",
+      "DirectedAcyclicGraphRejectionTests/dag048()",
+      "DirectedAcyclicGraphRemovalTests/dag049()",
+      "DirectedAcyclicGraphRemovalTests/dag050()",
+      "DirectedAcyclicGraphRemovalTests/dag051()",
+      "DirectedAcyclicGraphRemovalTests/dag054()",
+      "DirectedAcyclicGraphRemovalTests/dag055()",
+      "DirectedAcyclicGraphRemovalTests/dag056()",
+      "DirectedAcyclicGraphRemovalTests/dag057()",
+      "DirectedAcyclicGraphRemovalTests/dag060()",
+      "DirectedAcyclicGraphRemovalTests/dag061()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphRemovalTests/dag063()",
+      "DirectedAcyclicGraphRemovalTests/dag064()",
+      "DirectedAcyclicGraphRemovalTests/dag065()",
+      "DirectedAcyclicGraphRemovalTests/dag066()",
+      "DirectedAcyclicGraphRemovalTests/dag067()",
+      "DirectedAcyclicGraphRemovalTests/dag068()",
+      "DirectedAcyclicGraphRemovalTests/dag069()"
+    ]
+  },
+  "spsources": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()"
+    ]
+  },
+  "spunreached": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DAGShortestPathTests/againstBellmanFord(seed:)"
+    ]
+  },
+  "spfirstreach": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()"
+    ]
+  },
+  "spties": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag120()"
+    ]
+  },
+  "spparentedge": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()"
+    ]
+  },
+  "spnan": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DAGShortestPathTests/nanTraps()"
+    ]
+  },
+  "spkahnfirstreach": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()"
+    ]
+  },
+  "spkahnties": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DAGShortestPathTests/copiesAndTies()",
+      "DAGShortestPathTests/tiesFollowTheMaintainedOrder()"
+    ]
+  },
+  "spkahnparentedge": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DAGShortestPathTests/clrs()",
+      "DAGShortestPathTests/copiesAndTies()",
+      "DAGShortestPathTests/representations()"
+    ]
+  },
+  "spkahnnan": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DAGShortestPathTests/nanTraps()"
+    ]
+  },
+  "spreachcount": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()"
+    ]
+  },
+  "spreachmark": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag123()"
+    ]
+  },
+  "spkahnseed": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DAGShortestPathTests/severalSources()"
+    ]
+  },
+  "spkahndecrement": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphQueryTests/dag123()"
+    ]
+  },
+  "spcycle": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DAGShortestPathTests/cycles()"
+    ]
+  },
+  "spcyclenil": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DAGShortestPathTests/cycles()"
+    ]
+  },
+  "spdagorder": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DAGShortestPathTests/tiesFollowTheMaintainedOrder()"
+    ]
+  },
+  "alvertex": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/againstTrails()",
+      "DSeparationTests/diamond()",
+      "DSeparationTests/minimalRestrictions()",
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphCodableTests/dag129()",
+      "DirectedAcyclicGraphCodableTests/dag134()",
+      "DirectedAcyclicGraphConformanceTests/algorithmsOverAdjacencyList(seed:)",
+      "DirectedAcyclicGraphConformanceTests/codableRoundTrips()",
+      "DirectedAcyclicGraphConformanceTests/copyOnWrite()",
+      "DirectedAcyclicGraphConformanceTests/initFromAnyGraph()",
+      "DirectedAcyclicGraphConformanceTests/sendableAndBuilder()",
+      "DirectedAcyclicGraphConstructionTests/dag007()",
+      "DirectedAcyclicGraphConstructionTests/dag011()",
+      "DirectedAcyclicGraphInsertionTests/dag018()",
+      "DirectedAcyclicGraphInsertionTests/dag021()",
+      "DirectedAcyclicGraphInsertionTests/dag032()",
+      "DirectedAcyclicGraphLayeringTests/acrossBases()",
+      "DirectedAcyclicGraphLayeringTests/afterRemovals()",
+      "DirectedAcyclicGraphLayeringTests/buildSchedule()",
+      "DirectedAcyclicGraphLayeringTests/emptyAndEdgeless()",
+      "DirectedAcyclicGraphMapPropertyTests/adjacencyList()",
+      "DirectedAcyclicGraphPreconditionTests/layeringTraps()",
+      "DirectedAcyclicGraphPreconditionTests/orderOutOfRange()",
+      "DirectedAcyclicGraphPropertyTests/bulkBuildsAgainstKahn()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphQueryTests/dag072()",
+      "DirectedAcyclicGraphQueryTests/dag080()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag094()",
+      "DirectedAcyclicGraphQueryTests/dag101()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag123()",
+      "DirectedAcyclicGraphRejectionTests/dag042()",
+      "DirectedAcyclicGraphRejectionTests/dag046()",
+      "DirectedAcyclicGraphRejectionTests/dag048()",
+      "DirectedAcyclicGraphRemovalTests/dag055()",
+      "DirectedAcyclicGraphRemovalTests/dag056()",
+      "DirectedAcyclicGraphRemovalTests/dag063()",
+      "DirectedAcyclicGraphRemovalTests/dag066()",
+      "DirectedAcyclicGraphReviewTests/checkedInsertCauses()",
+      "DirectedAcyclicGraphReviewTests/removalHashes()",
+      "DirectedAcyclicGraphStressTests/churn(seed:)",
+      "DirectedAcyclicGraphStressTests/keysAcrossPages()",
+      "DirectedAcyclicGraphStressTests/longChainOnAdjacencyList()",
+      "DirectedAcyclicGraphStressTests/reverseChain()"
+    ]
+  },
+  "alsuccessors": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphCodableTests/dag134()",
+      "DirectedAcyclicGraphConstructionTests/dag007()",
+      "DirectedAcyclicGraphConstructionTests/dag011()",
+      "DirectedAcyclicGraphInsertionTests/dag018()",
+      "DirectedAcyclicGraphInsertionTests/dag021()",
+      "DirectedAcyclicGraphInsertionTests/dag032()",
+      "DirectedAcyclicGraphQueryTests/dag072()",
+      "DirectedAcyclicGraphQueryTests/dag080()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag094()",
+      "DirectedAcyclicGraphQueryTests/dag101()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag123()",
+      "DirectedAcyclicGraphRejectionTests/dag042()",
+      "DirectedAcyclicGraphRejectionTests/dag046()",
+      "DirectedAcyclicGraphRejectionTests/dag048()",
+      "DirectedAcyclicGraphRemovalTests/dag056()",
+      "DirectedAcyclicGraphRemovalTests/dag063()",
+      "DirectedAcyclicGraphRemovalTests/dag066()"
+    ]
+  },
+  "aloutdegree": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphCodableTests/dag134()",
+      "DirectedAcyclicGraphConstructionTests/dag007()",
+      "DirectedAcyclicGraphConstructionTests/dag011()",
+      "DirectedAcyclicGraphInsertionTests/dag018()",
+      "DirectedAcyclicGraphInsertionTests/dag021()",
+      "DirectedAcyclicGraphInsertionTests/dag032()",
+      "DirectedAcyclicGraphQueryTests/dag072()",
+      "DirectedAcyclicGraphQueryTests/dag080()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag094()",
+      "DirectedAcyclicGraphQueryTests/dag101()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag123()",
+      "DirectedAcyclicGraphRejectionTests/dag042()",
+      "DirectedAcyclicGraphRejectionTests/dag046()",
+      "DirectedAcyclicGraphRejectionTests/dag048()",
+      "DirectedAcyclicGraphRemovalTests/dag063()"
+    ]
+  },
+  "alsourcekey": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphConstructionTests/dag007()",
+      "DirectedAcyclicGraphConstructionTests/dag011()",
+      "DirectedAcyclicGraphInsertionTests/dag018()",
+      "DirectedAcyclicGraphInsertionTests/dag021()",
+      "DirectedAcyclicGraphInsertionTests/dag032()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag094()",
+      "DirectedAcyclicGraphQueryTests/dag101()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphRemovalTests/dag056()",
+      "DirectedAcyclicGraphRemovalTests/dag063()",
+      "DirectedAcyclicGraphRemovalTests/dag066()"
+    ]
+  },
+  "altargetkey": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag128()",
+      "DirectedAcyclicGraphConstructionTests/dag007()",
+      "DirectedAcyclicGraphConstructionTests/dag011()",
+      "DirectedAcyclicGraphInsertionTests/dag018()",
+      "DirectedAcyclicGraphInsertionTests/dag021()",
+      "DirectedAcyclicGraphInsertionTests/dag032()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnAdjacencyList()",
+      "DirectedAcyclicGraphQueryTests/dag084()",
+      "DirectedAcyclicGraphQueryTests/dag089()",
+      "DirectedAcyclicGraphQueryTests/dag094()",
+      "DirectedAcyclicGraphQueryTests/dag101()",
+      "DirectedAcyclicGraphQueryTests/dag109()",
+      "DirectedAcyclicGraphQueryTests/dag123()",
+      "DirectedAcyclicGraphRejectionTests/dag042()",
+      "DirectedAcyclicGraphRemovalTests/dag056()",
+      "DirectedAcyclicGraphRemovalTests/dag066()"
+    ]
+  },
+  "alinsertedge": {
+    "//Tests/AdjacencyListTests:AdjacencyListTests": [
+      "AdjacencyListCheckedTests/checkedInsertMatchesPlainInsert()",
+      "AdjacencyListCheckedTests/directedCheckedInsert()",
+      "AdjacencyListCheckedTests/directedCheckedStrings()"
+    ]
+  },
+  "psvertex": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/otherBases()",
+      "DirectedAcyclicGraphCodableTests/dag124()",
+      "DirectedAcyclicGraphCodableTests/dag126()",
+      "DirectedAcyclicGraphCodableTests/dag127()",
+      "DirectedAcyclicGraphCodableTests/dag133()",
+      "DirectedAcyclicGraphConformanceTests/algorithmsOverDirectedPseudograph(seed:)",
+      "DirectedAcyclicGraphConformanceTests/codableRoundTrips()",
+      "DirectedAcyclicGraphConformanceTests/equalityIgnoresTheOrder()",
+      "DirectedAcyclicGraphConformanceTests/initFromAnyGraph()",
+      "DirectedAcyclicGraphConformanceTests/resetsAndCapacity()",
+      "DirectedAcyclicGraphConformanceTests/traversalNeverFindsACycle()",
+      "DirectedAcyclicGraphConstructionTests/dag002()",
+      "DirectedAcyclicGraphConstructionTests/dag003()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag005()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphInsertionTests/dag012()",
+      "DirectedAcyclicGraphInsertionTests/dag013()",
+      "DirectedAcyclicGraphInsertionTests/dag014()",
+      "DirectedAcyclicGraphInsertionTests/dag015()",
+      "DirectedAcyclicGraphInsertionTests/dag016()",
+      "DirectedAcyclicGraphInsertionTests/dag017()",
+      "DirectedAcyclicGraphInsertionTests/dag019()",
+      "DirectedAcyclicGraphInsertionTests/dag020()",
+      "DirectedAcyclicGraphInsertionTests/dag023()",
+      "DirectedAcyclicGraphInsertionTests/dag024()",
+      "DirectedAcyclicGraphInsertionTests/dag025()",
+      "DirectedAcyclicGraphInsertionTests/dag026()",
+      "DirectedAcyclicGraphInsertionTests/dag027()",
+      "DirectedAcyclicGraphInsertionTests/dag028()",
+      "DirectedAcyclicGraphInsertionTests/dag029()",
+      "DirectedAcyclicGraphInsertionTests/dag030()",
+      "DirectedAcyclicGraphInsertionTests/dag031()",
+      "DirectedAcyclicGraphLayeringTests/acrossBases()",
+      "DirectedAcyclicGraphLayeringTests/againstNaiveReference()",
+      "DirectedAcyclicGraphLayeringTests/durations()",
+      "DirectedAcyclicGraphMapPropertyTests/directedPseudograph()",
+      "DirectedAcyclicGraphPreconditionTests/dag052()",
+      "DirectedAcyclicGraphPreconditionTests/removeEdgeAtOutOfRange()",
+      "DirectedAcyclicGraphPropertyTests/bulkBuildsAgainstKahn()",
+      "DirectedAcyclicGraphPropertyTests/codableRoundTrips()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphQueryTests/dag070()",
+      "DirectedAcyclicGraphQueryTests/dag073()",
+      "DirectedAcyclicGraphQueryTests/dag076()",
+      "DirectedAcyclicGraphQueryTests/dag077()",
+      "DirectedAcyclicGraphQueryTests/dag079()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag082()",
+      "DirectedAcyclicGraphQueryTests/dag083()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag093()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag097()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag099()",
+      "DirectedAcyclicGraphQueryTests/dag100()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag108()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag113()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphRejectionTests/dag035()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag039()",
+      "DirectedAcyclicGraphRejectionTests/dag040()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRejectionTests/dag044()",
+      "DirectedAcyclicGraphRemovalTests/dag049()",
+      "DirectedAcyclicGraphRemovalTests/dag050()",
+      "DirectedAcyclicGraphRemovalTests/dag051()",
+      "DirectedAcyclicGraphRemovalTests/dag054()",
+      "DirectedAcyclicGraphRemovalTests/dag059()",
+      "DirectedAcyclicGraphRemovalTests/dag060()",
+      "DirectedAcyclicGraphRemovalTests/dag061()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphRemovalTests/dag067()",
+      "DirectedAcyclicGraphRemovalTests/dag069()",
+      "DirectedAcyclicGraphStressTests/churn(seed:)",
+      "DirectedAcyclicGraphStressTests/hiddenOrder(seed:)",
+      "DirectedAcyclicGraphStressTests/longChainOnDirectedPseudograph()",
+      "DirectedAcyclicGraphStressTests/reverseChain()"
+    ]
+  },
+  "pssuccessors": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag124()",
+      "DirectedAcyclicGraphCodableTests/dag127()",
+      "DirectedAcyclicGraphConstructionTests/dag003()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphInsertionTests/dag012()",
+      "DirectedAcyclicGraphInsertionTests/dag013()",
+      "DirectedAcyclicGraphInsertionTests/dag014()",
+      "DirectedAcyclicGraphInsertionTests/dag015()",
+      "DirectedAcyclicGraphInsertionTests/dag016()",
+      "DirectedAcyclicGraphInsertionTests/dag017()",
+      "DirectedAcyclicGraphInsertionTests/dag019()",
+      "DirectedAcyclicGraphInsertionTests/dag020()",
+      "DirectedAcyclicGraphInsertionTests/dag023()",
+      "DirectedAcyclicGraphInsertionTests/dag024()",
+      "DirectedAcyclicGraphInsertionTests/dag025()",
+      "DirectedAcyclicGraphInsertionTests/dag026()",
+      "DirectedAcyclicGraphInsertionTests/dag027()",
+      "DirectedAcyclicGraphInsertionTests/dag028()",
+      "DirectedAcyclicGraphInsertionTests/dag029()",
+      "DirectedAcyclicGraphInsertionTests/dag030()",
+      "DirectedAcyclicGraphInsertionTests/dag031()",
+      "DirectedAcyclicGraphPreconditionTests/dag052()",
+      "DirectedAcyclicGraphQueryTests/dag070()",
+      "DirectedAcyclicGraphQueryTests/dag073()",
+      "DirectedAcyclicGraphQueryTests/dag076()",
+      "DirectedAcyclicGraphQueryTests/dag077()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag082()",
+      "DirectedAcyclicGraphQueryTests/dag083()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag097()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag099()",
+      "DirectedAcyclicGraphQueryTests/dag100()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag113()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphRejectionTests/dag035()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag039()",
+      "DirectedAcyclicGraphRejectionTests/dag040()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRejectionTests/dag044()",
+      "DirectedAcyclicGraphRemovalTests/dag049()",
+      "DirectedAcyclicGraphRemovalTests/dag050()",
+      "DirectedAcyclicGraphRemovalTests/dag051()",
+      "DirectedAcyclicGraphRemovalTests/dag054()",
+      "DirectedAcyclicGraphRemovalTests/dag060()",
+      "DirectedAcyclicGraphRemovalTests/dag061()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphRemovalTests/dag069()"
+    ]
+  },
+  "psoutdegree": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag124()",
+      "DirectedAcyclicGraphCodableTests/dag127()",
+      "DirectedAcyclicGraphConstructionTests/dag003()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphInsertionTests/dag012()",
+      "DirectedAcyclicGraphInsertionTests/dag013()",
+      "DirectedAcyclicGraphInsertionTests/dag015()",
+      "DirectedAcyclicGraphInsertionTests/dag017()",
+      "DirectedAcyclicGraphInsertionTests/dag019()",
+      "DirectedAcyclicGraphInsertionTests/dag020()",
+      "DirectedAcyclicGraphInsertionTests/dag023()",
+      "DirectedAcyclicGraphInsertionTests/dag024()",
+      "DirectedAcyclicGraphInsertionTests/dag026()",
+      "DirectedAcyclicGraphInsertionTests/dag027()",
+      "DirectedAcyclicGraphInsertionTests/dag028()",
+      "DirectedAcyclicGraphInsertionTests/dag029()",
+      "DirectedAcyclicGraphInsertionTests/dag030()",
+      "DirectedAcyclicGraphInsertionTests/dag031()",
+      "DirectedAcyclicGraphPreconditionTests/dag052()",
+      "DirectedAcyclicGraphQueryTests/dag070()",
+      "DirectedAcyclicGraphQueryTests/dag073()",
+      "DirectedAcyclicGraphQueryTests/dag076()",
+      "DirectedAcyclicGraphQueryTests/dag077()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag082()",
+      "DirectedAcyclicGraphQueryTests/dag083()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag097()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag099()",
+      "DirectedAcyclicGraphQueryTests/dag100()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag113()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphRejectionTests/dag035()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag039()",
+      "DirectedAcyclicGraphRejectionTests/dag040()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRejectionTests/dag044()",
+      "DirectedAcyclicGraphRemovalTests/dag049()",
+      "DirectedAcyclicGraphRemovalTests/dag050()",
+      "DirectedAcyclicGraphRemovalTests/dag051()",
+      "DirectedAcyclicGraphRemovalTests/dag054()",
+      "DirectedAcyclicGraphRemovalTests/dag060()",
+      "DirectedAcyclicGraphRemovalTests/dag061()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphRemovalTests/dag069()"
+    ]
+  },
+  "psindegree": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/moralGraph()",
+      "DSeparationTests/otherBases()",
+      "DirectedAcyclicGraphCodableTests/dag124()",
+      "DirectedAcyclicGraphCodableTests/dag127()",
+      "DirectedAcyclicGraphConformanceTests/codableRoundTrips()",
+      "DirectedAcyclicGraphConformanceTests/copyOnWrite()",
+      "DirectedAcyclicGraphConformanceTests/equalityIgnoresTheOrder()",
+      "DirectedAcyclicGraphConformanceTests/initFromAnyGraph()",
+      "DirectedAcyclicGraphConformanceTests/traversalNeverFindsACycle()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphInsertionTests/dag012()",
+      "DirectedAcyclicGraphInsertionTests/dag013()",
+      "DirectedAcyclicGraphInsertionTests/dag014()",
+      "DirectedAcyclicGraphInsertionTests/dag015()",
+      "DirectedAcyclicGraphInsertionTests/dag016()",
+      "DirectedAcyclicGraphInsertionTests/dag017()",
+      "DirectedAcyclicGraphInsertionTests/dag019()",
+      "DirectedAcyclicGraphInsertionTests/dag020()",
+      "DirectedAcyclicGraphInsertionTests/dag023()",
+      "DirectedAcyclicGraphInsertionTests/dag024()",
+      "DirectedAcyclicGraphInsertionTests/dag025()",
+      "DirectedAcyclicGraphInsertionTests/dag026()",
+      "DirectedAcyclicGraphInsertionTests/dag027()",
+      "DirectedAcyclicGraphInsertionTests/dag028()",
+      "DirectedAcyclicGraphInsertionTests/dag029()",
+      "DirectedAcyclicGraphInsertionTests/dag030()",
+      "DirectedAcyclicGraphInsertionTests/dag031()",
+      "DirectedAcyclicGraphLayeringTests/acrossBases()",
+      "DirectedAcyclicGraphPreconditionTests/dag052()",
+      "DirectedAcyclicGraphPreconditionTests/layeringTraps()",
+      "DirectedAcyclicGraphPreconditionTests/removeEdgeAtOutOfRange()",
+      "DirectedAcyclicGraphPropertyTests/bulkBuildsAgainstKahn()",
+      "DirectedAcyclicGraphPropertyTests/codableRoundTrips()",
+      "DirectedAcyclicGraphQueryTests/dag070()",
+      "DirectedAcyclicGraphQueryTests/dag076()",
+      "DirectedAcyclicGraphQueryTests/dag077()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag082()",
+      "DirectedAcyclicGraphQueryTests/dag083()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag097()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag099()",
+      "DirectedAcyclicGraphQueryTests/dag100()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag113()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphQueryTests/dag121()",
+      "DirectedAcyclicGraphRejectionTests/dag035()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag039()",
+      "DirectedAcyclicGraphRejectionTests/dag040()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRejectionTests/dag044()",
+      "DirectedAcyclicGraphRemovalTests/dag049()",
+      "DirectedAcyclicGraphRemovalTests/dag050()",
+      "DirectedAcyclicGraphRemovalTests/dag051()",
+      "DirectedAcyclicGraphRemovalTests/dag054()",
+      "DirectedAcyclicGraphRemovalTests/dag060()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphRemovalTests/dag067()",
+      "DirectedAcyclicGraphRemovalTests/dag069()",
+      "DirectedAcyclicGraphReviewTests/removalHashes()"
+    ]
+  },
+  "pstargetkey": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphConstructionTests/dag003()",
+      "DirectedAcyclicGraphConstructionTests/dag004()",
+      "DirectedAcyclicGraphConstructionTests/dag006()",
+      "DirectedAcyclicGraphInsertionTests/dag014()",
+      "DirectedAcyclicGraphInsertionTests/dag015()",
+      "DirectedAcyclicGraphInsertionTests/dag016()",
+      "DirectedAcyclicGraphInsertionTests/dag019()",
+      "DirectedAcyclicGraphInsertionTests/dag025()",
+      "DirectedAcyclicGraphInsertionTests/dag026()",
+      "DirectedAcyclicGraphInsertionTests/dag027()",
+      "DirectedAcyclicGraphInsertionTests/dag028()",
+      "DirectedAcyclicGraphInsertionTests/dag029()",
+      "DirectedAcyclicGraphInsertionTests/dag030()",
+      "DirectedAcyclicGraphInsertionTests/dag031()",
+      "DirectedAcyclicGraphPropertyTests/mutationAgainstModelOnDirectedPseudograph()",
+      "DirectedAcyclicGraphQueryTests/dag077()",
+      "DirectedAcyclicGraphQueryTests/dag081()",
+      "DirectedAcyclicGraphQueryTests/dag086()",
+      "DirectedAcyclicGraphQueryTests/dag087()",
+      "DirectedAcyclicGraphQueryTests/dag088()",
+      "DirectedAcyclicGraphQueryTests/dag091()",
+      "DirectedAcyclicGraphQueryTests/dag095()",
+      "DirectedAcyclicGraphQueryTests/dag096()",
+      "DirectedAcyclicGraphQueryTests/dag098()",
+      "DirectedAcyclicGraphQueryTests/dag099()",
+      "DirectedAcyclicGraphQueryTests/dag100()",
+      "DirectedAcyclicGraphQueryTests/dag102()",
+      "DirectedAcyclicGraphQueryTests/dag103()",
+      "DirectedAcyclicGraphQueryTests/dag104()",
+      "DirectedAcyclicGraphQueryTests/dag110()",
+      "DirectedAcyclicGraphQueryTests/dag111()",
+      "DirectedAcyclicGraphQueryTests/dag113()",
+      "DirectedAcyclicGraphQueryTests/dag114()",
+      "DirectedAcyclicGraphQueryTests/dag115()",
+      "DirectedAcyclicGraphQueryTests/dag116()",
+      "DirectedAcyclicGraphQueryTests/dag119()",
+      "DirectedAcyclicGraphQueryTests/dag120()",
+      "DirectedAcyclicGraphRejectionTests/dag036()",
+      "DirectedAcyclicGraphRejectionTests/dag037()",
+      "DirectedAcyclicGraphRejectionTests/dag038()",
+      "DirectedAcyclicGraphRejectionTests/dag043()",
+      "DirectedAcyclicGraphRemovalTests/dag060()",
+      "DirectedAcyclicGraphRemovalTests/dag061()",
+      "DirectedAcyclicGraphRemovalTests/dag062()",
+      "DirectedAcyclicGraphStressTests/longChainOnDirectedPseudograph()"
+    ]
+  },
+  "psinsertedge": {
+    "//Tests/MultigraphsTests:MultigraphsTests": [
+      "MultigraphCheckedTests/mg195()",
+      "MultigraphMapTests/mg224()"
+    ]
+  },
+  "stsuccessors": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag135()",
+      "DirectedAcyclicGraphConstructionTests/dag008()",
+      "DirectedAcyclicGraphInsertionTests/dag022()",
+      "DirectedAcyclicGraphPreconditionTests/dag053()",
+      "DirectedAcyclicGraphQueryTests/dag090()",
+      "DirectedAcyclicGraphQueryTests/dag105()",
+      "DirectedAcyclicGraphQueryTests/dag112()",
+      "DirectedAcyclicGraphQueryTests/dag117()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphRejectionTests/dag041()",
+      "DirectedAcyclicGraphRemovalTests/dag057()",
+      "DirectedAcyclicGraphRemovalTests/dag064()",
+      "DirectedAcyclicGraphRemovalTests/dag065()",
+      "DirectedAcyclicGraphRemovalTests/dag068()"
+    ]
+  },
+  "stpredecessors": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag135()",
+      "DirectedAcyclicGraphConstructionTests/dag008()",
+      "DirectedAcyclicGraphInsertionTests/dag022()",
+      "DirectedAcyclicGraphPreconditionTests/dag053()",
+      "DirectedAcyclicGraphQueryTests/dag090()",
+      "DirectedAcyclicGraphQueryTests/dag105()",
+      "DirectedAcyclicGraphQueryTests/dag112()",
+      "DirectedAcyclicGraphQueryTests/dag117()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphRejectionTests/dag041()",
+      "DirectedAcyclicGraphRemovalTests/dag057()",
+      "DirectedAcyclicGraphRemovalTests/dag064()",
+      "DirectedAcyclicGraphRemovalTests/dag065()",
+      "DirectedAcyclicGraphRemovalTests/dag068()"
+    ]
+  },
+  "stoutdegree": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag135()",
+      "DirectedAcyclicGraphConstructionTests/dag008()",
+      "DirectedAcyclicGraphInsertionTests/dag022()",
+      "DirectedAcyclicGraphPreconditionTests/dag053()",
+      "DirectedAcyclicGraphQueryTests/dag090()",
+      "DirectedAcyclicGraphQueryTests/dag105()",
+      "DirectedAcyclicGraphQueryTests/dag112()",
+      "DirectedAcyclicGraphQueryTests/dag117()",
+      "DirectedAcyclicGraphQueryTests/dag122()",
+      "DirectedAcyclicGraphRejectionTests/dag041()",
+      "DirectedAcyclicGraphRemovalTests/dag057()",
+      "DirectedAcyclicGraphRemovalTests/dag064()",
+      "DirectedAcyclicGraphRemovalTests/dag065()",
+      "DirectedAcyclicGraphRemovalTests/dag068()"
+    ]
+  },
+  "stsourcekey": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag135()",
+      "DirectedAcyclicGraphConformanceTests/codableRoundTrips()",
+      "DirectedAcyclicGraphPropertyTests/codableRoundTrips()",
+      "DirectedAcyclicGraphQueryTests/dag090()"
+    ]
+  },
+  "sttargetkey": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DirectedAcyclicGraphCodableTests/dag130()",
+      "DirectedAcyclicGraphCodableTests/dag135()",
+      "DirectedAcyclicGraphConformanceTests/codableRoundTrips()",
+      "DirectedAcyclicGraphPropertyTests/codableRoundTrips()",
+      "DirectedAcyclicGraphQueryTests/dag090()"
+    ]
+  },
+  "ds_bounce": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/againstTrails()",
+      "DSeparationTests/diamond()",
+      "DSeparationTests/otherBases()",
+      "DSeparationTests/threeShapes()"
+    ]
+  },
+  "ds_upblocked": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/againstTrails()",
+      "DSeparationTests/diamond()",
+      "DSeparationTests/threeShapes()"
+    ]
+  },
+  "ds_downblocked": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/againstTrails()",
+      "DSeparationTests/checked()",
+      "DSeparationTests/diamond()",
+      "DSeparationTests/otherBases()",
+      "DSeparationTests/threeShapes()"
+    ]
+  },
+  "ds_disjoint": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/traps()"
+    ]
+  },
+  "ds_ballz": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/againstTrails()",
+      "DSeparationTests/minimalRestrictions()"
+    ]
+  },
+  "ds_update": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/againstTrails()",
+      "DSeparationTests/minimalRestrictions()"
+    ]
+  },
+  "ds_final": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/againstTrails()",
+      "DSeparationTests/minimalRestrictions()",
+      "DSeparationTests/otherBases()"
+    ]
+  },
+  "ds_none": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/againstTrails()",
+      "DSeparationTests/minimalRestrictions()"
+    ]
+  },
+  "ds_restrict": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/traps()"
+    ]
+  },
+  "mg_marry": {
+    "//Tests/DirectedAcyclicGraphTests:DirectedAcyclicGraphTests": [
+      "DSeparationTests/moralGraph()"
+    ]
+  }
+}

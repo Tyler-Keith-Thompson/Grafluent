@@ -55,13 +55,18 @@ byte changes one choice, so libFuzzer explores operation sequences rather than p
 |---|---|
 | `just fuzz` | Every target for 60 s, all at once, splitting the cores between them |
 | `just fuzz FuzzShortestPaths -t 600 -j 16` | One target for 10 minutes on 16 workers |
-| `just fuzz-regress` | Replays every corpus once (seconds); run after changing a fuzzed module |
+| `just fuzz-regress` | Replays every seed and corpus input once (seconds); run after changing a fuzzed module |
 | `just fuzz-repro <target> <crash file>` | Replays a crash and writes a minimized copy beside it |
 
 A run is bounded by wall time. New inputs that add coverage are merged into `Fuzz/Corpus/<target>/`
 (local, not committed), so the next run resumes from there. Crashes are written to
 `Fuzz/Crashes/<target>/`; each one becomes a test in the module's suite, and then the file is
 deleted.
+
+`Fuzz/Seeds/<target>/` holds hand-picked inputs for a target, and it is committed. A run reads
+them along with the corpus, but writes new inputs only to `Fuzz/Corpus/<target>/`, which stays a
+local cache. `just fuzz-regress` replays the seeds too, so it has something to check on a fresh
+clone.
 
 ## Toolchain
 

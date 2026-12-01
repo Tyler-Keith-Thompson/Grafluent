@@ -132,7 +132,7 @@ MUTANTS = [
     Mutant("fs_looped", "MinimumFeedbackSets.swift", "!looped[v]", "true"),
     Mutant("fs_smaller", "MinimumFeedbackSets.swift", "size < bestRemoved.nonzeroBitCount", "size <= bestRemoved.nonzeroBitCount"),
     Mutant("fs_tie", "MinimumFeedbackSets.swift", "if removed >> differing & 1 == 1 { bestRemoved = removed }", "if removed >> differing & 1 == 0 { bestRemoved = removed }", mode="stmt"),
-    Mutant("fs_table", "MinimumFeedbackSets.swift", "n <= 32 && (1 << n) * perEntry <= 4 << 30", "n <= 62"),
+    Mutant("fs_table", "MinimumFeedbackSets.swift", "perEntry == 9 ? 28 : 32", "perEntry == 9 ? 19 : 19"),
     Mutant("fs_nonnegative", "MinimumFeedbackSets.swift", "w.isFinite && w >= 0", "w.isFinite"),
     Mutant("fs_undirectedloop", "MinimumFeedbackSets.swift", "a == b", "false"),
 ]

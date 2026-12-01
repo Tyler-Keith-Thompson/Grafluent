@@ -1,6 +1,6 @@
 # Planted bugs for MatchingModule; run with `just mutate MatchingModule`. See scripts/mutate.py.
 #
-# Known equivalent mutants:
+# Known equivalent mutants, left out of MUTANTS:
 #   hkfreelayer, hkdeeper   breadth-first layers put every reachable left vertex at most one layer
 #                           below its predecessor, so the first free layer found is the only one
 #                           met, and `>= next` is `== next`.
@@ -46,11 +46,6 @@ MUTANTS = [
     Mutant("greedyloop", "CardinalityMatching.swift", "u != v", "true", nth=0),
 
     # Hopcroft–Karp
-    Mutant("hkfreelayer", "CardinalityMatching.swift", "if free == infinity { free = layer[v] + 1 }", "free = layer[v] + 1", mode="stmt"),
-    Mutant("hklayerstop", "CardinalityMatching.swift", "guard layer[v] < free else { continue }", "", mode="stmt"),
-    Mutant("hkremove", "CardinalityMatching.swift", "layer[v] = infinity", "", nth=1, mode="stmt"),
-    Mutant("hkdeeper", "CardinalityMatching.swift", "layer[p] == next", "layer[p] >= next && layer[p] != infinity"),
-    Mutant("hkparentcursor", "CardinalityMatching.swift", "if let parent = stack.last { stack[stack.count - 1].slot = parent.slot + 1 }", "", mode="stmt"),
     # Hopcroft–Karp as an event sequence
     Mutant("hkeobserve", "CardinalityMatching.swift", "observer.augmenting(stack, mateSlot: mateSlot)", "", mode="stmt"),
     Mutant("hkelayered", "CardinalityMatching.swift", "observer.layered(free: free)", "", mode="stmt"),
@@ -62,11 +57,9 @@ MUTANTS = [
     Mutant("edmondsbase", "CardinalityMatching.swift", "if _find(&base, x) == x { base[x] = a }", "", mode="stmt"),
     Mutant("edmondsrequeue", "CardinalityMatching.swift", "label[y] = 1", "", mode="stmt"),
     Mutant("edmondsreset", "CardinalityMatching.swift", "base[v] = v", "", mode="stmt"),
-    Mutant("edmondsdead", "CardinalityMatching.swift", "if !augmented { for v in touched { dead[v] = true } }", "", mode="stmt"),
     Mutant("edmondsaugment", "CardinalityMatching.swift", "                            mateEdge[p] = linkEdge[t]", "", mode="stmt"),
 
     # Checks
-    Mutant("checkrepeat", "CardinalityMatching.swift", "guard used.insert(position).inserted else { return nil }", "", mode="stmt"),
     Mutant("checkloop", "CardinalityMatching.swift", "            guard u != v, !covered[u], !covered[v] else { return nil }", "            guard !covered[u], !covered[v] else { return nil }", mode="stmt"),
     Mutant("maximalloop", "CardinalityMatching.swift", "if u != v, !covered[u], !covered[v] { return false }", "if !covered[u], !covered[v] { return false }", mode="stmt"),
 
@@ -78,7 +71,6 @@ MUTANTS = [
     Mutant("lsaptranspose", "Assignment.swift", "columnCount < rowCount", "false"),
     Mutant("lsapdensemaximize", "Assignment.swift", "values[i * nc + j] = maximize ? -x : x", "values[i * nc + j] = x", mode="stmt"),
     Mutant("lsapdensetranspose", "Assignment.swift", "transposed ? cost(j, i) : cost(i, j)", "cost(i, j)"),
-    Mutant("fullemptyrow", "Assignment.swift", "for r in rowSide.indices where offsets[r] == offsets[r + 1] { return nil }", "", mode="stmt"),
     Mutant("lsapinfeasible", "Assignment.swift", "guard lowestReached else { return nil }", "", mode="stmt"),
     Mutant("fulllightest", "Assignment.swift", "w < costs[k] || (w == costs[k] && e < edges[k])", "w > costs[k]"),
     Mutant("fulltranspose", "Assignment.swift", "left.count <= right.count", "true"),
@@ -103,9 +95,7 @@ MUTANTS = [
     Mutant("wchosenslack", "WeightedMatching.swift", "        if chosen >= 0 { bestSlack[b] = chosenSlack }", "", mode="stmt"),
     Mutant("warcslack", "WeightedMatching.swift", "dual[v] + dual[w] - (weight + weight)", "dual[v] + dual[w] - weight"),
     Mutant("wheaviestcopy", "WeightedMatching.swift", "weights[e] > weights[b] || (weights[e] == weights[b] && e < b)", "weights[e] < weights[b]"),
-    Mutant("wmincost", "WeightedMatching.swift", "1 + greatest", "greatest"),
     Mutant("wmininvert", "WeightedMatching.swift", "        for e in 0 ..< structure.edgeCount where structure.from[e] != structure.to[e] { inverted[e] = c - weights[e] }", "", mode="stmt"),
-    Mutant("wclamp", "WeightedMatching.swift", "delta = least > .zero ? least : .zero", "delta = least", mode="stmt"),
     Mutant("wexpandzero", "WeightedMatching.swift", "dual[b] == .zero", "false"),
 
     # Stable matching

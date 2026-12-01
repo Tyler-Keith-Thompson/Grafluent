@@ -1,7 +1,7 @@
 // The edit path's accessors and checked spellings on paths with one optimum, costs that make a
 // substitution dearer than a deletion and an insertion, floating-point costs, how often each cost
-// closure is called, the upper bound and the expansion limit, and every representation. See
-// README.md.
+// closure is called, the upper bound and the expansion limit, two distances that a miscounted
+// leaf or lower bound would overstate, and every representation. See README.md.
 
 import AdjacencyListModule
 import AdjacencyMatrixModule
@@ -146,6 +146,34 @@ struct EditPathTests {
         let empty = UndirectedAdjacencyList<Int>()
         let inserted = try #require(empty.optimalEditPath(to: triangles, expansionLimit: 0))
         #expect(inserted.isOptimal && inserted.cost == 12)
+    }
+
+    @Test("A triangle to a five-vertex graph holding a triangle costs one per inserted vertex and edge, the edges from the matched triangle to new vertices included")
+    func insertedEdgesAtMatchedVertices() {
+        // H: the triangle 1–3–4, plus 0 and 2 and the edges 0–4, 2–3 and 0–2. Matching the
+        // triangle onto 1–3–4 inserts 0 and 2 (2) and three edges (3); H has two more vertices
+        // and three more edges than the triangle, so nothing cheaper exists.
+        let triangle = Pseudograph<Int>(vertices: [0, 1, 2], edges: [UndirectedEdge(0, 2), UndirectedEdge(0, 1), UndirectedEdge(1, 2)])
+        let target = Pseudograph<Int>(vertices: [0, 1, 2, 3, 4], edges: [UndirectedEdge(0, 4), UndirectedEdge(3, 4), UndirectedEdge(2, 3), UndirectedEdge(1, 4), UndirectedEdge(0, 2), UndirectedEdge(1, 3)])
+        let expected = 5
+
+        let actual = triangle.graphEditDistance(to: target)
+
+        #expect(actual == expected)
+    }
+
+    @Test("A five-vertex graph with seven edges to a single edge costs 9: three vertex deletions and every edge but the one kept")
+    func deletedAdjacentVertices() {
+        // G: K5 without 0–2, 1–2 and 3–4. Two adjacent vertices go to H's edge; the other three
+        // are deleted (3) with the six edges not kept (6). Three deletions and six edge deletions
+        // are the least any path makes, as H has two vertices and one edge.
+        let pattern = Pseudograph<Int>(vertices: [0, 1, 2, 3, 4], edges: [UndirectedEdge(0, 4), UndirectedEdge(0, 3), UndirectedEdge(1, 3), UndirectedEdge(0, 1), UndirectedEdge(2, 3), UndirectedEdge(2, 4), UndirectedEdge(1, 4)])
+        let edge = Pseudograph<Int>(vertices: [0, 1], edges: [UndirectedEdge(0, 1)])
+        let expected = 9
+
+        let actual = pattern.graphEditDistance(to: edge)
+
+        #expect(actual == expected)
     }
 
     @Test("Every representation gives the same distances: undirected and directed, alone and mixed")

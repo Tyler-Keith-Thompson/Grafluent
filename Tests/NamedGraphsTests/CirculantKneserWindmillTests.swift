@@ -1,4 +1,4 @@
-// Circulant, generalized Petersen, Kneser and windmill graphs (catalog NG-136 – NG-165): offsets mod n,
+// Circulant, generalized Petersen, Kneser and windmill graphs (catalog NG-136 – NG-165, NG-267): offsets mod n,
 // each edge once; GP(n, k) as outer cycle, spokes and inner star polygon; k-subsets in lexicographic
 // order, adjacent when disjoint; cliques sharing hub 0. Both arcs when directed.
 // Generated from cases.md by swiftgen.py; see README.md.
@@ -924,5 +924,45 @@ struct CirculantKneserWindmillTests {
         checkDirected(DirectedPseudograph<Int>.windmill(cliqueCount: 2, cliqueVertexCount: 3), "DirectedPseudograph<Int>")
         checkDirected(DirectedMultigraph<Int>.windmill(cliqueCount: 2, cliqueVertexCount: 3), "DirectedMultigraph<Int>")
         checkDirected(StableDirectedGraph<Int>.windmill(cliqueCount: 2, cliqueVertexCount: 3), "StableDirectedGraph<Int>")
+    }
+
+    @Test("NG-267 KG(4, 2): n = 2k, each subset's one neighbor is its complement")
+    func ng267() {
+        // UndirectedAdjacencyList<Int>.kneser(setSize: 4, subsetSize: 2) → n 6; m 3; deg [1, 1, 1, 1, 1, 1]; E [0–5, 1–4, 2–3]
+        func check(_ graph: some Graph<Int>, _ type: String) {
+            #expect(graph.vertexCount == 6 && graph.edgeCount == 3 && graph.edges.count == 3, "\(type)")
+            #expect(Array(graph.vertices) == Array(0 ..< 6), "\(type)")
+            #expect((0 ..< 6).map { graph.vertexIndex(of: $0) } == Array(0 ..< 6), "\(type)")
+            #expect(graph.edges.map { [$0.u, $0.v] } == [[0, 5], [1, 4], [2, 3]] as [[Int]], "\(type)")
+            #expect((0 ..< 6).map { graph.degree(of: $0) } == [1, 1, 1, 1, 1, 1] as [Int], "\(type)")
+            #expect((0 ..< 6).map { graph.neighbors(of: $0).sorted() } == [[5], [4], [3], [2], [1], [0]] as [[Int]], "\(type)")
+            #expect(graph.edges.allSatisfy { graph.contains(edge: $0) && graph.contains(edge: UndirectedEdge($0.v, $0.u)) }, "\(type)")
+            #expect((0 ..< 6).allSatisfy { v in graph.incidentEdges(of: v).allSatisfy { graph.edges[$0].u == v || graph.edges[$0].v == v } }, "\(type)")
+            #expect(!graph.contains(edge: UndirectedEdge(0, 1)), "\(type)")
+        }
+        check(UndirectedAdjacencyList<Int>.kneser(setSize: 4, subsetSize: 2), "UndirectedAdjacencyList<Int>")
+        check(Pseudograph<Int>.kneser(setSize: 4, subsetSize: 2), "Pseudograph<Int>")
+        check(Multigraph<Int>.kneser(setSize: 4, subsetSize: 2), "Multigraph<Int>")
+        // The directed form: both arcs.
+        func checkDirected(_ graph: some DirectedGraph<Int>, _ type: String) {
+            #expect(graph.vertexCount == 6 && graph.edgeCount == 6 && graph.edges.count == 6, "\(type)")
+            #expect(Array(graph.vertices) == Array(0 ..< 6), "\(type)")
+            #expect((0 ..< 6).map { graph.vertexIndex(of: $0) } == Array(0 ..< 6), "\(type)")
+            var inDegrees = [Int](repeating: 0, count: 6)
+            for edge in graph.edges { inDegrees[edge.target] += 1 }
+            #expect(graph.edges.map { [$0.source, $0.target] } == [[0, 5], [1, 4], [2, 3], [3, 2], [4, 1], [5, 0]] as [[Int]], "\(type)")
+            #expect((0 ..< 6).map { graph.outDegree(of: $0) } == [1, 1, 1, 1, 1, 1] as [Int], "\(type)")
+            #expect(inDegrees == [1, 1, 1, 1, 1, 1] as [Int], "\(type)")
+            #expect((0 ..< 6).map { graph.successors(of: $0).sorted() } == [[5], [4], [3], [2], [1], [0]] as [[Int]], "\(type)")
+            #expect(graph.edges.allSatisfy { graph.contains(edge: $0) }, "\(type)")
+            #expect((0 ..< 6).allSatisfy { v in graph.outEdges(of: v).allSatisfy { graph.source(ofEdgeAt: $0) == v } }, "\(type)")
+            #expect(!graph.contains(edge: DirectedEdge(from: 0, to: 1)), "\(type)")
+        }
+        checkDirected(CompressedSparseRow.kneser(setSize: 4, subsetSize: 2), "CompressedSparseRow")
+        checkDirected(AdjacencyMatrix.kneser(setSize: 4, subsetSize: 2), "AdjacencyMatrix")
+        checkDirected(AdjacencyList<Int>.kneser(setSize: 4, subsetSize: 2), "AdjacencyList<Int>")
+        checkDirected(DirectedPseudograph<Int>.kneser(setSize: 4, subsetSize: 2), "DirectedPseudograph<Int>")
+        checkDirected(DirectedMultigraph<Int>.kneser(setSize: 4, subsetSize: 2), "DirectedMultigraph<Int>")
+        checkDirected(StableDirectedGraph<Int>.kneser(setSize: 4, subsetSize: 2), "StableDirectedGraph<Int>")
     }
 }

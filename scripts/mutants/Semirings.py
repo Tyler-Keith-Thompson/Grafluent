@@ -3,7 +3,7 @@
 # overloads); run with `just mutate Semirings`. See scripts/mutate.py. The ShortestPaths mutants
 # (module=...) run SemiringsTests first, then ShortestPathsTests.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   djstop            Dijkstra's single-target search not stopping at the target: the target's
 #                     distance and parent are final once popped; time only.
 #   bfqueueonce       queuing an index more than once per round, in the main rounds or in the
@@ -65,7 +65,6 @@ MUTANTS = [
     Mutant("troptimes", T, "Value._tropicalProduct(value, other.value)", "Value._tropicalProduct(value, value)"),
     Mutant("troplt", T, "lhs.value < rhs.value", "lhs.value <= rhs.value"),
     Mutant("troplt2", T, "lhs.value < rhs.value", "rhs.value < lhs.value"),
-    Mutant("saturatedsigned", T, "Value._semiringNegativeInfinity < .zero && value == Value._semiringNegativeInfinity", "value == Value._semiringNegativeInfinity", module=None),
     Mutant("saturatedvalue", T, "Value._semiringNegativeInfinity < .zero && value == Value._semiringNegativeInfinity", "Value._semiringNegativeInfinity < .zero", module=None),
     Mutant("tropdesc", T, '"\\(value)"', '"T\\(value)"'),
 
@@ -162,26 +161,22 @@ MUTANTS = [
     Mutant("djpathreverse", DJ, "path.reverse()", "", mode="stmt", module=SP),
     Mutant("djedgesreverse", DJ, "pathEdges.reverse()", "", mode="stmt", module=SP),
     Mutant("djtargetdistance", DJ, "result.distance[t]", "result.distance[s]", module=SP),
-    Mutant("djstop", DJ, "                            break", "", mode="stmt", module=SP),
 
     # Bellman–Ford.
     Mutant("bfsourceone", BF, "distance[s] = .one", "distance[s] = .zero", mode="stmt", module=SP),
     Mutant("bfrounds", BF, "round < n", "round < n - 1", module=SP),
     Mutant("bfstrict", BF, "guard candidate < distance[v] else { continue }", "guard !(distance[v] < candidate) else { continue }", mode="stmt", module=SP),
     Mutant("bfparentedge", BF, "parentEdge[v] = e", "", mode="stmt", module=SP),
-    Mutant("bfqueueonce", BF, "queuedIn[v] != round", "true", nth=0, module=SP),
     Mutant("bfnil", BF, "guard !result.improvingCycle else { return nil }", "", mode="stmt", module=SP),
     Mutant("bfnan", BF, 'precondition(w == w, "A weight is NaN")', "", mode="stmt", module=SP),
     # Bellman–Ford's check for an improving cycle hidden behind −∞ (saturated) distances.
     Mutant("hsatguard", BF, "guard W.self is any _SaturatingSemiring.Type else { return false }", "return false", mode="stmt", module=SP),
-    Mutant("hemptyh", BF, "guard k > 0 else { return false }", "", mode="stmt", module=SP),
     Mutant("hzeroarc", BF, "guard w != .zero else { continue }", "", mode="stmt", module=SP),
     Mutant("habsorbing", BF, "(w as! any _SaturatingSemiring)._isSaturated", "false", module=SP),
     Mutant("hcomponent", BF, "component[targets[a]] == component[u]", "true", module=SP),
     Mutant("hfinite", BF, "!absorbing[a]", "true", module=SP),
     Mutant("hstart", BF, "[W](repeating: .one, count: k)", "[W](repeating: .zero, count: k)", module=SP),
     Mutant("hrounds", BF, "round < k", "round < k - 1", module=SP),
-    Mutant("hqueueonce", BF, "queuedIn[v] != round", "true", nth=1, module=SP),
 
     # DAG paths and distances.
     Mutant("dagties", DAG, "candidate < distance", "!(distance < candidate)", module=SP),
@@ -190,14 +185,11 @@ MUTANTS = [
     Mutant("dagnan", DAG, 'precondition(w == w, "A weight is NaN")', "", mode="stmt", module=SP),
     Mutant("dagsourceone", DAG, "distance[s] = .one", "distance[s] = .zero", mode="stmt", module=SP),
     Mutant("dagsourceparent", DAG, "if paths { parent[s] = -1 }", "", mode="stmt", module=SP),
-    Mutant("dagorderzero", DAG, "if du == .zero { continue }", "", mode="stmt", module=SP),
-    Mutant("daglive", DAG, "du != .zero", "true", module=SP),
     Mutant("dagindegree", DAG, "indegree[v] += 1", "", mode="stmt", module=SP),
     Mutant("dagreached", DAG, "!reached[v]", "true", module=SP),
     Mutant("dagkahnsources", DAG, "for s in sources where indegree[s] == 0 { queue.append(s) }", "for s in sources { queue.append(s) }", mode="stmt", module=SP),
     Mutant("dagacyclic", DAG, "queue.count == reachable", "true", module=SP),
     Mutant("dagdistinct", "ShortestPathTree.swift", "seen.insert(i).inserted", "true", module=SP),
-    Mutant("dagtoindex", DAG, 'precondition(index >= 0 && index < _distance.count, "Index \\(index) is out of range 0..<\\(_distance.count)")', "", mode="stmt", module=SP),
     Mutant("dagrows", DAG, "keys.map { rows.numbers[$0] }", "Array(keys)", module=SP),
     Mutant("dagorderpaths", DAG, "_semiringOrder(ids)", "Array((0 ..< ids.count).reversed())", nth=0, module=SP),
     Mutant("dagorderdistances", DAG, "_semiringOrder(ids)", "Array((0 ..< ids.count).reversed())", nth=1, module=SP),
@@ -207,25 +199,19 @@ MUTANTS = [
     Mutant("fwfloatvalues", FW, "result.distance.map(\\.value)", "result.distance.map { $0.value.nextUp }", module=SP),
     Mutant("fwdiagonal", FW, "for i in 0 ..< n { distance[i * n + i] = .one }", "", mode="stmt", nth=0, module=SP),
     Mutant("fwloop", FW, "if w < .one { return nil }", "", mode="stmt", module=SP),
-    Mutant("fwloopskip", FW, "                    continue", "", mode="stmt", nth=0, module=SP),
     Mutant("fwparallel", FW, "w < distance[u * n + v]", "!(distance[u * n + v] < w)", nth=0, module=SP),
     Mutant("fwedge", FW, "lastEdge[u * n + v] = e", "", mode="stmt", nth=0, module=SP),
-    Mutant("fwempty", FW, "guard n > 0 else { return (distance, lastEdge) }", "", mode="stmt", nth=0, module=SP),
     Mutant("fwrowk", FW, "dBase + k * n", "dBase + (k * n + n) % (n * n)", nth=0, module=SP),
     Mutant("fwlastk", FW, "lastBase + k * n", "lastBase + (k * n + n) % (n * n)", nth=0, module=SP),
     Mutant("fwrowi", FW, "dBase + i * n", "dBase + ((i + 1) % n) * n", nth=0, module=SP),
     Mutant("fwlasti", FW, "lastBase + i * n", "lastBase + ((i + 1) % n) * n", nth=0, module=SP),
-    Mutant("fwik", FW, "i != k", "true", nth=0, module=SP),
     Mutant("fwdik", FW, "rowI[k]", "rowK[i]", nth=0, module=SP),
-    Mutant("fwzeroskip", FW, "if dik == .zero { continue }", "", mode="stmt", module=SP),
     Mutant("fwcandidate", FW, "dik.times(rowK[j])", "dik.times(rowI[j])", module=SP),
     Mutant("fwstrict", FW, "candidate < rowI[j]", "!(rowI[j] < candidate)", nth=0, module=SP),
     Mutant("fwpredecessor", FW, "lastI[j] = lastK[j]", "", mode="stmt", nth=0, module=SP),
     Mutant("fwcycle", FW, "if rowI[i] < .one { return true }", "", mode="stmt", module=SP),
 
     # DistanceMatrix.
-    Mutant("dmsourcelow", DM, "sourceIndex >= 0 && sourceIndex < _count", "sourceIndex < _count", module=SP),
-    Mutant("dmsourcehigh", DM, "sourceIndex >= 0 && sourceIndex < _count", "sourceIndex >= 0", module=SP),
     Mutant("dmtargetlow", DM, "targetIndex >= 0 && targetIndex < _count", "targetIndex < _count", module=SP),
     Mutant("dmtargethigh", DM, "targetIndex >= 0 && targetIndex < _count", "targetIndex >= 0", module=SP),
     Mutant("dmdiagonal", DM, "sourceIndex == targetIndex || _lastEdge[k] != _placeholder", "_lastEdge[k] != _placeholder", module=SP),
@@ -234,19 +220,13 @@ MUTANTS = [
     Mutant("dmhaspathunreached", DM, "i == j || _lastEdge[i * _count + j] != _placeholder", "true", module=SP),
     Mutant("dmpathdiagonal", DM, "i == j || _lastEdge[row + j] != _placeholder", "_lastEdge[row + j] != _placeholder", module=SP),
     Mutant("dmpathunreached", DM, "i == j || _lastEdge[row + j] != _placeholder", "true", module=SP),
-    Mutant("dmpathbound", DM, 'precondition(edges.count < _count, "A Floyd–Warshall path does not end")', "", mode="stmt", module=SP),
     Mutant("dmpathverticesreverse", DM, "vertices.reverse()", "", mode="stmt", module=SP),
     Mutant("dmpathedgesreverse", DM, "edges.reverse()", "", mode="stmt", module=SP),
 
     # The undirected overloads.
     Mutant("uncutoffnan", UN, "cutoff.map { $0 == $0 } ?? true", "true", module=SP),
-    Mutant("unindexed", UN, "guard vertexIndexBound != nil else { return nil }", "return nil", mode="stmt", module=SP),
     Mutant("unorient", UN, "_orientParentEdges(result.parent, &result.parentEdge)", "", mode="stmt", module=SP),
-    Mutant("unbetter", UN, "if weight(e) < .one { return true }", "", mode="stmt", module=SP),
     Mutant("unbetterties", UN, "weight(e) < .one", "weight(e) <= .one", module=SP),
-    Mutant("unemptysources", UN, 'precondition(!sources.isEmpty, "A shortest-path search needs at least one source")', "", mode="stmt", module=SP),
-    Mutant("unvertex", UN, 'precondition(contains(s), "\\(s) is not a vertex")', "", mode="stmt", module=SP),
-    Mutant("unnativetarget", UN, "target.map { view._index(of: $0, ids) } ?? -1", "-1", module=SP),
     # dagShortestDistances(from: []): the one caller that allows no sources.
     Mutant("emptysources", "ShortestPathTree.swift", "allowsEmpty || !indices.isEmpty", "!indices.isEmpty", module=SP),
 ]

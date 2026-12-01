@@ -1,0 +1,215 @@
+{
+  "slnonindexed": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/directed()",
+      "SelfLoopTests/directedLaw()"
+    ]
+  },
+  "slrows": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/directed()",
+      "SelfLoopTests/directedLaw()",
+      "SelfLoopTests/none()"
+    ]
+  },
+  "slpooled": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/directedLaw()",
+      "SelfLoopTests/none()"
+    ]
+  },
+  "slindexed": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/directed()",
+      "SelfLoopTests/directedLaw()"
+    ]
+  },
+  "slfound": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/directed()",
+      "SelfLoopTests/directedLaw()"
+    ]
+  },
+  "slappend": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/directed()",
+      "SelfLoopTests/directedLaw()"
+    ]
+  },
+  "sledgetarget": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/directed()",
+      "SelfLoopTests/directedLaw()"
+    ]
+  },
+  "slunonindexed": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/undirected()",
+      "SelfLoopTests/undirectedLaw()"
+    ]
+  },
+  "sluindexed": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/undirected()",
+      "SelfLoopTests/undirectedLaw()"
+    ]
+  },
+  "slufound": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/undirected()",
+      "SelfLoopTests/undirectedLaw()"
+    ]
+  },
+  "sluappend": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/undirected()",
+      "SelfLoopTests/undirectedLaw()"
+    ]
+  },
+  "sluopposite": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/undirected()",
+      "SelfLoopTests/undirectedLaw()"
+    ]
+  },
+  "sluonce": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "SelfLoopTests/undirected()",
+      "SelfLoopTests/undirectedLaw()"
+    ]
+  },
+  "pbversion": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/decodingErrors()"
+    ]
+  },
+  "pbcheck": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/foreignMapTraps()"
+    ]
+  },
+  "pbequalgraph": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/valuesTakePartInEquality()"
+    ]
+  },
+  "pbequalmaps": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/valuesTakePartInEquality()"
+    ]
+  },
+  "pbhashmaps": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/valuesTakePartInEquality()"
+    ]
+  },
+  "pbencodemaps": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/adjacencyMatrix()",
+      "PropertyGraphBundleTests/compressedSparseRow()",
+      "PropertyGraphBundleTests/decodingErrors()",
+      "PropertyGraphBundleTests/encodedForm()",
+      "PropertyGraphBundleTests/randomRoundTrips()",
+      "PropertyGraphBundleTests/roundTripsTwoMapsThroughJSON()",
+      "PropertyGraphBundleTests/unlistedMap()"
+    ]
+  },
+  "pgencodedefault": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/randomRoundTrips()",
+      "PropertyGraphBundleTests/roundTripsTwoMapsThroughJSON()"
+    ]
+  },
+  "pgencodelayout": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/adjacencyMatrix()",
+      "PropertyGraphBundleTests/compressedSparseRow()",
+      "PropertyGraphBundleTests/decodingErrors()",
+      "PropertyGraphBundleTests/encodedForm()",
+      "PropertyGraphBundleTests/randomRoundTrips()",
+      "PropertyGraphBundleTests/roundTripsTwoMapsThroughJSON()",
+      "PropertyGraphBundleTests/snapshotRoundTripsAndReattaches()",
+      "PropertyGraphBundleTests/unlistedMap()"
+    ]
+  },
+  "pgdecodepagesize": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/malformedPage()"
+    ]
+  },
+  "pgdecodefirst": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/malformedPage()"
+    ]
+  },
+  "pgequaldefault": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/pagedEquality()"
+    ]
+  },
+  "pgequaldense": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/valuesTakePartInEquality()"
+    ]
+  },
+  "pgequalmine": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/pagedEquality()"
+    ]
+  },
+  "pgequaltheirs": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/pagedEquality()"
+    ]
+  },
+  "pgequalpages": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/pagedEquality()"
+    ]
+  },
+  "pgequalspan": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/pagedEquality()"
+    ]
+  },
+  "pghashdefault": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/pagedEquality()"
+    ]
+  },
+  "pghashpaged": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/pagedEquality()"
+    ]
+  },
+  "amaddcount": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/wrongLengthTraps()"
+    ]
+  },
+  "amaddcopy": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/adjacencyMatrix()",
+      "PropertyGraphBundleTests/compressedSparseRow()",
+      "PropertyGraphBundleTests/randomRoundTrips()",
+      "PropertyGraphBundleTests/roundTripsTwoMapsThroughJSON()",
+      "PropertyGraphBundleTests/snapshotRoundTripsAndReattaches()"
+    ]
+  },
+  "amadddefault": {
+    "//Tests/GraphProtocolsTests:GraphProtocolsTests": [
+      "PropertyGraphBundleTests/adjacencyMatrix()",
+      "PropertyGraphBundleTests/compressedSparseRow()",
+      "PropertyGraphBundleTests/randomRoundTrips()",
+      "PropertyGraphBundleTests/roundTripsTwoMapsThroughJSON()",
+      "PropertyGraphBundleTests/snapshotRoundTripsAndReattaches()"
+    ]
+  },
+  "amaddpaged": {
+    "//Tests/StableGraphsTests:StableGraphsTests": [
+      "StableGraphBundleTests/directedWithHoles()",
+      "StableGraphBundleTests/insertAfterDecoding()",
+      "StableGraphBundleTests/undirected()"
+    ]
+  }
+}

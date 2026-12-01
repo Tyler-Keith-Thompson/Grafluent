@@ -1,0 +1,484 @@
+{
+  "rangestart": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "LowestCommonAncestorsTests/blockBoundaries()",
+      "LowestCommonAncestorsTests/completeBinaryAllPairs()",
+      "LowestCommonAncestorsTests/f1AllPairs()",
+      "LowestCommonAncestorsTests/f1Ancestor()",
+      "LowestCommonAncestorsTests/f1DistanceRerooted()",
+      "LowestCommonAncestorsTests/f1RerootedAllPairs()",
+      "LowestCommonAncestorsTests/f1bAllPairs()",
+      "LowestCommonAncestorsTests/nxAllPairs()",
+      "LowestCommonAncestorsTests/pathAllPairs()",
+      "LowestCommonAncestorsTests/starAllPairs()",
+      "LowestCommonAncestorsTests/stringAllPairs()",
+      "TreeAlgorithmPropertyTests/lowestCommonAncestors()",
+      "TreeAlgorithmPropertyTests/lowestCommonAncestorsAcrossBlocks()",
+      "TreeAlgorithmReviewTests/largeRandom(n:)"
+    ]
+  },
+  "stackpop": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "LowestCommonAncestorsTests/blockBoundaries()",
+      "LowestCommonAncestorsTests/completeBinaryAllPairs()",
+      "LowestCommonAncestorsTests/f1AllPairs()",
+      "LowestCommonAncestorsTests/f1Distance()",
+      "LowestCommonAncestorsTests/f1DistanceRerooted()",
+      "LowestCommonAncestorsTests/f1RerootedAllPairs()",
+      "LowestCommonAncestorsTests/f1bAllPairs()",
+      "LowestCommonAncestorsTests/nxAllPairs()",
+      "TreeAlgorithmConformanceTests/genericCode()",
+      "TreeAlgorithmPropertyTests/lowestCommonAncestors()",
+      "TreeAlgorithmPropertyTests/lowestCommonAncestorsAcrossBlocks()",
+      "TreeAlgorithmReviewTests/largeRandom(n:)"
+    ]
+  },
+  "distance": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "LowestCommonAncestorsTests/blockBoundaries()",
+      "LowestCommonAncestorsTests/f1DistanceRerooted()",
+      "LowestCommonAncestorsTests/f1SiblingDistance()",
+      "LowestCommonAncestorsTests/intVerticesNotInValueOrder()",
+      "LowestCommonAncestorsTests/starAllPairs()",
+      "TreeAlgorithmPropertyTests/lowestCommonAncestors()",
+      "TreeAlgorithmPropertyTests/lowestCommonAncestorsAcrossBlocks()",
+      "TreeAlgorithmReviewTests/largeRandom(n:)"
+    ]
+  },
+  "tourclimb": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "EulerTourTests/arborescence()",
+      "EulerTourTests/edgeFromOne()",
+      "EulerTourTests/edgeFromZero()",
+      "EulerTourTests/f1()",
+      "EulerTourTests/f1Length()",
+      "EulerTourTests/f1Rerooted()",
+      "EulerTourTests/f1b()",
+      "EulerTourTests/pathFromInside()",
+      "EulerTourTests/starFromCenter()",
+      "EulerTourTests/starFromLeaf()",
+      "EulerTourTests/stringVertices()",
+      "TreeAlgorithmConformanceTests/adjacencyList()",
+      "TreeAlgorithmConformanceTests/collidingVertices()",
+      "TreeAlgorithmConformanceTests/genericCode()",
+      "TreeAlgorithmConformanceTests/undirectedAdjacencyList()",
+      "TreeAlgorithmPropertyTests/eulerTour()"
+    ]
+  },
+  "heavyhead": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "HeavyLightDecompositionTests/arborescenceSegments()",
+      "HeavyLightDecompositionTests/completeBinarySegmentCount()",
+      "HeavyLightDecompositionTests/completeBinarySegments()",
+      "HeavyLightDecompositionTests/f1EveryVertex()",
+      "HeavyLightDecompositionTests/f1HeadOfDeepLeaf()",
+      "HeavyLightDecompositionTests/f1HeadOnRootPath()",
+      "HeavyLightDecompositionTests/f1HeavyChildTie()",
+      "HeavyLightDecompositionTests/f1RerootedPreorder()",
+      "HeavyLightDecompositionTests/f1RerootedSegments()",
+      "HeavyLightDecompositionTests/f1RootHeavyChild()",
+      "HeavyLightDecompositionTests/f1SegmentsAncestorAlone()",
+      "HeavyLightDecompositionTests/f1SegmentsDownHeavyPath()",
+      "HeavyLightDecompositionTests/f1SegmentsDownWithoutAncestor()",
+      "HeavyLightDecompositionTests/f1SegmentsMiddleLosesAncestor()",
+      "HeavyLightDecompositionTests/f1SegmentsReversed()",
+      "HeavyLightDecompositionTests/f1SegmentsUpAndDown()",
+      "HeavyLightDecompositionTests/f1SegmentsUpThenLight()",
+      "HeavyLightDecompositionTests/f1SegmentsUpWithoutAncestor()",
+      "HeavyLightDecompositionTests/f1bHeavyChildTie()",
+      "HeavyLightDecompositionTests/starHeavyChild()",
+      "HeavyLightDecompositionTests/stringSegments()",
+      "TreeAlgorithmCheckedLookupTests/heavyLight()",
+      "TreeAlgorithmConformanceTests/adjacencyList()",
+      "TreeAlgorithmConformanceTests/segmentHashable()",
+      "TreeAlgorithmConformanceTests/sendable()",
+      "TreeAlgorithmConformanceTests/undirectedAdjacencyList()",
+      "TreeAlgorithmPropertyTests/heavyLightDecomposition()"
+    ]
+  },
+  "heavynext": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "HeavyLightDecompositionTests/f1EveryVertex()",
+      "TreeAlgorithmCheckedLookupTests/heavyLight()",
+      "TreeAlgorithmPropertyTests/heavyLightDecomposition()"
+    ]
+  },
+  "upreversed": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "HeavyLightDecompositionTests/arborescenceSegments()",
+      "HeavyLightDecompositionTests/completeBinarySegments()",
+      "HeavyLightDecompositionTests/f1EveryPairExpands()",
+      "HeavyLightDecompositionTests/f1RerootedSegments()",
+      "HeavyLightDecompositionTests/f1SegmentsAncestorAlone()",
+      "HeavyLightDecompositionTests/f1SegmentsMiddleLosesAncestor()",
+      "HeavyLightDecompositionTests/f1SegmentsUpAndDown()",
+      "HeavyLightDecompositionTests/starSegments()",
+      "HeavyLightDecompositionTests/stringSegments()",
+      "TreeAlgorithmConformanceTests/adjacencyList()",
+      "TreeAlgorithmConformanceTests/segmentHashable()",
+      "TreeAlgorithmConformanceTests/undirectedAdjacencyList()",
+      "TreeAlgorithmPropertyTests/heavyLightDecomposition()"
+    ]
+  },
+  "shareddir": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "HeavyLightDecompositionTests/f1EveryPairExpands()",
+      "TreeAlgorithmPropertyTests/heavyLightDecomposition()"
+    ]
+  },
+  "dropancestor": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "HeavyLightDecompositionTests/completeBinarySegments()",
+      "HeavyLightDecompositionTests/f1EveryPairExpands()",
+      "HeavyLightDecompositionTests/f1RerootedSegments()",
+      "HeavyLightDecompositionTests/f1SegmentsAncestorAlone()",
+      "HeavyLightDecompositionTests/f1SegmentsDownWithoutAncestor()",
+      "HeavyLightDecompositionTests/f1SegmentsMiddleLosesAncestor()",
+      "HeavyLightDecompositionTests/f1SegmentsReversed()",
+      "HeavyLightDecompositionTests/f1SegmentsSameVertex()",
+      "HeavyLightDecompositionTests/f1SegmentsUpThenLight()",
+      "HeavyLightDecompositionTests/f1SegmentsUpWithoutAncestor()",
+      "HeavyLightDecompositionTests/singleVertexWithoutAncestor()",
+      "HeavyLightDecompositionTests/stringSegments()",
+      "TreeAlgorithmPropertyTests/heavyLightDecomposition()"
+    ]
+  },
+  "tailmove": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "HeavyLightDecompositionTests/arborescenceSegments()",
+      "HeavyLightDecompositionTests/completeBinarySegments()",
+      "TreeAlgorithmConformanceTests/adjacencyList()",
+      "TreeAlgorithmPropertyTests/heavyLightDecomposition()"
+    ]
+  },
+  "hldlca": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "HeavyLightDecompositionTests/f1LCAAcrossRoot()",
+      "HeavyLightDecompositionTests/f1LCASiblings()",
+      "LowestCommonAncestorsTests/completeBinaryAllPairs()",
+      "LowestCommonAncestorsTests/f1AllPairs()",
+      "LowestCommonAncestorsTests/f1RerootedAllPairs()",
+      "LowestCommonAncestorsTests/f1bAllPairs()",
+      "LowestCommonAncestorsTests/nxAllPairs()",
+      "LowestCommonAncestorsTests/pathAllPairs()",
+      "LowestCommonAncestorsTests/starAllPairs()",
+      "LowestCommonAncestorsTests/stringAllPairs()",
+      "TreeAlgorithmCheckedLookupTests/heavyLight()",
+      "TreeAlgorithmPropertyTests/lowestCommonAncestors()",
+      "TreeAlgorithmReviewTests/largeRandom(n:)"
+    ]
+  },
+  "subtree": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "HeavyLightDecompositionTests/f1EveryVertex()",
+      "HeavyLightDecompositionTests/f1SubtreeOfOne()",
+      "HeavyLightDecompositionTests/f1SubtreeOfRoot()",
+      "HeavyLightDecompositionTests/f1SubtreeOfTwo()",
+      "HeavyLightDecompositionTests/singleVertexPreorder()",
+      "TreeAlgorithmPropertyTests/heavyLightDecomposition()"
+    ]
+  },
+  "secondchain": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "CenterTests/f1Weighted()",
+      "CenterTests/networkXSimpleTree()",
+      "CenterTests/vertexOrderNotValueOrder()",
+      "DiameterTests/heavyRootEdge()",
+      "DiameterTests/vertexOrderNotValueOrder()",
+      "TreeAlgorithmPropertyTests/unweightedMeasures()",
+      "TreeAlgorithmPropertyTests/weightedMeasures()"
+    ]
+  },
+  "sideways": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "CenterTests/doubleWeights()",
+      "CenterTests/edge()",
+      "CenterTests/heavyEndEdge()",
+      "CenterTests/networkXSimpleTree()",
+      "CenterTests/pathOf100()",
+      "CenterTests/pathOf99()",
+      "CenterTests/pathOfFive()",
+      "CenterTests/starWithLongBranch()",
+      "CenterTests/stringVertices()",
+      "CenterTests/vertexOrderNotValueOrder()",
+      "CenterTests/weightedEdge()",
+      "CenterTests/zeroEndEdges()",
+      "CenterTests/zeroMiddleEdge()",
+      "CentroidTests/starWithLongBranch()",
+      "CentroidTests/stringVertices()",
+      "DiameterTests/doubleWeights()",
+      "DiameterTests/edgeListedBackwards()",
+      "DiameterTests/edgePath()",
+      "DiameterTests/pathOfTen()",
+      "DiameterTests/pathOfTenPath()",
+      "DiameterTests/starWithLongBranchPath()",
+      "DiameterTests/stringPath()",
+      "DiameterTests/weightedPath()",
+      "DiameterTests/weightedPathPath()",
+      "DiameterTests/weightedStarPath()",
+      "DiameterTests/zeroEndEdges()",
+      "TreeAlgorithmConformanceTests/parentFunctionsAndEdges()",
+      "TreeAlgorithmPropertyTests/unweightedMeasures()",
+      "TreeAlgorithmPropertyTests/weightedMeasures()",
+      "TreeAlgorithmReviewTests/inexactDoubles()",
+      "TreeAlgorithmReviewTests/nonZeroRoot()"
+    ]
+  },
+  "upchain": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "CenterTests/balancedTernary()",
+      "CenterTests/doubleWeights()",
+      "CenterTests/f1()",
+      "CenterTests/f1Weighted()",
+      "CenterTests/heavyEndEdge()",
+      "CenterTests/networkXSimpleTree()",
+      "CenterTests/pathOf100()",
+      "CenterTests/pathOf99()",
+      "CenterTests/pathOfFive()",
+      "CenterTests/starWithLongBranch()",
+      "CenterTests/stringVertices()",
+      "CenterTests/vertexOrderNotValueOrder()",
+      "CenterTests/zeroEndEdges()",
+      "CenterTests/zeroMiddleEdge()",
+      "CentroidTests/f1()",
+      "CentroidTests/starWithLongBranch()",
+      "CentroidTests/stringVertices()",
+      "DiameterTests/balancedTernary()",
+      "DiameterTests/f1()",
+      "DiameterTests/f1Path()",
+      "DiameterTests/f1bPath()",
+      "DiameterTests/heavyRootEdge()",
+      "DiameterTests/unitWeights()",
+      "DiameterTests/vertexOrderNotValueOrder()",
+      "TreeAlgorithmConformanceTests/collidingVertices()",
+      "TreeAlgorithmConformanceTests/undirectedAdjacencyList()",
+      "TreeAlgorithmPropertyTests/unweightedMeasures()",
+      "TreeAlgorithmPropertyTests/weightedMeasures()",
+      "TreeAlgorithmReviewTests/nonZeroRoot()"
+    ]
+  },
+  "weightcheck": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeAlgorithmPreconditionTests/centerNegativeWeight()",
+      "TreeAlgorithmPreconditionTests/diameterNegativeWeight()",
+      "TreeAlgorithmPreconditionTests/everyWeightedEntryPoint()"
+    ]
+  },
+  "diameterend": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "DiameterTests/allZeroWeights()",
+      "DiameterTests/starPath()",
+      "DiameterTests/zeroEndEdges()",
+      "TreeAlgorithmPropertyTests/unweightedMeasures()",
+      "TreeAlgorithmPropertyTests/weightedMeasures()",
+      "TreeAlgorithmReviewTests/zeroWeights()"
+    ]
+  },
+  "diameterstart": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "DiameterTests/allZeroWeights()",
+      "DiameterTests/doubleWeights()",
+      "DiameterTests/edgeListedBackwards()",
+      "DiameterTests/edgePath()",
+      "DiameterTests/f1Path()",
+      "DiameterTests/f1bPath()",
+      "DiameterTests/heavyRootEdge()",
+      "DiameterTests/pathOfTenPath()",
+      "DiameterTests/starPath()",
+      "DiameterTests/starWithLongBranchPath()",
+      "DiameterTests/stringPath()",
+      "DiameterTests/unitWeights()",
+      "DiameterTests/vertexOrderNotValueOrder()",
+      "DiameterTests/weightedPathPath()",
+      "DiameterTests/weightedStarPath()",
+      "DiameterTests/zeroEndEdges()",
+      "TreeAlgorithmConformanceTests/collidingVertices()",
+      "TreeAlgorithmConformanceTests/parentFunctionsAndEdges()",
+      "TreeAlgorithmConformanceTests/undirectedAdjacencyList()",
+      "TreeAlgorithmPropertyTests/unweightedMeasures()",
+      "TreeAlgorithmPropertyTests/weightedMeasures()",
+      "TreeAlgorithmReviewTests/zeroWeights()"
+    ]
+  },
+  "centroidabove": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "CenterTests/starWithLongBranch()",
+      "CentroidTests/balancedTernary()",
+      "CentroidTests/binaryTreeOfEight()",
+      "CentroidTests/completeBinaryHeight()",
+      "CentroidTests/f1()",
+      "CentroidTests/pathOf100()",
+      "CentroidTests/pathOf99()",
+      "CentroidTests/starWithLongBranch()",
+      "CentroidTests/stringVertices()",
+      "CentroidTests/vertexOrderNotValueOrder()",
+      "TreeAlgorithmConformanceTests/collidingVertices()",
+      "TreeAlgorithmConformanceTests/undirectedAdjacencyList()",
+      "TreeAlgorithmPropertyTests/centroid()",
+      "TreeAlgorithmPropertyTests/centroidDecomposition()",
+      "TreeAlgorithmReviewTests/nonZeroRoot()"
+    ]
+  },
+  "decompfirst": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "CentroidTests/binaryTreeOfEight()",
+      "CentroidTests/edgeDecomposition()",
+      "CentroidTests/f1Decomposition()",
+      "CentroidTests/pathOfEight()",
+      "CentroidTests/stringDecomposition()",
+      "CentroidTests/vertexOrderNotValueOrder()",
+      "TreeAlgorithmConformanceTests/parentFunctionsAndEdges()",
+      "TreeAlgorithmConformanceTests/undirectedAdjacencyList()",
+      "TreeAlgorithmPropertyTests/centroidDecomposition()"
+    ]
+  },
+  "decomphalf": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "CentroidTests/f1Decomposition()",
+      "CentroidTests/pathOf128Height()",
+      "CentroidTests/pathOfEight()",
+      "CentroidTests/pathOfSeven()",
+      "TreeAlgorithmConformanceTests/parentFunctionsAndEdges()",
+      "TreeAlgorithmConformanceTests/undirectedAdjacencyList()",
+      "TreeAlgorithmPropertyTests/centroidDecomposition()"
+    ]
+  },
+  "decomprest": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "CentroidTests/pathOf128Height()",
+      "CentroidTests/pathOfEight()",
+      "CentroidTests/pathOfSeven()",
+      "TreeAlgorithmConformanceTests/parentFunctionsAndEdges()",
+      "TreeAlgorithmPropertyTests/centroidDecomposition()",
+      "TreeAlgorithmReviewTests/nonZeroRoot()"
+    ]
+  },
+  "checkedclimbrooted": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeAlgorithmCheckedLookupTests/climbing()"
+    ]
+  },
+  "checkedclimbarb": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeAlgorithmCheckedLookupTests/climbing()"
+    ]
+  },
+  "checkedlcas": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeAlgorithmCheckedLookupTests/lowestCommonAncestors()"
+    ]
+  },
+  "checkedlcasdistance": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeAlgorithmCheckedLookupTests/lowestCommonAncestors()"
+    ]
+  },
+  "checkedheavy": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeAlgorithmCheckedLookupTests/heavyLight()"
+    ]
+  },
+  "checkedhead": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeAlgorithmCheckedLookupTests/heavyLight()"
+    ]
+  },
+  "checkedposition": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeAlgorithmCheckedLookupTests/heavyLight()"
+    ]
+  },
+  "checkedsubtree": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeAlgorithmCheckedLookupTests/heavyLight()"
+    ]
+  },
+  "checkedhldlca": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeAlgorithmCheckedLookupTests/heavyLight()"
+    ]
+  },
+  "checkedsegments": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeAlgorithmCheckedLookupTests/heavyLight()"
+    ]
+  },
+  "tedkeyroots": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeEditDistanceTests/againstRecursion()",
+      "TreeEditDistanceTests/costCalls()",
+      "TreeEditDistanceTests/insertions()",
+      "TreeEditDistanceTests/paperExample()",
+      "TreeEditDistanceTests/pathToStar()",
+      "TreeEditDistanceTests/siblingOrder()"
+    ]
+  },
+  "tedwhole": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeEditDistanceTests/againstRecursion()",
+      "TreeEditDistanceTests/costCalls()",
+      "TreeEditDistanceTests/paperExample()",
+      "TreeEditDistanceTests/pathToStar()",
+      "TreeEditDistanceTests/siblingOrder()",
+      "TreeEditDistanceTests/splice()"
+    ]
+  },
+  "tedinsert": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeEditDistanceTests/againstRecursion()",
+      "TreeEditDistanceTests/insertions()",
+      "TreeEditDistanceTests/paperExample()",
+      "TreeEditDistanceTests/splice()"
+    ]
+  },
+  "tedsubstitute": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeEditDistanceTests/againstRecursion()",
+      "TreeEditDistanceTests/insertions()",
+      "TreeEditDistanceTests/paperExample()",
+      "TreeEditDistanceTests/pathToStar()",
+      "TreeEditDistanceTests/siblingOrder()",
+      "TreeEditDistanceTests/singleVertices()",
+      "TreeEditDistanceTests/splice()"
+    ]
+  },
+  "tedmatched": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeEditDistanceTests/againstRecursion()",
+      "TreeEditDistanceTests/insertions()",
+      "TreeEditDistanceTests/paperExample()",
+      "TreeEditDistanceTests/pathToStar()",
+      "TreeEditDistanceTests/siblingOrder()",
+      "TreeEditDistanceTests/splice()"
+    ]
+  },
+  "tedmatchedmin": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeEditDistanceTests/againstRecursion()",
+      "TreeEditDistanceTests/insertions()",
+      "TreeEditDistanceTests/splice()"
+    ]
+  },
+  "tedfirstcolumn": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeEditDistanceTests/againstRecursion()",
+      "TreeEditDistanceTests/insertions()"
+    ]
+  },
+  "tedfirstrow": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeEditDistanceTests/againstRecursion()",
+      "TreeEditDistanceTests/insertions()"
+    ]
+  },
+  "tedresult": {
+    "//Tests/TreeAlgorithmsTests:TreeAlgorithmsTests": [
+      "TreeEditDistanceTests/againstRecursion()",
+      "TreeEditDistanceTests/insertions()",
+      "TreeEditDistanceTests/paperExample()",
+      "TreeEditDistanceTests/pathToStar()",
+      "TreeEditDistanceTests/siblingOrder()",
+      "TreeEditDistanceTests/splice()"
+    ]
+  }
+}

@@ -1,9 +1,10 @@
 // `simulatedAnnealingTour` and `thresholdAcceptingTour` on `Graph` and `DirectedGraph`: the
 // search written out here as NetworkX's `simulated_annealing_tsp` / `threshold_accepting_tsp`
 // procedure (each candidate tour weighed in full, moves applied to a copy of the list), driven by
-// the same seeded generator, must give the same tour; then the shapes of the result (a Hamiltonian
-// cycle through the lightest copies, from the starting tour's first vertex, never longer than the
-// starting tour), nil below three vertices, and representations.
+// the same seeded generator, must give the same tour (and, undirected, leave the generator in the
+// same state); then the shapes of the result (a Hamiltonian cycle through the lightest copies,
+// from the starting tour's first vertex, never longer than the starting tour), nil below three
+// vertices, and representations.
 
 import AdjacencyListModule
 import AdjacencyMatrixModule
@@ -26,7 +27,7 @@ import WASILibc
 
 @Suite("simulatedAnnealingTour and thresholdAcceptingTour")
 struct MetaheuristicTourTests {
-    @Test("Undirected, integer weights: the procedure written out with the default settings, for both moves and both rules", .tags(.randomized))
+    @Test("Undirected, integer weights: the procedure written out with the default settings, for both moves and both rules, drawing the same moves", .tags(.randomized))
     func undirectedAgainstProcedure() async {
         await propertyCheck(count: 120, input: Gen.int(in: 3 ... 9), Gen.int(in: 0 ... 1_000_000), Gen.int(in: 0 ... 3)) { n, seed, variant in
             var draw = Xoroshiro128Plus(seed: UInt64(seed))
@@ -107,7 +108,9 @@ struct MetaheuristicTourTests {
                 return Set([e.u, e.v]) == Set([found.vertices[i], found.vertices[(i + 1) % n]])
             }
             let foundCost = found.weight({ weights[$0] })
-            let same = found.vertices == best && edgesMatch && foundCost == bestCost && bestCost <= length(start)
+            // The generators end in step only if both drew the same moves: ten per vertex a round.
+            let drawsMatch = generator.next() == reference.next()
+            let same = found.vertices == best && edgesMatch && foundCost == bestCost && bestCost <= length(start) && drawsMatch
             #expect(same, "n \(n), seed \(seed), variant \(variant)")
         }
     }

@@ -1,6 +1,6 @@
 # Planted bugs for SpanningTrees; run with `just mutate SpanningTrees`. See scripts/mutate.py.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   (not planted) Dropping Kruskal's stop at n − 1 edges: no later edge can join two components,
 #                so only the time would change.
 #   (not planted) Sorting the enumeration's tree after Kruskal under constraints: the included
@@ -78,9 +78,6 @@ MUTANTS = [
     Mutant("earlyexit", "Kruskal.swift",
            "taken.count == n - 1",
            "taken.count == n - 2"),
-    Mutant("density", "Kruskal.swift",
-           "edgeCount < 4 * vertexCount",
-           "edgeCount >= 4 * vertexCount"),
 
     # Prim
     Mutant("primspanned", "Prim.swift",
@@ -101,9 +98,6 @@ MUTANTS = [
     Mutant("primnan", "Prim.swift",
            '                    precondition(w == w, "An edge weight is NaN")',
            "", mode="stmt"),
-    Mutant("primrootcheck", "Prim.swift",
-           "contains(root)",
-           "true", nth=0),
     Mutant("canonicalsort", "Prim.swift",
            "        edges.sort { $0.weight < $1.weight || (!($1.weight < $0.weight) && $0.rank < $1.rank) }",
            "", mode="stmt"),

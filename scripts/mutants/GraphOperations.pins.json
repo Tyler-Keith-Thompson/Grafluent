@@ -1,0 +1,359 @@
+{
+  "quotientcover": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "GraphOperationsPreconditionTests/go093()"
+    ]
+  },
+  "celledgediagonal": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewCheckedLookupTests/complementDirected()"
+    ]
+  },
+  "celledgejoined": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewCheckedLookupTests/complementDirected()"
+    ]
+  },
+  "checkedtargetreadssource": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewCheckedLookupTests/complementDirected()"
+    ]
+  },
+  "defoutdegreeread": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewCheckedLookupTests/complementDirected()",
+      "ViewCheckedLookupTests/subgraphDirected()",
+      "ViewCheckedLookupTests/transposed()"
+    ]
+  },
+  "definedegreeread": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewCheckedLookupTests/complementDirected()",
+      "ViewCheckedLookupTests/subgraphDirected()",
+      "ViewCheckedLookupTests/transposed()"
+    ]
+  },
+  "defdegreeread": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewCheckedLookupTests/complementDirected()",
+      "ViewCheckedLookupTests/subgraphDirected()",
+      "ViewCheckedLookupTests/transposed()"
+    ]
+  },
+  "defudegreeread": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewCheckedLookupTests/complementUndirected()",
+      "ViewCheckedLookupTests/subgraphUndirected()"
+    ]
+  },
+  "dmapvertex": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewMapTests/directedSubgraphTraps()"
+    ]
+  },
+  "dmapedge": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewMapTests/directedSubgraphTraps()"
+    ]
+  },
+  "dmapcheckededge": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "SubgraphViewMapPropertyTests/subgraphMapsMatchModel()",
+      "ViewMapTests/directedSubgraphMaps()"
+    ]
+  },
+  "umapvertex": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewMapTests/undirectedSubgraphTraps()"
+    ]
+  },
+  "umapedge": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewMapTests/undirectedSubgraphTraps()"
+    ]
+  },
+  "umapcheckededge": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ViewMapTests/undirectedSubgraphMaps()"
+    ]
+  },
+  "rowsnodedupe": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/binaryOperationLaws()",
+      "OperationsTargetTests/labelTargetsAgree(seed:)"
+    ]
+  },
+  "mergefirsttail": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/binaryOperationLaws()",
+      "SetOperationsTests/go162()",
+      "SetOperationsTests/go163()",
+      "SetOperationsTests/go164()",
+      "SetOperationsTests/go165()",
+      "SetOperationsTests/go169()",
+      "SetOperationsTests/go170()",
+      "SetOperationsTests/go171()",
+      "SetOperationsTests/go172()",
+      "SetOperationsTests/go173()"
+    ]
+  },
+  "mergesecondtail": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/binaryOperationLaws()",
+      "SetOperationsTests/go162()",
+      "SetOperationsTests/go163()",
+      "SetOperationsTests/go164()",
+      "SetOperationsTests/go165()",
+      "SetOperationsTests/go172()",
+      "SetOperationsTests/go173()"
+    ]
+  },
+  "mergeboth": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "GraphOperationsPreconditionTests/noVertexIndices()",
+      "OperationsPropertyTests/binaryOperationLaws()",
+      "SetOperationsTests/go162()",
+      "SetOperationsTests/go164()",
+      "SetOperationsTests/go166()",
+      "SetOperationsTests/go167()",
+      "SetOperationsTests/go168()"
+    ]
+  },
+  "hmapshared": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/binaryOperationLaws()",
+      "SetOperationsTests/go162()",
+      "SetOperationsTests/go164()",
+      "SetOperationsTests/go165()",
+      "SetOperationsTests/go169()",
+      "SetOperationsTests/go170()",
+      "SetOperationsTests/go171()",
+      "SetOperationsTests/go172()",
+      "SetOperationsTests/go173()"
+    ]
+  },
+  "undirectedloops": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/binaryOperationLaws()",
+      "SetOperationsTests/go165()"
+    ]
+  },
+  "undirectedmin": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/binaryOperationLaws()",
+      "SetOperationsTests/go164()"
+    ]
+  },
+  "undirectedmax": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/binaryOperationLaws()",
+      "SetOperationsTests/go164()"
+    ]
+  },
+  "relabelorientation": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/relabeledByLaws()",
+      "OperationsTargetTests/labelTargetsAgree(seed:)",
+      "RelabelingTests/go160()",
+      "RelabelingTests/go161()"
+    ]
+  },
+  "ranktwice": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "GraphOperationsPreconditionTests/go154()"
+    ]
+  },
+  "rankcover": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "GraphOperationsPreconditionTests/go155()",
+      "GraphOperationsPreconditionTests/powerAndOrderingFaults()"
+    ]
+  },
+  "uorderingloop": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "GraphOperationsPreconditionTests/powerAndOrderingFaults()"
+    ]
+  },
+  "powerdepth": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/powerLaws()",
+      "PowerTests/go119()",
+      "PowerTests/go121()",
+      "PowerTests/go123()",
+      "PowerTests/go126()"
+    ]
+  },
+  "powerk": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "GraphOperationsPreconditionTests/powerAndOrderingFaults()"
+    ]
+  },
+  "upowerk": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "GraphOperationsPreconditionTests/go127()"
+    ]
+  },
+  "rpcross": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/productLaws()"
+    ]
+  },
+  "rproot": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/productLaws()",
+      "RootedCoronaProductTests/go191()"
+    ]
+  },
+  "rpuroot": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/productLaws()",
+      "RootedCoronaProductTests/go188()",
+      "RootedCoronaProductTests/go189()",
+      "RootedCoronaProductTests/go190()",
+      "RootedCoronaProductTests/go195()"
+    ]
+  },
+  "rpcount": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "GraphOperationsPreconditionTests/productOverflow()",
+      "OperationsPropertyTests/productLaws()",
+      "RootedCoronaProductTests/go191()",
+      "RootedCoronaProductTests/go193()"
+    ]
+  },
+  "cpjoin": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/productLaws()",
+      "RootedCoronaProductTests/go200()"
+    ]
+  },
+  "cpujoin": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/productLaws()",
+      "RootedCoronaProductTests/go198()",
+      "RootedCoronaProductTests/go199()",
+      "RootedCoronaProductTests/go202()"
+    ]
+  },
+  "cpucopies": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/productLaws()",
+      "RootedCoronaProductTests/go198()",
+      "RootedCoronaProductTests/go202()"
+    ]
+  },
+  "egoradius": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "EgoGraphTests/go106()",
+      "EgoGraphTests/go108()",
+      "EgoGraphTests/go109()",
+      "EgoGraphTests/go110()",
+      "EgoGraphTests/go113()",
+      "EgoGraphTests/go114()",
+      "EgoGraphTests/go115()",
+      "EgoGraphTests/go174()",
+      "EgoGraphTests/go175()",
+      "OperationsPropertyTests/egoGraphCentersLaws()",
+      "OperationsPropertyTests/egoGraphLaws()"
+    ]
+  },
+  "egonegative": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "GraphOperationsPreconditionTests/go117()"
+    ]
+  },
+  "contractold": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ContractionTests/go130()",
+      "OperationsPropertyTests/contractionLaws()"
+    ]
+  },
+  "ucontractold": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ContractionTests/go131()",
+      "ContractionTests/go135()",
+      "OperationsPropertyTests/contractionLaws()"
+    ]
+  },
+  "contractinto": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ContractionTests/go129()",
+      "ContractionTests/go130()",
+      "ContractionTests/go136()",
+      "OperationsPropertyTests/contractionLaws()"
+    ]
+  },
+  "ucontractinto": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ContractionTests/go128()",
+      "ContractionTests/go135()",
+      "OperationsPropertyTests/contractionLaws()"
+    ]
+  },
+  "contractedge": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "ContractionTests/go136()",
+      "OperationsPropertyTests/contractionLaws()"
+    ]
+  },
+  "closureown": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/closureAndReductionLaws()",
+      "OperationsTargetTests/manyComponents()",
+      "TransitiveClosureTests/go140()",
+      "TransitiveClosureTests/go141()"
+    ]
+  },
+  "descendantsbit": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "GraphOperationsPreconditionTests/noVertexIndices()",
+      "OperationsPropertyTests/closureAndReductionLaws()",
+      "OperationsTargetTests/manyComponents()",
+      "TransitiveClosureTests/go139()",
+      "TransitiveClosureTests/go141()",
+      "TransitiveClosureTests/go143()",
+      "TransitiveClosureTests/go144()",
+      "TransitiveClosureTests/go145()",
+      "TransitiveClosureTests/go149()"
+    ]
+  },
+  "descendantsprefix": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/closureAndReductionLaws()",
+      "OperationsTargetTests/manyComponents()",
+      "TransitiveClosureTests/go139()",
+      "TransitiveClosureTests/go143()"
+    ]
+  },
+  "reductionopen": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/closureAndReductionLaws()",
+      "OperationsTargetTests/manyComponents()",
+      "TransitiveClosureTests/go146()",
+      "TransitiveClosureTests/go147()",
+      "TransitiveClosureTests/go148()",
+      "TransitiveClosureTests/go149()"
+    ]
+  },
+  "reductionfar": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/closureAndReductionLaws()",
+      "OperationsTargetTests/manyComponents()",
+      "TransitiveClosureTests/go144()",
+      "TransitiveClosureTests/go145()",
+      "TransitiveClosureTests/go149()"
+    ]
+  },
+  "reductionfarclear": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/closureAndReductionLaws()"
+    ]
+  },
+  "reductionlast": {
+    "//Tests/GraphOperationsTests:GraphOperationsTests": [
+      "OperationsPropertyTests/closureAndReductionLaws()",
+      "TransitiveClosureTests/go148()",
+      "TransitiveClosureTests/go149()"
+    ]
+  }
+}

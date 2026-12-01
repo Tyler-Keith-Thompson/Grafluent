@@ -1,0 +1,678 @@
+{
+  "orient": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DijkstraSearchTests/propertyUndirected()",
+      "RepresentationTests/listUndirectedDirected()",
+      "RepresentationTests/undirectedOverloads()",
+      "ShortestPathReviewTests/nativeUndirected()",
+      "ShortestPathWalkReviewTests/undirectedPathsAreArcs(seed:)",
+      "UnweightedShortestPathTests/firstDiscovery()"
+    ]
+  },
+  "rounds": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BellmanFordSearchTests/property()"
+    ]
+  },
+  "rotate": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllPairsShortestPathTests/negativeCycle()",
+      "BellmanFordTests/unreachableNegativeCycle()",
+      "NegativeCycleTests/barelyNegative()",
+      "NegativeCycleTests/cycleAwayFromTheSource()",
+      "NegativeCycleTests/directedCycle(source:)",
+      "NegativeCycleTests/docExamples()",
+      "NegativeCycleTests/jgraphtCycles()",
+      "NegativeCycleTests/undirectedNegativeEdge(source:)",
+      "NegativeCycleTests/wholeGraph()",
+      "NegativeCycleTests/witnessLaws(seed:)",
+      "RepresentationTests/intRepresentations()",
+      "RepresentationTests/withoutIndices()",
+      "ShortestPathReviewTests/parallelEdges()",
+      "ShortestPathStressTests/lasso()",
+      "ShortestPathStressTests/longNegativeCycle()",
+      "ShortestPathWalkTests/parallelEdgesInWitness()",
+      "ShortestPathWalkTests/witnessDoesNotRepeatStart()"
+    ]
+  },
+  "grunlabel": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "GoldbergRadzikTests/agreesWithBellmanFord(n:)",
+      "GoldbergRadzikTests/negativeCycle()",
+      "GoldbergRadzikTests/zeroCycle()"
+    ]
+  },
+  "dsequal": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DijkstraSearchTests/parallelEdges()",
+      "DijkstraSearchTests/propertyDirected()",
+      "DijkstraSearchTests/propertyUndirected()"
+    ]
+  },
+  "dssettled": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DijkstraSearchTests/handTraced()",
+      "DijkstraSearchTests/parallelEdges()",
+      "DijkstraSearchTests/propertyDirected()",
+      "DijkstraSearchTests/undirectedSelfLoop()",
+      "DijkstraSearchTests/undirectedTown()"
+    ]
+  },
+  "dsnegative": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DijkstraSearchTests/preconditions()"
+    ]
+  },
+  "dsdiscover": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DijkstraSearchTests/handTraced()",
+      "DijkstraSearchTests/parallelEdges()",
+      "DijkstraSearchTests/propertyDirected()",
+      "DijkstraSearchTests/trivial()",
+      "DijkstraSearchTests/valueSemantics()"
+    ]
+  },
+  "dsfinish": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DijkstraSearchTests/handTraced()",
+      "DijkstraSearchTests/parallelEdges()",
+      "DijkstraSearchTests/preconditions()",
+      "DijkstraSearchTests/trivial()"
+    ]
+  },
+  "dsdecrease": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/zeroHeuristic()",
+      "DijkstraSearchTests/handTraced()",
+      "DijkstraSearchTests/parallelEdges()",
+      "DijkstraSearchTests/propertyDirected()",
+      "DijkstraSearchTests/propertyUndirected()",
+      "DijkstraSearchTests/undirectedTown()"
+    ]
+  },
+  "dssettle": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DijkstraSearchTests/handTraced()",
+      "DijkstraSearchTests/parallelEdges()",
+      "DijkstraSearchTests/propertyDirected()",
+      "DijkstraSearchTests/undirectedSelfLoop()",
+      "DijkstraSearchTests/undirectedTown()"
+    ]
+  },
+  "dsoffer": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/zeroHeuristic()",
+      "DijkstraSearchTests/handTraced()",
+      "DijkstraSearchTests/propertyDirected()",
+      "DijkstraSearchTests/propertyUndirected()",
+      "DijkstraSearchTests/severalSources()",
+      "DijkstraSearchTests/undirectedTown()"
+    ]
+  },
+  "asreopen": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/handTraced()",
+      "AStarSearchTests/property()"
+    ]
+  },
+  "asopen": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/handTraced()",
+      "AStarSearchTests/property()"
+    ]
+  },
+  "asended": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/grid()",
+      "AStarSearchTests/zeroHeuristic()"
+    ]
+  },
+  "astargetestimate": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/handTraced()"
+    ]
+  },
+  "assourceestimate": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/trivial()"
+    ]
+  },
+  "asnegative": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/preconditions()"
+    ]
+  },
+  "asoffer": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/grid()",
+      "AStarSearchTests/handTraced()",
+      "AStarSearchTests/property()",
+      "AStarSearchTests/undirected()",
+      "AStarSearchTests/zeroHeuristic()"
+    ]
+  },
+  "aspriority": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/handTraced()"
+    ]
+  },
+  "asclose": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/handTraced()",
+      "AStarSearchTests/property()"
+    ]
+  },
+  "astarreopen": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/handTraced()",
+      "AStarSearchTests/property()",
+      "AStarSearchTests/undirected()",
+      "AStarTests/inconsistentHeuristic()",
+      "AStarTests/largeAtSource()",
+      "AStarTests/parentNotOverwritten()",
+      "AStarTests/weightedGrid()",
+      "AStarTests/zeroHeuristic()",
+      "RepresentationTests/withoutIndices()",
+      "ShortestPathPropertyTests/aStarEqualsDijkstra(n:)",
+      "ShortestPathReviewTests/nativeUndirected()",
+      "ShortestPathReviewTests/negativeTargetEstimate()",
+      "ShortestPathReviewTests/parallelEdges()",
+      "ShortestPathWalkTests/parallelEdgesInPath()",
+      "WeightEdgeCaseTests/otherWeightTypes()"
+    ]
+  },
+  "cutoffincl": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestPathPropertyTests/triangleInequality(n:)",
+      "ShortestPathReviewTests/nativeUndirected()",
+      "TargetSourcesAndCutoffTests/inclusiveCutoff()",
+      "TargetSourcesAndCutoffTests/scipyLimit()",
+      "TargetSourcesAndCutoffTests/zeroAndNegativeCutoff()"
+    ]
+  },
+  "reached": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/property()",
+      "AStarSearchTests/trivial()",
+      "AStarTests/unreachableTarget()",
+      "BidirectionalDijkstraTests/againstDijkstra()",
+      "ShortestPathPropertyTests/aStarEqualsDijkstra(n:)",
+      "ShortestPathPropertyTests/singleTargetEqualsTree(n:)",
+      "ShortestPathReviewTests/nativeUndirected()",
+      "ShortestPathWalkTests/pathToUnreached()",
+      "TargetSourcesAndCutoffTests/singleTargetEdgeCases()"
+    ]
+  },
+  "astartarget": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestPathReviewTests/negativeTargetEstimate()"
+    ]
+  },
+  "nancutoff": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestPathReviewTests/nanCutoff()"
+    ]
+  },
+  "negscan": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "NegativeCycleTests/jgraphtCycles()",
+      "NegativeCycleTests/undirectedDocExamples()",
+      "NegativeCycleTests/undirectedNegativeEdge(source:)",
+      "ShortestPathReviewTests/undirectedNegativeEdges()",
+      "ShortestPathWalkReviewTests/undirectedNegativeSelfLoop()",
+      "ShortestPathWalkTests/undirectedNegativeEdge(source:)",
+      "ShortestPathWalkTests/witnessIsACycle(seed:)"
+    ]
+  },
+  "negorder": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "NegativeCycleTests/undirectedDocExamples()",
+      "NegativeCycleTests/undirectedNegativeEdge(source:)",
+      "ShortestPathReviewTests/undirectedNegativeEdges()",
+      "ShortestPathWalkTests/undirectedNegativeEdge(source:)"
+    ]
+  },
+  "negselfloop": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestPathReviewTests/undirectedNegativeEdges()",
+      "ShortestPathWalkReviewTests/undirectedNegativeSelfLoop()",
+      "ShortestPathWalkTests/witnessIsACycle(seed:)"
+    ]
+  },
+  "wholegraph": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "NegativeCycleTests/undirectedNegativeEdge(source:)",
+      "ShortestPathReviewTests/undirectedNegativeEdges()",
+      "ShortestPathWalkTests/undirectedNegativeEdge(source:)"
+    ]
+  },
+  "nancutoffundirected": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestPathReviewTests/nanCutoff()"
+    ]
+  },
+  "witnessedges": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BellmanFordSearchTests/property()",
+      "NegativeCycleTests/witnessLaws(seed:)",
+      "ShortestPathReviewTests/parallelEdges()",
+      "ShortestPathWalkTests/parallelEdgesInWitness()",
+      "ShortestPathWalkTests/witnessDoesNotRepeatStart()",
+      "ShortestPathWalkTests/witnessIsACycle(seed:)"
+    ]
+  },
+  "witnessarc": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "NegativeCycleTests/jgraphtCycles()",
+      "ShortestPathReviewTests/undirectedNegativeEdges()",
+      "ShortestPathWalkTests/undirectedNegativeEdge(source:)",
+      "ShortestPathWalkTests/witnessIsACycle(seed:)"
+    ]
+  },
+  "pathedgeorder": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AStarSearchTests/undirected()",
+      "DAGShortestPathTests/clrs()",
+      "DAGShortestPathTests/representations()",
+      "ShortestPathReviewTests/bellmanFordSuperSource()",
+      "ShortestPathReviewTests/nativeUndirected()",
+      "ShortestPathReviewTests/negativeTargetEstimate()",
+      "ShortestPathReviewTests/parallelEdges()",
+      "ShortestPathWalkReviewTests/improvedSource()",
+      "ShortestPathWalkReviewTests/undirectedPathsAreArcs(seed:)",
+      "ShortestPathWalkTests/treePathLaws(seed:)"
+    ]
+  },
+  "emptysrc": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "DijkstraSearchTests/preconditions()",
+      "GoldbergRadzikTests/traps()",
+      "ShortestPathConformanceTests/emptySources()"
+    ]
+  },
+  "sa_sources": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestPathTreeArborescenceTests/severalSources()"
+    ]
+  },
+  "checkedhaspath": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestPathCheckedLookupTests/treeIndexed()",
+      "ShortestPathCheckedLookupTests/treeOtherLookups()"
+    ]
+  },
+  "checkedparent": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestPathCheckedLookupTests/treeIndexed()",
+      "ShortestPathCheckedLookupTests/treeOtherLookups()"
+    ]
+  },
+  "checkedmatrixdistance": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllPairsShortestPathTests/checkedLookups()",
+      "ShortestPathCheckedLookupTests/matrix()",
+      "ShortestPathCheckedLookupTests/matrixUnindexed()"
+    ]
+  },
+  "checkedmatrixhaspath": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllPairsShortestPathTests/checkedLookups()",
+      "ShortestPathCheckedLookupTests/matrix()",
+      "ShortestPathCheckedLookupTests/matrixUnindexed()"
+    ]
+  },
+  "checkedmatrixpath": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestPathCheckedLookupTests/matrix()",
+      "ShortestPathCheckedLookupTests/matrixUnindexed()"
+    ]
+  },
+  "forestends": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestPathCheckedLookupTests/forestOneSource()"
+    ]
+  },
+  "jpotential": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllPairsShortestPathTests/againstFloydWarshall()",
+      "AllPairsShortestPathTests/clrs()",
+      "AllPairsShortestPathTests/edgeCases()",
+      "AllPairsShortestPathTests/networkXJohnson()"
+    ]
+  },
+  "jback": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllPairsShortestPathTests/againstFloydWarshall()",
+      "AllPairsShortestPathTests/clrs()",
+      "AllPairsShortestPathTests/edgeCases()",
+      "AllPairsShortestPathTests/negativeCycle()",
+      "AllPairsShortestPathTests/networkXJohnson()"
+    ]
+  },
+  "jrelax": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllPairsShortestPathTests/againstFloydWarshall()",
+      "AllPairsShortestPathTests/clrs()",
+      "AllPairsShortestPathTests/edgeCases()",
+      "AllPairsShortestPathTests/networkXJohnson()",
+      "AllPairsShortestPathTests/networkXXG()",
+      "AllPairsShortestPathTests/undirected()"
+    ]
+  },
+  "jsource": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllPairsShortestPathTests/againstFloydWarshall()",
+      "AllPairsShortestPathTests/clrs()",
+      "AllPairsShortestPathTests/edgeCases()",
+      "AllPairsShortestPathTests/networkXXG()",
+      "AllPairsShortestPathTests/undirected()"
+    ]
+  },
+  "bdtrivial": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BidirectionalDijkstraTests/againstDijkstra()",
+      "BidirectionalDijkstraTests/edgeCases()"
+    ]
+  },
+  "bdstop": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BidirectionalDijkstraTests/againstDijkstra()",
+      "BidirectionalDijkstraTests/networkXXG()"
+    ]
+  },
+  "bdrelax": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BidirectionalDijkstraTests/againstDijkstra()",
+      "BidirectionalDijkstraTests/edgeCases()"
+    ]
+  },
+  "bdrelaxback": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BidirectionalDijkstraTests/againstDijkstra()"
+    ]
+  },
+  "bdmeetforward": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BidirectionalDijkstraTests/againstDijkstra()",
+      "BidirectionalDijkstraTests/edgeCases()",
+      "BidirectionalDijkstraTests/networkXXG()",
+      "BidirectionalDijkstraTests/yenAndCycle()"
+    ]
+  },
+  "bdmeetbackward": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BidirectionalDijkstraTests/againstDijkstra()"
+    ]
+  },
+  "bdbest": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BidirectionalDijkstraTests/againstDijkstra()",
+      "BidirectionalDijkstraTests/networkXXG()"
+    ]
+  },
+  "bdlookupin": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BidirectionalDijkstraTests/networkXXG()"
+    ]
+  },
+  "bdnumbered": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BidirectionalDijkstraTests/networkXXG()"
+    ]
+  },
+  "astie": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllShortestPathsTests/againstBruteForce()",
+      "AllShortestPathsTests/grid()",
+      "AllShortestPathsTests/parallelEdges()",
+      "AllShortestPathsTests/twoRoutes()",
+      "AllShortestPathsTests/zeroWeights()"
+    ]
+  },
+  "astarget": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllShortestPathsTests/againstBruteForce()",
+      "AllShortestPathsTests/edgeCases()",
+      "AllShortestPathsTests/grid()",
+      "AllShortestPathsTests/parallelEdges()",
+      "AllShortestPathsTests/twoRoutes()",
+      "AllShortestPathsTests/yensExample()",
+      "AllShortestPathsTests/zeroWeights()"
+    ]
+  },
+  "asreset": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllShortestPathsTests/againstBruteForce()"
+    ]
+  },
+  "aslevel": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllShortestPathsTests/againstBruteForce()",
+      "AllShortestPathsTests/yensExample()"
+    ]
+  },
+  "astrivial": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllShortestPathsTests/againstBruteForce()",
+      "AllShortestPathsTests/edgeCases()"
+    ]
+  },
+  "assource": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "AllShortestPathsTests/againstBruteForce()",
+      "AllShortestPathsTests/edgeCases()",
+      "AllShortestPathsTests/grid()",
+      "AllShortestPathsTests/parallelEdges()",
+      "AllShortestPathsTests/twoRoutes()",
+      "AllShortestPathsTests/yensExample()",
+      "AllShortestPathsTests/zeroWeights()"
+    ]
+  },
+  "ydeviation": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestSimplePathsTests/directedAgainstBruteForce()",
+      "ShortestSimplePathsTests/grid()",
+      "ShortestSimplePathsTests/networkXXG()",
+      "ShortestSimplePathsTests/parallelEdges()",
+      "ShortestSimplePathsTests/undirectedAgainstBruteForce()",
+      "ShortestSimplePathsTests/yensExample()"
+    ]
+  },
+  "ysharing": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestSimplePathsTests/directedAgainstBruteForce()",
+      "ShortestSimplePathsTests/grid()",
+      "ShortestSimplePathsTests/networkXXG()",
+      "ShortestSimplePathsTests/undirectedAgainstBruteForce()",
+      "ShortestSimplePathsTests/yensExample()"
+    ]
+  },
+  "yheapup": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestSimplePathsTests/directedAgainstBruteForce()",
+      "ShortestSimplePathsTests/grid()",
+      "ShortestSimplePathsTests/networkXXG()",
+      "ShortestSimplePathsTests/undirectedAgainstBruteForce()",
+      "ShortestSimplePathsTests/yensExample()"
+    ]
+  },
+  "yheapdown": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestSimplePathsTests/grid()"
+    ]
+  },
+  "yrelax": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestSimplePathsTests/directedAgainstBruteForce()",
+      "ShortestSimplePathsTests/networkXXG()",
+      "ShortestSimplePathsTests/parallelEdges()",
+      "ShortestSimplePathsTests/undirectedAgainstBruteForce()"
+    ]
+  },
+  "ynegative": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ShortestSimplePathsTests/negativeTraps()"
+    ]
+  },
+  "bfsstrict": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BellmanFordSearchTests/property()"
+    ]
+  },
+  "bfsunreached": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BellmanFordSearchTests/handTraced()",
+      "BellmanFordSearchTests/negativeCycle()",
+      "BellmanFordSearchTests/property()"
+    ]
+  },
+  "bfsrounds": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BellmanFordSearchTests/negativeCycle()",
+      "BellmanFordSearchTests/property()"
+    ]
+  },
+  "bfsparent": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BellmanFordSearchTests/negativeCycle()",
+      "BellmanFordSearchTests/property()"
+    ]
+  },
+  "bfscycle": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BellmanFordSearchTests/negativeCycle()",
+      "BellmanFordSearchTests/property()"
+    ]
+  },
+  "bfsswap": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BellmanFordSearchTests/handTraced()",
+      "BellmanFordSearchTests/negativeCycle()",
+      "BellmanFordSearchTests/property()",
+      "BellmanFordSearchTests/severalSources()"
+    ]
+  },
+  "bfsfrom": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "BellmanFordSearchTests/handTraced()",
+      "BellmanFordSearchTests/negativeCycle()",
+      "BellmanFordSearchTests/property()",
+      "BellmanFordSearchTests/severalSources()"
+    ]
+  },
+  "chmeetforward": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ContractionHierarchyTests/directedAgainstDijkstra()",
+      "ContractionHierarchyTests/undirectedAgainstDijkstra()",
+      "ContractionHierarchyTests/witnesses()"
+    ]
+  },
+  "chmeetbackward": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ContractionHierarchyTests/directedAgainstDijkstra()",
+      "ContractionHierarchyTests/undirectedAgainstDijkstra()",
+      "ContractionHierarchyTests/witnesses()"
+    ]
+  },
+  "chbackwardrelax": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ContractionHierarchyTests/directedAgainstDijkstra()",
+      "ContractionHierarchyTests/undirectedAgainstDijkstra()",
+      "ContractionHierarchyTests/witnesses()"
+    ]
+  },
+  "chunpackorder": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ContractionHierarchyTests/directedAgainstDijkstra()",
+      "ContractionHierarchyTests/undirectedAgainstDijkstra()"
+    ]
+  },
+  "chcycle": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ContractionHierarchyTests/undirectedAgainstDijkstra()"
+    ]
+  },
+  "chnegative": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ContractionHierarchyTests/negative()"
+    ]
+  },
+  "chwitnessavoid": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ContractionHierarchyTests/directedAgainstDijkstra()",
+      "ContractionHierarchyTests/road()",
+      "ContractionHierarchyTests/undirectedAgainstDijkstra()",
+      "ContractionHierarchyTests/witnesses()"
+    ]
+  },
+  "chwitnesslimit": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ContractionHierarchyTests/witnesses()"
+    ]
+  },
+  "chshortcutweight": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ContractionHierarchyTests/directedAgainstDijkstra()",
+      "ContractionHierarchyTests/undirectedAgainstDijkstra()",
+      "ContractionHierarchyTests/witnesses()"
+    ]
+  },
+  "chshortcutsecond": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ContractionHierarchyTests/directedAgainstDijkstra()",
+      "ContractionHierarchyTests/undirectedAgainstDijkstra()"
+    ]
+  },
+  "chlimitcheck": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ContractionHierarchyTests/negative()"
+    ]
+  },
+  "altboundfrom": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ALTLandmarksTests/directedAgainstDijkstra()"
+    ]
+  },
+  "altrelax": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ALTLandmarksTests/directedAgainstDijkstra()",
+      "ALTLandmarksTests/road()",
+      "ALTLandmarksTests/undirectedAgainstDijkstra()"
+    ]
+  },
+  "altnegative": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ALTLandmarksTests/negative()"
+    ]
+  },
+  "altreverse": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ALTLandmarksTests/directedAgainstDijkstra()",
+      "ALTLandmarksTests/road()",
+      "ALTLandmarksTests/undirectedAgainstDijkstra()"
+    ]
+  },
+  "altfirst": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ALTLandmarksTests/farthest()",
+      "ALTLandmarksTests/road()"
+    ]
+  },
+  "altnearest": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ALTLandmarksTests/farthest()"
+    ]
+  },
+  "altcountcheck": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ALTLandmarksTests/negative()"
+    ]
+  },
+  "altdijkstraclosed": {
+    "//Tests/ShortestPathsTests:ShortestPathsTests": [
+      "ALTLandmarksTests/directedAgainstDijkstra()",
+      "ALTLandmarksTests/road()",
+      "ALTLandmarksTests/undirectedAgainstDijkstra()"
+    ]
+  }
+}

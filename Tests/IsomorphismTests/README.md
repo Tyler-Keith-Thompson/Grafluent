@@ -143,7 +143,10 @@ up to its cost, every substituted edge joins the images of its ends) and the dis
   `checked:` spelling, undirected and directed; a substitution dearer than a deletion and an
   insertion; `Double` costs; each cost closure called once per vertex, edge or pair; the upper
   bound (nil just below the distance) and the expansion limit (a path not proven optimal at limit
-  0, proven once the limit is not reached); every representation alone and mixed.
+  0, proven once the limit is not reached); two unit-cost distances that the search overstates
+  if a leaf leaves out the edges from matched to inserted vertices (a triangle to a five-vertex
+  graph holding one) or the lower bound counts an edge between two undecided vertices at both
+  ends (five vertices and seven edges to one edge); every representation alone and mixed.
 - **Edit-distance properties** (`GraphEditDistancePropertyTests.swift`, with shrinking). Random
   pseudographs and directed pseudographs on up to 4 and 5 vertices against brute force over every
   partial injection, at unit costs with optional colours and at random costs on simple graphs with

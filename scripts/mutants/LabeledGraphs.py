@@ -4,7 +4,7 @@
 # run LabeledGraphsTests first, then the other suites listed, which hold those modules' lenient
 # conformer tests.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   rows              no CSR rows handed to the algorithms: they read successorIndices(ofIndex:)
 #                     instead, the same neighbors in the same order; time only.
 #   eqmultipath       comparing CSR and matrix bases by multiplicity: a set's multiplicities are
@@ -92,7 +92,6 @@ MUTANTS = [
     Mutant("indexbound", D, "_base.vertexIndexBound", "Optional<Int>.none"),
     Mutant("outedgesindex", D, "_base.outEdges(ofIndex: index)", "_base.outEdges(ofIndex: _labels.count - 1 - index)", nth=0),
     Mutant("inedgesindex", D, "_base.inEdges(ofIndex: index)", "_base.inEdges(ofIndex: _labels.count - 1 - index)", nth=0),
-    Mutant("rows", D, "_base._withSuccessorIndexRows(body)", "nil"),
 
     # checked: lookups.
     Mutant("checkeddegree", D, "_labels.firstIndex(of: label)", SAFE, nth=6),
@@ -143,7 +142,6 @@ MUTANTS = [
     Mutant("eqlabel", C, "lhs._labels.firstIndex(of: label)", "Optional(lhs._labels.firstIndex(of: label) ?? 0)"),
     Mutant("eqmap", C, "            toLeft[i] = j", "", mode="stmt"),
     Mutant("eqsetpath", C, "Base.self == CompressedSparseRow.self || Base.self == AdjacencyMatrix.self", "true"),
-    Mutant("eqmultipath", C, "Base.self == CompressedSparseRow.self || Base.self == AdjacencyMatrix.self", "false"),
     Mutant("eqmultiswap", C, "DirectedEdge(from: toLeft[edge.source], to: toLeft[edge.target])", "DirectedEdge(from: toLeft[edge.target], to: toLeft[edge.source])", nth=1),
     Mutant("eqsetswap", C, "DirectedEdge(from: toLeft[edge.source], to: toLeft[edge.target])", "DirectedEdge(from: toLeft[edge.target], to: toLeft[edge.source])", nth=0),
     Mutant("eqmulticount", C, "for edge in lhs._base.edges { multiplicity[edge, default: 0] += 1 }", "for edge in lhs._base.edges { multiplicity[edge] = 1 }", mode="stmt"),
@@ -154,7 +152,6 @@ MUTANTS = [
     Mutant("hashedgeends", C, "edgeHasher.combine(labelHashes[edge.target])", "edgeHasher.combine(labelHashes[edge.source])"),
     Mutant("hashedges", C, "        hasher.combine(edgeSum)", "", mode="stmt"),
     Mutant("hashlabels", C, "        hasher.combine(labelSum)", "", mode="stmt"),
-    Mutant("hashcounts", C, "        hasher.combine(_base.edgeCount)", "", mode="stmt"),
 
     # Codable.
     Mutant("decodekeybound", C, '(.base, "base is not densely indexed (vertexIndexBound is nil)")', '(.labels, "base is not densely indexed (vertexIndexBound is nil)")'),
@@ -173,15 +170,10 @@ MUTANTS = [
     Mutant("mapcheckedposition", P, "try _base[map, checkedVertexAt: position]", "_base[map, ofVertexAt: position]"),
 
     # GraphProtocols: requiredIdentifier on an indexed graph.
-    Mutant("requiredlow", "VertexIdentifiers.swift", "index >= 0 && index < count && graph.vertex(atIndex: index) == vertex", "index < count && graph.vertex(atIndex: index) == vertex", module="GraphProtocols"),
-    Mutant("requiredhigh", "VertexIdentifiers.swift", "index >= 0 && index < count && graph.vertex(atIndex: index) == vertex", "index >= 0 && graph.vertex(atIndex: index) == vertex", module="GraphProtocols"),
     Mutant("requiredsame", "VertexIdentifiers.swift", "index >= 0 && index < count && graph.vertex(atIndex: index) == vertex", "index >= 0 && index < count", module="GraphProtocols"),
     Mutant("requiredsparse", "VertexIdentifiers.swift", "precondition(graph.contains(vertex), message())", "", mode="stmt", nth=1, module="GraphProtocols"),
-    Mutant("requiredrows", "VertexIdentifiers.swift", "precondition(graph.contains(vertex), message())", "", mode="stmt", nth=0, module="GraphProtocols"),
 
     # GraphProtocols: _requiredVertexIndex, for Graph and for DirectedGraph.
-    Mutant("requiredindexdirected", "VertexNumbering.swift", "UInt(bitPattern: index) < UInt(bitPattern: vertexIndexBound ?? 0)", "true", nth=1, module="GraphProtocols"),
-    Mutant("requiredindexundirected", "VertexNumbering.swift", "UInt(bitPattern: index) < UInt(bitPattern: vertexIndexBound ?? 0)", "true", nth=0, module="GraphProtocols"),
     Mutant("requiredvertexdirected", "VertexNumbering.swift", "self.vertex(atIndex: index) == vertex", "true", nth=1, module="GraphProtocols"),
     Mutant("requiredvertexundirected", "VertexNumbering.swift", "self.vertex(atIndex: index) == vertex", "true", nth=0, module="GraphProtocols"),
 

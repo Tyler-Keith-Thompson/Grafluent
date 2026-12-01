@@ -1,0 +1,16 @@
+{
+  "rhprecondition": {
+    "//Tests/PriorityQueueTests:PriorityQueueTests": [
+      "RadixHeapTests/keyBelowLastRemoved()"
+    ]
+  },
+  "rhlastkey": {
+    "//Tests/PriorityQueueTests:PriorityQueueTests": [
+      "RadixHeapTests/againstSortedArray()",
+      "RadixHeapTests/dijkstra()",
+      "RadixHeapTests/interleaved()",
+      "RadixHeapTests/keyBelowLastRemoved()",
+      "RadixHeapTests/order()"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # Planted bugs for Assortativity; run with `just mutate Assortativity`. See scripts/mutate.py.
 #
-# Known equivalent mutants:
+# Known equivalent mutants, left out of MUTANTS:
 #   anindex   the index precondition of `averageNeighborDegree(ofIndex:)` only names the trap; the
 #             array read behind it traps on the same indices.
 #   flatrow   summing the heads' raw values instead of their deviations in `_flatPearson` adds
@@ -76,7 +76,7 @@ MUTANTS = [
     Mutant("regulardegree", "DegreeStatistics.swift", "_degreeList().allSatisfy { $0 == degree }", "true"),
     Mutant("regularnegative", "DegreeStatistics.swift", "        precondition(degree >= 0, \"A degree cannot be negative\")", "", mode="stmt"),
     Mutant("smetrichalf", "DegreeStatistics.swift", "total / 2", "total"),
-    Mutant("smetricproduct", "DegreeStatistics.swift", "degrees[v] * sums[v]", "sums[v]"),
+    Mutant("smetricproduct", "DegreeStatistics.swift", "Int64(degrees[v]) * Int64(sums[v])", "Int64(sums[v])"),
     Mutant("richmin", "DegreeStatistics.swift", "min(degrees[v], degrees[rows.targets[slot]])", "degrees[v]"),
     Mutant("richstop", "DegreeStatistics.swift", "vertices > 1", "vertices > 0"),
     Mutant("richedges", "DegreeStatistics.swift", "            edges -= edgeCount[k]", "", mode="stmt"),
@@ -123,5 +123,5 @@ MUTANTS = [
     Mutant("degreesumcounttotal", "RowTables.swift", "zip(outs, ins).map { $0 &+ $1 }", "outs", nth=1),
     Mutant("degreesumcountin", "RowTables.swift", "counts = ins", "counts = outs", mode="stmt"),
     Mutant("flataverageszero", "RowTables.swift", "$1 == 0 ? 0 : Double($0) / Double($1)", "Double($0) / Double($1)"),
-    Mutant("flatconnectivitynorm", "RowTables.swift", "norm[sums.counts[v], default: 0] &+= sums.counts[v]", "norm[sums.counts[v], default: 0] &+= 1", mode="stmt"),
+    Mutant("flatconnectivitynorm", "RowTables.swift", "        norm[sums.counts[v], default: 0] += Int64(sums.counts[v])", "        norm[sums.counts[v], default: 0] += 1", mode="stmt"),
 ]

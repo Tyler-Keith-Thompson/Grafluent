@@ -1,0 +1,1080 @@
+{
+  "wordindex": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/codableRoundTrips(seed:)",
+      "IncidenceMatrixConformanceTests/unionOfPlanes(seed:)",
+      "IncidenceMatrixConformanceTests/unorientedAgainstList(seed:)",
+      "IncidenceMatrixEdgeCaseTests/descriptions()",
+      "IncidenceMatrixMutationTests/im024()",
+      "IncidenceMatrixMutationTests/im031()"
+    ]
+  },
+  "samecolumns": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMutationTests/im037()"
+    ]
+  },
+  "hashspare": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/hashing()"
+    ]
+  },
+  "hashwords": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/hashing()"
+    ]
+  },
+  "selectclear": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/orientedViewSubscripts()"
+    ]
+  },
+  "popcountrow": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/unionOfPlanes(seed:)"
+    ]
+  },
+  "buildcolumn": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/codableRoundTrips(seed:)",
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixConstructionTests/im003()",
+      "IncidenceMatrixConstructionTests/im004()",
+      "IncidenceMatrixConstructionTests/im014()",
+      "IncidenceMatrixConstructionTests/im015()",
+      "IncidenceMatrixConstructionTests/im016()",
+      "IncidenceMatrixConstructionTests/im017()",
+      "IncidenceMatrixConstructionTests/im018()",
+      "IncidenceMatrixConstructionTests/im064()",
+      "IncidenceMatrixEdgeCaseTests/containsNearMisses()",
+      "IncidenceMatrixEdgeCaseTests/descriptions()",
+      "IncidenceMatrixEdgeCaseTests/orientedViewSubscripts()",
+      "IncidenceMatrixMutationTests/im024()",
+      "IncidenceMatrixMutationTests/im031()",
+      "IncidenceMatrixMutationTests/im032()",
+      "IncidenceMatrixMutationTests/im035()",
+      "IncidenceMatrixMutationTests/im063()",
+      "IncidenceMatrixPreconditionTests/im019()",
+      "IncidenceMatrixPreconditionTests/im020()",
+      "IncidenceMatrixPreconditionTests/im021()",
+      "IncidenceMatrixPreconditionTests/im022()",
+      "IncidenceMatrixPropertyTests/equalityIsCellForCell()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im046()",
+      "OrientedIncidenceMatrixTests/im047()",
+      "OrientedIncidenceMatrixTests/im048()",
+      "OrientedIncidenceMatrixTests/im049()",
+      "OrientedIncidenceMatrixTests/im050()",
+      "OrientedIncidenceMatrixTests/im051()",
+      "OrientedIncidenceMatrixTests/im067()"
+    ]
+  },
+  "graphsecond": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixConstructionTests/im007()",
+      "IncidenceMatrixConstructionTests/im008()",
+      "IncidenceMatrixConstructionTests/im009()",
+      "IncidenceMatrixConstructionTests/im010()",
+      "IncidenceMatrixConstructionTests/im013()",
+      "IncidenceMatrixPreconditionTests/graphWithoutIndices()",
+      "IncidenceMatrixPropertyTests/unorientedIdentities()"
+    ]
+  },
+  "digraphtarget": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixConstructionTests/im011()",
+      "IncidenceMatrixConstructionTests/im012()",
+      "IncidenceMatrixPropertyTests/orientedLaplacian()"
+    ]
+  },
+  "copycolumn": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/unorientedAgainstList(seed:)",
+      "IncidenceMatrixConstructionTests/im003()",
+      "IncidenceMatrixConstructionTests/im004()",
+      "IncidenceMatrixConstructionTests/im007()",
+      "IncidenceMatrixConstructionTests/im008()",
+      "IncidenceMatrixConstructionTests/im009()",
+      "IncidenceMatrixConstructionTests/im011()",
+      "IncidenceMatrixConstructionTests/im012()",
+      "IncidenceMatrixConstructionTests/im013()"
+    ]
+  },
+  "copydirectedtargets": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)"
+    ]
+  },
+  "fromorientedrows": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixConformanceTests/unionOfPlanes(seed:)",
+      "IncidenceMatrixPropertyTests/orientedLaplacian()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im051()"
+    ]
+  },
+  "fromorientedcolumns": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/unionOfPlanes(seed:)",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im051()"
+    ]
+  },
+  "fromorienteddegrees": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/unionOfPlanes(seed:)",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im051()"
+    ]
+  },
+  "fromorientedsizes": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/unionOfPlanes(seed:)",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im051()"
+    ]
+  },
+  "fromorientedcount": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixConformanceTests/unionOfPlanes(seed:)",
+      "IncidenceMatrixPropertyTests/orientedLaplacian()"
+    ]
+  },
+  "celldelta": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMutationTests/im028()",
+      "IncidenceMatrixPreconditionTests/unorientedRanges()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "IncidenceMatrixPropertyTests/unorientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im054()"
+    ]
+  },
+  "celldegree": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixConformanceTests/unorientedAgainstList(seed:)",
+      "IncidenceMatrixConstructionTests/im003()",
+      "IncidenceMatrixConstructionTests/im004()",
+      "IncidenceMatrixConstructionTests/im007()",
+      "IncidenceMatrixConstructionTests/im008()",
+      "IncidenceMatrixConstructionTests/im009()",
+      "IncidenceMatrixConstructionTests/im010()",
+      "IncidenceMatrixConstructionTests/im011()",
+      "IncidenceMatrixConstructionTests/im012()",
+      "IncidenceMatrixConstructionTests/im013()",
+      "IncidenceMatrixConstructionTests/im014()",
+      "IncidenceMatrixConstructionTests/im015()",
+      "IncidenceMatrixConstructionTests/im016()",
+      "IncidenceMatrixConstructionTests/im017()",
+      "IncidenceMatrixConstructionTests/im018()",
+      "IncidenceMatrixConstructionTests/im064()",
+      "IncidenceMatrixMapTests/divergence()",
+      "IncidenceMatrixMapTests/orientedDivergence()",
+      "IncidenceMatrixMutationTests/im023()",
+      "IncidenceMatrixMutationTests/im024()",
+      "IncidenceMatrixMutationTests/im027()",
+      "IncidenceMatrixMutationTests/im028()",
+      "IncidenceMatrixMutationTests/im031()",
+      "IncidenceMatrixMutationTests/im032()",
+      "IncidenceMatrixMutationTests/im065()",
+      "IncidenceMatrixMutationTests/im066()",
+      "IncidenceMatrixPreconditionTests/im005()",
+      "IncidenceMatrixPreconditionTests/im019()",
+      "IncidenceMatrixPreconditionTests/im020()",
+      "IncidenceMatrixPreconditionTests/im021()",
+      "IncidenceMatrixPreconditionTests/im022()",
+      "IncidenceMatrixPreconditionTests/im029()",
+      "IncidenceMatrixPreconditionTests/im057()",
+      "IncidenceMatrixPreconditionTests/im058()",
+      "IncidenceMatrixPreconditionTests/im059()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "IncidenceMatrixPropertyTests/unorientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im043()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im046()",
+      "OrientedIncidenceMatrixTests/im047()",
+      "OrientedIncidenceMatrixTests/im048()",
+      "OrientedIncidenceMatrixTests/im049()",
+      "OrientedIncidenceMatrixTests/im050()",
+      "OrientedIncidenceMatrixTests/im051()",
+      "OrientedIncidenceMatrixTests/im052()",
+      "OrientedIncidenceMatrixTests/im053()",
+      "OrientedIncidenceMatrixTests/im054()",
+      "OrientedIncidenceMatrixTests/im067()",
+      "OrientedIncidenceMatrixTests/im068()",
+      "OrientedIncidenceMatrixTests/im069()"
+    ]
+  },
+  "cellsize": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixConformanceTests/unorientedAgainstList(seed:)",
+      "IncidenceMatrixConstructionTests/im003()",
+      "IncidenceMatrixConstructionTests/im004()",
+      "IncidenceMatrixConstructionTests/im007()",
+      "IncidenceMatrixConstructionTests/im008()",
+      "IncidenceMatrixConstructionTests/im009()",
+      "IncidenceMatrixConstructionTests/im010()",
+      "IncidenceMatrixConstructionTests/im011()",
+      "IncidenceMatrixConstructionTests/im012()",
+      "IncidenceMatrixConstructionTests/im013()",
+      "IncidenceMatrixConstructionTests/im014()",
+      "IncidenceMatrixConstructionTests/im015()",
+      "IncidenceMatrixConstructionTests/im016()",
+      "IncidenceMatrixConstructionTests/im017()",
+      "IncidenceMatrixConstructionTests/im018()",
+      "IncidenceMatrixConstructionTests/im064()",
+      "IncidenceMatrixEdgeCaseTests/containsNearMisses()",
+      "IncidenceMatrixEdgeCaseTests/orientedViewSubscripts()",
+      "IncidenceMatrixMutationTests/im023()",
+      "IncidenceMatrixMutationTests/im024()",
+      "IncidenceMatrixMutationTests/im027()",
+      "IncidenceMatrixMutationTests/im028()",
+      "IncidenceMatrixMutationTests/im031()",
+      "IncidenceMatrixMutationTests/im032()",
+      "IncidenceMatrixMutationTests/im065()",
+      "IncidenceMatrixMutationTests/im066()",
+      "IncidenceMatrixPreconditionTests/im005()",
+      "IncidenceMatrixPreconditionTests/im019()",
+      "IncidenceMatrixPreconditionTests/im020()",
+      "IncidenceMatrixPreconditionTests/im021()",
+      "IncidenceMatrixPreconditionTests/im022()",
+      "IncidenceMatrixPreconditionTests/im029()",
+      "IncidenceMatrixPreconditionTests/unorientedRanges()",
+      "IncidenceMatrixPropertyTests/unorientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im049()"
+    ]
+  },
+  "cellcount": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixConformanceTests/unionOfPlanes(seed:)",
+      "IncidenceMatrixPropertyTests/orientedLaplacian()"
+    ]
+  },
+  "checkvertexlow": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/indexRanges()"
+    ]
+  },
+  "checkvertexhigh": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/indexRanges()",
+      "IncidenceMatrixPreconditionTests/unorientedRanges()"
+    ]
+  },
+  "checkhyperedgelow": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/indexRanges()"
+    ]
+  },
+  "checkhyperedgehigh": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/indexRanges()",
+      "IncidenceMatrixPreconditionTests/im020()",
+      "IncidenceMatrixPreconditionTests/im029()",
+      "IncidenceMatrixPreconditionTests/im057()",
+      "IncidenceMatrixPreconditionTests/orientedRanges()"
+    ]
+  },
+  "cell": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/copyOnWrite()",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixConformanceTests/sendable()",
+      "IncidenceMatrixConstructionTests/im003()",
+      "IncidenceMatrixConstructionTests/im004()",
+      "IncidenceMatrixConstructionTests/im007()",
+      "IncidenceMatrixConstructionTests/im008()",
+      "IncidenceMatrixConstructionTests/im009()",
+      "IncidenceMatrixConstructionTests/im010()",
+      "IncidenceMatrixConstructionTests/im011()",
+      "IncidenceMatrixConstructionTests/im012()",
+      "IncidenceMatrixConstructionTests/im013()",
+      "IncidenceMatrixConstructionTests/im014()",
+      "IncidenceMatrixConstructionTests/im015()",
+      "IncidenceMatrixConstructionTests/im016()",
+      "IncidenceMatrixConstructionTests/im017()",
+      "IncidenceMatrixConstructionTests/im018()",
+      "IncidenceMatrixConstructionTests/im064()",
+      "IncidenceMatrixMutationTests/im023()",
+      "IncidenceMatrixMutationTests/im024()",
+      "IncidenceMatrixMutationTests/im027()",
+      "IncidenceMatrixMutationTests/im028()",
+      "IncidenceMatrixMutationTests/im031()",
+      "IncidenceMatrixMutationTests/im032()",
+      "IncidenceMatrixMutationTests/im065()",
+      "IncidenceMatrixMutationTests/im066()",
+      "IncidenceMatrixPreconditionTests/im005()",
+      "IncidenceMatrixPreconditionTests/im019()",
+      "IncidenceMatrixPreconditionTests/im020()",
+      "IncidenceMatrixPreconditionTests/im021()",
+      "IncidenceMatrixPreconditionTests/im022()",
+      "IncidenceMatrixPreconditionTests/im029()",
+      "IncidenceMatrixPreconditionTests/im057()",
+      "IncidenceMatrixPreconditionTests/im058()",
+      "IncidenceMatrixPreconditionTests/im059()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "IncidenceMatrixPropertyTests/orientedLaplacian()",
+      "IncidenceMatrixPropertyTests/unorientedEditsAgainstModel()",
+      "IncidenceMatrixPropertyTests/unorientedIdentities()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im043()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im046()",
+      "OrientedIncidenceMatrixTests/im047()",
+      "OrientedIncidenceMatrixTests/im048()",
+      "OrientedIncidenceMatrixTests/im049()",
+      "OrientedIncidenceMatrixTests/im050()",
+      "OrientedIncidenceMatrixTests/im051()",
+      "OrientedIncidenceMatrixTests/im052()",
+      "OrientedIncidenceMatrixTests/im053()",
+      "OrientedIncidenceMatrixTests/im054()",
+      "OrientedIncidenceMatrixTests/im067()",
+      "OrientedIncidenceMatrixTests/im068()",
+      "OrientedIncidenceMatrixTests/im069()"
+    ]
+  },
+  "degree": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/copyOnWrite()",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixConformanceTests/unionOfPlanes(seed:)",
+      "IncidenceMatrixConformanceTests/unorientedAgainstList(seed:)",
+      "IncidenceMatrixConstructionTests/im002()",
+      "IncidenceMatrixConstructionTests/im003()",
+      "IncidenceMatrixConstructionTests/im004()",
+      "IncidenceMatrixConstructionTests/im007()",
+      "IncidenceMatrixConstructionTests/im008()",
+      "IncidenceMatrixConstructionTests/im009()",
+      "IncidenceMatrixConstructionTests/im010()",
+      "IncidenceMatrixConstructionTests/im011()",
+      "IncidenceMatrixConstructionTests/im012()",
+      "IncidenceMatrixConstructionTests/im013()",
+      "IncidenceMatrixConstructionTests/im014()",
+      "IncidenceMatrixConstructionTests/im015()",
+      "IncidenceMatrixConstructionTests/im016()",
+      "IncidenceMatrixConstructionTests/im017()",
+      "IncidenceMatrixConstructionTests/im018()",
+      "IncidenceMatrixConstructionTests/im064()",
+      "IncidenceMatrixMutationTests/im023()",
+      "IncidenceMatrixMutationTests/im024()",
+      "IncidenceMatrixMutationTests/im025()",
+      "IncidenceMatrixMutationTests/im027()",
+      "IncidenceMatrixMutationTests/im028()",
+      "IncidenceMatrixMutationTests/im031()",
+      "IncidenceMatrixMutationTests/im032()",
+      "IncidenceMatrixMutationTests/im033()",
+      "IncidenceMatrixMutationTests/im065()",
+      "IncidenceMatrixMutationTests/im066()",
+      "IncidenceMatrixPreconditionTests/im005()",
+      "IncidenceMatrixPreconditionTests/im019()",
+      "IncidenceMatrixPreconditionTests/im020()",
+      "IncidenceMatrixPreconditionTests/im021()",
+      "IncidenceMatrixPreconditionTests/im022()",
+      "IncidenceMatrixPreconditionTests/im026()",
+      "IncidenceMatrixPreconditionTests/im029()",
+      "IncidenceMatrixPreconditionTests/im056()",
+      "IncidenceMatrixPreconditionTests/im057()",
+      "IncidenceMatrixPreconditionTests/im058()",
+      "IncidenceMatrixPreconditionTests/im059()",
+      "IncidenceMatrixPreconditionTests/unorientedRanges()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "IncidenceMatrixPropertyTests/unorientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im043()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im046()",
+      "OrientedIncidenceMatrixTests/im047()",
+      "OrientedIncidenceMatrixTests/im048()",
+      "OrientedIncidenceMatrixTests/im049()",
+      "OrientedIncidenceMatrixTests/im050()",
+      "OrientedIncidenceMatrixTests/im051()",
+      "OrientedIncidenceMatrixTests/im052()",
+      "OrientedIncidenceMatrixTests/im053()",
+      "OrientedIncidenceMatrixTests/im054()",
+      "OrientedIncidenceMatrixTests/im067()",
+      "OrientedIncidenceMatrixTests/im068()",
+      "OrientedIncidenceMatrixTests/im069()"
+    ]
+  },
+  "containsempty": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/unorientedAgainstList(seed:)",
+      "IncidenceMatrixConstructionTests/im004()",
+      "IncidenceMatrixConstructionTests/im014()",
+      "IncidenceMatrixConstructionTests/im015()",
+      "IncidenceMatrixConstructionTests/im016()",
+      "IncidenceMatrixConstructionTests/im017()",
+      "IncidenceMatrixConstructionTests/im018()",
+      "IncidenceMatrixConstructionTests/im064()",
+      "IncidenceMatrixMutationTests/im025()",
+      "IncidenceMatrixMutationTests/im032()",
+      "IncidenceMatrixMutationTests/im033()",
+      "IncidenceMatrixPreconditionTests/im019()",
+      "IncidenceMatrixPreconditionTests/im020()",
+      "IncidenceMatrixPreconditionTests/im021()",
+      "IncidenceMatrixPreconditionTests/im022()",
+      "OrientedIncidenceMatrixTests/im051()"
+    ]
+  },
+  "containscolumn": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/containsNearMisses()"
+    ]
+  },
+  "vertexindexcheck": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/indexRanges()"
+    ]
+  },
+  "vertexatcheck": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/indexRanges()"
+    ]
+  },
+  "hyperedgeindexcheck": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/indexRanges()"
+    ]
+  },
+  "hyperedgescheck": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/indexRanges()"
+    ]
+  },
+  "incidentindicescheck": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/indexRanges()"
+    ]
+  },
+  "memberindex": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/orientedViewSubscripts()"
+    ]
+  },
+  "foreachword": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/unorientedAgainstList(seed:)"
+    ]
+  },
+  "insertcell": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixMutationTests/im027()",
+      "IncidenceMatrixPropertyTests/unorientedEditsAgainstModel()"
+    ]
+  },
+  "removecell": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixMutationTests/im028()",
+      "IncidenceMatrixPropertyTests/unorientedEditsAgainstModel()"
+    ]
+  },
+  "removeallcount": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/resetsAndCapacity()"
+    ]
+  },
+  "removealldegrees": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "IncidenceMatrixPropertyTests/unorientedEditsAgainstModel()"
+    ]
+  },
+  "eqbits": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/hashing()",
+      "IncidenceMatrixMutationTests/im035()",
+      "IncidenceMatrixMutationTests/im036()",
+      "IncidenceMatrixMutationTests/im037()",
+      "IncidenceMatrixMutationTests/im061()",
+      "IncidenceMatrixMutationTests/im062()",
+      "IncidenceMatrixMutationTests/im063()",
+      "IncidenceMatrixPropertyTests/equalityIsCellForCell()"
+    ]
+  },
+  "encodecolumns": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/codableRoundTrips(seed:)",
+      "IncidenceMatrixMapTests/copiesAndValueSemantics()"
+    ]
+  },
+  "decodeprevious": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedDecodingRejects()",
+      "IncidenceMatrixConformanceTests/unorientedDecodingRejects()"
+    ]
+  },
+  "describerows": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/descriptions()"
+    ]
+  },
+  "describecolumns": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/descriptions()"
+    ]
+  },
+  "describecolumnellipsis": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/descriptions()"
+    ]
+  },
+  "describerowellipsis": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/descriptions()"
+    ]
+  },
+  "describecell": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/descriptions()"
+    ]
+  },
+  "decodelimitkey": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/unorientedDecodingRejects()"
+    ]
+  },
+  "decodelimit": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedDecodingRejects()",
+      "IncidenceMatrixConformanceTests/unorientedDecodingRejects()"
+    ]
+  },
+  "wordsperrow": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedDecodingRejects()",
+      "IncidenceMatrixConformanceTests/unorientedDecodingRejects()"
+    ]
+  },
+  "wordspercolumn": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedDecodingRejects()",
+      "IncidenceMatrixConformanceTests/unorientedDecodingRejects()"
+    ]
+  },
+  "wordsplanes": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedDecodingRejects()"
+    ]
+  },
+  "obuildtargets": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/copyOnWrite()",
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixConformanceTests/hashableAndDescription()",
+      "IncidenceMatrixConformanceTests/sendable()",
+      "IncidenceMatrixEdgeCaseTests/containsNearMisses()",
+      "IncidenceMatrixEdgeCaseTests/descriptions()",
+      "IncidenceMatrixEdgeCaseTests/hashing()",
+      "IncidenceMatrixEdgeCaseTests/orientedViewSubscripts()",
+      "IncidenceMatrixEdgeCaseTests/overflowingShapes()",
+      "IncidenceMatrixPreconditionTests/im057()",
+      "IncidenceMatrixPreconditionTests/im058()",
+      "IncidenceMatrixPreconditionTests/im059()",
+      "IncidenceMatrixPreconditionTests/orientedRanges()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im046()",
+      "OrientedIncidenceMatrixTests/im047()",
+      "OrientedIncidenceMatrixTests/im048()",
+      "OrientedIncidenceMatrixTests/im049()",
+      "OrientedIncidenceMatrixTests/im050()",
+      "OrientedIncidenceMatrixTests/im051()",
+      "OrientedIncidenceMatrixTests/im053()",
+      "OrientedIncidenceMatrixTests/im054()",
+      "OrientedIncidenceMatrixTests/im067()",
+      "OrientedIncidenceMatrixTests/im069()"
+    ]
+  },
+  "obuildedges": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/copyOnWrite()",
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixConformanceTests/sendable()",
+      "IncidenceMatrixEdgeCaseTests/overflowingShapes()",
+      "IncidenceMatrixPreconditionTests/orientedRanges()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im044()"
+    ]
+  },
+  "ocopytargets": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im043()",
+      "OrientedIncidenceMatrixTests/im045()"
+    ]
+  },
+  "odigraphtarget": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixPropertyTests/orientedLaplacian()"
+    ]
+  },
+  "ographtarget": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "OrientedIncidenceMatrixTests/im043()"
+    ]
+  },
+  "oentry": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/copyOnWrite()",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixConformanceTests/sendable()",
+      "IncidenceMatrixPreconditionTests/im057()",
+      "IncidenceMatrixPreconditionTests/im058()",
+      "IncidenceMatrixPreconditionTests/im059()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im043()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im046()",
+      "OrientedIncidenceMatrixTests/im047()",
+      "OrientedIncidenceMatrixTests/im048()",
+      "OrientedIncidenceMatrixTests/im049()",
+      "OrientedIncidenceMatrixTests/im050()",
+      "OrientedIncidenceMatrixTests/im051()",
+      "OrientedIncidenceMatrixTests/im052()",
+      "OrientedIncidenceMatrixTests/im053()",
+      "OrientedIncidenceMatrixTests/im054()",
+      "OrientedIncidenceMatrixTests/im067()",
+      "OrientedIncidenceMatrixTests/im068()",
+      "OrientedIncidenceMatrixTests/im069()"
+    ]
+  },
+  "otargets": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/codableRoundTrips(seed:)",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixPreconditionTests/im057()",
+      "IncidenceMatrixPreconditionTests/im058()",
+      "IncidenceMatrixPreconditionTests/im059()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im043()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im046()",
+      "OrientedIncidenceMatrixTests/im047()",
+      "OrientedIncidenceMatrixTests/im048()",
+      "OrientedIncidenceMatrixTests/im049()",
+      "OrientedIncidenceMatrixTests/im050()",
+      "OrientedIncidenceMatrixTests/im051()",
+      "OrientedIncidenceMatrixTests/im052()",
+      "OrientedIncidenceMatrixTests/im053()",
+      "OrientedIncidenceMatrixTests/im054()",
+      "OrientedIncidenceMatrixTests/im067()",
+      "OrientedIncidenceMatrixTests/im068()",
+      "OrientedIncidenceMatrixTests/im069()"
+    ]
+  },
+  "oinhyperedges": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/copyOnWrite()",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixPreconditionTests/im057()",
+      "IncidenceMatrixPreconditionTests/im058()",
+      "IncidenceMatrixPreconditionTests/im059()",
+      "IncidenceMatrixPreconditionTests/orientedRanges()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im043()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im046()",
+      "OrientedIncidenceMatrixTests/im047()",
+      "OrientedIncidenceMatrixTests/im048()",
+      "OrientedIncidenceMatrixTests/im049()",
+      "OrientedIncidenceMatrixTests/im050()",
+      "OrientedIncidenceMatrixTests/im051()",
+      "OrientedIncidenceMatrixTests/im052()",
+      "OrientedIncidenceMatrixTests/im053()",
+      "OrientedIncidenceMatrixTests/im054()",
+      "OrientedIncidenceMatrixTests/im067()",
+      "OrientedIncidenceMatrixTests/im068()",
+      "OrientedIncidenceMatrixTests/im069()"
+    ]
+  },
+  "oindegree": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixPreconditionTests/im057()",
+      "IncidenceMatrixPreconditionTests/im058()",
+      "IncidenceMatrixPreconditionTests/im059()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im043()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im046()",
+      "OrientedIncidenceMatrixTests/im047()",
+      "OrientedIncidenceMatrixTests/im048()",
+      "OrientedIncidenceMatrixTests/im049()",
+      "OrientedIncidenceMatrixTests/im050()",
+      "OrientedIncidenceMatrixTests/im051()",
+      "OrientedIncidenceMatrixTests/im052()",
+      "OrientedIncidenceMatrixTests/im053()",
+      "OrientedIncidenceMatrixTests/im054()",
+      "OrientedIncidenceMatrixTests/im067()",
+      "OrientedIncidenceMatrixTests/im068()",
+      "OrientedIncidenceMatrixTests/im069()"
+    ]
+  },
+  "odegree": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixPreconditionTests/im057()",
+      "IncidenceMatrixPreconditionTests/im058()",
+      "IncidenceMatrixPreconditionTests/im059()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im043()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im046()",
+      "OrientedIncidenceMatrixTests/im047()",
+      "OrientedIncidenceMatrixTests/im048()",
+      "OrientedIncidenceMatrixTests/im049()",
+      "OrientedIncidenceMatrixTests/im050()",
+      "OrientedIncidenceMatrixTests/im051()",
+      "OrientedIncidenceMatrixTests/im052()",
+      "OrientedIncidenceMatrixTests/im053()",
+      "OrientedIncidenceMatrixTests/im067()",
+      "OrientedIncidenceMatrixTests/im068()",
+      "OrientedIncidenceMatrixTests/im069()"
+    ]
+  },
+  "ocontainscandidates": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/containsNearMisses()",
+      "OrientedIncidenceMatrixTests/im052()"
+    ]
+  },
+  "ocontainsempty": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/containsNearMisses()"
+    ]
+  },
+  "ocontainstargets": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/containsNearMisses()"
+    ]
+  },
+  "ocontainssources": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/containsNearMisses()"
+    ]
+  },
+  "ohyperedges": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/fromGraphs()",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixPreconditionTests/im057()",
+      "IncidenceMatrixPreconditionTests/im058()",
+      "IncidenceMatrixPreconditionTests/im059()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im041()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im043()",
+      "OrientedIncidenceMatrixTests/im044()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im046()",
+      "OrientedIncidenceMatrixTests/im047()",
+      "OrientedIncidenceMatrixTests/im048()",
+      "OrientedIncidenceMatrixTests/im049()",
+      "OrientedIncidenceMatrixTests/im050()",
+      "OrientedIncidenceMatrixTests/im051()",
+      "OrientedIncidenceMatrixTests/im052()",
+      "OrientedIncidenceMatrixTests/im053()",
+      "OrientedIncidenceMatrixTests/im054()",
+      "OrientedIncidenceMatrixTests/im067()",
+      "OrientedIncidenceMatrixTests/im068()",
+      "OrientedIncidenceMatrixTests/im069()"
+    ]
+  },
+  "ooutindices": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)"
+    ]
+  },
+  "oinindices": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)"
+    ]
+  },
+  "oforeachunion": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)"
+    ]
+  },
+  "oinserttargets": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/unionOfPlanes(seed:)",
+      "IncidenceMatrixPreconditionTests/im056()",
+      "IncidenceMatrixPreconditionTests/orientedRanges()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im039()",
+      "OrientedIncidenceMatrixTests/im040()",
+      "OrientedIncidenceMatrixTests/im042()",
+      "OrientedIncidenceMatrixTests/im043()",
+      "OrientedIncidenceMatrixTests/im045()",
+      "OrientedIncidenceMatrixTests/im052()",
+      "OrientedIncidenceMatrixTests/im068()"
+    ]
+  },
+  "oinsertedge": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixPreconditionTests/orientedRanges()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()"
+    ]
+  },
+  "oinsertsource": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixPreconditionTests/orientedRanges()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im053()"
+    ]
+  },
+  "oinserttarget": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/copyOnWrite()",
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im053()"
+    ]
+  },
+  "ogenunchanged": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im054()"
+    ]
+  },
+  "oremovesource": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im054()"
+    ]
+  },
+  "oremovetarget": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixPreconditionTests/orientedRanges()",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im054()"
+    ]
+  },
+  "oreversed": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/copyOnWrite()",
+      "IncidenceMatrixConformanceTests/hashableAndDescription()",
+      "IncidenceMatrixConformanceTests/orientedAgainstList(seed:)",
+      "IncidenceMatrixPropertyTests/orientedEditsAgainstModel()",
+      "OrientedIncidenceMatrixTests/im050()"
+    ]
+  },
+  "oeq": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/hashing()"
+    ]
+  },
+  "ohashtargets": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/hashing()"
+    ]
+  },
+  "oencodetargets": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/codableRoundTrips(seed:)"
+    ]
+  },
+  "odecodelengths": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedDecodingRejects()"
+    ]
+  },
+  "odecodelimitkey": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedDecodingRejects()"
+    ]
+  },
+  "odecodeplanes": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixConformanceTests/orientedDecodingRejects()"
+    ]
+  },
+  "odescribe": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixEdgeCaseTests/descriptions()"
+    ]
+  },
+  "removeallrowmaps": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapPropertyTests/unoriented()",
+      "IncidenceMatrixMapTests/removeAllAndReserve()"
+    ]
+  },
+  "removeallcolumnmaps": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapPreconditionTests/outOfRange()",
+      "IncidenceMatrixMapPropertyTests/unoriented()",
+      "IncidenceMatrixMapTests/removeAllAndReserve()"
+    ]
+  },
+  "oremoveallrowmaps": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapPropertyTests/oriented()",
+      "IncidenceMatrixMapTests/removeAllAndReserve()"
+    ]
+  },
+  "oremoveallcolumnmaps": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapPropertyTests/oriented()",
+      "IncidenceMatrixMapTests/removeAllAndReserve()"
+    ]
+  },
+  "genappendvertex": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/divergence()",
+      "IncidenceMatrixMapTests/generations()"
+    ]
+  },
+  "geninsert": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/divergence()",
+      "IncidenceMatrixMapTests/generations()"
+    ]
+  },
+  "geninsertempty": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/divergence()"
+    ]
+  },
+  "geninsertcell": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/divergence()",
+      "IncidenceMatrixMapTests/generations()"
+    ]
+  },
+  "genremovecell": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/divergence()",
+      "IncidenceMatrixMapTests/generations()"
+    ]
+  },
+  "genremoveall": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/divergence()",
+      "IncidenceMatrixMapTests/generations()"
+    ]
+  },
+  "ogenappendvertex": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixMapTests/orientedDivergence()"
+    ]
+  },
+  "ogeninsert": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixMapTests/orientedDivergence()"
+    ]
+  },
+  "ogeninsertempty": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/orientedDivergence()"
+    ]
+  },
+  "ogeninsertsource": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()"
+    ]
+  },
+  "ogeninserttarget": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixMapTests/orientedDivergence()"
+    ]
+  },
+  "ogenremovesource": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixMapTests/orientedDivergence()"
+    ]
+  },
+  "ogenremovetarget": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixMapTests/orientedDivergence()"
+    ]
+  },
+  "ogenremoveall": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/generations()",
+      "IncidenceMatrixMapTests/orientedDivergence()"
+    ]
+  },
+  "ogeninserttargetwriting": {
+    "//Tests/IncidenceMatrixTests:IncidenceMatrixTests": [
+      "IncidenceMatrixMapTests/orientedDivergence()"
+    ]
+  }
+}

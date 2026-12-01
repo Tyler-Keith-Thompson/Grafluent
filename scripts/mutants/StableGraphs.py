@@ -2,7 +2,7 @@
 # Connectivity; run with `just mutate StableGraphs`. See scripts/mutate.py. The shared files'
 # mutants (module=...) run StableGraphsTests first, then those modules' own suites.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   selfloopin        also killing a self-loop's entry in the vertex's own in-row: that row is
 #                     cleared right after, and the second loop skips dead entries.
 #   trailingdrop      no dropping of trailing dead entries: they stay dead and count as dead, so
@@ -67,16 +67,12 @@ MUTANTS = [
     Mutant("holecount", S, "        _vertexCount &-= 1", "", mode="stmt"),
     Mutant("removein", S, "                _kill(_record(position).in, slot: target, outward: false)", "", mode="stmt"),
     Mutant("removeout", S, "            _kill(_record(position).out, slot: source, outward: true)", "", mode="stmt"),
-    Mutant("selfloopin", S, "target != slot", "true"),
     Mutant("selfloopout", S, "source < 0 || source == slot", "source < 0"),
 
     # Edge rows: lazy deletion and compaction.
     Mutant("swapoffsets", S, "_EdgeRecord(source: source, target: target, out: out, in: into)", "_EdgeRecord(source: source, target: target, out: into, in: out)"),
     Mutant("unlinkin", S, "                pages[targetPage].kill(r.in, inRow: r.target & _PositionPage.mask, table, edgeBase: base, outward: false)", "", mode="stmt"),
-    Mutant("trailingdrop", P, "ends[start &+ count &- 1] < 0", "false", nth=0),
     Mutant("trailingdead", P, "                deadCount &-= 1", "", mode="stmt", nth=0),
-    Mutant("nevercompact", P, "deadCount &* 2 > count", "false", nth=0),
-    Mutant("compactthreshold", P, "deadCount &* 2 > count", "deadCount &* 2 >= count &* 2 &+ 1", nth=0),
     Mutant("compactin", P, "if outward { table[page].records[slot].out = kept } else { table[page].records[slot].in = kept }", "if outward { table[page].records[slot].out = kept }", mode="stmt"),
     Mutant("compactout", P, "if outward { table[page].records[slot].out = kept } else { table[page].records[slot].in = kept }", "if !outward { table[page].records[slot].in = kept }", mode="stmt"),
     Mutant("compactcount", P, "                    count = kept", "", mode="stmt", nth=0),
@@ -199,9 +195,7 @@ MUTANTS = [
     Mutant("genkillall", S, "            _generation.advance(writing: _outPages)", "", mode="stmt"),
     Mutant("genunlink", S, "        _generation.advance(address: identity)", "", mode="stmt"),
     Mutant("genremoveall", S, "        // freed): the graph starts a new lineage either way.\n        _generation.advance(owning: &_outPages)", "", mode="stmt"),
-    Mutant("genremoveallwriting", S, "        // freed): the graph starts a new lineage either way.\n        _generation.advance(owning: &_outPages)", "        _generation.advance(writing: _outPages)", mode="stmt"),
     Mutant("genremovealledges", S, "        // Every row page may be freed, so the out-row table is made unique to tell a copy apart.\n        _generation.advance(owning: &_outPages)", "", mode="stmt"),
-    Mutant("genremovealledgeswriting", S, "        // Every row page may be freed, so the out-row table is made unique to tell a copy apart.\n        _generation.advance(owning: &_outPages)", "        _generation.advance(writing: _outPages)", mode="stmt"),
     Mutant("gendecodestamp", C, "        _generation.stamp()", "", mode="stmt"),
     Mutant("genkillallalways", S, "removed > 0", "true"),
 
@@ -230,8 +224,8 @@ MUTANTS = [
     Mutant("snapshotmarktable", "AttachedMaps.swift", "            _table.unsafelyUnwrapped._markSomeShared()", "", mode="stmt", module="GraphProtocols"),
     Mutant("alltrivialappend", "AttachedMaps.swift", "            allTrivialDense = allTrivialDense && appending.buffer._isTrivialDense", "", mode="stmt", module="GraphProtocols"),
     Mutant("attachcount", "AttachedMaps.swift", "_DenseMapBufferOf(repeating: value, count: count, capacity: capacity, witnesses: witnesses)", "_DenseMapBufferOf(repeating: value, count: 0, capacity: capacity, witnesses: witnesses)", module="GraphProtocols"),
-    Mutant("releasesall", "AttachedMaps.swift", "!_isPOD(Value.self)", "true", module="GraphProtocols"),
-    Mutant("releasesnone", "AttachedMaps.swift", "!_isPOD(Value.self)", "false", module="GraphProtocols"),
+    Mutant("releasesall", "AttachedMaps.swift", "!_isPOD(Value.self)", "true", nth=0, module="GraphProtocols"),
+    Mutant("releasesnone", "AttachedMaps.swift", "!_isPOD(Value.self)", "false", nth=0, module="GraphProtocols"),
     Mutant("hintwrong", "AttachedMaps.swift", "if hint >= 0, hint < entries.count, entries[hint].token === token { return hint }", "if hint >= 0, hint < entries.count { return hint }", mode="stmt", module="GraphProtocols"),
     Mutant("tableshared", "AttachedMaps.swift", "_slowPath(!isKnownUniquelyReferenced(&_table))", "_slowPath(_table == nil)", nth=0, module="GraphProtocols"),
     Mutant("tablemark", "AttachedMaps.swift", "_MapTable(UnsafeBufferPointer(entries), removing: nil, appending: nil, markingShared: true)", "_MapTable(UnsafeBufferPointer(entries), removing: nil, appending: nil, markingShared: false)", module="GraphProtocols"),
@@ -252,7 +246,6 @@ MUTANTS = [
     Mutant("genowning", "GraphGeneration.swift", "        storage.withUnsafeMutableBufferPointer { _ in }", "", mode="stmt", nth=0, module="GraphProtocols"),
     Mutant("genforget", "GraphGeneration.swift", "        if storage.withUnsafeBufferPointer({ UInt(bitPattern: $0.baseAddress) }) != _address { _address = 0 }", "", mode="stmt", module="GraphProtocols"),
     Mutant("genstamp", "GraphGeneration.swift", "        _lineage = Self._newLineage()", "", mode="stmt", nth=0, module="GraphProtocols"),
-    Mutant("genstampaddress", "GraphGeneration.swift", "        _address = 0", "", mode="stmt", nth=1, module="GraphProtocols"),
     Mutant("replacemarksource", "AttachedMaps.swift", "        if markingShared { table?._markSomeShared() }", "", mode="stmt", module="GraphProtocols"),
     Mutant("copymarksource", "AttachedMaps.swift", "        _markSomeShared()", "", mode="stmt", module="GraphProtocols"),
     Mutant("releasesinit", "AttachedMaps.swift", "            releases = releases || source[j].releases", "", mode="stmt", module="GraphProtocols"),
@@ -280,7 +273,6 @@ MUTANTS = [
     Mutant("idnumber", "VertexIdentifiers.swift", "rows.numbers[sparse.vertexPosition(of: vertex)]", "sparse.vertexPosition(of: vertex)", module="GraphProtocols"),
     Mutant("positionpage", "PositionNumbers.swift", "numbers[offset &+ (position & _PositionPage.mask)]", "numbers[offset]", module="GraphProtocols"),
     Mutant("builderskip", "PositionNumbers.swift", "if k > pageOffsets.count { pageOffsets.append(contentsOf: repeatElement(-1, count: k &- pageOffsets.count)) }", "", mode="stmt", module="GraphProtocols"),
-    Mutant("idexisting", "VertexIdentifiers.swift", "graph.contains(vertex) ? _number(of: vertex, rows) : nil", "_number(of: vertex, rows)", module="GraphProtocols"),
     Mutant("idsuccessors", "VertexIdentifiers.swift", "rows.offsets[id + 1]", "rows.offsets[id + 1] - 1", nth=0, module="GraphProtocols"),
     Mutant("idpredecessors", "VertexIdentifiers.swift", "rows.offsets[id + 1]", "rows.offsets[id + 1] - 1", nth=1, module="GraphProtocols"),
     Mutant("idpredoutward", "VertexIdentifiers.swift", "false", "true", module="GraphProtocols"),

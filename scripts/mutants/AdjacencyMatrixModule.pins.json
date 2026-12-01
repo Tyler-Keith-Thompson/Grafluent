@@ -1,0 +1,212 @@
+{
+  "predecessorsrow": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixCheckedTests/rowsAgree()"
+    ]
+  },
+  "inedgesrow": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixCheckedTests/rowsAgree()"
+    ]
+  },
+  "indegreerow": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixCheckedTests/boundary()",
+      "AdjacencyMatrixCheckedTests/rowsAgree()"
+    ]
+  },
+  "degreerow": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixCheckedTests/rowsAgree()"
+    ]
+  },
+  "sourceend": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixCheckedTests/endpointsAgree()",
+      "AdjacencyMatrixCheckedTests/endpointsThrow()"
+    ]
+  },
+  "targetend": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixCheckedTests/endpointsAgree()",
+      "AdjacencyMatrixCheckedTests/endpointsThrow()"
+    ]
+  },
+  "insertresult": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixCheckedTests/insertInRange()"
+    ]
+  },
+  "szudzikorder": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPropertyTests/model()",
+      "AdjacencyMatrixMapTests/growthKeepsValues()",
+      "AdjacencyMatrixMapTests/removalResetsCells()"
+    ]
+  },
+  "szudzikupper": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPropertyTests/model()",
+      "AdjacencyMatrixMapTests/growthKeepsValues()",
+      "AdjacencyMatrixMapTests/removalResetsCells()"
+    ]
+  },
+  "edgegetcheck": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPreconditionTests/deadCell()"
+    ]
+  },
+  "edgesetcheck": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPreconditionTests/deadCell()"
+    ]
+  },
+  "cellreset": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPropertyTests/model()",
+      "AdjacencyMatrixMapTests/copies()",
+      "AdjacencyMatrixMapTests/removalResetsCells()"
+    ]
+  },
+  "rowreset": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPropertyTests/model()",
+      "AdjacencyMatrixMapTests/removalResetsCells()",
+      "AdjacencyMatrixMapTests/removalsPastOneWord()"
+    ]
+  },
+  "columnreset": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPropertyTests/model()",
+      "AdjacencyMatrixMapTests/removalResetsCells()",
+      "AdjacencyMatrixMapTests/removalsPastOneWord()"
+    ]
+  },
+  "combinereset": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPropertyTests/model()",
+      "AdjacencyMatrixMapTests/derivedMatrices()",
+      "AdjacencyMatrixMapTests/removalResetsCells()",
+      "AdjacencyMatrixMapTests/removalsPastOneWord()"
+    ]
+  },
+  "combinecleared": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPropertyTests/model()",
+      "AdjacencyMatrixMapTests/derivedMatrices()",
+      "AdjacencyMatrixMapTests/removalResetsCells()",
+      "AdjacencyMatrixMapTests/removalsPastOneWord()"
+    ]
+  },
+  "resetcolumn": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapTests/removalsPastOneWord()"
+    ]
+  },
+  "removealledgesmaps": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPropertyTests/model()",
+      "AdjacencyMatrixMapTests/removalResetsCells()"
+    ]
+  },
+  "removeallvertexmaps": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapTests/removeAllKeepsMaps()"
+    ]
+  },
+  "removealledgemaps": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapTests/removeAllKeepsMaps()"
+    ]
+  },
+  "complementedgemaps": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPreconditionTests/handleMisuse()"
+    ]
+  },
+  "complementvertexmaps": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixMapPreconditionTests/handleMisuse()"
+    ]
+  },
+  "gencombine": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/copiesAndDerived()",
+      "AdjacencyMatrixGenerationTests/divergence()",
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "genrowclear": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/divergence()",
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "gencolumnclear": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/divergence()",
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "genappend": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/divergence()",
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "genremovealledges": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/divergence()",
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "genremoveall": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/divergence()",
+      "AdjacencyMatrixGenerationTests/emptyRemoveAll()",
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "gensetcell": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/copiesAndDerived()",
+      "AdjacencyMatrixGenerationTests/divergence()",
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "geninsertedges": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "geninsertedgesnone": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/divergence()",
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "stampmoved": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/copiesAndDerived()",
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "stampversion": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/copiesAndDerived()",
+      "AdjacencyMatrixGenerationTests/divergence()",
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "stamplineage": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/copiesAndDerived()",
+      "AdjacencyMatrixGenerationTests/everyMutation()"
+    ]
+  },
+  "complementstamp": {
+    "//Tests/AdjacencyMatrixTests:AdjacencyMatrixTests": [
+      "AdjacencyMatrixGenerationTests/copiesAndDerived()"
+    ]
+  }
+}

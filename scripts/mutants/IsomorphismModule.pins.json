@@ -1,0 +1,2208 @@
+{
+  "startclassside": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is072()",
+      "IsomorphismColorTests/is075()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismColorTests/is078()",
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is083()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismColorTests/is086()",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismIntWidthTests/edgeColoredPathPastInt32()",
+      "IsomorphismOverloadTests/directedEdgeColors()",
+      "IsomorphismOverloadTests/directedVertexColorOrder()",
+      "IsomorphismOverloadTests/undirectedEdgeColorOrder()",
+      "IsomorphismPreconditionTests/is178()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismRefinementTests/singletonClasses()",
+      "IsomorphismTests/is040()",
+      "IsomorphismValueTests/is177()",
+      "IsomorphismValueTests/is179()"
+    ]
+  },
+  "startclassbalance": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismRefinementTests/unequalColourClasses()"
+    ]
+  },
+  "startqueue": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismRefinementTests/singletonClasses()"
+    ]
+  },
+  "refineabandon": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is202()",
+      "AutomorphismGroupTests/is203()",
+      "AutomorphismGroupTests/is217()",
+      "AutomorphismGroupTests/is218()",
+      "AutomorphismGroupTests/is219()",
+      "AutomorphismGroupTests/is220()",
+      "IsomorphismConformanceTests/directedRepresentations(seed:)",
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is032()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "indivqueue": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is072()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismDirectedTests/is062()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismFallbackTests/directedComponents()",
+      "IsomorphismHardFamiliesTests/inverseAndCheckedPreimage()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is008()",
+      "IsomorphismTests/is009()",
+      "IsomorphismTests/is013()",
+      "IsomorphismTests/is016()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is020()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is026()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is029()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is032()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is041()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "indivside": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is077()",
+      "IsomorphismConformanceTests/directedRepresentations(seed:)",
+      "IsomorphismConformanceTests/valueLaws()",
+      "IsomorphismDirectedTests/is058()",
+      "IsomorphismDirectedTests/is059()",
+      "IsomorphismDirectedTests/is062()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismLoopTests/is054()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is010()",
+      "IsomorphismTests/is011()",
+      "IsomorphismTests/is016()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is020()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is032()",
+      "IsomorphismTests/is033()",
+      "IsomorphismTests/is039()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "undoside": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismConformanceTests/directedRepresentations(seed:)",
+      "IsomorphismTests/is032()"
+    ]
+  },
+  "undocount": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is186()",
+      "AutomorphismGroupTests/is187()",
+      "AutomorphismGroupTests/is188()",
+      "AutomorphismGroupTests/is189()",
+      "AutomorphismGroupTests/is190()",
+      "AutomorphismGroupTests/is191()",
+      "AutomorphismGroupTests/is192()",
+      "AutomorphismGroupTests/is193()",
+      "AutomorphismGroupTests/is196()",
+      "AutomorphismGroupTests/is197()",
+      "AutomorphismGroupTests/is198()",
+      "AutomorphismGroupTests/is199()",
+      "AutomorphismGroupTests/is200()",
+      "AutomorphismGroupTests/is201()",
+      "AutomorphismGroupTests/is202()",
+      "AutomorphismGroupTests/is203()",
+      "AutomorphismGroupTests/is204()",
+      "AutomorphismGroupTests/is205()",
+      "AutomorphismGroupTests/is206()",
+      "AutomorphismGroupTests/is207()",
+      "AutomorphismGroupTests/is208()",
+      "AutomorphismGroupTests/is209()",
+      "AutomorphismGroupTests/is210()",
+      "AutomorphismGroupTests/is211()",
+      "AutomorphismGroupTests/is212()",
+      "AutomorphismGroupTests/is213()",
+      "AutomorphismGroupTests/is214()",
+      "AutomorphismGroupTests/is215()",
+      "AutomorphismGroupTests/is216()",
+      "AutomorphismGroupTests/is217()",
+      "AutomorphismGroupTests/is218()",
+      "AutomorphismGroupTests/is219()",
+      "AutomorphismGroupTests/is220()",
+      "AutomorphismGroupTests/is221()",
+      "AutomorphismGroupTests/is222()",
+      "AutomorphismGroupTests/is223()",
+      "AutomorphismGroupTests/is224()",
+      "AutomorphismGroupTests/is227()",
+      "AutomorphismGroupTests/is228()",
+      "AutomorphismGroupTests/is229()",
+      "AutomorphismGroupTests/is230()",
+      "AutomorphismGroupTests/is232()",
+      "IsomorphismCheckedTests/undirected()",
+      "IsomorphismCheckedTests/unindexed()",
+      "IsomorphismColorTests/is072()",
+      "IsomorphismColorTests/is075()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is083()",
+      "IsomorphismConformanceTests/directedViewOfUndirected(seed:)",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismConformanceTests/valueLaws()",
+      "IsomorphismDirectedTests/is058()",
+      "IsomorphismDirectedTests/is059()",
+      "IsomorphismDirectedTests/is062()",
+      "IsomorphismDirectedTests/is064()",
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismHardFamiliesTests/cancellation()",
+      "IsomorphismHardFamiliesTests/iteratorCopiedMidSequence()",
+      "IsomorphismLoopTests/is053()",
+      "IsomorphismLoopTests/is054()",
+      "IsomorphismOverloadTests/directedGroupVertexColors()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is010()",
+      "IsomorphismTests/is011()",
+      "IsomorphismTests/is012()",
+      "IsomorphismTests/is013()",
+      "IsomorphismTests/is014()",
+      "IsomorphismTests/is015()",
+      "IsomorphismTests/is016()",
+      "IsomorphismTests/is017()",
+      "IsomorphismTests/is018()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is020()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is037()",
+      "IsomorphismTests/is039()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "countweightfirst": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismIntWidthTests/edgeColoredPathPastInt32()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()"
+    ]
+  },
+  "countweight": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismIntWidthTests/edgeColoredPathPastInt32()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()"
+    ]
+  },
+  "splitnosort": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is186()",
+      "AutomorphismGroupTests/is187()",
+      "AutomorphismGroupTests/is188()",
+      "AutomorphismGroupTests/is189()",
+      "AutomorphismGroupTests/is200()",
+      "AutomorphismGroupTests/is201()",
+      "AutomorphismGroupTests/is206()",
+      "AutomorphismGroupTests/is207()",
+      "AutomorphismGroupTests/is208()",
+      "AutomorphismGroupTests/is209()",
+      "AutomorphismGroupTests/is210()",
+      "AutomorphismGroupTests/is211()",
+      "AutomorphismGroupTests/is212()",
+      "AutomorphismGroupTests/is213()",
+      "AutomorphismGroupTests/is215()",
+      "AutomorphismGroupTests/is217()",
+      "AutomorphismGroupTests/is218()",
+      "AutomorphismGroupTests/is219()",
+      "AutomorphismGroupTests/is220()",
+      "AutomorphismGroupTests/is227()",
+      "AutomorphismGroupTests/is230()",
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismColorTests/is086()",
+      "IsomorphismConformanceTests/directedRepresentations(seed:)",
+      "IsomorphismConformanceTests/directedViewOfUndirected(seed:)",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismConformanceTests/undirectedRepresentations(seed:)",
+      "IsomorphismDirectedTests/is061()",
+      "IsomorphismDirectedTests/is069()",
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismFallbackTests/directedComponents()",
+      "IsomorphismHardFamiliesTests/canonicalLabelings()",
+      "IsomorphismIntWidthTests/edgeColoredPathPastInt32()",
+      "IsomorphismLoopTests/is045()",
+      "IsomorphismLoopTests/is049()",
+      "IsomorphismLoopTests/is050()",
+      "IsomorphismLoopTests/is056()",
+      "IsomorphismOverloadTests/directedEdgeColors()",
+      "IsomorphismOverloadTests/undirectedEdgeColorOrder()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is012()",
+      "IsomorphismTests/is013()",
+      "IsomorphismTests/is017()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is032()",
+      "IsomorphismTests/is033()",
+      "IsomorphismTests/is034()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is042()",
+      "IsomorphismTests/is043()"
+    ]
+  },
+  "splitkeptgroup": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is186()",
+      "AutomorphismGroupTests/is187()",
+      "AutomorphismGroupTests/is188()",
+      "AutomorphismGroupTests/is189()",
+      "AutomorphismGroupTests/is200()",
+      "AutomorphismGroupTests/is201()",
+      "AutomorphismGroupTests/is208()",
+      "AutomorphismGroupTests/is209()",
+      "AutomorphismGroupTests/is212()",
+      "AutomorphismGroupTests/is213()",
+      "IsomorphismCheckedTests/undirected()",
+      "IsomorphismCheckedTests/unindexed()",
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismColorTests/is086()",
+      "IsomorphismConformanceTests/directedRepresentations(seed:)",
+      "IsomorphismConformanceTests/directedViewOfUndirected(seed:)",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismConformanceTests/undirectedRepresentations(seed:)",
+      "IsomorphismDirectedTests/is069()",
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismFallbackTests/directedComponents()",
+      "IsomorphismIntWidthTests/edgeColoredPathPastInt32()",
+      "IsomorphismLoopTests/is045()",
+      "IsomorphismLoopTests/is049()",
+      "IsomorphismLoopTests/is050()",
+      "IsomorphismLoopTests/is056()",
+      "IsomorphismOverloadTests/directedEdgeColors()",
+      "IsomorphismOverloadTests/undirectedEdgeColorOrder()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is012()",
+      "IsomorphismTests/is013()",
+      "IsomorphismTests/is017()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is034()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is043()"
+    ]
+  },
+  "splitkeptside": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is072()",
+      "IsomorphismColorTests/is075()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismColorTests/is086()",
+      "IsomorphismConformanceTests/directedRepresentations(seed:)",
+      "IsomorphismConformanceTests/directedViewOfUndirected(seed:)",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismConformanceTests/undirectedRepresentations(seed:)",
+      "IsomorphismConformanceTests/valueLaws()",
+      "IsomorphismDirectedTests/is058()",
+      "IsomorphismDirectedTests/is059()",
+      "IsomorphismDirectedTests/is061()",
+      "IsomorphismDirectedTests/is062()",
+      "IsomorphismDirectedTests/is067()",
+      "IsomorphismDirectedTests/is069()",
+      "IsomorphismDirectedTests/is070()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismFallbackTests/directedComponents()",
+      "IsomorphismIntWidthTests/edgeColoredPathPastInt32()",
+      "IsomorphismLoopTests/is045()",
+      "IsomorphismLoopTests/is049()",
+      "IsomorphismLoopTests/is050()",
+      "IsomorphismLoopTests/is054()",
+      "IsomorphismLoopTests/is056()",
+      "IsomorphismOverloadTests/directedCheckedPreimage()",
+      "IsomorphismOverloadTests/directedEdgeColors()",
+      "IsomorphismOverloadTests/directedEdgeColorsDecide()",
+      "IsomorphismOverloadTests/undirectedEdgeColorOrder()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is010()",
+      "IsomorphismTests/is011()",
+      "IsomorphismTests/is012()",
+      "IsomorphismTests/is013()",
+      "IsomorphismTests/is016()",
+      "IsomorphismTests/is017()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is020()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is032()",
+      "IsomorphismTests/is033()",
+      "IsomorphismTests/is034()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is037()",
+      "IsomorphismTests/is039()",
+      "IsomorphismTests/is042()",
+      "IsomorphismTests/is043()"
+    ]
+  },
+  "sortinsertion": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is186()",
+      "AutomorphismGroupTests/is187()",
+      "AutomorphismGroupTests/is188()",
+      "AutomorphismGroupTests/is189()",
+      "AutomorphismGroupTests/is208()",
+      "AutomorphismGroupTests/is209()",
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismColorTests/is086()",
+      "IsomorphismConformanceTests/directedRepresentations(seed:)",
+      "IsomorphismConformanceTests/directedViewOfUndirected(seed:)",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismConformanceTests/undirectedRepresentations(seed:)",
+      "IsomorphismDirectedTests/is069()",
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismLoopTests/is045()",
+      "IsomorphismLoopTests/is049()",
+      "IsomorphismLoopTests/is050()",
+      "IsomorphismLoopTests/is056()",
+      "IsomorphismOverloadTests/directedEdgeColors()",
+      "IsomorphismOverloadTests/undirectedEdgeColorOrder()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is012()",
+      "IsomorphismTests/is013()",
+      "IsomorphismTests/is017()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is034()"
+    ]
+  },
+  "searchcolors": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is071()",
+      "IsomorphismColorTests/is072()",
+      "IsomorphismColorTests/is073()",
+      "IsomorphismColorTests/is074()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is078()",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismRefinementTests/singletonClasses()",
+      "IsomorphismRefinementTests/unequalColourClasses()"
+    ]
+  },
+  "branchside": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismTests/is033()"
+    ]
+  },
+  "orderparentself": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "SubgraphIsomorphismTests/is105()"
+    ]
+  },
+  "orderinward": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "MonomorphismTests/is138()",
+      "MonomorphismTests/is140()",
+      "SubgraphIsomorphismTests/is110()"
+    ]
+  },
+  "bitsdirection": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPreconditionTests/directedAccessorsOfNonVertices()",
+      "MonomorphismTests/is138()",
+      "MonomorphismTests/is140()",
+      "SubgraphIsomorphismTests/is110()",
+      "SubgraphIsomorphismTests/is111()"
+    ]
+  },
+  "simpleparallel": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismRefinementTests/parallelPatternIntoSimpleTarget()"
+    ]
+  },
+  "simplecolors": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedEdgeColorsDecide()",
+      "IsomorphismOverloadTests/undirectedPatternEdgeColor()",
+      "SubgraphIsomorphismTests/is113()"
+    ]
+  },
+  "candrepeat": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "MonomorphismTests/is133()",
+      "MonomorphismTests/is136()",
+      "MonomorphismTests/is141()",
+      "MonomorphismTests/is146()",
+      "SubgraphIsomorphismTests/is107()"
+    ]
+  },
+  "candmapped": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismConformanceTests/colourClosuresReadOnce()",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismHardFamiliesTests/cancellation()",
+      "IsomorphismOverloadTests/undirectedInducedWithColors()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "MonomorphismTests/is117()",
+      "MonomorphismTests/is118()",
+      "MonomorphismTests/is119()",
+      "MonomorphismTests/is120()",
+      "MonomorphismTests/is122()",
+      "MonomorphismTests/is123()",
+      "MonomorphismTests/is124()",
+      "MonomorphismTests/is125()",
+      "MonomorphismTests/is126()",
+      "MonomorphismTests/is144()",
+      "MonomorphismTests/is146()",
+      "SubgraphIsomorphismTests/is087()",
+      "SubgraphIsomorphismTests/is089()",
+      "SubgraphIsomorphismTests/is090()",
+      "SubgraphIsomorphismTests/is093()",
+      "SubgraphIsomorphismTests/is094()",
+      "SubgraphIsomorphismTests/is095()",
+      "SubgraphIsomorphismTests/is097()",
+      "SubgraphIsomorphismTests/is098()",
+      "SubgraphIsomorphismTests/is099()",
+      "SubgraphIsomorphismTests/is103()",
+      "SubgraphIsomorphismTests/is116()"
+    ]
+  },
+  "candinward": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/directedAgainstBruteForce()"
+    ]
+  },
+  "resumeunmap": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismConformanceTests/colourClosuresReadOnce()",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismHardFamiliesTests/cancellation()",
+      "IsomorphismOverloadTests/directedInducedOrNot()",
+      "IsomorphismOverloadTests/undirectedInducedWithColors()",
+      "IsomorphismOverloadTests/undirectedPatternEdgeColor()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismRefinementTests/parallelPatternIntoSimpleTarget()",
+      "MonomorphismTests/is117()",
+      "MonomorphismTests/is118()",
+      "MonomorphismTests/is119()",
+      "MonomorphismTests/is120()",
+      "MonomorphismTests/is121()",
+      "MonomorphismTests/is122()",
+      "MonomorphismTests/is123()",
+      "MonomorphismTests/is124()",
+      "MonomorphismTests/is126()",
+      "MonomorphismTests/is127()",
+      "MonomorphismTests/is133()",
+      "MonomorphismTests/is136()",
+      "MonomorphismTests/is137()",
+      "MonomorphismTests/is138()",
+      "MonomorphismTests/is140()",
+      "MonomorphismTests/is141()",
+      "MonomorphismTests/is143()",
+      "MonomorphismTests/is146()",
+      "SubgraphIsomorphismTests/is088()",
+      "SubgraphIsomorphismTests/is089()",
+      "SubgraphIsomorphismTests/is093()",
+      "SubgraphIsomorphismTests/is094()",
+      "SubgraphIsomorphismTests/is095()",
+      "SubgraphIsomorphismTests/is096()",
+      "SubgraphIsomorphismTests/is097()",
+      "SubgraphIsomorphismTests/is098()",
+      "SubgraphIsomorphismTests/is099()",
+      "SubgraphIsomorphismTests/is103()",
+      "SubgraphIsomorphismTests/is107()",
+      "SubgraphIsomorphismTests/is110()",
+      "SubgraphIsomorphismTests/is111()",
+      "SubgraphIsomorphismTests/is112()",
+      "SubgraphIsomorphismTests/is113()",
+      "SubgraphIsomorphismTests/is116()"
+    ]
+  },
+  "feascolor": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "MonomorphismTests/is143()",
+      "MonomorphismTests/is145()",
+      "SubgraphIsomorphismTests/is112()",
+      "SubgraphIsomorphismTests/is114()"
+    ]
+  },
+  "feasinrows": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedEdgeColorsDecide()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "MonomorphismTests/is140()",
+      "SubgraphIsomorphismTests/is109()"
+    ]
+  },
+  "feasloop": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()"
+    ]
+  },
+  "feasmapped": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedEdgeColorsDecide()",
+      "IsomorphismOverloadTests/undirectedPatternEdgeColor()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismRefinementTests/parallelPatternIntoSimpleTarget()",
+      "MonomorphismTests/is121()",
+      "MonomorphismTests/is128()",
+      "MonomorphismTests/is139()",
+      "MonomorphismTests/is140()",
+      "MonomorphismTests/is142()",
+      "MonomorphismTests/is144()",
+      "MonomorphismTests/is146()",
+      "SubgraphIsomorphismTests/is095()",
+      "SubgraphIsomorphismTests/is113()"
+    ]
+  },
+  "feaspatternmapped": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "SubgraphIsomorphismTests/is107()"
+    ]
+  },
+  "feastargetmapped": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "SubgraphIsomorphismTests/is107()"
+    ]
+  },
+  "inducedoff": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedInducedOrNot()",
+      "IsomorphismOverloadTests/undirectedInducedWithColors()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "SubgraphIsomorphismTests/is087()",
+      "SubgraphIsomorphismTests/is089()",
+      "SubgraphIsomorphismTests/is090()",
+      "SubgraphIsomorphismTests/is091()",
+      "SubgraphIsomorphismTests/is098()",
+      "SubgraphIsomorphismTests/is104()",
+      "SubgraphIsomorphismTests/is108()",
+      "SubgraphIsomorphismTests/is109()",
+      "SubgraphIsomorphismTests/is116()"
+    ]
+  },
+  "inducedmapped": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedInducedOrNot()",
+      "IsomorphismOverloadTests/undirectedInducedWithColors()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "SubgraphIsomorphismTests/is087()",
+      "SubgraphIsomorphismTests/is089()",
+      "SubgraphIsomorphismTests/is090()",
+      "SubgraphIsomorphismTests/is091()",
+      "SubgraphIsomorphismTests/is098()",
+      "SubgraphIsomorphismTests/is108()",
+      "SubgraphIsomorphismTests/is109()",
+      "SubgraphIsomorphismTests/is116()"
+    ]
+  },
+  "inducedloop": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "SubgraphIsomorphismTests/is104()"
+    ]
+  },
+  "cutcolortarget": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismConformanceTests/colourClosuresReadOnce()",
+      "IsomorphismOverloadTests/directedInducedOrNot()",
+      "IsomorphismOverloadTests/undirectedInducedWithColors()",
+      "IsomorphismOverloadTests/undirectedPatternEdgeColor()",
+      "IsomorphismPreconditionTests/is181()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismRefinementTests/colourCutAfterFailedCandidate()",
+      "IsomorphismValueTests/is180()",
+      "MonomorphismTests/is141()",
+      "MonomorphismTests/is143()",
+      "MonomorphismTests/is145()",
+      "SubgraphIsomorphismTests/is112()",
+      "SubgraphIsomorphismTests/is113()",
+      "SubgraphIsomorphismTests/is114()"
+    ]
+  },
+  "cutcolorfreeonly": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()"
+    ]
+  },
+  "cutcolorrepeat": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "MonomorphismTests/is141()"
+    ]
+  },
+  "cutcolorresetp": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismRefinementTests/colourCutAfterFailedCandidate()"
+    ]
+  },
+  "segmentsearch": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismConformanceTests/colourClosuresReadOnce()",
+      "IsomorphismOverloadTests/undirectedPatternEdgeColor()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismRefinementTests/parallelPatternIntoSimpleTarget()",
+      "MonomorphismTests/is133()",
+      "MonomorphismTests/is136()",
+      "MonomorphismTests/is141()",
+      "MonomorphismTests/is146()",
+      "SubgraphIsomorphismTests/is105()",
+      "SubgraphIsomorphismTests/is107()",
+      "SubgraphIsomorphismTests/is113()",
+      "SubgraphIsomorphismTests/is116()"
+    ]
+  },
+  "segmentinduced": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()"
+    ]
+  },
+  "segmentmono": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "MonomorphismTests/is133()",
+      "MonomorphismTests/is136()",
+      "MonomorphismTests/is146()"
+    ]
+  },
+  "segmentcolorcount": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()"
+    ]
+  },
+  "segmentcolorequal": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/undirectedPatternEdgeColor()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "SubgraphIsomorphismTests/is113()"
+    ]
+  },
+  "segmentsubreuse": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()"
+    ]
+  },
+  "segmentsubskip": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismConformanceTests/colourClosuresReadOnce()",
+      "IsomorphismOverloadTests/undirectedPatternEdgeColor()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "MonomorphismTests/is141()"
+    ]
+  },
+  "sortcolorless": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is232()",
+      "IsomorphismConformanceTests/directedRepresentations(seed:)",
+      "IsomorphismConformanceTests/directedViewOfUndirected(seed:)",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismConformanceTests/undirectedRepresentations(seed:)",
+      "IsomorphismLoopTests/is053()",
+      "IsomorphismLoopTests/is054()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismRefinementTests/parallelPatternIntoSimpleTarget()",
+      "MonomorphismTests/is146()",
+      "SubgraphIsomorphismTests/is116()"
+    ]
+  },
+  "sortcolored": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is230()",
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is083()",
+      "IsomorphismConformanceTests/colourClosuresReadOnce()",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismIntWidthTests/edgeColoredPathPastInt32()",
+      "IsomorphismOverloadTests/undirectedEdgeColorOrder()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "SubgraphIsomorphismTests/is113()"
+    ]
+  },
+  "inrowcolors": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedEdgeColorsDecide()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/weisfeilerLehmanAgainstRefinement()"
+    ]
+  },
+  "undirectedback": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is230()",
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is083()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismConformanceTests/colourClosuresReadOnce()",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismOverloadTests/undirectedPatternEdgeColor()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismPropertyTests/weisfeilerLehmanAgainstRefinement()",
+      "MonomorphismTests/is141()",
+      "MonomorphismTests/is142()",
+      "SubgraphIsomorphismTests/is113()",
+      "WeisfeilerLehmanTests/is172()"
+    ]
+  },
+  "problemcolorbalance": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismConformanceTests/colourClosuresReadOnce()",
+      "IsomorphismOverloadTests/directedInducedOrNot()",
+      "IsomorphismOverloadTests/undirectedInducedWithColors()",
+      "IsomorphismOverloadTests/undirectedPatternEdgeColor()",
+      "IsomorphismPreconditionTests/is181()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismRefinementTests/colourCutAfterFailedCandidate()",
+      "IsomorphismValueTests/is180()",
+      "MonomorphismTests/is141()",
+      "MonomorphismTests/is143()",
+      "MonomorphismTests/is145()",
+      "SubgraphIsomorphismTests/is112()",
+      "SubgraphIsomorphismTests/is113()",
+      "SubgraphIsomorphismTests/is114()"
+    ]
+  },
+  "iteratorcopy": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismHardFamiliesTests/iteratorCopiedMidSequence()"
+    ]
+  },
+  "preimage": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismHardFamiliesTests/inverseAndCheckedPreimage()",
+      "IsomorphismLoopTests/is045()",
+      "IsomorphismLoopTests/is049()",
+      "IsomorphismLoopTests/is050()",
+      "IsomorphismPreconditionTests/is178()",
+      "IsomorphismPreconditionTests/is181()",
+      "IsomorphismTests/is032()",
+      "IsomorphismTests/is034()",
+      "IsomorphismTests/is040()",
+      "IsomorphismValueTests/is177()",
+      "IsomorphismValueTests/is179()",
+      "IsomorphismValueTests/is180()",
+      "MonomorphismTests/is145()",
+      "SubgraphIsomorphismTests/is114()"
+    ]
+  },
+  "wledgecolors": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedHashEdgeColors()",
+      "IsomorphismPropertyTests/weisfeilerLehmanAgainstRefinement()",
+      "WeisfeilerLehmanTests/is157()",
+      "WeisfeilerLehmanTests/is159()",
+      "WeisfeilerLehmanTests/is172()"
+    ]
+  },
+  "wledgecolorplain": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/weisfeilerLehmanAgainstRefinement()"
+    ]
+  },
+  "wldirection": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/weisfeilerLehmanAgainstRefinement()"
+    ]
+  },
+  "wlown": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/weisfeilerLehmanAgainstRefinement()",
+      "WeisfeilerLehmanTests/is171()"
+    ]
+  },
+  "wlswap": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedHashEdgeColors()",
+      "IsomorphismOverloadTests/directedHashVertexColors()",
+      "IsomorphismPropertyTests/weisfeilerLehmanAgainstRefinement()",
+      "WeisfeilerLehmanTests/is151()",
+      "WeisfeilerLehmanTests/is155()",
+      "WeisfeilerLehmanTests/is157()",
+      "WeisfeilerLehmanTests/is158()",
+      "WeisfeilerLehmanTests/is159()",
+      "WeisfeilerLehmanTests/is160()",
+      "WeisfeilerLehmanTests/is162()",
+      "WeisfeilerLehmanTests/is163()",
+      "WeisfeilerLehmanTests/is166()",
+      "WeisfeilerLehmanTests/is167()",
+      "WeisfeilerLehmanTests/is170()",
+      "WeisfeilerLehmanTests/is171()",
+      "WeisfeilerLehmanTests/is172()",
+      "WeisfeilerLehmanTests/is173()",
+      "WeisfeilerLehmanTests/is174()"
+    ]
+  },
+  "wlrounds": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/weisfeilerLehmanAgainstRefinement()",
+      "WeisfeilerLehmanTests/is166()",
+      "WeisfeilerLehmanTests/is167()",
+      "WeisfeilerLehmanTests/is170()",
+      "WeisfeilerLehmanTests/is171()",
+      "WeisfeilerLehmanTests/is172()",
+      "WeisfeilerLehmanTests/is173()",
+      "WeisfeilerLehmanTests/is174()"
+    ]
+  },
+  "wlroundmultiset": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedHashEdgeColors()",
+      "IsomorphismOverloadTests/directedHashVertexColors()",
+      "WeisfeilerLehmanTests/is151()",
+      "WeisfeilerLehmanTests/is155()",
+      "WeisfeilerLehmanTests/is157()",
+      "WeisfeilerLehmanTests/is158()",
+      "WeisfeilerLehmanTests/is159()",
+      "WeisfeilerLehmanTests/is160()",
+      "WeisfeilerLehmanTests/is162()",
+      "WeisfeilerLehmanTests/is163()"
+    ]
+  },
+  "wlgraphedges": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedHashEdgeColors()"
+    ]
+  },
+  "wlsubvertexcolors": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "WeisfeilerLehmanTests/is171()"
+    ]
+  },
+  "wlgraphvertexcolorsdirected": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedHashVertexColors()"
+    ]
+  },
+  "gvertexcolortable": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is072()",
+      "IsomorphismColorTests/is075()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is078()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismPreconditionTests/is178()",
+      "IsomorphismPreconditionTests/is181()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismRefinementTests/colourCutAfterFailedCandidate()",
+      "IsomorphismRefinementTests/singletonClasses()",
+      "IsomorphismRefinementTests/unequalColourClasses()",
+      "IsomorphismTests/is040()",
+      "IsomorphismValueTests/is177()",
+      "IsomorphismValueTests/is179()",
+      "IsomorphismValueTests/is180()",
+      "MonomorphismTests/is143()",
+      "MonomorphismTests/is145()",
+      "SubgraphIsomorphismTests/is112()",
+      "SubgraphIsomorphismTests/is114()"
+    ]
+  },
+  "gedgecolortable": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is083()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismIntWidthTests/edgeColoredPathPastInt32()",
+      "IsomorphismOverloadTests/undirectedEdgeColorOrder()",
+      "IsomorphismOverloadTests/undirectedPatternEdgeColor()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "MonomorphismTests/is141()",
+      "SubgraphIsomorphismTests/is113()"
+    ]
+  },
+  "gisoedges": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is079()",
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is082()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismIntWidthTests/edgeColoredPathPastInt32()",
+      "IsomorphismOverloadTests/undirectedEdgeColorOrder()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()"
+    ]
+  },
+  "gsubkind": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/undirectedInducedWithColors()"
+    ]
+  },
+  "gmonofirst": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "MonomorphismTests/is141()"
+    ]
+  },
+  "gissub": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/undirectedInducedWithColors()"
+    ]
+  },
+  "gpatterncolors": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is083()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismIntWidthTests/edgeColoredPathPastInt32()",
+      "IsomorphismOverloadTests/undirectedEdgeColorOrder()",
+      "IsomorphismOverloadTests/undirectedPatternEdgeColor()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "MonomorphismTests/is142()",
+      "SubgraphIsomorphismTests/is113()"
+    ]
+  },
+  "dvertexcolortable": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedVertexColorOrder()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()"
+    ]
+  },
+  "disoedges": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is086()",
+      "IsomorphismOverloadTests/directedEdgeColors()",
+      "IsomorphismOverloadTests/directedEdgeColorsDecide()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()"
+    ]
+  },
+  "dmonokind": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismConformanceTests/directedViewOfUndirected(seed:)",
+      "IsomorphismOverloadTests/directedInducedOrNot()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "MonomorphismTests/is137()",
+      "MonomorphismTests/is138()"
+    ]
+  },
+  "dsubfirst": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedInducedOrNot()"
+    ]
+  },
+  "disiso": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedEdgeColorsDecide()"
+    ]
+  },
+  "dtargetcolors": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is086()",
+      "IsomorphismOverloadTests/directedEdgeColors()",
+      "IsomorphismOverloadTests/directedEdgeColorsDecide()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()"
+    ]
+  },
+  "unionhweights": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is083()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismColorTests/is086()",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismIntWidthTests/edgeColoredPathPastInt32()",
+      "IsomorphismOverloadTests/directedEdgeColors()",
+      "IsomorphismOverloadTests/undirectedEdgeColorOrder()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()"
+    ]
+  },
+  "listundorelink": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is192()",
+      "AutomorphismGroupTests/is193()",
+      "AutomorphismGroupTests/is196()",
+      "AutomorphismGroupTests/is197()",
+      "AutomorphismGroupTests/is200()",
+      "AutomorphismGroupTests/is201()",
+      "AutomorphismGroupTests/is202()",
+      "AutomorphismGroupTests/is203()",
+      "AutomorphismGroupTests/is204()",
+      "AutomorphismGroupTests/is205()",
+      "AutomorphismGroupTests/is206()",
+      "AutomorphismGroupTests/is207()",
+      "AutomorphismGroupTests/is208()",
+      "AutomorphismGroupTests/is209()",
+      "AutomorphismGroupTests/is214()",
+      "AutomorphismGroupTests/is217()",
+      "AutomorphismGroupTests/is218()",
+      "AutomorphismGroupTests/is219()",
+      "AutomorphismGroupTests/is220()",
+      "AutomorphismGroupTests/is223()",
+      "AutomorphismGroupTests/is224()",
+      "AutomorphismGroupTests/is228()",
+      "AutomorphismGroupTests/is229()",
+      "IsomorphismColorTests/is075()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismConformanceTests/valueLaws()",
+      "IsomorphismDirectedTests/is062()",
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismHardFamiliesTests/canonicalLabelings()",
+      "IsomorphismTests/is010()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "traceorder": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is192()",
+      "AutomorphismGroupTests/is193()",
+      "AutomorphismGroupTests/is196()",
+      "AutomorphismGroupTests/is197()",
+      "AutomorphismGroupTests/is200()",
+      "AutomorphismGroupTests/is201()",
+      "AutomorphismGroupTests/is202()",
+      "AutomorphismGroupTests/is203()",
+      "AutomorphismGroupTests/is204()",
+      "AutomorphismGroupTests/is205()",
+      "AutomorphismGroupTests/is206()",
+      "AutomorphismGroupTests/is207()",
+      "AutomorphismGroupTests/is208()",
+      "AutomorphismGroupTests/is209()",
+      "AutomorphismGroupTests/is214()",
+      "AutomorphismGroupTests/is217()",
+      "AutomorphismGroupTests/is218()",
+      "AutomorphismGroupTests/is219()",
+      "AutomorphismGroupTests/is220()",
+      "AutomorphismGroupTests/is228()",
+      "AutomorphismGroupTests/is229()",
+      "IsomorphismColorTests/is075()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismFallbackTests/directedComponents()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "componentscertificate": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/colouredComponents()"
+    ]
+  },
+  "componentsimages": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismFallbackTests/directedComponents()"
+    ]
+  },
+  "canonicalcompare": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismTests/is029()",
+      "IsomorphismTests/is041()"
+    ]
+  },
+  "canonicalimages": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()"
+    ]
+  },
+  "enumerationidentity": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is072()",
+      "IsomorphismColorTests/is075()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismColorTests/is078()",
+      "IsomorphismColorTests/is080()",
+      "IsomorphismColorTests/is081()",
+      "IsomorphismColorTests/is083()",
+      "IsomorphismColorTests/is084()",
+      "IsomorphismColorTests/is085()",
+      "IsomorphismColorTests/is086()",
+      "IsomorphismConformanceTests/valueLaws()",
+      "IsomorphismDirectedTests/is058()",
+      "IsomorphismDirectedTests/is059()",
+      "IsomorphismDirectedTests/is061()",
+      "IsomorphismDirectedTests/is062()",
+      "IsomorphismDirectedTests/is064()",
+      "IsomorphismDirectedTests/is067()",
+      "IsomorphismDirectedTests/is069()",
+      "IsomorphismDirectedTests/is070()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismHardFamiliesTests/cancellation()",
+      "IsomorphismHardFamiliesTests/iteratorCopiedMidSequence()",
+      "IsomorphismLoopTests/is045()",
+      "IsomorphismLoopTests/is049()",
+      "IsomorphismLoopTests/is050()",
+      "IsomorphismLoopTests/is053()",
+      "IsomorphismLoopTests/is054()",
+      "IsomorphismLoopTests/is055()",
+      "IsomorphismLoopTests/is056()",
+      "IsomorphismOverloadTests/directedEdgeColors()",
+      "IsomorphismOverloadTests/directedVertexColorOrder()",
+      "IsomorphismOverloadTests/undirectedEdgeColorOrder()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismRefinementTests/singletonClasses()",
+      "IsomorphismTests/is001()",
+      "IsomorphismTests/is002()",
+      "IsomorphismTests/is003()",
+      "IsomorphismTests/is004()",
+      "IsomorphismTests/is010()",
+      "IsomorphismTests/is011()",
+      "IsomorphismTests/is012()",
+      "IsomorphismTests/is013()",
+      "IsomorphismTests/is014()",
+      "IsomorphismTests/is015()",
+      "IsomorphismTests/is016()",
+      "IsomorphismTests/is017()",
+      "IsomorphismTests/is018()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is020()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is032()",
+      "IsomorphismTests/is033()",
+      "IsomorphismTests/is034()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is037()",
+      "IsomorphismTests/is039()",
+      "IsomorphismTests/is040()",
+      "IsomorphismTests/is042()",
+      "IsomorphismTests/is043()"
+    ]
+  },
+  "enumerationcompose": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is072()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismColorTests/is080()",
+      "IsomorphismConformanceTests/directedViewOfUndirected(seed:)",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismConformanceTests/relabelledCopies(seed:)",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is013()",
+      "IsomorphismTests/is016()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is020()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is037()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "componentscolors": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/colouredComponents()"
+    ]
+  },
+  "componentsvertexcolors": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/colouredComponents()"
+    ]
+  },
+  "autoabsorbfixes": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is202()",
+      "AutomorphismGroupTests/is203()",
+      "IsomorphismTests/is030()"
+    ]
+  },
+  "autojumpbacktoo": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is188()",
+      "AutomorphismGroupTests/is189()",
+      "AutomorphismGroupTests/is190()",
+      "AutomorphismGroupTests/is191()",
+      "AutomorphismGroupTests/is192()",
+      "AutomorphismGroupTests/is193()",
+      "AutomorphismGroupTests/is196()",
+      "AutomorphismGroupTests/is197()",
+      "AutomorphismGroupTests/is198()",
+      "AutomorphismGroupTests/is199()",
+      "AutomorphismGroupTests/is200()",
+      "AutomorphismGroupTests/is201()",
+      "AutomorphismGroupTests/is202()",
+      "AutomorphismGroupTests/is203()",
+      "AutomorphismGroupTests/is204()",
+      "AutomorphismGroupTests/is205()",
+      "AutomorphismGroupTests/is206()",
+      "AutomorphismGroupTests/is207()",
+      "AutomorphismGroupTests/is208()",
+      "AutomorphismGroupTests/is209()",
+      "AutomorphismGroupTests/is210()",
+      "AutomorphismGroupTests/is211()",
+      "AutomorphismGroupTests/is214()",
+      "AutomorphismGroupTests/is215()",
+      "AutomorphismGroupTests/is216()",
+      "AutomorphismGroupTests/is217()",
+      "AutomorphismGroupTests/is218()",
+      "AutomorphismGroupTests/is219()",
+      "AutomorphismGroupTests/is220()",
+      "AutomorphismGroupTests/is227()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismHardFamiliesTests/cancellation()",
+      "IsomorphismHardFamiliesTests/iteratorCopiedMidSequence()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is014()",
+      "IsomorphismTests/is015()",
+      "IsomorphismTests/is016()",
+      "IsomorphismTests/is017()",
+      "IsomorphismTests/is018()",
+      "IsomorphismTests/is020()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is039()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "autocheckgamma": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is202()",
+      "AutomorphismGroupTests/is203()",
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismTests/is030()"
+    ]
+  },
+  "autosimplerow": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is202()",
+      "AutomorphismGroupTests/is203()",
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismTests/is030()"
+    ]
+  },
+  "autobestgreater": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()"
+    ]
+  },
+  "autobestreset": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()"
+    ]
+  },
+  "autorecord": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()"
+    ]
+  },
+  "autochecking": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()"
+    ]
+  },
+  "certcolor": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/colouredComponents()"
+    ]
+  },
+  "certedgecolor": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/colouredComponents()"
+    ]
+  },
+  "certsort": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismFallbackTests/canonicalFormsOfRelabellings()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/colouredComponents()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismFallbackTests/directedComponents()",
+      "IsomorphismHardFamiliesTests/canonicalLabelings()"
+    ]
+  },
+  "chainlength": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is186()",
+      "AutomorphismGroupTests/is187()",
+      "AutomorphismGroupTests/is188()",
+      "AutomorphismGroupTests/is189()",
+      "AutomorphismGroupTests/is190()",
+      "AutomorphismGroupTests/is191()",
+      "AutomorphismGroupTests/is192()",
+      "AutomorphismGroupTests/is193()",
+      "AutomorphismGroupTests/is196()",
+      "AutomorphismGroupTests/is197()",
+      "AutomorphismGroupTests/is198()",
+      "AutomorphismGroupTests/is199()",
+      "AutomorphismGroupTests/is200()",
+      "AutomorphismGroupTests/is201()",
+      "AutomorphismGroupTests/is202()",
+      "AutomorphismGroupTests/is203()",
+      "AutomorphismGroupTests/is204()",
+      "AutomorphismGroupTests/is205()",
+      "AutomorphismGroupTests/is206()",
+      "AutomorphismGroupTests/is207()",
+      "AutomorphismGroupTests/is208()",
+      "AutomorphismGroupTests/is209()",
+      "AutomorphismGroupTests/is210()",
+      "AutomorphismGroupTests/is211()",
+      "AutomorphismGroupTests/is212()",
+      "AutomorphismGroupTests/is213()",
+      "AutomorphismGroupTests/is214()",
+      "AutomorphismGroupTests/is215()",
+      "AutomorphismGroupTests/is216()",
+      "AutomorphismGroupTests/is217()",
+      "AutomorphismGroupTests/is218()",
+      "AutomorphismGroupTests/is219()",
+      "AutomorphismGroupTests/is220()",
+      "AutomorphismGroupTests/is221()",
+      "AutomorphismGroupTests/is222()",
+      "AutomorphismGroupTests/is223()",
+      "AutomorphismGroupTests/is224()",
+      "AutomorphismGroupTests/is227()",
+      "AutomorphismGroupTests/is228()",
+      "AutomorphismGroupTests/is229()",
+      "AutomorphismGroupTests/is230()",
+      "AutomorphismGroupTests/is232()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismOverloadTests/directedGroupVertexColors()"
+    ]
+  },
+  "chainlevel": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is188()",
+      "AutomorphismGroupTests/is189()",
+      "AutomorphismGroupTests/is190()",
+      "AutomorphismGroupTests/is191()",
+      "AutomorphismGroupTests/is192()",
+      "AutomorphismGroupTests/is193()",
+      "AutomorphismGroupTests/is196()",
+      "AutomorphismGroupTests/is197()",
+      "AutomorphismGroupTests/is198()",
+      "AutomorphismGroupTests/is199()",
+      "AutomorphismGroupTests/is200()",
+      "AutomorphismGroupTests/is201()",
+      "AutomorphismGroupTests/is202()",
+      "AutomorphismGroupTests/is203()",
+      "AutomorphismGroupTests/is204()",
+      "AutomorphismGroupTests/is205()",
+      "AutomorphismGroupTests/is206()",
+      "AutomorphismGroupTests/is207()",
+      "AutomorphismGroupTests/is208()",
+      "AutomorphismGroupTests/is209()",
+      "AutomorphismGroupTests/is210()",
+      "AutomorphismGroupTests/is211()",
+      "AutomorphismGroupTests/is212()",
+      "AutomorphismGroupTests/is213()",
+      "AutomorphismGroupTests/is214()",
+      "AutomorphismGroupTests/is215()",
+      "AutomorphismGroupTests/is216()",
+      "AutomorphismGroupTests/is217()",
+      "AutomorphismGroupTests/is218()",
+      "AutomorphismGroupTests/is219()",
+      "AutomorphismGroupTests/is220()",
+      "AutomorphismGroupTests/is223()",
+      "AutomorphismGroupTests/is224()",
+      "AutomorphismGroupTests/is227()",
+      "AutomorphismGroupTests/is228()",
+      "AutomorphismGroupTests/is229()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/componentsOfUnion()"
+    ]
+  },
+  "groupfixing": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is075()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismConformanceTests/valueLaws()",
+      "IsomorphismDirectedTests/is062()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismHardFamiliesTests/cancellation()",
+      "IsomorphismHardFamiliesTests/iteratorCopiedMidSequence()",
+      "IsomorphismLoopTests/is053()",
+      "IsomorphismLoopTests/is054()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is010()",
+      "IsomorphismTests/is011()",
+      "IsomorphismTests/is014()",
+      "IsomorphismTests/is015()",
+      "IsomorphismTests/is016()",
+      "IsomorphismTests/is017()",
+      "IsomorphismTests/is018()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is020()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is039()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "groupcompose": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is075()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismConformanceTests/valueLaws()",
+      "IsomorphismDirectedTests/is062()",
+      "IsomorphismLoopTests/is053()",
+      "IsomorphismLoopTests/is054()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is010()",
+      "IsomorphismTests/is011()",
+      "IsomorphismTests/is014()",
+      "IsomorphismTests/is015()",
+      "IsomorphismTests/is016()",
+      "IsomorphismTests/is017()",
+      "IsomorphismTests/is018()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is020()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is039()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "enumdigits": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is075()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismConformanceTests/valueLaws()",
+      "IsomorphismDirectedTests/is062()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismHardFamiliesTests/cancellation()",
+      "IsomorphismHardFamiliesTests/iteratorCopiedMidSequence()",
+      "IsomorphismLoopTests/is053()",
+      "IsomorphismLoopTests/is054()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is010()",
+      "IsomorphismTests/is011()",
+      "IsomorphismTests/is014()",
+      "IsomorphismTests/is015()",
+      "IsomorphismTests/is016()",
+      "IsomorphismTests/is017()",
+      "IsomorphismTests/is018()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is020()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is039()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "enumproducts": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismColorTests/is075()",
+      "IsomorphismColorTests/is076()",
+      "IsomorphismColorTests/is077()",
+      "IsomorphismConformanceTests/multigraphRepresentations(seed:)",
+      "IsomorphismConformanceTests/valueLaws()",
+      "IsomorphismDirectedTests/is062()",
+      "IsomorphismFallbackTests/canonicalLabelingsOfConnectedPair()",
+      "IsomorphismFallbackTests/componentsOfUnion()",
+      "IsomorphismLoopTests/is053()",
+      "IsomorphismLoopTests/is054()",
+      "IsomorphismPropertyTests/directedAgainstBruteForce()",
+      "IsomorphismPropertyTests/undirectedAgainstBruteForce()",
+      "IsomorphismTests/is010()",
+      "IsomorphismTests/is011()",
+      "IsomorphismTests/is014()",
+      "IsomorphismTests/is015()",
+      "IsomorphismTests/is016()",
+      "IsomorphismTests/is017()",
+      "IsomorphismTests/is018()",
+      "IsomorphismTests/is019()",
+      "IsomorphismTests/is020()",
+      "IsomorphismTests/is021()",
+      "IsomorphismTests/is022()",
+      "IsomorphismTests/is023()",
+      "IsomorphismTests/is024()",
+      "IsomorphismTests/is025()",
+      "IsomorphismTests/is027()",
+      "IsomorphismTests/is028()",
+      "IsomorphismTests/is030()",
+      "IsomorphismTests/is031()",
+      "IsomorphismTests/is036()",
+      "IsomorphismTests/is039()",
+      "IsomorphismTests/is042()"
+    ]
+  },
+  "groupmembers": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is187()",
+      "AutomorphismGroupTests/is189()",
+      "AutomorphismGroupTests/is191()",
+      "AutomorphismGroupTests/is193()",
+      "AutomorphismGroupTests/is197()",
+      "AutomorphismGroupTests/is199()",
+      "AutomorphismGroupTests/is201()",
+      "AutomorphismGroupTests/is203()",
+      "AutomorphismGroupTests/is205()",
+      "AutomorphismGroupTests/is207()",
+      "AutomorphismGroupTests/is209()",
+      "AutomorphismGroupTests/is211()",
+      "AutomorphismGroupTests/is213()",
+      "AutomorphismGroupTests/is218()",
+      "AutomorphismGroupTests/is220()",
+      "AutomorphismGroupTests/is222()",
+      "AutomorphismGroupTests/is224()",
+      "AutomorphismGroupTests/is227()",
+      "AutomorphismGroupTests/is229()",
+      "AutomorphismGroupTests/is232()"
+    ]
+  },
+  "productcarry": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is215()",
+      "AutomorphismGroupTests/is216()"
+    ]
+  },
+  "canonicalpermutation": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismHardFamiliesTests/canonicalLabelings()"
+    ]
+  },
+  "canonicaldirected": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/canonicalFormsKeepDirection()"
+    ]
+  },
+  "groupedgecolors": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "AutomorphismGroupTests/is230()"
+    ]
+  },
+  "groupvertexcolors": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismOverloadTests/directedGroupVertexColors()"
+    ]
+  },
+  "inverse": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismHardFamiliesTests/inverseAndCheckedPreimage()"
+    ]
+  },
+  "subcopy": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismHardFamiliesTests/iteratorCopiedMidSequence()"
+    ]
+  },
+  "orbitcheckedvalue": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismCheckedTests/undirected()",
+      "IsomorphismCheckedTests/unindexed()"
+    ]
+  },
+  "orbitcheckedvaluedirected": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismCheckedTests/directed()"
+    ]
+  },
+  "canonicalcheckedvalue": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismCheckedTests/undirected()",
+      "IsomorphismCheckedTests/unindexed()"
+    ]
+  },
+  "canonicalcheckedvaluedirected": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismCheckedTests/directed()"
+    ]
+  },
+  "hashescheckedvalue": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismCheckedTests/undirected()",
+      "IsomorphismCheckedTests/unindexed()"
+    ]
+  },
+  "hashescheckedvaluedirected": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismCheckedTests/directed()"
+    ]
+  },
+  "editcellfill": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is258()"
+    ]
+  },
+  "lsapeslack": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/directedAccessors()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()"
+    ]
+  },
+  "lsapedelta": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is252()"
+    ]
+  },
+  "lsapepotential": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is263()"
+    ]
+  },
+  "lsapeslackupdate": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()"
+    ]
+  },
+  "lsapemate": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/boundAndLimit()",
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is250()",
+      "GraphEditDistanceTests/is251()",
+      "GraphEditDistanceTests/is258()",
+      "GraphEditDistanceTests/is263()",
+      "IsomorphismPreconditionTests/editCosts()"
+    ]
+  },
+  "groupinsert": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/boundAndLimit()",
+      "EditPathTests/representations()",
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is237()",
+      "GraphEditDistanceTests/is238()",
+      "GraphEditDistanceTests/is239()",
+      "GraphEditDistanceTests/is240()",
+      "GraphEditDistanceTests/is241()",
+      "GraphEditDistanceTests/is242()",
+      "GraphEditDistanceTests/is243()",
+      "GraphEditDistanceTests/is244()",
+      "GraphEditDistanceTests/is246()",
+      "GraphEditDistanceTests/is247()",
+      "GraphEditDistanceTests/is248()",
+      "GraphEditDistanceTests/is251()",
+      "GraphEditDistanceTests/is252()",
+      "GraphEditDistanceTests/is254()",
+      "GraphEditDistanceTests/is255()",
+      "GraphEditDistanceTests/is256()",
+      "GraphEditDistanceTests/is257()",
+      "GraphEditDistanceTests/is258()",
+      "GraphEditDistanceTests/is259()",
+      "GraphEditDistanceTests/is260()",
+      "GraphEditDistanceTests/is265()",
+      "GraphEditDistanceTests/is266()"
+    ]
+  },
+  "groupdelete": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/boundAndLimit()",
+      "EditPathTests/directedAccessors()",
+      "EditPathTests/floatingPointCosts()",
+      "EditPathTests/representations()",
+      "EditPathTests/stringVertices()",
+      "EditPathTests/undirectedAccessors()",
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is236()",
+      "GraphEditDistanceTests/is237()",
+      "GraphEditDistanceTests/is238()",
+      "GraphEditDistanceTests/is239()",
+      "GraphEditDistanceTests/is240()",
+      "GraphEditDistanceTests/is241()",
+      "GraphEditDistanceTests/is242()",
+      "GraphEditDistanceTests/is243()",
+      "GraphEditDistanceTests/is244()",
+      "GraphEditDistanceTests/is246()",
+      "GraphEditDistanceTests/is247()",
+      "GraphEditDistanceTests/is248()",
+      "GraphEditDistanceTests/is251()",
+      "GraphEditDistanceTests/is252()",
+      "GraphEditDistanceTests/is254()",
+      "GraphEditDistanceTests/is255()",
+      "GraphEditDistanceTests/is256()",
+      "GraphEditDistanceTests/is257()",
+      "GraphEditDistanceTests/is258()",
+      "GraphEditDistanceTests/is259()",
+      "GraphEditDistanceTests/is260()",
+      "GraphEditDistanceTests/is265()",
+      "GraphEditDistanceTests/is266()"
+    ]
+  },
+  "groupone": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/substitutionDearerThanReplacement()",
+      "GraphEditDistancePropertyTests/randomCosts()"
+    ]
+  },
+  "groupassignone": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/substitutionDearerThanReplacement()"
+    ]
+  },
+  "groupassign": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is250()",
+      "GraphEditDistanceTests/is251()",
+      "GraphEditDistanceTests/is258()",
+      "GraphEditDistanceTests/is263()"
+    ]
+  },
+  "settledloops": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is249()"
+    ]
+  },
+  "settleddirected": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistanceTests/is256()"
+    ]
+  },
+  "surplusdouble": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()"
+    ]
+  },
+  "boundbranch": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/randomCosts()"
+    ]
+  },
+  "bounddeletion": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/deletedAdjacentVertices()"
+    ]
+  },
+  "boundinsertion": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()"
+    ]
+  },
+  "boundsettled": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is255()",
+      "GraphEditDistanceTests/is263()"
+    ]
+  },
+  "prunebound": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/boundAndLimit()",
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistanceTests/is266()",
+      "GraphEditDistanceTests/is267()"
+    ]
+  },
+  "leafinsertion": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/boundsAndLimits()"
+    ]
+  },
+  "leafedges": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/insertedEdgesAtMatchedVertices()"
+    ]
+  },
+  "limitcount": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/boundAndLimit()"
+    ]
+  },
+  "limitflag": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/boundAndLimit()",
+      "GraphEditDistancePropertyTests/boundsAndLimits()"
+    ]
+  },
+  "childorder": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()"
+    ]
+  },
+  "heuristic": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/boundAndLimit()",
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "IsomorphismPreconditionTests/editCosts()"
+    ]
+  },
+  "pathdirected": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/representations()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistanceTests/is254()",
+      "GraphEditDistanceTests/is255()",
+      "GraphEditDistanceTests/is256()",
+      "GraphEditDistanceTests/is257()",
+      "GraphEditDistanceTests/is258()",
+      "GraphEditDistanceTests/is259()"
+    ]
+  },
+  "pathinserted": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/boundAndLimit()",
+      "EditPathTests/directedAccessors()",
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistancePropertyTests/randomCosts()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is236()",
+      "GraphEditDistanceTests/is259()"
+    ]
+  },
+  "pathoptimal": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/boundAndLimit()",
+      "GraphEditDistancePropertyTests/boundsAndLimits()"
+    ]
+  },
+  "costcheck": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPreconditionTests/editCosts()"
+    ]
+  },
+  "editlimitcheck": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "IsomorphismPreconditionTests/editCosts()"
+    ]
+  },
+  "editimageindex": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/undirectedAccessors()"
+    ]
+  },
+  "editinsertedvertices": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/boundAndLimit()",
+      "EditPathTests/stringVertices()",
+      "EditPathTests/undirectedAccessors()",
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is237()",
+      "GraphEditDistanceTests/is238()",
+      "GraphEditDistanceTests/is239()",
+      "GraphEditDistanceTests/is240()",
+      "GraphEditDistanceTests/is241()",
+      "GraphEditDistanceTests/is242()",
+      "GraphEditDistanceTests/is243()",
+      "GraphEditDistanceTests/is244()",
+      "GraphEditDistanceTests/is245()",
+      "GraphEditDistanceTests/is246()",
+      "GraphEditDistanceTests/is247()",
+      "GraphEditDistanceTests/is248()",
+      "GraphEditDistanceTests/is249()",
+      "GraphEditDistanceTests/is250()",
+      "GraphEditDistanceTests/is251()",
+      "GraphEditDistanceTests/is252()",
+      "GraphEditDistanceTests/is260()",
+      "GraphEditDistanceTests/is261()",
+      "GraphEditDistanceTests/is262()",
+      "GraphEditDistanceTests/is263()",
+      "GraphEditDistanceTests/is265()",
+      "GraphEditDistanceTests/is266()",
+      "GraphEditDistanceTests/is267()"
+    ]
+  },
+  "editinsertedverticesdirected": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/directedAccessors()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistanceTests/is253()",
+      "GraphEditDistanceTests/is254()",
+      "GraphEditDistanceTests/is255()",
+      "GraphEditDistanceTests/is256()",
+      "GraphEditDistanceTests/is257()",
+      "GraphEditDistanceTests/is258()",
+      "GraphEditDistanceTests/is259()",
+      "GraphEditDistanceTests/is264()"
+    ]
+  },
+  "editinsertededges": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/boundAndLimit()",
+      "EditPathTests/undirectedAccessors()",
+      "GraphEditDistancePropertyTests/boundsAndLimits()",
+      "GraphEditDistancePropertyTests/undirectedUnitCosts()",
+      "GraphEditDistanceTests/is237()",
+      "GraphEditDistanceTests/is238()",
+      "GraphEditDistanceTests/is239()",
+      "GraphEditDistanceTests/is240()",
+      "GraphEditDistanceTests/is241()",
+      "GraphEditDistanceTests/is242()",
+      "GraphEditDistanceTests/is243()",
+      "GraphEditDistanceTests/is244()",
+      "GraphEditDistanceTests/is245()",
+      "GraphEditDistanceTests/is246()",
+      "GraphEditDistanceTests/is247()",
+      "GraphEditDistanceTests/is249()",
+      "GraphEditDistanceTests/is250()",
+      "GraphEditDistanceTests/is251()",
+      "GraphEditDistanceTests/is252()",
+      "GraphEditDistanceTests/is260()",
+      "GraphEditDistanceTests/is261()",
+      "GraphEditDistanceTests/is262()",
+      "GraphEditDistanceTests/is263()",
+      "GraphEditDistanceTests/is265()",
+      "GraphEditDistanceTests/is266()",
+      "GraphEditDistanceTests/is267()"
+    ]
+  },
+  "editinsertededgesdirected": {
+    "//Tests/IsomorphismTests:IsomorphismTests": [
+      "EditPathTests/directedAccessors()",
+      "GraphEditDistancePropertyTests/directedUnitCosts()",
+      "GraphEditDistanceTests/is253()",
+      "GraphEditDistanceTests/is254()",
+      "GraphEditDistanceTests/is255()",
+      "GraphEditDistanceTests/is256()",
+      "GraphEditDistanceTests/is257()",
+      "GraphEditDistanceTests/is258()",
+      "GraphEditDistanceTests/is264()"
+    ]
+  }
+}

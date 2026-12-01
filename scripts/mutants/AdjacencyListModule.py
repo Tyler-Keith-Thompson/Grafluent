@@ -8,7 +8,7 @@
 # holds exactly `edgeCount` / `vertexCount` values, so its own array bounds check traps at the same
 # positions) and the maps' `reserveCapacity` (capacity only).
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   slotsappend      `v >= _identityCount` for `v == _identityCount` when a slot is set: the identity
 #                    also needs `newValue == v`, and every caller (`_appendSlot`) sets the next slot,
 #                    `_identityCount`, so a vertex above the count fails that test either way.
@@ -72,8 +72,6 @@ MUTANTS = [
     # Vertex slots: the identity and its end.
     Mutant("slotsgetnegative", VS, "UInt(bitPattern: v) < UInt(bitPattern: _identityCount) ? v : nil", "v < _identityCount ? v : nil"),
     Mutant("slotsgetbound", VS, "UInt(bitPattern: v) < UInt(bitPattern: _identityCount) ? v : nil", "UInt(bitPattern: v) <= UInt(bitPattern: _identityCount) ? v : nil"),
-    Mutant("slotsappend", VS, "v == _identityCount", "v >= _identityCount", nth=0),
-    Mutant("slotsremovelast", VS, "v == _identityCount &- 1", "v < _identityCount"),
     Mutant("slotswrite", VS, "                _writeTable()", "", mode="stmt"),
     Mutant("slotswriteloop", VS, "        for v in 0 ..< count { _table[unsafeBitCast(v, to: Vertex.self)] = v }", "", mode="stmt"),
     Mutant("slotswriteend", VS, "        _identityCount = -1", "", mode="stmt"),

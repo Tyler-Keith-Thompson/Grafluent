@@ -4,7 +4,7 @@
 # IncidenceMatrixTests runs second: it holds the matrices, conformers whose rows the views and the
 # defaults compute.
 #
-# Known equivalent mutants (they survive by design):
+# Known equivalent mutants, left out of MUTANTS:
 #   indexerfast       the identity fast path of the vertex indexer off: the vertices go through
 #   ucopyunindexed    the set, or the copy looks every member up; the same indices, time only.
 #   vincidentcomputed the view computing a list's incidence numbers instead of reading its row:
@@ -52,7 +52,6 @@ MUTANTS = [
     Mutant("sortuniqueascending", P, "indices[k &- 1] >= indices[k]", "indices[k &- 1] > indices[k]"),
     Mutant("sortuniquededupe", P, "indices[read] != indices[write &- 1]", "true"),
     Mutant("sortuniquefast", P, "    if ascending { return }", "", mode="stmt"),
-    Mutant("indexerfast", P, "UInt(bitPattern: i) < UInt(bitPattern: identityCount)", "false"),
 
     Mutant("planefillposition", P, "positionStorage[slot] = p", "positionStorage[slot] = q", mode="stmt"),
     Mutant("planerows", P, "body(offsets, members, incidences, rows, positions, rows)", "body(offsets, members, positions, rows, incidences, rows)"),
@@ -69,7 +68,6 @@ MUTANTS = [
     # UndirectedIncidenceList: construction and numbering.
     Mutant("ulistedvertices", U, "for v in vertices { _ = indexer.index(of: v) }", "", mode="stmt"),
     Mutant("ucopyindexed", U, "hypergraph.vertexIndexBound == set.count", "true"),
-    Mutant("ucopyunindexed", U, "hypergraph.vertexIndexBound == set.count", "false", nth=0),
     Mutant("uinsertvertexrow", U, "            _plane.appendVertex()", "", mode="stmt"),
     Mutant("uinsertflag", U, "return (inserted, _vertices[index])", "return (true, _vertices[index])", mode="stmt"),
     Mutant("uinsertmemberrow", U, "            if inserted { _plane.appendVertex() }", "", mode="stmt", nth=0),
@@ -94,7 +92,6 @@ MUTANTS = [
     Mutant("uforeach", U, "for q in range { body(members[q]) }", "for q in range.dropFirst() { body(members[q]) }", mode="stmt"),
 
     # UndirectedIncidenceList: equality and hashing.
-    Mutant("ueqincidences", U, "lhs._plane.incidenceCount == rhs._plane.incidenceCount", "true"),
     Mutant("ueqfastmembers", U, "lhs._plane.members == rhs._plane.members", "true"),
     Mutant("ueqsameorder", U, "            return _sameRowMultiset(lhs._plane.rows(), rhs._plane.rows())", "            return false", mode="stmt"),
     Mutant("ueqmissing", U, "lhs._vertices.firstIndex(of: v)", "Optional(lhs._vertices.firstIndex(of: v) ?? 0)"),
@@ -104,7 +101,6 @@ MUTANTS = [
     Mutant("uhashedgeorder", U, "            hyperedgeSum &+= _mixHash(Int(bitPattern: memberSum &+ UInt(bitPattern: _plane.size(of: p))))", "            hyperedgeSum = hyperedgeSum &* 31 &+ _mixHash(Int(bitPattern: memberSum &+ UInt(bitPattern: _plane.size(of: p))))", mode="stmt"),
     Mutant("uhashedges", U, "        hasher.combine(hyperedgeSum)", "", mode="stmt"),
     Mutant("uhashvertices", U, "        hasher.combine(vertexSum)", "", mode="stmt"),
-    Mutant("uhashsize", U, "memberSum &+ UInt(bitPattern: _plane.size(of: p))", "memberSum", nth=1),
 
     # UndirectedIncidenceList: Codable and descriptions.
     Mutant("udecoderepeat", U, "set.count == vertexList.count", "true"),
@@ -160,7 +156,6 @@ MUTANTS = [
     Mutant("dforeachtargets", D, "            for q in targetRange { body(members[q]) }", "", mode="stmt"),
 
     # IncidenceList: equality and hashing.
-    Mutant("deqtargetcount", D, "lhs._targets.incidenceCount == rhs._targets.incidenceCount", "true"),
     Mutant("deqseparator", D, "[-1]", "[]"),
     Mutant("deqfasttargets", D, "lhs._targets.members == rhs._targets.members", "true"),
     Mutant("deqmap", D, "            toLeft[i] = j", "", mode="stmt"),
@@ -198,7 +193,6 @@ MUTANTS = [
     Mutant("vhyperedgeof", V, "_memberOffsets[middle] <= q", "_memberOffsets[middle] < q"),
     Mutant("vcomputedrank", V, "_memberOffsets[h] &+ base._memberRank(ofIndex: i, inHyperedgeAt: _position(h))", "_memberOffsets[h]"),
     Mutant("vincidentedge", V, "IncidentEdgeIndices(range: _memberOffsets[h] ..< _memberOffsets[h &+ 1])", "IncidentEdgeIndices(range: 0 ..< _memberOffsets[h &+ 1] &- _memberOffsets[h])"),
-    Mutant("vincidentcomputed", V, "        if _hasPlane { return IncidentEdgeIndices(row: _plane.row(vertex)) }", "", mode="stmt"),
     Mutant("vincidentvertex", V, "IncidentEdgeIndices(row: _plane.row(vertex))", "IncidentEdgeIndices(row: _plane.hyperedgeRow(vertex))"),
     Mutant("vdegreeedge", V, "return _memberOffsets[h &+ 1] &- _memberOffsets[h]", "return _memberOffsets[h &+ 1]", mode="stmt"),
     Mutant("vdegreevertex", V, "if vertex < _n { return base.degree(ofIndex: vertex) }", "", mode="stmt"),
@@ -206,7 +200,6 @@ MUTANTS = [
     Mutant("vendpointsplane", V, "if _hasPlane { return (_plane.members[position], _n &+ _plane.hyperedgeOfIncidence[position]) }", "if _hasPlane { return (_plane.members[position], _plane.hyperedgeOfIncidence[position]) }", mode="stmt"),
     Mutant("vendpointsfallback", V, "base._memberIndex(atRank: position &- _memberOffsets[h], inHyperedgeAt: _position(h))", "base._memberIndex(atRank: 0, inHyperedgeAt: _position(h))"),
     Mutant("vedgeindexcheck", V, '        precondition(position >= 0 && position < _p, "Edge position \\(position) is out of range 0..<\\(_p)")', "", mode="stmt", nth=0),
-    Mutant("vendpointcheck", V, '        precondition(position >= 0 && position < _p, "Edge position \\(position) is out of range 0..<\\(_p)")', "", mode="stmt", nth=1),
     Mutant("vrowsshift", V, "neighbors[k] = n &+ hyperedges[hyperedgeStart &+ j]", "neighbors[k] = hyperedges[hyperedgeStart &+ j]", mode="stmt"),
     Mutant("vrowsincidence", V, "edges[k] = incidences[incidenceStart &+ j]", "edges[k] = j", mode="stmt"),
     Mutant("vrowsedge", V, "neighbors[k] = members[q]", "neighbors[k] = q", mode="stmt"),
@@ -267,12 +260,10 @@ MUTANTS = [
     Mutant("sizehistogram", A, "size(ofHyperedgeAt: position)", "Swift.min(size(ofHyperedgeAt: position), 2)", nth=4),
     Mutant("dualvertices", A, "OrderedSet(uncheckedUniqueElements: _positions())", "OrderedSet(uncheckedUniqueElements: _positions().reversed())"),
     Mutant("cliquerepeat", A, "w > u && stamp[w] != u", "w > u"),
-    Mutant("cliqueself", A, "w > u && stamp[w] != u", "w >= u && stamp[w] != u"),
     Mutant("cliquesort", A, "            found.sort()", "", mode="stmt", nth=0),
     Mutant("cliquevertices", A, "for i in 0 ..< n { vertices.append(vertex(atIndex: i)) }", "for i in 0 ..< n { vertices.append(vertex(atIndex: n &- 1 &- i)) }", mode="stmt"),
     Mutant("linethreshold", A, "counts[q] >= s", "counts[q] > s"),
     Mutant("linereset", A, "                counts[q] = 0", "", mode="stmt"),
-    Mutant("linetouched", A, "if counts[q] == 0 { touched.append(q) }", "touched.append(q)", mode="stmt"),
     Mutant("linevertices", A, "ContiguousArray(_positions())", "ContiguousArray(_positions().reversed())"),
     Mutant("components", A, "sets.union(first, v)", "", mode="stmt"),
     Mutant("connectedcount", A, "return sets.setCount == 1", "return sets.setCount <= 1", mode="stmt"),
@@ -287,7 +278,6 @@ MUTANTS = [
     Mutant("lineself", A, "q > p", "q >= p"),
     Mutant("lineordered", A, "            if ordered { touched.sort() }", "", mode="stmt"),
     Mutant("scomponentsone", A, "if first < 0 { first = h } else { sets.union(first, h) }", "if first < 0 { first = h }", mode="stmt"),
-    Mutant("scomponentsfast", A, "s == 1", "false", nth=1),
 
     # Directed algorithms: the dual, classes, histograms and the clique expansion.
     Mutant("ddualsources", B, "_transposedPlane(vertexCount: n, hyperedgeCount: m, targets: false)", "_transposedPlane(vertexCount: n, hyperedgeCount: m, targets: true)"),
@@ -319,11 +309,8 @@ MUTANTS = [
     # B-Visit and F-Visit.
     Mutant("visitdecrement", B, "                remaining[p] &-= 1", "", mode="stmt"),
     Mutant("visitany", B, "guard remaining[p] == 0 else { continue }", "", mode="stmt"),
-    Mutant("visitzero", B, "guard remaining[p] == 0 else { continue }", "guard remaining[p] <= 0 else { continue }", mode="stmt"),
     Mutant("visitreach", B, "backward ? sourceIndices(ofHyperedgeAt: position) : targetIndices(ofHyperedgeAt: position)", "backward ? targetIndices(ofHyperedgeAt: position) : sourceIndices(ofHyperedgeAt: position)"),
     Mutant("visitrepeat", B, "!reached[w]", "true"),
-    Mutant("visitstop", B, "                    if w == stop { return reached }", "", mode="stmt"),
-    Mutant("visitstartstop", B, "        if start == stop { return reached }", "", mode="stmt"),
     Mutant("visitstart", B, "        reached[start] = true", "", mode="stmt"),
     Mutant("isbconnected", B, "_visit(from: s, backward: false, stop: t)[t]", "_visit(from: s, backward: true, stop: t)[t]"),
     Mutant("isfconnected", B, "_visit(from: t, backward: true, stop: s)[s]", "_visit(from: s, backward: true, stop: t)[t]"),

@@ -1,0 +1,1556 @@
+{
+  "linkback": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/property()",
+      "ChordalTests/againstBruteForce()",
+      "CliqueConformanceTests/laziness()",
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximalCliquesAgainstSubsets()",
+      "CliqueRepresentationTests/adjacencyListUndirected26()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected22()",
+      "CliqueRepresentationTests/colliderVertices01()",
+      "CliqueRepresentationTests/colliderVertices02()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/compressedSparseRow23()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/reversedRows01()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/undirectedAdjacencyList27()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "CliqueReviewTests/documentedOrder(n:numerator:denominator:seed:)",
+      "CliqueReviewTests/pivotTieByIndex()",
+      "MaximalCliqueTests/maximalCliques121()",
+      "MaximalCliqueTests/maximalCliques122()"
+    ]
+  },
+  "corefilter": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueConformanceTests/genericCode()",
+      "CliqueConformanceTests/noHashing()",
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/vertexCliqueNumbers()",
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximumCliqueAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueDenseAgainstSubsets()",
+      "CliqueRepresentationTests/adjacencyListUndirected05()",
+      "CliqueRepresentationTests/adjacencyListUndirected06()",
+      "CliqueRepresentationTests/adjacencyListUndirected07()",
+      "CliqueRepresentationTests/adjacencyListUndirected12()",
+      "CliqueRepresentationTests/adjacencyListUndirected13()",
+      "CliqueRepresentationTests/adjacencyListUndirected14()",
+      "CliqueRepresentationTests/adjacencyListUndirected21()",
+      "CliqueRepresentationTests/adjacencyListUndirected35()",
+      "CliqueRepresentationTests/adjacencyListUndirected36()",
+      "CliqueRepresentationTests/adjacencyListUndirected38()",
+      "CliqueRepresentationTests/adjacencyListUndirected39()",
+      "CliqueRepresentationTests/adjacencyListUndirected42()",
+      "CliqueRepresentationTests/adjacencyListUndirected43()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected05()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected06()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected07()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected12()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected13()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected19()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected28()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected29()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected31()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected32()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected35()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected36()",
+      "CliqueRepresentationTests/colliderVertices01()",
+      "CliqueRepresentationTests/compressedSparseRow05()",
+      "CliqueRepresentationTests/compressedSparseRow06()",
+      "CliqueRepresentationTests/compressedSparseRow07()",
+      "CliqueRepresentationTests/compressedSparseRow12()",
+      "CliqueRepresentationTests/compressedSparseRow13()",
+      "CliqueRepresentationTests/compressedSparseRow19()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/compressedSparseRow28()",
+      "CliqueRepresentationTests/compressedSparseRow29()",
+      "CliqueRepresentationTests/compressedSparseRow31()",
+      "CliqueRepresentationTests/compressedSparseRow32()",
+      "CliqueRepresentationTests/compressedSparseRow35()",
+      "CliqueRepresentationTests/compressedSparseRow36()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/plainGraph03()",
+      "CliqueRepresentationTests/plainGraph07()",
+      "CliqueRepresentationTests/reversedRows03()",
+      "CliqueRepresentationTests/reversedRows07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList05()",
+      "CliqueRepresentationTests/undirectedAdjacencyList06()",
+      "CliqueRepresentationTests/undirectedAdjacencyList07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList12()",
+      "CliqueRepresentationTests/undirectedAdjacencyList13()",
+      "CliqueRepresentationTests/undirectedAdjacencyList14()",
+      "CliqueRepresentationTests/undirectedAdjacencyList21()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/undirectedAdjacencyList35()",
+      "CliqueRepresentationTests/undirectedAdjacencyList36()",
+      "CliqueRepresentationTests/undirectedAdjacencyList38()",
+      "CliqueRepresentationTests/undirectedAdjacencyList39()",
+      "CliqueRepresentationTests/undirectedAdjacencyList42()",
+      "CliqueRepresentationTests/undirectedAdjacencyList43()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "CliqueRepresentationTests/vertexIndexedGraph03()",
+      "CliqueRepresentationTests/vertexIndexedGraph07()",
+      "DegenerateGraphTests/cliqueNumber043()",
+      "DegenerateGraphTests/cliqueNumber053()",
+      "DegenerateGraphTests/lexicographicallyFirstMaximumClique042()",
+      "DegenerateGraphTests/lexicographicallyFirstMaximumClique052()",
+      "MaximumCliqueTests/cliqueNumber212()",
+      "MaximumCliqueTests/cliqueNumber220()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique211()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique219()"
+    ]
+  },
+  "singleton": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()",
+      "BronKerboschEventsTests/trivialAndValueSemantics()",
+      "ChordalTests/againstBruteForce()",
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/containing()",
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximalCliquesAgainstSubsets()",
+      "CliqueRepresentationTests/adjacencyListUndirected02()",
+      "CliqueRepresentationTests/adjacencyListUndirected03()",
+      "CliqueRepresentationTests/adjacencyListUndirected04()",
+      "CliqueRepresentationTests/adjacencyListUndirected20()",
+      "CliqueRepresentationTests/adjacencyListUndirected21()",
+      "CliqueRepresentationTests/adjacencyListUndirected32()",
+      "CliqueRepresentationTests/adjacencyListUndirected41()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected02()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected03()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected04()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected18()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected19()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected26()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected34()",
+      "CliqueRepresentationTests/compressedSparseRow02()",
+      "CliqueRepresentationTests/compressedSparseRow03()",
+      "CliqueRepresentationTests/compressedSparseRow04()",
+      "CliqueRepresentationTests/compressedSparseRow18()",
+      "CliqueRepresentationTests/compressedSparseRow19()",
+      "CliqueRepresentationTests/compressedSparseRow26()",
+      "CliqueRepresentationTests/compressedSparseRow34()",
+      "CliqueRepresentationTests/plainGraph03()",
+      "CliqueRepresentationTests/reversedRows03()",
+      "CliqueRepresentationTests/undirectedAdjacencyList02()",
+      "CliqueRepresentationTests/undirectedAdjacencyList03()",
+      "CliqueRepresentationTests/undirectedAdjacencyList04()",
+      "CliqueRepresentationTests/undirectedAdjacencyList20()",
+      "CliqueRepresentationTests/undirectedAdjacencyList21()",
+      "CliqueRepresentationTests/undirectedAdjacencyList32()",
+      "CliqueRepresentationTests/undirectedAdjacencyList41()",
+      "CliqueRepresentationTests/vertexIndexedGraph03()",
+      "DegenerateGraphTests/maximalCliques011()",
+      "DegenerateGraphTests/maximalCliques021()",
+      "DegenerateGraphTests/maximalCliques031()",
+      "MaximalCliqueTests/maximalCliques115()",
+      "MaximalCliqueTests/maximalCliques116()"
+    ]
+  },
+  "pivotscore": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()"
+    ]
+  },
+  "pivotscorex": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()",
+      "CliqueReviewTests/documentedOrder(n:numerator:denominator:seed:)",
+      "CliqueReviewTests/pivotTieByIndex()"
+    ]
+  },
+  "pivotbranches": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()",
+      "CliqueReviewTests/documentedOrder(n:numerator:denominator:seed:)",
+      "CliqueReviewTests/pivotTieByIndex()"
+    ]
+  },
+  "movetox": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliqueReviewTests/documentedOrder(n:numerator:denominator:seed:)",
+      "CliqueReviewTests/pivotTieByIndex()"
+    ]
+  },
+  "removefromp": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/property()",
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliqueReviewTests/documentedOrder(n:numerator:denominator:seed:)",
+      "CliqueReviewTests/pivotTieByIndex()"
+    ]
+  },
+  "xhalf": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()",
+      "ChordalTests/againstBruteForce()",
+      "CliqueConformanceTests/iteratorsStartOverAndCopy()",
+      "CliqueConformanceTests/laziness()",
+      "CliqueListingTests/againstSubsets()",
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximalCliquesAgainstSubsets()",
+      "CliqueRepresentationTests/adjacencyListUndirected10()",
+      "CliqueRepresentationTests/adjacencyListUndirected11()",
+      "CliqueRepresentationTests/adjacencyListUndirected12()",
+      "CliqueRepresentationTests/adjacencyListUndirected17()",
+      "CliqueRepresentationTests/adjacencyListUndirected18()",
+      "CliqueRepresentationTests/adjacencyListUndirected25()",
+      "CliqueRepresentationTests/adjacencyListUndirected26()",
+      "CliqueRepresentationTests/adjacencyListUndirected27()",
+      "CliqueRepresentationTests/adjacencyListUndirected33()",
+      "CliqueRepresentationTests/adjacencyListUndirected35()",
+      "CliqueRepresentationTests/adjacencyListUndirected36()",
+      "CliqueRepresentationTests/adjacencyListUndirected37()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected10()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected11()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected12()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected16()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected21()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected22()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected23()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected28()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected29()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected30()",
+      "CliqueRepresentationTests/colliderVertices01()",
+      "CliqueRepresentationTests/colliderVertices02()",
+      "CliqueRepresentationTests/compressedSparseRow10()",
+      "CliqueRepresentationTests/compressedSparseRow11()",
+      "CliqueRepresentationTests/compressedSparseRow12()",
+      "CliqueRepresentationTests/compressedSparseRow16()",
+      "CliqueRepresentationTests/compressedSparseRow21()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/compressedSparseRow23()",
+      "CliqueRepresentationTests/compressedSparseRow28()",
+      "CliqueRepresentationTests/compressedSparseRow29()",
+      "CliqueRepresentationTests/compressedSparseRow30()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/plainGraph05()",
+      "CliqueRepresentationTests/plainGraph06()",
+      "CliqueRepresentationTests/plainGraph07()",
+      "CliqueRepresentationTests/reversedRows01()",
+      "CliqueRepresentationTests/reversedRows05()",
+      "CliqueRepresentationTests/reversedRows06()",
+      "CliqueRepresentationTests/reversedRows07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList10()",
+      "CliqueRepresentationTests/undirectedAdjacencyList11()",
+      "CliqueRepresentationTests/undirectedAdjacencyList12()",
+      "CliqueRepresentationTests/undirectedAdjacencyList17()",
+      "CliqueRepresentationTests/undirectedAdjacencyList18()",
+      "CliqueRepresentationTests/undirectedAdjacencyList25()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/undirectedAdjacencyList27()",
+      "CliqueRepresentationTests/undirectedAdjacencyList33()",
+      "CliqueRepresentationTests/undirectedAdjacencyList35()",
+      "CliqueRepresentationTests/undirectedAdjacencyList36()",
+      "CliqueRepresentationTests/undirectedAdjacencyList37()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "CliqueRepresentationTests/vertexIndexedGraph05()",
+      "CliqueRepresentationTests/vertexIndexedGraph06()",
+      "CliqueRepresentationTests/vertexIndexedGraph07()",
+      "CliqueReviewTests/documentedOrder(n:numerator:denominator:seed:)",
+      "CliqueReviewTests/pivotTieByIndex()",
+      "MaximalCliqueTests/maximalCliqueCount123()",
+      "MaximalCliqueTests/maximalCliques105()",
+      "MaximalCliqueTests/maximalCliques106()",
+      "MaximalCliqueTests/maximalCliques107()",
+      "MaximalCliqueTests/maximalCliques112()",
+      "MaximalCliqueTests/maximalCliques113()",
+      "MaximalCliqueTests/maximalCliques120()",
+      "MaximalCliqueTests/maximalCliques121()",
+      "MaximalCliqueTests/maximalCliques122()"
+    ]
+  },
+  "cliquesort": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()",
+      "CliqueConformanceTests/genericCode()",
+      "CliqueConformanceTests/laziness()",
+      "CliqueConformanceTests/noHashing()",
+      "CliqueConformanceTests/sendable()",
+      "CliqueConformanceTests/valueSemantics()",
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximalCliquesAgainstSubsets()",
+      "CliqueRepresentationTests/adjacencyListUndirected07()",
+      "CliqueRepresentationTests/adjacencyListUndirected12()",
+      "CliqueRepresentationTests/adjacencyListUndirected13()",
+      "CliqueRepresentationTests/adjacencyListUndirected14()",
+      "CliqueRepresentationTests/adjacencyListUndirected15()",
+      "CliqueRepresentationTests/adjacencyListUndirected16()",
+      "CliqueRepresentationTests/adjacencyListUndirected17()",
+      "CliqueRepresentationTests/adjacencyListUndirected23()",
+      "CliqueRepresentationTests/adjacencyListUndirected24()",
+      "CliqueRepresentationTests/adjacencyListUndirected26()",
+      "CliqueRepresentationTests/adjacencyListUndirected27()",
+      "CliqueRepresentationTests/adjacencyListUndirected35()",
+      "CliqueRepresentationTests/adjacencyListUndirected36()",
+      "CliqueRepresentationTests/adjacencyListUndirected37()",
+      "CliqueRepresentationTests/adjacencyListUndirected42()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected07()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected12()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected13()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected14()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected15()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected16()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected22()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected23()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected28()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected29()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected30()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected35()",
+      "CliqueRepresentationTests/colliderVertices01()",
+      "CliqueRepresentationTests/colliderVertices02()",
+      "CliqueRepresentationTests/compressedSparseRow07()",
+      "CliqueRepresentationTests/compressedSparseRow12()",
+      "CliqueRepresentationTests/compressedSparseRow13()",
+      "CliqueRepresentationTests/compressedSparseRow14()",
+      "CliqueRepresentationTests/compressedSparseRow15()",
+      "CliqueRepresentationTests/compressedSparseRow16()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/compressedSparseRow23()",
+      "CliqueRepresentationTests/compressedSparseRow28()",
+      "CliqueRepresentationTests/compressedSparseRow29()",
+      "CliqueRepresentationTests/compressedSparseRow30()",
+      "CliqueRepresentationTests/compressedSparseRow35()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/plainGraph02()",
+      "CliqueRepresentationTests/plainGraph05()",
+      "CliqueRepresentationTests/plainGraph07()",
+      "CliqueRepresentationTests/reversedRows01()",
+      "CliqueRepresentationTests/reversedRows02()",
+      "CliqueRepresentationTests/reversedRows05()",
+      "CliqueRepresentationTests/reversedRows07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList12()",
+      "CliqueRepresentationTests/undirectedAdjacencyList13()",
+      "CliqueRepresentationTests/undirectedAdjacencyList14()",
+      "CliqueRepresentationTests/undirectedAdjacencyList15()",
+      "CliqueRepresentationTests/undirectedAdjacencyList16()",
+      "CliqueRepresentationTests/undirectedAdjacencyList17()",
+      "CliqueRepresentationTests/undirectedAdjacencyList23()",
+      "CliqueRepresentationTests/undirectedAdjacencyList24()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/undirectedAdjacencyList27()",
+      "CliqueRepresentationTests/undirectedAdjacencyList35()",
+      "CliqueRepresentationTests/undirectedAdjacencyList36()",
+      "CliqueRepresentationTests/undirectedAdjacencyList37()",
+      "CliqueRepresentationTests/undirectedAdjacencyList42()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "CliqueRepresentationTests/vertexIndexedGraph02()",
+      "CliqueRepresentationTests/vertexIndexedGraph05()",
+      "CliqueRepresentationTests/vertexIndexedGraph07()",
+      "CliqueReviewTests/documentedOrder(n:numerator:denominator:seed:)",
+      "CliqueReviewTests/pivotTieByIndex()",
+      "DigraphUndirectedTests/maximalCliques511()",
+      "MaximalCliqueTests/maximalCliqueCount123()",
+      "MaximalCliqueTests/maximalCliques101()",
+      "MaximalCliqueTests/maximalCliques102()",
+      "MaximalCliqueTests/maximalCliques107()",
+      "MaximalCliqueTests/maximalCliques108()",
+      "MaximalCliqueTests/maximalCliques109()",
+      "MaximalCliqueTests/maximalCliques110()",
+      "MaximalCliqueTests/maximalCliques111()",
+      "MaximalCliqueTests/maximalCliques112()",
+      "MaximalCliqueTests/maximalCliques118()",
+      "MaximalCliqueTests/maximalCliques119()",
+      "MaximalCliqueTests/maximalCliques121()",
+      "MaximalCliqueTests/maximalCliques122()"
+    ]
+  },
+  "ceiling": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueConformanceTests/genericCode()",
+      "CliqueConformanceTests/noHashing()",
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/vertexCliqueNumbers()",
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximumCliqueAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueDenseAgainstSubsets()",
+      "CliqueRepresentationTests/adjacencyListUndirected05()",
+      "CliqueRepresentationTests/adjacencyListUndirected06()",
+      "CliqueRepresentationTests/adjacencyListUndirected07()",
+      "CliqueRepresentationTests/adjacencyListUndirected12()",
+      "CliqueRepresentationTests/adjacencyListUndirected13()",
+      "CliqueRepresentationTests/adjacencyListUndirected14()",
+      "CliqueRepresentationTests/adjacencyListUndirected21()",
+      "CliqueRepresentationTests/adjacencyListUndirected26()",
+      "CliqueRepresentationTests/adjacencyListUndirected35()",
+      "CliqueRepresentationTests/adjacencyListUndirected36()",
+      "CliqueRepresentationTests/adjacencyListUndirected38()",
+      "CliqueRepresentationTests/adjacencyListUndirected39()",
+      "CliqueRepresentationTests/adjacencyListUndirected42()",
+      "CliqueRepresentationTests/adjacencyListUndirected43()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected05()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected06()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected07()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected12()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected13()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected19()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected22()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected28()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected29()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected31()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected32()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected35()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected36()",
+      "CliqueRepresentationTests/colliderVertices01()",
+      "CliqueRepresentationTests/compressedSparseRow05()",
+      "CliqueRepresentationTests/compressedSparseRow06()",
+      "CliqueRepresentationTests/compressedSparseRow07()",
+      "CliqueRepresentationTests/compressedSparseRow12()",
+      "CliqueRepresentationTests/compressedSparseRow13()",
+      "CliqueRepresentationTests/compressedSparseRow19()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/compressedSparseRow28()",
+      "CliqueRepresentationTests/compressedSparseRow29()",
+      "CliqueRepresentationTests/compressedSparseRow31()",
+      "CliqueRepresentationTests/compressedSparseRow32()",
+      "CliqueRepresentationTests/compressedSparseRow35()",
+      "CliqueRepresentationTests/compressedSparseRow36()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/plainGraph03()",
+      "CliqueRepresentationTests/plainGraph07()",
+      "CliqueRepresentationTests/reversedRows01()",
+      "CliqueRepresentationTests/reversedRows03()",
+      "CliqueRepresentationTests/reversedRows07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList05()",
+      "CliqueRepresentationTests/undirectedAdjacencyList06()",
+      "CliqueRepresentationTests/undirectedAdjacencyList07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList12()",
+      "CliqueRepresentationTests/undirectedAdjacencyList13()",
+      "CliqueRepresentationTests/undirectedAdjacencyList14()",
+      "CliqueRepresentationTests/undirectedAdjacencyList21()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/undirectedAdjacencyList35()",
+      "CliqueRepresentationTests/undirectedAdjacencyList36()",
+      "CliqueRepresentationTests/undirectedAdjacencyList38()",
+      "CliqueRepresentationTests/undirectedAdjacencyList39()",
+      "CliqueRepresentationTests/undirectedAdjacencyList42()",
+      "CliqueRepresentationTests/undirectedAdjacencyList43()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "CliqueRepresentationTests/vertexIndexedGraph03()",
+      "CliqueRepresentationTests/vertexIndexedGraph07()",
+      "DegenerateGraphTests/cliqueNumber043()",
+      "DegenerateGraphTests/cliqueNumber053()",
+      "DegenerateGraphTests/lexicographicallyFirstMaximumClique042()",
+      "DegenerateGraphTests/lexicographicallyFirstMaximumClique052()",
+      "MaximumCliqueTests/cliqueNumber212()",
+      "MaximumCliqueTests/cliqueNumber220()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique211()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique219()"
+    ]
+  },
+  "corepruning": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/vertexCliqueNumbers()",
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximumCliqueAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueDenseAgainstSubsets()",
+      "CliqueRepresentationTests/adjacencyListUndirected05()",
+      "CliqueRepresentationTests/adjacencyListUndirected06()",
+      "CliqueRepresentationTests/adjacencyListUndirected12()",
+      "CliqueRepresentationTests/adjacencyListUndirected13()",
+      "CliqueRepresentationTests/adjacencyListUndirected14()",
+      "CliqueRepresentationTests/adjacencyListUndirected21()",
+      "CliqueRepresentationTests/adjacencyListUndirected35()",
+      "CliqueRepresentationTests/adjacencyListUndirected36()",
+      "CliqueRepresentationTests/adjacencyListUndirected38()",
+      "CliqueRepresentationTests/adjacencyListUndirected39()",
+      "CliqueRepresentationTests/adjacencyListUndirected42()",
+      "CliqueRepresentationTests/adjacencyListUndirected43()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected05()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected06()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected12()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected13()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected19()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected28()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected29()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected31()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected32()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected35()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected36()",
+      "CliqueRepresentationTests/colliderVertices01()",
+      "CliqueRepresentationTests/compressedSparseRow05()",
+      "CliqueRepresentationTests/compressedSparseRow06()",
+      "CliqueRepresentationTests/compressedSparseRow12()",
+      "CliqueRepresentationTests/compressedSparseRow13()",
+      "CliqueRepresentationTests/compressedSparseRow19()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/compressedSparseRow28()",
+      "CliqueRepresentationTests/compressedSparseRow29()",
+      "CliqueRepresentationTests/compressedSparseRow31()",
+      "CliqueRepresentationTests/compressedSparseRow32()",
+      "CliqueRepresentationTests/compressedSparseRow35()",
+      "CliqueRepresentationTests/compressedSparseRow36()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/plainGraph03()",
+      "CliqueRepresentationTests/plainGraph07()",
+      "CliqueRepresentationTests/reversedRows03()",
+      "CliqueRepresentationTests/reversedRows07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList05()",
+      "CliqueRepresentationTests/undirectedAdjacencyList06()",
+      "CliqueRepresentationTests/undirectedAdjacencyList12()",
+      "CliqueRepresentationTests/undirectedAdjacencyList13()",
+      "CliqueRepresentationTests/undirectedAdjacencyList14()",
+      "CliqueRepresentationTests/undirectedAdjacencyList21()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/undirectedAdjacencyList35()",
+      "CliqueRepresentationTests/undirectedAdjacencyList36()",
+      "CliqueRepresentationTests/undirectedAdjacencyList38()",
+      "CliqueRepresentationTests/undirectedAdjacencyList39()",
+      "CliqueRepresentationTests/undirectedAdjacencyList42()",
+      "CliqueRepresentationTests/undirectedAdjacencyList43()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "CliqueRepresentationTests/vertexIndexedGraph03()",
+      "CliqueRepresentationTests/vertexIndexedGraph07()",
+      "DegenerateGraphTests/cliqueNumber043()",
+      "DegenerateGraphTests/cliqueNumber053()",
+      "DegenerateGraphTests/lexicographicallyFirstMaximumClique042()",
+      "DegenerateGraphTests/lexicographicallyFirstMaximumClique052()",
+      "MaximumCliqueTests/cliqueNumber212()",
+      "MaximumCliqueTests/cliqueNumber220()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique211()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique219()"
+    ]
+  },
+  "fastorder": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximumCliqueAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueDenseAgainstSubsets()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique203()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique211()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique213()"
+    ]
+  },
+  "lexleast": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximumCliqueAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueDenseAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueStaleWitness()",
+      "CliqueRepresentationTests/adjacencyListUndirected13()",
+      "CliqueRepresentationTests/adjacencyListUndirected14()",
+      "CliqueRepresentationTests/adjacencyListUndirected17()",
+      "CliqueRepresentationTests/adjacencyListUndirected26()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected13()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected16()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected22()",
+      "CliqueRepresentationTests/colliderVertices01()",
+      "CliqueRepresentationTests/compressedSparseRow13()",
+      "CliqueRepresentationTests/compressedSparseRow16()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/plainGraph05()",
+      "CliqueRepresentationTests/reversedRows01()",
+      "CliqueRepresentationTests/reversedRows05()",
+      "CliqueRepresentationTests/undirectedAdjacencyList13()",
+      "CliqueRepresentationTests/undirectedAdjacencyList14()",
+      "CliqueRepresentationTests/undirectedAdjacencyList17()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "CliqueRepresentationTests/vertexIndexedGraph05()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique211()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique213()"
+    ]
+  },
+  "crossprune": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximumCliqueAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueDenseAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueStaleWitness()"
+    ]
+  },
+  "witnessreset": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliquePropertyTests/maximumCliqueStaleWitness()"
+    ]
+  },
+  "openrestrict": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximumCliqueAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueDenseAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueStaleWitness()",
+      "CliqueRepresentationTests/adjacencyListUndirected28()",
+      "CliqueRepresentationTests/adjacencyListUndirected34()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected24()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected27()",
+      "CliqueRepresentationTests/compressedSparseRow24()",
+      "CliqueRepresentationTests/compressedSparseRow27()",
+      "CliqueRepresentationTests/undirectedAdjacencyList28()",
+      "CliqueRepresentationTests/undirectedAdjacencyList34()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique217()"
+    ]
+  },
+  "restzero": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliquePropertyTests/maximumCliqueLastVertex()"
+    ]
+  },
+  "bbmc_greedy": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliquePropertyTests/largerSimpleGraphs()",
+      "CliquePropertyTests/maximumCliqueAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueDenseAgainstSubsets()",
+      "CliquePropertyTests/maximumCliqueLastVertex()",
+      "CliquePropertyTests/maximumCliqueStaleWitness()",
+      "CliqueRepresentationTests/adjacencyListUndirected10()",
+      "CliqueRepresentationTests/adjacencyListUndirected11()",
+      "CliqueRepresentationTests/adjacencyListUndirected17()",
+      "CliqueRepresentationTests/adjacencyListUndirected18()",
+      "CliqueRepresentationTests/adjacencyListUndirected19()",
+      "CliqueRepresentationTests/adjacencyListUndirected25()",
+      "CliqueRepresentationTests/adjacencyListUndirected28()",
+      "CliqueRepresentationTests/adjacencyListUndirected34()",
+      "CliqueRepresentationTests/adjacencyListUndirected37()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected10()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected11()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected16()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected17()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected21()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected24()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected27()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected30()",
+      "CliqueRepresentationTests/compressedSparseRow10()",
+      "CliqueRepresentationTests/compressedSparseRow11()",
+      "CliqueRepresentationTests/compressedSparseRow16()",
+      "CliqueRepresentationTests/compressedSparseRow17()",
+      "CliqueRepresentationTests/compressedSparseRow21()",
+      "CliqueRepresentationTests/compressedSparseRow24()",
+      "CliqueRepresentationTests/compressedSparseRow27()",
+      "CliqueRepresentationTests/compressedSparseRow30()",
+      "CliqueRepresentationTests/plainGraph05()",
+      "CliqueRepresentationTests/plainGraph06()",
+      "CliqueRepresentationTests/reversedRows05()",
+      "CliqueRepresentationTests/reversedRows06()",
+      "CliqueRepresentationTests/undirectedAdjacencyList10()",
+      "CliqueRepresentationTests/undirectedAdjacencyList11()",
+      "CliqueRepresentationTests/undirectedAdjacencyList17()",
+      "CliqueRepresentationTests/undirectedAdjacencyList18()",
+      "CliqueRepresentationTests/undirectedAdjacencyList19()",
+      "CliqueRepresentationTests/undirectedAdjacencyList25()",
+      "CliqueRepresentationTests/undirectedAdjacencyList28()",
+      "CliqueRepresentationTests/undirectedAdjacencyList34()",
+      "CliqueRepresentationTests/undirectedAdjacencyList37()",
+      "CliqueRepresentationTests/vertexIndexedGraph05()",
+      "CliqueRepresentationTests/vertexIndexedGraph06()",
+      "MaximumCliqueTests/cliqueNumber210()",
+      "MaximumCliqueTests/cliqueNumber214()",
+      "MaximumCliqueTests/cliqueNumber218()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique209()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique211()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique213()",
+      "MaximumCliqueTests/lexicographicallyFirstMaximumClique217()"
+    ]
+  },
+  "clusteringzero": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueCheckedTests/clusteringIndexed()",
+      "CliqueConformanceTests/genericCode()",
+      "CliqueConformanceTests/noHashing()",
+      "CliqueConformanceTests/valueSemantics()",
+      "CliquePropertyTests/directedThenUndirected()",
+      "CliquePropertyTests/trianglesAgainstTriples()",
+      "CliqueRepresentationTests/adjacencyListUndirected05()",
+      "CliqueRepresentationTests/adjacencyListUndirected06()",
+      "CliqueRepresentationTests/adjacencyListUndirected07()",
+      "CliqueRepresentationTests/adjacencyListUndirected12()",
+      "CliqueRepresentationTests/adjacencyListUndirected13()",
+      "CliqueRepresentationTests/adjacencyListUndirected14()",
+      "CliqueRepresentationTests/adjacencyListUndirected21()",
+      "CliqueRepresentationTests/adjacencyListUndirected26()",
+      "CliqueRepresentationTests/adjacencyListUndirected35()",
+      "CliqueRepresentationTests/adjacencyListUndirected38()",
+      "CliqueRepresentationTests/adjacencyListUndirected39()",
+      "CliqueRepresentationTests/adjacencyListUndirected42()",
+      "CliqueRepresentationTests/adjacencyListUndirected43()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected05()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected06()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected07()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected12()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected13()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected19()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected22()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected28()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected31()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected32()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected35()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected36()",
+      "CliqueRepresentationTests/colliderVertices01()",
+      "CliqueRepresentationTests/compressedSparseRow05()",
+      "CliqueRepresentationTests/compressedSparseRow06()",
+      "CliqueRepresentationTests/compressedSparseRow07()",
+      "CliqueRepresentationTests/compressedSparseRow12()",
+      "CliqueRepresentationTests/compressedSparseRow13()",
+      "CliqueRepresentationTests/compressedSparseRow19()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/compressedSparseRow28()",
+      "CliqueRepresentationTests/compressedSparseRow31()",
+      "CliqueRepresentationTests/compressedSparseRow32()",
+      "CliqueRepresentationTests/compressedSparseRow35()",
+      "CliqueRepresentationTests/compressedSparseRow36()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/plainGraph03()",
+      "CliqueRepresentationTests/reversedRows01()",
+      "CliqueRepresentationTests/reversedRows03()",
+      "CliqueRepresentationTests/undirectedAdjacencyList05()",
+      "CliqueRepresentationTests/undirectedAdjacencyList06()",
+      "CliqueRepresentationTests/undirectedAdjacencyList07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList12()",
+      "CliqueRepresentationTests/undirectedAdjacencyList13()",
+      "CliqueRepresentationTests/undirectedAdjacencyList14()",
+      "CliqueRepresentationTests/undirectedAdjacencyList21()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/undirectedAdjacencyList35()",
+      "CliqueRepresentationTests/undirectedAdjacencyList38()",
+      "CliqueRepresentationTests/undirectedAdjacencyList39()",
+      "CliqueRepresentationTests/undirectedAdjacencyList42()",
+      "CliqueRepresentationTests/undirectedAdjacencyList43()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "CliqueRepresentationTests/vertexIndexedGraph03()",
+      "DegenerateGraphTests/averageClustering050()",
+      "DegenerateGraphTests/averageClustering060()",
+      "DegenerateGraphTests/clusteringCoefficients048()",
+      "DegenerateGraphTests/clusteringCoefficients058()",
+      "DigraphUndirectedTests/clusteringCoefficients514()",
+      "TriangleClusteringTests/averageClustering405()",
+      "TriangleClusteringTests/averageClustering440()",
+      "TriangleClusteringTests/averageClustering455()",
+      "TriangleClusteringTests/averageClustering460()",
+      "TriangleClusteringTests/clusteringCoefficientOf463()",
+      "TriangleClusteringTests/clusteringCoefficients403()",
+      "TriangleClusteringTests/clusteringCoefficients438()",
+      "TriangleClusteringTests/clusteringCoefficients453()",
+      "TriangleClusteringTests/clusteringCoefficients458()"
+    ]
+  },
+  "transitivity": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueConformanceTests/valueSemantics()",
+      "CliquePropertyTests/trianglesAgainstTriples()",
+      "CliqueRepresentationTests/adjacencyListUndirected07()",
+      "CliqueRepresentationTests/adjacencyListUndirected08()",
+      "CliqueRepresentationTests/adjacencyListUndirected09()",
+      "CliqueRepresentationTests/adjacencyListUndirected15()",
+      "CliqueRepresentationTests/adjacencyListUndirected16()",
+      "CliqueRepresentationTests/adjacencyListUndirected17()",
+      "CliqueRepresentationTests/adjacencyListUndirected20()",
+      "CliqueRepresentationTests/adjacencyListUndirected22()",
+      "CliqueRepresentationTests/adjacencyListUndirected23()",
+      "CliqueRepresentationTests/adjacencyListUndirected24()",
+      "CliqueRepresentationTests/adjacencyListUndirected26()",
+      "CliqueRepresentationTests/adjacencyListUndirected27()",
+      "CliqueRepresentationTests/adjacencyListUndirected28()",
+      "CliqueRepresentationTests/adjacencyListUndirected29()",
+      "CliqueRepresentationTests/adjacencyListUndirected30()",
+      "CliqueRepresentationTests/adjacencyListUndirected31()",
+      "CliqueRepresentationTests/adjacencyListUndirected33()",
+      "CliqueRepresentationTests/adjacencyListUndirected34()",
+      "CliqueRepresentationTests/adjacencyListUndirected36()",
+      "CliqueRepresentationTests/adjacencyListUndirected40()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected07()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected08()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected09()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected14()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected15()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected16()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected18()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected20()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected22()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected23()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected24()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected25()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected27()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected29()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected33()",
+      "CliqueRepresentationTests/compressedSparseRow07()",
+      "CliqueRepresentationTests/compressedSparseRow08()",
+      "CliqueRepresentationTests/compressedSparseRow09()",
+      "CliqueRepresentationTests/compressedSparseRow14()",
+      "CliqueRepresentationTests/compressedSparseRow15()",
+      "CliqueRepresentationTests/compressedSparseRow16()",
+      "CliqueRepresentationTests/compressedSparseRow18()",
+      "CliqueRepresentationTests/compressedSparseRow20()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/compressedSparseRow23()",
+      "CliqueRepresentationTests/compressedSparseRow24()",
+      "CliqueRepresentationTests/compressedSparseRow25()",
+      "CliqueRepresentationTests/compressedSparseRow27()",
+      "CliqueRepresentationTests/compressedSparseRow29()",
+      "CliqueRepresentationTests/compressedSparseRow33()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/plainGraph02()",
+      "CliqueRepresentationTests/plainGraph04()",
+      "CliqueRepresentationTests/plainGraph05()",
+      "CliqueRepresentationTests/plainGraph07()",
+      "CliqueRepresentationTests/reversedRows01()",
+      "CliqueRepresentationTests/reversedRows02()",
+      "CliqueRepresentationTests/reversedRows04()",
+      "CliqueRepresentationTests/reversedRows05()",
+      "CliqueRepresentationTests/reversedRows07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList08()",
+      "CliqueRepresentationTests/undirectedAdjacencyList09()",
+      "CliqueRepresentationTests/undirectedAdjacencyList15()",
+      "CliqueRepresentationTests/undirectedAdjacencyList16()",
+      "CliqueRepresentationTests/undirectedAdjacencyList17()",
+      "CliqueRepresentationTests/undirectedAdjacencyList20()",
+      "CliqueRepresentationTests/undirectedAdjacencyList22()",
+      "CliqueRepresentationTests/undirectedAdjacencyList23()",
+      "CliqueRepresentationTests/undirectedAdjacencyList24()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/undirectedAdjacencyList27()",
+      "CliqueRepresentationTests/undirectedAdjacencyList28()",
+      "CliqueRepresentationTests/undirectedAdjacencyList29()",
+      "CliqueRepresentationTests/undirectedAdjacencyList30()",
+      "CliqueRepresentationTests/undirectedAdjacencyList31()",
+      "CliqueRepresentationTests/undirectedAdjacencyList33()",
+      "CliqueRepresentationTests/undirectedAdjacencyList34()",
+      "CliqueRepresentationTests/undirectedAdjacencyList36()",
+      "CliqueRepresentationTests/undirectedAdjacencyList40()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "CliqueRepresentationTests/vertexIndexedGraph02()",
+      "CliqueRepresentationTests/vertexIndexedGraph04()",
+      "CliqueRepresentationTests/vertexIndexedGraph05()",
+      "CliqueRepresentationTests/vertexIndexedGraph07()",
+      "ClusteringIntWidthTests/starTriplesPastInt32()",
+      "DigraphUndirectedTests/clusteringCoefficients504()",
+      "DigraphUndirectedTests/clusteringCoefficients509()",
+      "DigraphUndirectedTests/clusteringCoefficients514()",
+      "DigraphUndirectedTests/transitivity505()",
+      "DigraphUndirectedTests/transitivity510()",
+      "DigraphUndirectedTests/transitivity515()",
+      "TriangleClusteringTests/clusteringCoefficients403()",
+      "TriangleClusteringTests/clusteringCoefficients408()",
+      "TriangleClusteringTests/clusteringCoefficients413()",
+      "TriangleClusteringTests/clusteringCoefficients418()",
+      "TriangleClusteringTests/clusteringCoefficients423()",
+      "TriangleClusteringTests/clusteringCoefficients438()",
+      "TriangleClusteringTests/clusteringCoefficients443()",
+      "TriangleClusteringTests/transitivity404()",
+      "TriangleClusteringTests/transitivity409()",
+      "TriangleClusteringTests/transitivity414()",
+      "TriangleClusteringTests/transitivity419()",
+      "TriangleClusteringTests/transitivity424()",
+      "TriangleClusteringTests/transitivity439()",
+      "TriangleClusteringTests/transitivity444()"
+    ]
+  },
+  "transitivityoneshot": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueConformanceTests/genericCode()",
+      "CliqueConformanceTests/noHashing()",
+      "CliquePropertyTests/trianglesAgainstTriples()",
+      "CliqueRepresentationTests/adjacencyListUndirected07()",
+      "CliqueRepresentationTests/adjacencyListUndirected08()",
+      "CliqueRepresentationTests/adjacencyListUndirected09()",
+      "CliqueRepresentationTests/adjacencyListUndirected15()",
+      "CliqueRepresentationTests/adjacencyListUndirected16()",
+      "CliqueRepresentationTests/adjacencyListUndirected17()",
+      "CliqueRepresentationTests/adjacencyListUndirected20()",
+      "CliqueRepresentationTests/adjacencyListUndirected22()",
+      "CliqueRepresentationTests/adjacencyListUndirected23()",
+      "CliqueRepresentationTests/adjacencyListUndirected24()",
+      "CliqueRepresentationTests/adjacencyListUndirected26()",
+      "CliqueRepresentationTests/adjacencyListUndirected27()",
+      "CliqueRepresentationTests/adjacencyListUndirected28()",
+      "CliqueRepresentationTests/adjacencyListUndirected29()",
+      "CliqueRepresentationTests/adjacencyListUndirected30()",
+      "CliqueRepresentationTests/adjacencyListUndirected31()",
+      "CliqueRepresentationTests/adjacencyListUndirected33()",
+      "CliqueRepresentationTests/adjacencyListUndirected34()",
+      "CliqueRepresentationTests/adjacencyListUndirected36()",
+      "CliqueRepresentationTests/adjacencyListUndirected40()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected07()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected08()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected09()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected14()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected15()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected16()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected18()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected20()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected22()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected23()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected24()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected25()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected27()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected29()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected33()",
+      "CliqueRepresentationTests/colliderVertices01()",
+      "CliqueRepresentationTests/colliderVertices02()",
+      "CliqueRepresentationTests/compressedSparseRow07()",
+      "CliqueRepresentationTests/compressedSparseRow08()",
+      "CliqueRepresentationTests/compressedSparseRow09()",
+      "CliqueRepresentationTests/compressedSparseRow14()",
+      "CliqueRepresentationTests/compressedSparseRow15()",
+      "CliqueRepresentationTests/compressedSparseRow16()",
+      "CliqueRepresentationTests/compressedSparseRow18()",
+      "CliqueRepresentationTests/compressedSparseRow20()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/compressedSparseRow23()",
+      "CliqueRepresentationTests/compressedSparseRow24()",
+      "CliqueRepresentationTests/compressedSparseRow25()",
+      "CliqueRepresentationTests/compressedSparseRow27()",
+      "CliqueRepresentationTests/compressedSparseRow29()",
+      "CliqueRepresentationTests/compressedSparseRow33()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/plainGraph02()",
+      "CliqueRepresentationTests/plainGraph04()",
+      "CliqueRepresentationTests/plainGraph05()",
+      "CliqueRepresentationTests/plainGraph07()",
+      "CliqueRepresentationTests/reversedRows01()",
+      "CliqueRepresentationTests/reversedRows02()",
+      "CliqueRepresentationTests/reversedRows04()",
+      "CliqueRepresentationTests/reversedRows05()",
+      "CliqueRepresentationTests/reversedRows07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList08()",
+      "CliqueRepresentationTests/undirectedAdjacencyList09()",
+      "CliqueRepresentationTests/undirectedAdjacencyList15()",
+      "CliqueRepresentationTests/undirectedAdjacencyList16()",
+      "CliqueRepresentationTests/undirectedAdjacencyList17()",
+      "CliqueRepresentationTests/undirectedAdjacencyList20()",
+      "CliqueRepresentationTests/undirectedAdjacencyList22()",
+      "CliqueRepresentationTests/undirectedAdjacencyList23()",
+      "CliqueRepresentationTests/undirectedAdjacencyList24()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/undirectedAdjacencyList27()",
+      "CliqueRepresentationTests/undirectedAdjacencyList28()",
+      "CliqueRepresentationTests/undirectedAdjacencyList29()",
+      "CliqueRepresentationTests/undirectedAdjacencyList30()",
+      "CliqueRepresentationTests/undirectedAdjacencyList31()",
+      "CliqueRepresentationTests/undirectedAdjacencyList33()",
+      "CliqueRepresentationTests/undirectedAdjacencyList34()",
+      "CliqueRepresentationTests/undirectedAdjacencyList36()",
+      "CliqueRepresentationTests/undirectedAdjacencyList40()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "CliqueRepresentationTests/vertexIndexedGraph02()",
+      "CliqueRepresentationTests/vertexIndexedGraph04()",
+      "CliqueRepresentationTests/vertexIndexedGraph05()",
+      "CliqueRepresentationTests/vertexIndexedGraph07()",
+      "ClusteringIntWidthTests/starTriplesPastInt32()",
+      "DigraphUndirectedTests/clusteringCoefficients504()",
+      "DigraphUndirectedTests/clusteringCoefficients509()",
+      "DigraphUndirectedTests/clusteringCoefficients514()",
+      "DigraphUndirectedTests/transitivity505()",
+      "DigraphUndirectedTests/transitivity510()",
+      "DigraphUndirectedTests/transitivity515()",
+      "TriangleClusteringTests/clusteringCoefficients403()",
+      "TriangleClusteringTests/clusteringCoefficients408()",
+      "TriangleClusteringTests/clusteringCoefficients413()",
+      "TriangleClusteringTests/clusteringCoefficients418()",
+      "TriangleClusteringTests/clusteringCoefficients423()",
+      "TriangleClusteringTests/clusteringCoefficients438()",
+      "TriangleClusteringTests/clusteringCoefficients443()",
+      "TriangleClusteringTests/transitivity404()",
+      "TriangleClusteringTests/transitivity409()",
+      "TriangleClusteringTests/transitivity414()",
+      "TriangleClusteringTests/transitivity419()",
+      "TriangleClusteringTests/transitivity424()",
+      "TriangleClusteringTests/transitivity439()",
+      "TriangleClusteringTests/transitivity444()"
+    ]
+  },
+  "averagezeros": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueConformanceTests/valueSemantics()",
+      "CliquePropertyTests/trianglesAgainstTriples()",
+      "CliqueRepresentationTests/adjacencyListUndirected07()",
+      "CliqueRepresentationTests/adjacencyListUndirected20()",
+      "CliqueRepresentationTests/adjacencyListUndirected26()",
+      "CliqueRepresentationTests/adjacencyListUndirected33()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected07()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected18()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected22()",
+      "CliqueRepresentationTests/compressedSparseRow07()",
+      "CliqueRepresentationTests/compressedSparseRow18()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/reversedRows01()",
+      "CliqueRepresentationTests/undirectedAdjacencyList07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList20()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/undirectedAdjacencyList33()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "DigraphUndirectedTests/clusteringCoefficients514()",
+      "TriangleClusteringTests/averageClustering405()",
+      "TriangleClusteringTests/averageClustering440()",
+      "TriangleClusteringTests/clusteringCoefficients403()",
+      "TriangleClusteringTests/clusteringCoefficients438()"
+    ]
+  },
+  "averageoneshot": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueConformanceTests/genericCode()",
+      "CliqueConformanceTests/noHashing()",
+      "CliquePropertyTests/trianglesAgainstTriples()",
+      "CliqueRepresentationTests/adjacencyListUndirected07()",
+      "CliqueRepresentationTests/adjacencyListUndirected20()",
+      "CliqueRepresentationTests/adjacencyListUndirected26()",
+      "CliqueRepresentationTests/adjacencyListUndirected33()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected07()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected18()",
+      "CliqueRepresentationTests/adjacencyMatrixUndirected22()",
+      "CliqueRepresentationTests/colliderVertices01()",
+      "CliqueRepresentationTests/compressedSparseRow07()",
+      "CliqueRepresentationTests/compressedSparseRow18()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/plainGraph01()",
+      "CliqueRepresentationTests/reversedRows01()",
+      "CliqueRepresentationTests/undirectedAdjacencyList07()",
+      "CliqueRepresentationTests/undirectedAdjacencyList20()",
+      "CliqueRepresentationTests/undirectedAdjacencyList26()",
+      "CliqueRepresentationTests/undirectedAdjacencyList33()",
+      "CliqueRepresentationTests/vertexIndexedGraph01()",
+      "DigraphUndirectedTests/clusteringCoefficients514()",
+      "TriangleClusteringTests/averageClustering405()",
+      "TriangleClusteringTests/averageClustering440()",
+      "TriangleClusteringTests/clusteringCoefficients403()",
+      "TriangleClusteringTests/clusteringCoefficients438()"
+    ]
+  },
+  "localseen": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliquePropertyTests/trianglesAgainstTriples()",
+      "CliqueRepresentationTests/compressedSparseRow07()",
+      "CliqueRepresentationTests/compressedSparseRow08()",
+      "CliqueRepresentationTests/compressedSparseRow09()",
+      "CliqueRepresentationTests/compressedSparseRow14()",
+      "CliqueRepresentationTests/compressedSparseRow15()",
+      "CliqueRepresentationTests/compressedSparseRow16()",
+      "CliqueRepresentationTests/compressedSparseRow18()",
+      "CliqueRepresentationTests/compressedSparseRow20()",
+      "CliqueRepresentationTests/compressedSparseRow22()",
+      "CliqueRepresentationTests/compressedSparseRow23()",
+      "CliqueRepresentationTests/compressedSparseRow24()",
+      "CliqueRepresentationTests/compressedSparseRow25()",
+      "CliqueRepresentationTests/compressedSparseRow27()",
+      "CliqueRepresentationTests/compressedSparseRow29()",
+      "CliqueRepresentationTests/compressedSparseRow33()",
+      "CliqueRepresentationTests/reversedRows04()",
+      "CliqueRepresentationTests/vertexIndexedGraph04()",
+      "DigraphUndirectedTests/clusteringCoefficients504()",
+      "DigraphUndirectedTests/triangleCounts503()",
+      "TriangleClusteringTests/clusteringCoefficientOf462()",
+      "TriangleClusteringTests/clusteringCoefficientOf464()",
+      "TriangleClusteringTests/clusteringCoefficients443()",
+      "TriangleClusteringTests/triangleCountOf461()",
+      "TriangleClusteringTests/triangleCountOf465()",
+      "TriangleClusteringTests/triangleCounts442()"
+    ]
+  },
+  "kcore": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliquePreconditionTests/kCoreNegative()",
+      "CliquePreconditionTests/kShellNegative()"
+    ]
+  },
+  "clusteringcheckedvalue": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueCheckedTests/clusteringIndexed()",
+      "CliqueCheckedTests/clusteringUnindexed()"
+    ]
+  },
+  "trianglecheckedvalue": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueCheckedTests/clusteringIndexed()",
+      "CliqueCheckedTests/clusteringUnindexed()"
+    ]
+  },
+  "corecheckedvalue": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueCheckedTests/coreNumbers()"
+    ]
+  },
+  "ch_follower": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "ChordalTests/againstBruteForce()",
+      "ChordalTests/edgeCases()",
+      "ChordalTests/multigraphs()",
+      "ChordalTests/networkXExample()",
+      "ChordalTests/squares()"
+    ]
+  },
+  "ch_avoid": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "ChordalTests/againstBruteForce()",
+      "ChordalTests/edgeCases()",
+      "ChordalTests/longHole()",
+      "ChordalTests/multigraphs()",
+      "ChordalTests/squares()"
+    ]
+  },
+  "ch_dominated": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "ChordalTests/againstBruteForce()",
+      "ChordalTests/edgeCases()",
+      "ChordalTests/multigraphs()",
+      "ChordalTests/networkXExample()",
+      "ChordalTests/squares()"
+    ]
+  },
+  "ch_sort": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "ChordalTests/edgeCases()",
+      "ChordalTests/multigraphs()",
+      "ChordalTests/networkXExample()",
+      "ChordalTests/squares()"
+    ]
+  },
+  "ch_orient": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "ChordalTests/againstBruteForce()",
+      "ChordalTests/edgeCases()",
+      "ChordalTests/multigraphs()",
+      "ChordalTests/squares()"
+    ]
+  },
+  "ch_treewidth": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "ChordalTests/againstBruteForce()",
+      "ChordalTests/edgeCases()",
+      "ChordalTests/networkXExample()",
+      "ChordalTests/squares()",
+      "TreeDecompositionTests/chordal()"
+    ]
+  },
+  "tr_support": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TrussTests/againstPeeling()",
+      "TrussTests/checked()",
+      "TrussTests/completeGraph()",
+      "TrussTests/diamond()",
+      "TrussTests/loopsAndParallels()",
+      "TrussTests/mixed()",
+      "TrussTests/representations()",
+      "TrussTests/trianglePendant()"
+    ]
+  },
+  "tr_plustwo": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TrussTests/againstPeeling()",
+      "TrussTests/checked()",
+      "TrussTests/completeGraph()",
+      "TrussTests/diamond()",
+      "TrussTests/loopsAndParallels()",
+      "TrussTests/mixed()",
+      "TrussTests/representations()",
+      "TrussTests/trianglePendant()"
+    ]
+  },
+  "tr_removed": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TrussTests/againstPeeling()",
+      "TrussTests/mixed()"
+    ]
+  },
+  "tr_removedother": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TrussTests/againstPeeling()"
+    ]
+  },
+  "tr_decrement": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TrussTests/againstPeeling()",
+      "TrussTests/checked()",
+      "TrussTests/completeGraph()",
+      "TrussTests/diamond()",
+      "TrussTests/loopsAndParallels()",
+      "TrussTests/mixed()",
+      "TrussTests/representations()",
+      "TrussTests/trianglePendant()"
+    ]
+  },
+  "tr_bin": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TrussTests/againstPeeling()"
+    ]
+  },
+  "tr_least": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TrussTests/againstPeeling()",
+      "TrussTests/loopsAndParallels()"
+    ]
+  },
+  "tr_loopnil": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TrussTests/againstPeeling()",
+      "TrussTests/degenerate()",
+      "TrussTests/loopsAndParallels()"
+    ]
+  },
+  "on_isolated": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "OnionLayerTests/againstReplay()",
+      "OnionLayerTests/checkedAndTraps()",
+      "OnionLayerTests/completeAndStar()",
+      "OnionLayerTests/loopsParallelsEmpty()",
+      "OnionLayerTests/shellRounds()",
+      "OnionLayerTests/trianglePendant()"
+    ]
+  },
+  "on_layer": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "OnionLayerTests/againstReplay()",
+      "OnionLayerTests/completeAndStar()",
+      "OnionLayerTests/loopsParallelsEmpty()",
+      "OnionLayerTests/pathWithIsolated()",
+      "OnionLayerTests/shellRounds()",
+      "OnionLayerTests/trianglePendant()",
+      "OnionLayerTests/unindexed()"
+    ]
+  },
+  "crust": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "OnionLayerTests/againstReplay()",
+      "OnionLayerTests/crustAndCorona()"
+    ]
+  },
+  "corona": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "OnionLayerTests/againstReplay()",
+      "OnionLayerTests/crustAndCorona()"
+    ]
+  },
+  "coronaexact": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "OnionLayerTests/againstReplay()",
+      "OnionLayerTests/crustAndCorona()"
+    ]
+  },
+  "ac_minprune": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/allCliquesComplete()",
+      "CliqueListingTests/allCliquesDegenerate()",
+      "CliqueListingTests/allCliquesTrianglePendant()"
+    ]
+  },
+  "ac_max": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/allCliquesComplete()",
+      "CliqueListingTests/allCliquesTrianglePendant()"
+    ]
+  },
+  "ac_single": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/allCliquesComplete()",
+      "CliqueListingTests/allCliquesDegenerate()",
+      "CliqueListingTests/allCliquesTrianglePendant()"
+    ]
+  },
+  "ac_rootprune": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/allCliquesComplete()",
+      "CliqueListingTests/allCliquesDegenerate()",
+      "CliqueListingTests/allCliquesTrianglePendant()"
+    ]
+  },
+  "ac_leaf": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/allCliquesComplete()",
+      "CliqueListingTests/allCliquesDegenerate()",
+      "CliqueListingTests/allCliquesTrianglePendant()"
+    ]
+  },
+  "ac_sort": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/allCliquesDegenerate()",
+      "CliqueListingTests/allCliquesTrianglePendant()"
+    ]
+  },
+  "ac_bounds": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/allCliquesComplete()",
+      "CliqueListingTests/allCliquesTrianglePendant()"
+    ]
+  },
+  "mc_lonely": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/containing()"
+    ]
+  },
+  "mc_add": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/containing()"
+    ]
+  },
+  "mc_sort": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/containing()"
+    ]
+  },
+  "mw_independent": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/weighted()"
+    ]
+  },
+  "mw_child": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/weighted()"
+    ]
+  },
+  "mw_positive": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()"
+    ]
+  },
+  "mw_backrow": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/weighted()"
+    ]
+  },
+  "cn_vertex": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "CliqueListingTests/againstSubsets()",
+      "CliqueListingTests/vertexCliqueNumbers()"
+    ]
+  },
+  "td_width": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/chordal()",
+      "TreeDecompositionTests/complete()",
+      "TreeDecompositionTests/cycle()",
+      "TreeDecompositionTests/disconnected()",
+      "TreeDecompositionTests/empty()",
+      "TreeDecompositionTests/fillBeatsDegree()",
+      "TreeDecompositionTests/knownTreewidths()",
+      "TreeDecompositionTests/oneVertex()",
+      "TreeDecompositionTests/path()"
+    ]
+  },
+  "td_clique_stop_degree": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/againstNaive()",
+      "TreeDecompositionTests/complete()",
+      "TreeDecompositionTests/disconnected()",
+      "TreeDecompositionTests/labels()",
+      "TreeDecompositionTests/oneVertex()",
+      "TreeDecompositionTests/path()"
+    ]
+  },
+  "td_clique_stop_fill": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/againstNaive()",
+      "TreeDecompositionTests/complete()",
+      "TreeDecompositionTests/cycle()",
+      "TreeDecompositionTests/oneVertex()",
+      "TreeDecompositionTests/path()"
+    ]
+  },
+  "td_priority": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/againstNaive()",
+      "TreeDecompositionTests/disconnected()",
+      "TreeDecompositionTests/fillBeatsDegree()",
+      "TreeDecompositionTests/labels()",
+      "TreeDecompositionTests/path()"
+    ]
+  },
+  "td_update": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/againstNaive()",
+      "TreeDecompositionTests/knownTreewidths()",
+      "TreeDecompositionTests/labels()",
+      "TreeDecompositionTests/path()"
+    ]
+  },
+  "td_fill_clique": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/againstNaive()",
+      "TreeDecompositionTests/cycle()",
+      "TreeDecompositionTests/knownTreewidths()"
+    ]
+  },
+  "td_fill_count": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/fillBeatsDegree()"
+    ]
+  },
+  "td_fill_better": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/againstNaive()",
+      "TreeDecompositionTests/cycle()"
+    ]
+  },
+  "td_fill_early": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/againstNaive()",
+      "TreeDecompositionTests/cycle()"
+    ]
+  },
+  "td_parent_first": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/againstNaive()",
+      "TreeDecompositionTests/chordal()"
+    ]
+  },
+  "td_parent_root": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/againstNaive()",
+      "TreeDecompositionTests/chordal()",
+      "TreeDecompositionTests/cycle()",
+      "TreeDecompositionTests/disconnected()",
+      "TreeDecompositionTests/invalid()",
+      "TreeDecompositionTests/knownTreewidths()",
+      "TreeDecompositionTests/labels()",
+      "TreeDecompositionTests/path()"
+    ]
+  },
+  "td_bag_v": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/againstNaive()",
+      "TreeDecompositionTests/chordal()",
+      "TreeDecompositionTests/cycle()",
+      "TreeDecompositionTests/disconnected()",
+      "TreeDecompositionTests/fillBeatsDegree()",
+      "TreeDecompositionTests/invalid()",
+      "TreeDecompositionTests/knownTreewidths()",
+      "TreeDecompositionTests/labels()",
+      "TreeDecompositionTests/path()"
+    ]
+  },
+  "td_root_bag": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/againstNaive()",
+      "TreeDecompositionTests/chordal()",
+      "TreeDecompositionTests/complete()",
+      "TreeDecompositionTests/cycle()",
+      "TreeDecompositionTests/disconnected()",
+      "TreeDecompositionTests/invalid()",
+      "TreeDecompositionTests/knownTreewidths()",
+      "TreeDecompositionTests/labels()",
+      "TreeDecompositionTests/oneVertex()",
+      "TreeDecompositionTests/path()"
+    ]
+  },
+  "td_valid_count": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/invalid()"
+    ]
+  },
+  "td_valid_reach": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/invalid()"
+    ]
+  },
+  "td_valid_connected": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/invalid()"
+    ]
+  },
+  "td_valid_edges": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/invalid()"
+    ]
+  },
+  "td_valid_dup": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "TreeDecompositionTests/invalid()"
+    ]
+  },
+  "bk_leave": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()"
+    ]
+  },
+  "bk_pivot": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()"
+    ]
+  },
+  "bkr_x0": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()"
+    ]
+  },
+  "bkr_xp": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/property()"
+    ]
+  },
+  "bkr_p": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()"
+    ]
+  },
+  "bkr_xsort": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()"
+    ]
+  },
+  "bkr_rsort": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()"
+    ]
+  },
+  "bkr_rrest": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()"
+    ]
+  },
+  "bkr_alonex": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()"
+    ]
+  },
+  "bkr_added": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()"
+    ]
+  },
+  "bkr_pivotx": {
+    "//Tests/CliquesTests:CliquesTests": [
+      "BronKerboschEventsTests/dense()",
+      "BronKerboschEventsTests/handTraced()",
+      "BronKerboschEventsTests/property()"
+    ]
+  }
+}

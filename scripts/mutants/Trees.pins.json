@@ -1,0 +1,495 @@
+{
+  "cycle": {
+    "//Tests/TreesTests:TreesTests": [
+      "ForestTests/cycleInSecondTree()",
+      "ForestTests/parallelInSecondTree()",
+      "TreeConformanceTests/decodeInvalid()",
+      "TreeConstructionTests/directInitializersRejectRepeatsAndLoops()",
+      "TreePropertyTests/undirectedRecognition()",
+      "TreeRecognitionTests/equivalencesOnEverySource()",
+      "TreeRecognitionTests/loopLeavesAVertexUnreached()",
+      "TreeRecognitionTests/triangleAndEdgeIsNotAForest()",
+      "TreeRepresentationTests/reversedRows()",
+      "TreeReviewTests/forestParallelPair()"
+    ]
+  },
+  "reachall": {
+    "//Tests/TreesTests:TreesTests": [
+      "ArborescenceRecognitionTests/equivalenceOnEverySource()",
+      "ArborescenceRecognitionTests/reachabilityNeeded()",
+      "BinaryTreeTests/childArraysRejected()",
+      "ParentFunctionTests/rootBesideACycle()",
+      "TreeConformanceTests/decodeInvalid()",
+      "TreePropertyTests/directedRecognition()",
+      "TreePropertyTests/parentArrays()",
+      "TreePropertyTests/undirectedRecognition()",
+      "TreeRepresentationTests/adjacencyList()",
+      "TreeReviewTests/parentArrays()"
+    ]
+  },
+  "treereach": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreePropertyTests/undirectedRecognition()",
+      "TreeRecognitionTests/edgeCountAloneIsNotEnough()",
+      "TreeRecognitionTests/equivalencesOnEverySource()",
+      "TreeRecognitionTests/loopLeavesAVertexUnreached()",
+      "TreeRepresentationTests/isTreeHashesNothing()",
+      "TreeRepresentationTests/reversedRows()",
+      "TreeRepresentationTests/undirectedAdjacencyListRejections()",
+      "TreeRepresentationTests/unindexedGraph()"
+    ]
+  },
+  "arbreach": {
+    "//Tests/TreesTests:TreesTests": [
+      "ArborescenceRecognitionTests/equivalenceOnEverySource()",
+      "ArborescenceRecognitionTests/reachabilityNeeded()",
+      "TreePropertyTests/directedRecognition()",
+      "TreeRepresentationTests/adjacencyList()"
+    ]
+  },
+  "height": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/childArrays()",
+      "BinaryTreeTests/labeledChildArrays()",
+      "BinaryTreeTests/labeledChildArraysLarge()",
+      "BinaryTreeTests/traversals()",
+      "OrderedTreeTests/childOrder()",
+      "ParentFunctionTests/deepFromParents()",
+      "ParentFunctionTests/labeledParents()",
+      "RootedQueryTests/arborescencePreorder()",
+      "RootedQueryTests/binaryTreeHeight()",
+      "RootedQueryTests/heightE1()",
+      "RootedQueryTests/queriesAgreeAtEveryRoot()",
+      "RootedQueryTests/rerootedAtLeafHeight()",
+      "RootedQueryTests/starRootedAtLeafHeight()",
+      "TreeConformanceTests/sendable()",
+      "TreeIntWidthTests/pathRoots()",
+      "TreePropertyTests/rootedQueries()"
+    ]
+  },
+  "reroot": {
+    "//Tests/TreesTests:TreesTests": [
+      "RootedQueryTests/queriesAgreeAtEveryRoot()",
+      "RootedQueryTests/rerootedPreorder()",
+      "RootedQueryTests/rerootingFlipsArcs()",
+      "TreeConformanceTests/rootedRoundTripAtEveryRoot()",
+      "TreeConformanceTests/roundTrip()",
+      "TreeEqualityTests/setsAndConversions()",
+      "TreePropertyTests/equalityAndCoding()",
+      "TreePropertyTests/rootedQueries()",
+      "TreeReviewTests/childrenHoles()",
+      "TreeReviewTests/equalHashes()",
+      "TreeReviewTests/hashesSeeEdges()",
+      "TreeReviewTests/rootedDecoding()",
+      "TreeReviewTests/smallAndLargeLookup()"
+    ]
+  },
+  "ancestorstrict": {
+    "//Tests/TreesTests:TreesTests": [
+      "RootedQueryTests/arborescencePreorder()",
+      "RootedQueryTests/isAncestorStrict()",
+      "RootedQueryTests/queriesAgreeAtEveryRoot()",
+      "TreePropertyTests/rootedQueries()"
+    ]
+  },
+  "descendants": {
+    "//Tests/TreesTests:TreesTests": [
+      "RootedQueryTests/arborescencePreorder()",
+      "RootedQueryTests/binaryTreeDescendants()",
+      "RootedQueryTests/descendantsCountE1()",
+      "RootedQueryTests/descendantsE1()",
+      "RootedQueryTests/descendantsK1()",
+      "RootedQueryTests/descendantsOfLeaf()",
+      "RootedQueryTests/queriesAgreeAtEveryRoot()",
+      "TreeCheckedLookupTests/ownDescendants()",
+      "TreeCheckedLookupTests/ts925()",
+      "TreeCheckedLookupTests/ts948()",
+      "TreeConformanceTests/sendable()",
+      "TreePropertyTests/rootedQueries()"
+    ]
+  },
+  "pathorder": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/ts907()",
+      "TreeCheckedLookupTests/ts932()",
+      "TreeCheckedLookupTests/ts954()",
+      "TreeCheckedLookupTests/ts985()",
+      "TreeConstructionTests/colliderVertices()",
+      "TreePathTests/arborescencePathDown()",
+      "TreePathTests/everyPair()",
+      "TreePathTests/forestPath()",
+      "TreePathTests/pathAcrossTheRoot()",
+      "TreePathTests/pathE2()",
+      "TreePathTests/reversePath()",
+      "TreePathTests/rootedPathDown()",
+      "TreePathTests/rootedPathIgnoresRoot()",
+      "TreePathTests/unrootedPath()",
+      "TreePropertyTests/paths()",
+      "TreeRepresentationTests/compressedSparseRow()",
+      "TreeRepresentationTests/undirectedAdjacencyListRooted()",
+      "TreeReviewTests/intFirstAppearance()"
+    ]
+  },
+  "arbpath": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/arborescenceSweep()",
+      "TreeCheckedLookupTests/ts955()",
+      "TreePathTests/arborescencePathAcrossIsNil()",
+      "TreePathTests/arborescencePathUpIsNil()",
+      "TreePathTests/everyPair()",
+      "TreePropertyTests/paths()"
+    ]
+  },
+  "arbsource": {
+    "//Tests/TreesTests:TreesTests": [
+      "ArborescenceRecognitionTests/positionsKept()",
+      "BinaryTreeTests/conversions()",
+      "OrderedTreeTests/conversions()",
+      "ParentFunctionTests/closureEdges()",
+      "ParentFunctionTests/closureVertexOrderDecidesPositions()",
+      "ParentFunctionTests/edgesInVertexOrder()",
+      "ParentFunctionTests/labeledParents()",
+      "PrefixTreeTests/example()",
+      "RootedQueryTests/rerootingFlipsArcs()",
+      "TreeConformanceTests/adjacencyListFormat()",
+      "TreeGraphRowTests/arborescenceLaws(pairs:)",
+      "TreeGraphRowTests/rootedToArborescenceEdges()",
+      "TreePropertyTests/directedRecognition()",
+      "TreePropertyTests/parentArrays()",
+      "TreePropertyTests/rootedQueries()",
+      "TreeRepresentationTests/adjacencyList()",
+      "TreeRepresentationTests/compressedSparseRow()"
+    ]
+  },
+  "equalroot": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeEqualityTests/arcsAreOrdered()",
+      "TreeEqualityTests/rootDiffers()",
+      "TreePropertyTests/equalityAndCoding()"
+    ]
+  },
+  "hashedges": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeReviewTests/hashesSeeEdges()"
+    ]
+  },
+  "prufermin": {
+    "//Tests/TreesTests:TreesTests": [
+      "PruferTests/codeOfK2()",
+      "PruferTests/twoOutOfOrder()",
+      "TreePropertyTests/prufer()"
+    ]
+  },
+  "pruferbyindex": {
+    "//Tests/TreesTests:TreesTests": [
+      "PruferTests/genericContext()",
+      "PruferTests/valueOrderBackward()",
+      "PruferTests/valueOrderOnRange()",
+      "TreePropertyTests/prufer()"
+    ]
+  },
+  "pruferrangeint": {
+    "//Tests/TreesTests:TreesTests": [
+      "PruferTests/genericContext()"
+    ]
+  },
+  "pruferranknames": {
+    "//Tests/TreesTests:TreesTests": [
+      "PruferTests/genericContext()",
+      "PruferTests/knownTree()",
+      "PruferTests/valueOrderBackward()",
+      "PruferTests/valueOrderOnRange()",
+      "TreePropertyTests/prufer()"
+    ]
+  },
+  "orient": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeReviewTests/orientationKept()"
+    ]
+  },
+  "firstrange": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeGraphRowTests/treeLaws(pairs:)",
+      "TreeReviewTests/intFirstAppearance()"
+    ]
+  },
+  "singletree": {
+    "//Tests/TreesTests:TreesTests": [
+      "ForestTests/edgesInForestOrder()",
+      "ForestTests/listedOrderDecides()",
+      "ForestTests/stringForest()",
+      "ForestTests/treesByLeastVertex()",
+      "ForestTests/treesPartitionTheForest()",
+      "TreePropertyTests/undirectedRecognition()",
+      "TreeRepresentationTests/unindexedGraph()"
+    ]
+  },
+  "treeneighbors": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/ts900()",
+      "TreeCheckedLookupTests/ts910()",
+      "TreeCheckedLookupTests/undirectedSweep()"
+    ]
+  },
+  "treepath": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/ts907()",
+      "TreeCheckedLookupTests/undirectedSweep()"
+    ]
+  },
+  "rootedparent": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/ts916()",
+      "TreeCheckedLookupTests/undirectedSweep()"
+    ]
+  },
+  "rootedparentedge": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/ts919()",
+      "TreeCheckedLookupTests/undirectedSweep()"
+    ]
+  },
+  "rootedancestor": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/ts929()",
+      "TreeCheckedLookupTests/undirectedSweep()"
+    ]
+  },
+  "rootedpath": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/ts932()"
+    ]
+  },
+  "rootedneighbors": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/ts934()",
+      "TreeCheckedLookupTests/undirectedSweep()"
+    ]
+  },
+  "forestpath": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/ts985()"
+    ]
+  },
+  "forestneighbors": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/ts989()"
+    ]
+  },
+  "arbparent": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/arborescenceSweep()",
+      "TreeCheckedLookupTests/ts942()"
+    ]
+  },
+  "arbparentedge": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/arborescenceSweep()"
+    ]
+  },
+  "arbancestor": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/arborescenceSweep()",
+      "TreeCheckedLookupTests/ts952()"
+    ]
+  },
+  "arbpathdown": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/arborescenceSweep()",
+      "TreeCheckedLookupTests/ts955()"
+    ]
+  },
+  "arbpredecessor": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/arborescenceSweep()",
+      "TreeCheckedLookupTests/ts960()"
+    ]
+  },
+  "arbdegree": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeCheckedLookupTests/arborescenceSweep()",
+      "TreeCheckedLookupTests/ts972()"
+    ]
+  },
+  "maptreevertexmapcount": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeMapTests/vertexMapCount()"
+    ]
+  },
+  "maprootedvertexmapcount": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeMapTests/vertexMapCount()"
+    ]
+  },
+  "maparborescencevertexmapcount": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeMapTests/vertexMapCount()"
+    ]
+  },
+  "mapforestvertexmapcount": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeMapTests/vertexMapCount()"
+    ]
+  },
+  "treestamp": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeMapTests/generations()"
+    ]
+  },
+  "rootedstamp": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeMapTests/generations()"
+    ]
+  },
+  "arborescencestamp": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeMapTests/generations()"
+    ]
+  },
+  "foreststamp": {
+    "//Tests/TreesTests:TreesTests": [
+      "TreeMapTests/generations()"
+    ]
+  },
+  "orderedsamecount": {
+    "//Tests/TreesTests:TreesTests": [
+      "OrderedTreeTests/preorderAloneIsNotEnough()"
+    ]
+  },
+  "orderedsamevertex": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/labeledChildArrays()",
+      "OrderedTreeTests/preorderAloneIsNotEnough()",
+      "OrderedTreeTests/randomTrees()"
+    ]
+  },
+  "orderedhashcount": {
+    "//Tests/TreesTests:TreesTests": [
+      "OrderedTreeTests/preorderAloneIsNotEnough()"
+    ]
+  },
+  "ordereddeeper": {
+    "//Tests/TreesTests:TreesTests": [
+      "OrderedTreeTests/descriptions()"
+    ]
+  },
+  "orderedclose": {
+    "//Tests/TreesTests:TreesTests": [
+      "OrderedTreeTests/descriptions()"
+    ]
+  },
+  "binaryrightside": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/childArrays()",
+      "BinaryTreeTests/labeledChildArrays()",
+      "BinaryTreeTests/numberings()",
+      "BinaryTreeTests/searchTrees()",
+      "BinaryTreeTests/traversals()"
+    ]
+  },
+  "binaryrightslot": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/catalan()",
+      "BinaryTreeTests/childArrays()",
+      "BinaryTreeTests/huffmanExample()",
+      "BinaryTreeTests/labeledChildArrays()",
+      "BinaryTreeTests/numberings()",
+      "BinaryTreeTests/searchTrees()",
+      "BinaryTreeTests/traversals()"
+    ]
+  },
+  "binaryinorderright": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/catalan()",
+      "BinaryTreeTests/childArrays()",
+      "BinaryTreeTests/childArraysSmall()",
+      "BinaryTreeTests/labeledChildArrays()",
+      "BinaryTreeTests/labeledChildArraysLarge()",
+      "BinaryTreeTests/numberings()",
+      "BinaryTreeTests/searchTrees()",
+      "BinaryTreeTests/sides()",
+      "BinaryTreeTests/traversals()"
+    ]
+  },
+  "binaryequalsides": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/catalan()",
+      "BinaryTreeTests/childArraysSmall()",
+      "BinaryTreeTests/searchTrees()",
+      "BinaryTreeTests/sides()"
+    ]
+  },
+  "binaryhashsides": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/sides()"
+    ]
+  },
+  "huffmantie": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/huffmanExample()"
+    ]
+  },
+  "huffmansides": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/huffmanExample()",
+      "BinaryTreeTests/huffmanProperty()"
+    ]
+  },
+  "arrayleftside": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/childArrays()",
+      "BinaryTreeTests/childArraysSmall()",
+      "BinaryTreeTests/labeledChildArrays()",
+      "BinaryTreeTests/searchTrees()"
+    ]
+  },
+  "arrayrightside": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/childArrays()",
+      "BinaryTreeTests/labeledChildArrays()",
+      "BinaryTreeTests/searchTrees()"
+    ]
+  },
+  "labeledrepeat": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/labeledChildArraysRejected()",
+      "ParentFunctionTests/labeledParentsRejected()"
+    ]
+  },
+  "binarytruncate": {
+    "//Tests/TreesTests:TreesTests": [
+      "BinaryTreeTests/numberings()"
+    ]
+  },
+  "prefixfollow": {
+    "//Tests/TreesTests:TreesTests": [
+      "PrefixTreeTests/equality()",
+      "PrefixTreeTests/example()",
+      "PrefixTreeTests/randomWords()",
+      "PrefixTreeTests/repeats()",
+      "PrefixTreeTests/singlePass()"
+    ]
+  },
+  "prefixnew": {
+    "//Tests/TreesTests:TreesTests": [
+      "PrefixTreeTests/example()",
+      "PrefixTreeTests/randomWords()",
+      "PrefixTreeTests/repeats()",
+      "PrefixTreeTests/singlePass()"
+    ]
+  },
+  "prefixend": {
+    "//Tests/TreesTests:TreesTests": [
+      "PrefixTreeTests/checked()",
+      "PrefixTreeTests/empty()",
+      "PrefixTreeTests/example()",
+      "PrefixTreeTests/randomWords()",
+      "PrefixTreeTests/repeats()"
+    ]
+  },
+  "prefixequal": {
+    "//Tests/TreesTests:TreesTests": [
+      "PrefixTreeTests/equality()"
+    ]
+  }
+}

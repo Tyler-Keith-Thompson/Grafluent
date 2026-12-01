@@ -1,0 +1,93 @@
+{
+  "taskcheck": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityPreconditionTests/parallelismTraps()"
+    ]
+  },
+  "sumstride": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/directedMeasures(parallelism:)",
+      "ParallelCentralityTests/randomGraphs()",
+      "ParallelCentralityTests/stableGraphWithHoles(parallelism:)",
+      "ParallelCentralityTests/undirectedBetweenness(parallelism:)",
+      "ParallelCentralityTests/weighted(parallelism:)"
+    ]
+  },
+  "sumorder": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/deterministic()",
+      "ParallelSharesTests/sharesSummedInShareOrder()"
+    ]
+  },
+  "sumadd": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/defaults()",
+      "ParallelCentralityTests/directedMeasures(parallelism:)",
+      "ParallelCentralityTests/randomGraphs()",
+      "ParallelCentralityTests/stableGraphWithHoles(parallelism:)",
+      "ParallelCentralityTests/undirectedBetweenness(parallelism:)",
+      "ParallelCentralityTests/weighted(parallelism:)"
+    ]
+  },
+  "gatherstride": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/directedMeasures(parallelism:)",
+      "ParallelCentralityTests/randomGraphs()",
+      "ParallelCentralityTests/stableGraphWithHoles(parallelism:)"
+    ]
+  },
+  "gatherstep": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/directedMeasures(parallelism:)",
+      "ParallelCentralityTests/randomGraphs()",
+      "ParallelCentralityTests/stableGraphWithHoles(parallelism:)"
+    ]
+  },
+  "btwrescale": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/randomGraphs()",
+      "ParallelCentralityTests/undirectedBetweenness(parallelism:)"
+    ]
+  },
+  "btwendpoints": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/undirectedBetweenness(parallelism:)"
+    ]
+  },
+  "btwweights": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/randomGraphs()",
+      "ParallelCentralityTests/weighted(parallelism:)"
+    ]
+  },
+  "btwdirected": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/defaults()"
+    ]
+  },
+  "closewf": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/randomGraphs()"
+    ]
+  },
+  "closecount": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/directedMeasures(parallelism:)",
+      "ParallelCentralityTests/randomGraphs()",
+      "ParallelCentralityTests/stableGraphWithHoles(parallelism:)"
+    ]
+  },
+  "harmonictotal": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/defaults()",
+      "ParallelCentralityTests/directedMeasures(parallelism:)",
+      "ParallelCentralityTests/randomGraphs()"
+    ]
+  },
+  "closetransposed": {
+    "//Tests/ParallelCentralityTests:ParallelCentralityTests": [
+      "ParallelCentralityTests/directedMeasures(parallelism:)",
+      "ParallelCentralityTests/randomGraphs()"
+    ]
+  }
+}

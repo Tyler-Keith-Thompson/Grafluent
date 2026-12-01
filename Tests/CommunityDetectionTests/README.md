@@ -8,8 +8,9 @@ sequence of partitions, Kernighan–Lin bisection, k-clique percolation, asynchr
 communities, Walktrap and leading-eigenvector communities, spectral clustering (Ng–Jordan–Weiss),
 and the split of a grouping into its connected parts, on `Graph` and (modularity, quality, the constant Potts model, Louvain, Leiden, hierarchical Leiden,
 greedy, the component split) `DirectedGraph`, unweighted and weighted. The API description (`api.md`) is in
-[`Tests/Catalogs/CommunityDetection/`](../Catalogs/CommunityDetection/). The suite uses only the
-public API, and each test is self-contained. The shared material is the `ReferencePseudograph` and
+[`Tests/Catalogs/CommunityDetection/`](../Catalogs/CommunityDetection/). The suite uses the
+public API, except `KMeansTests.swift`, which calls the internal `_kMeans` through `@testable
+import`; each test is self-contained. The shared material is the `ReferencePseudograph` and
 `ReferenceDirectedMultigraph` test conformers, `Collider`, the seeded generator and the tags in
 `GrafluentTestSupport`. Conformers private to a file model representations the package does not
 have: no vertex or edge indices, rows and vertex orders shuffled by a seed, or a generator that
@@ -67,7 +68,7 @@ struct GirvanNewmanSequence<G: Graph>: Sequence   // Element = Partition<Directe
 | Kernighan–Lin | NetworkX's alternating single moves, heap ties to the earliest insertion, the best prefix while it lowers the cut | CD-218 – CD-223, `KernighanLinTests.swift` |
 | Walktrap | Exact Ward merges of adjacent communities by Δσ over t-step walks with an added loop per vertex, ties to the least pair of community numbers, the cut of greatest modularity | CD-230 – CD-235 |
 | Leading eigenvector | Bisection by the signs of B⁽ᵍ⁾'s leading eigenvector (zero entries to the side of greater gain), dense below 64 vertices, Lanczos above | CD-236 – CD-240, `LeadingEigenvectorTests.swift` |
-| Spectral clustering | The unit rows of N's k smallest eigenvectors, k-means: the least inertia of 10 k-means++ runs from the generator, Lloyd's iteration until nothing changes or 300 iterations, an emptied cluster taking the farthest row; exactly k communities | CD-241 – CD-248, `SpectralClusteringTests.swift` |
+| Spectral clustering | The unit rows of N's k smallest eigenvectors, k-means: the least inertia of 10 k-means++ runs from the generator, Lloyd's iteration until nothing changes or 300 iterations, an emptied cluster taking the farthest row; exactly k communities | CD-241 – CD-248, `SpectralClusteringTests.swift`, `KMeansTests.swift` |
 | Weights | Read once per edge in position order, checked there: finite and ≥ 0 (-0.0 accepted); `Float` closures work as `Double` ones; nothing is read on an edgeless graph | CD-160 – CD-162, CD-167, CD-168, CD-170 – CD-172, `WeightReadingTests.swift` |
 
 ## How values are pinned
@@ -120,6 +121,7 @@ The property tests write their oracles inside each test.
 | `LeadingEigenvectorTests.swift` | 4 | igraph's karate club communities, small graphs, the Lanczos path and its budget; PropertyBased: every community indivisible by a dense eigensolver in the test |
 | `SpectralClusteringCatalogTests.swift` | 8 | §K: two triangles, two components, one cluster, a tree where the unit rows decide, three triangles in a chain, a weight-0 edge; traps for the cluster count |
 | `SpectralClusteringTests.swift` | 11 | Planted blocks for five seeds, the row scaling deciding, k-means++ seeding draw for draw over ten SplitMix64 seeds, components, the count at 1 and n, identical rows, an edgeless graph, determinism, weights (also `Float`), lookups on a graph without vertex indices; exit tests for the count, tolerance, `maxIterations`, a negative weight and a lookup off the graph; PropertyBased: 2 to 4 planted cliques recovered |
+| `KMeansTests.swift` | 1 | `_kMeans` on four identical points into three clusters: every cluster takes a point, though each seed ties to the first center |
 | `BisectionAndOverlapPreconditionTests.swift` | 12 | Exit tests for Kernighan–Lin, k-clique, fluid and Walktrap arguments |
 | `Performance/SpectralClusteringStressTests.swift` | 1 | Six planted blocks of 500 vertices recovered exactly, under a one-minute limit |
 | `Performance/LeidenStressTests.swift` | 3 | Leiden on 25,000 disjoint K₄, a ring of 1000 K₅ (both quality functions; Louvain's levels), a 20,000-vertex path and one iteration on 10⁵ vertices |

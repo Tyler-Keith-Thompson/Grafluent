@@ -1,0 +1,67 @@
+{
+  "widthratio": {
+    "//Tests/EliasFanoGraphTests:EliasFanoGraphTests": [
+      "EliasFanoGraphTests/degenerate()",
+      "EliasFanoGraphTests/handWorkedRow()"
+    ]
+  },
+  "upperlength": {
+    "//Tests/EliasFanoGraphTests:EliasFanoGraphTests": [
+      "EliasFanoGraphTests/degenerate()",
+      "EliasFanoGraphTests/handWorkedRow()"
+    ]
+  },
+  "writespill": {
+    "//Tests/EliasFanoGraphTests:EliasFanoGraphTests": [
+      "EliasFanoGraphTests/acrossWords()",
+      "EliasFanoGraphTests/algorithms()",
+      "EliasFanoGraphTests/randomAgainstRows()"
+    ]
+  },
+  "readspill": {
+    "//Tests/EliasFanoGraphTests:EliasFanoGraphTests": [
+      "EliasFanoGraphTests/acrossWords()",
+      "EliasFanoGraphTests/randomAgainstRows()"
+    ]
+  },
+  "edgeindexfound": {
+    "//Tests/EliasFanoGraphTests:EliasFanoGraphTests": [
+      "EliasFanoGraphTests/acrossWords()",
+      "EliasFanoGraphTests/randomAgainstRows()"
+    ]
+  },
+  "sourcesearch": {
+    "//Tests/EliasFanoGraphTests:EliasFanoGraphTests": [
+      "EliasFanoGraphTests/acrossWords()",
+      "EliasFanoGraphTests/randomAgainstRows()"
+    ]
+  },
+  "bitsperedge": {
+    "//Tests/EliasFanoGraphTests:EliasFanoGraphTests": [
+      "EliasFanoGraphTests/degenerate()",
+      "EliasFanoGraphTests/handWorkedRow()"
+    ]
+  },
+  "edgesskip": {
+    "//Tests/EliasFanoGraphTests:EliasFanoGraphTests": [
+      "EliasFanoGraphTests/acrossWords()",
+      "EliasFanoGraphTests/randomAgainstRows()"
+    ]
+  },
+  "edgesfirstsource": {
+    "//Tests/EliasFanoGraphTests:EliasFanoGraphTests": [
+      "EliasFanoGraphTests/acrossWords()",
+      "EliasFanoGraphTests/randomAgainstRows()"
+    ]
+  },
+  "equalupper": {
+    "//Tests/EliasFanoGraphTests:EliasFanoGraphTests": [
+      "EliasFanoGraphTests/conformances()"
+    ]
+  },
+  "hookcount": {
+    "//Tests/EliasFanoGraphTests:EliasFanoGraphTests": [
+      "EliasFanoGraphTests/acrossWords()"
+    ]
+  }
+}
